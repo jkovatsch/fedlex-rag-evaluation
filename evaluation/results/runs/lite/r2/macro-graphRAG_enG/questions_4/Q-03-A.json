@@ -1,0 +1,346 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r2",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-03-A",
+  "level": "A",
+  "question": "wieviel wasserkraft strom soll die schweiz bis 2050 haben?",
+  "timestamp": "2026-04-08T14:31:19.332330+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.3333,
+  "precision_art": 0.1111,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_2\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 236350,
+  "input_tokens": 221943,
+  "output_tokens": 14407,
+  "total_duration_s": 242.8,
+  "total_tool_calls": 46,
+  "loops": 3,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_2"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_2",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1980/1434_1434_1434",
+      "heading": "Verwaltungs-Vereinbarung vom 5. April 1979 über die Kosten interkantonaler Polizeieinsätze gemäss Artikel 16 der Bundesverfassung ",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1/1_1_1",
+      "heading": "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 29. Mai 1874",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1962/789_827_848",
+      "heading": "Bundesgesetz vom 23. März 1962 über das Verfahren bei Volksbegehren auf Revision der Bundesverfassung (Initiativengesetz)",
+      "in_force": ""
+    },
+    {
+      "sr": "101",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/404",
+      "heading": "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_1",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 2 Abs. 2 des Energiegesetzes vom 30. September 2016 (EnG, SR 730.0) ist ein Ausbau der inländischen Produktion von Elektrizität aus Wasserkraft anzustreben, mit dem die durchschnittliche inländische Produktion im Jahr 2035 mindestens 37 400 GWh beträgt. Bei Pumpspeicherkraftwerken ist hierbei nur die Produktion aus natürlichen Zuflüssen enthalten.\", \"untersatz\": \"Die Rechtsfrage zielt auf ein gesetzliches Ausbauziel für die Wasserkraft bis zum Jahr 2050 ab. Die anwendbare Norm Art. 2 Abs. 2 EnG legt jedoch explizit einen Richtwert für das Jahr 2035 fest. Ein gesetzlich kodifizierter Zielwert für das Jahr 2050 ist in der vorliegenden Fassung der Norm nicht enthalten. Die Subsumtion ergibt somit, dass die Norm keine spezifische Zielvorgabe für das Jahr 2050 enthält.\", \"rechtsfolge\": \"Es besteht aktuell kein im Energiegesetz verankerter gesetzlicher Zielwert für die inländische Stromproduktion aus Wasserkraft für das Jahr 2050. Die gesetzliche Zielvorgabe beschränkt sich auf das Jahr 2035 mit mindestens 37 400 GWh.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_2\", \"text\": \"Art. 2 Abs. 2 EnG: Zielwerte für die inländische Produktion von Elektrizität aus Wasserkraft für das Jahr 2035.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 2 Abs. 2 EnG\", \"beschreibung\": \"Die Zielvorgabe für Wasserkraft schliesst bei Pumpspeicherkraftwerken ausschliesslich die Produktion aus natürlichen Zuflüssen ein.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.57
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.34
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.81
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Bundesgesetz über eine sichere Stromversorgung mit erneuerbaren Energien"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.48
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 2.95
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Bundesgesetz über eine sichere Stromversorgung mit erneuerbaren Energien"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Mantelerlass Stromversorgung"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.16
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.73
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_2"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 19.39
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Bundesverfassung"
+      },
+      "cached": false,
+      "result_chars": 857,
+      "duration_s": 1.69
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Mantelerlass Energie"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.52
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1999/404"
+      },
+      "cached": false,
+      "result_chars": 834,
+      "duration_s": 0.65
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_2"
+      },
+      "cached": true,
+      "result_chars": 262,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.53
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Bundesgesetz über eine sichere Stromversorgung mit erneuerbaren Energien Mantelerlass"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.35
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_2"
+      },
+      "cached": true,
+      "result_chars": 262,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 1537,
+      "output_tokens": 722,
+      "total_tokens": 2259
+    },
+    "norm_finder": {
+      "input_tokens": 23846,
+      "output_tokens": 1989,
+      "total_tokens": 25835
+    },
+    "rule_extractor": {
+      "input_tokens": 69164,
+      "output_tokens": 3570,
+      "total_tokens": 72734
+    },
+    "context_agent": {
+      "input_tokens": 66785,
+      "output_tokens": 2039,
+      "total_tokens": 68824
+    },
+    "scope_agent": {
+      "input_tokens": 49534,
+      "output_tokens": 3556,
+      "total_tokens": 53090
+    },
+    "synthesizer": {
+      "input_tokens": 8073,
+      "output_tokens": 1577,
+      "total_tokens": 9650
+    },
+    "evaluator": {
+      "input_tokens": 3004,
+      "output_tokens": 954,
+      "total_tokens": 3958
+    }
+  }
+}

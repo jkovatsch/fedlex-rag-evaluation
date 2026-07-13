@@ -1,0 +1,70 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-26-C",
+  "level": "C",
+  "question": "Unter welcher Bedingung können Mieter und Pächter zu einem späteren Zeitpunkt den Anspruch auf Grundversorgung durch den Netzbetreiber noch geltend machen, nachdem ein Zusammenschluss zum Eigenverbrauch (ZEV) eingeführt wurde?",
+  "timestamp": "2026-04-08T10:03:34.554018+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_17\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 87148,
+  "input_tokens": 86921,
+  "output_tokens": 227,
+  "total_duration_s": 9.529,
+  "total_tool_calls": 5,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "answer": "Artikel: Art. 17\neId: art_17\nBegründung: Gemäss Art. 17 Abs. 3 EnG können Mieterinnen und Mieter sowie Pächterinnen und Pächter den Anspruch auf Grundversorgung durch den Netzbetreiber zu einem späteren Zeitpunkt (nach Einführung des ZEV) nur dann noch geltend machen, wenn die Grundeigentümerin oder der Grundeigentümer den Pflichten nach Absatz 2 nicht nachkommt (insbesondere die Verantwortung für die Versorgung der am Zusammenschluss Beteiligten).",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Zusammenschluss zum Eigenverbrauch",
+      "hits": 7
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_17",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_17",
+      "articles": [
+        "art_17"
+      ]
+    },
+    {
+      "tool": "get_section_articles",
+      "section_eid": "chap_3/sec_1",
+      "articles": []
+    },
+    {
+      "tool": "get_document_structure",
+      "total_nodes": 780
+    }
+  ],
+  "usage_by_agent": {}
+}

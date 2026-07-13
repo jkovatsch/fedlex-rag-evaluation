@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-22-C",
+  "level": "C",
+  "question": "Wie wichtig ist ein grosses Windkraftprojekt gegenüber Naturschutz und anderen lokalen Interessen?",
+  "timestamp": "2026-04-08T09:38:23.232647+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 17591,
+  "input_tokens": 16195,
+  "output_tokens": 683,
+  "total_duration_s": 9.667,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "distance": 0.2886
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_2",
+      "distance": 0.3156
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_13",
+      "distance": 0.326
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2",
+      "distance": 0.3312
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_14_a",
+      "distance": 0.3389
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_14_b",
+      "distance": 0.3428
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_10",
+      "distance": 0.3485
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_71_c",
+      "distance": 0.358
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_14_c",
+      "distance": 0.3636
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_27_a",
+      "distance": 0.3641
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG, SR 730.0) lässt sich die Bedeutung eines grossen Windkraftprojekts im Verhältnis zu Naturschutz und lokalen Interessen wie folgt beantworten:\n\n**1. Nationales Interesse und Vorrang vor lokalen Interessen**\nEinzelne Windkraftanlagen sind ab einer bestimmten Grösse und Bedeutung von **nationalem Interesse** (Art. 12 Abs. 2 EnG). Bei der Interessenabwägung gilt für solche Anlagen:\n*   Das nationale Interesse an der Realisierung des Vorhabens ist **gleichrangig** mit anderen nationalen Interessen (z. B. dem nationalen Naturschutz) zu betrachten (Art. 12 Abs. 3 EnG).\n*   Das nationale Interesse an der Windkraft **geht entgegenstehenden Interessen von kantonaler, regionaler oder lokaler Bedeutung vor** (Art. 12 Abs. 3 EnG).\n\n**2. Verhältnis zum Naturschutz (NHG-Objekte)**\n*   **Abwägung bei Inventarobjekten:** Wenn ein Vorhaben ein Objekt betrifft, das in einem Bundesinventar nach Art. 5 des Natur- und Heimatschutzgesetzes (NHG) aufgeführt ist, darf von der ungeschmälerten Erhaltung abgewichen werden. Dabei kann sogar auf Schutz-, Wiederherstellungs-, Ersatz- oder Ausgleichsmassnahmen verzichtet werden (Art. 12 Abs. 3bis EnG).\n*   **Ausschlusszonen:** In Biotopen von nationaler Bedeutung (Art. 18a NHG) sowie in Wasser- und Zugvogelreservaten sind neue Anlagen zur Nutzung erneuerbarer Energien grundsätzlich **ausgeschlossen** (Art. 12 Abs. 2bis EnG). Es gibt jedoch eng begrenzte Ausnahmen, etwa für bestimmte Auengebiete (Gletschervorfelder/alpine Schwemmebenen) oder wenn lediglich die Restwasserstrecke im Schutzobjekt liegt (Art. 12 Abs. 2bis Bst. a–c EnG).\n\n**3. Berücksichtigung bei der Planung**\nDie Kantone müssen bereits bei der Festlegung von Gebieten für Windkraftanlagen im Richtplan die Interessen des Landschafts- und Biotopschutzes, der Walderhaltung sowie der Landwirtschaft (Kulturlandschutz und Fruchtfolgeflächen) berücksichtigen (Art. 10 Abs. 1ter EnG).\n\n**4. Zuerkennung des nationalen Interesses in Sonderfällen**\nSolange die Ausbauziele für Elektrizität aus erneuerbaren Energien noch nicht erreicht sind, kann der Bundesrat einer Anlage das nationale Interesse auch dann zuerkennen, wenn sie die erforderliche Grösse eigentlich nicht erreicht, sofern sie einen zentralen Beitrag zur Zielerreichung leistet und der Kanton dies beantragt (Art. 13 Abs. 1 EnG).\n\n**Zusammenfassend:** Ein grosses Windkraftprojekt von nationalem Interesse ist rechtlich stärker gewichtet als lokale oder kantonale (Naturschutz-)Interessen und steht auf Augenhöhe mit nationalen Naturschutzinteressen, sofern es sich nicht in einer expliziten gesetzlichen Ausschlusszone befindet.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

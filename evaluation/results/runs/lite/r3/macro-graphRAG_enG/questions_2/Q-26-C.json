@@ -1,0 +1,253 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r3",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-26-C",
+  "level": "C",
+  "question": "Unter welcher Bedingung können Mieter und Pächter zu einem späteren Zeitpunkt den Anspruch auf Grundversorgung durch den Netzbetreiber noch geltend machen, nachdem ein Zusammenschluss zum Eigenverbrauch (ZEV) eingeführt wurde?",
+  "timestamp": "2026-04-08T17:43:04.182632+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.3333,
+  "precision_art": 0.1667,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_17\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 105731,
+  "input_tokens": 96993,
+  "output_tokens": 8738,
+  "total_duration_s": 134.9,
+  "total_tool_calls": 24,
+  "loops": 2,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_16",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 17 Abs. 3 des Energiegesetzes (EnG, SR 730.0) in Verbindung mit Art. 16 Abs. 5 und 6 der Energieverordnung (EnV, SR 730.01) können Mieter und Pächter ihre Teilnahme an einem Zusammenschluss zum Eigenverbrauch (ZEV) beenden und ihren Anspruch auf Netzzugang bzw. Grundversorgung nach StromVG geltend machen, sofern die Grundeigentümerschaft ihren Pflichten nicht nachkommt oder die gesetzlichen Anforderungen zur Kostenverrechnung nicht erfüllt.\", \"untersatz\": \"Die Subsumtion ergibt: Ein Mieter oder Pächter kann den Anspruch auf Grundversorgung nachträglich geltend machen, wenn erstens ein Sachgrund für den Ausstieg vorliegt, namentlich eine Pflichtverletzung der Grundeigentümerschaft bei der Versorgung oder bei der Kostenverrechnung gemäss Art. 16 Abs. 1-3 EnV. Zweitens muss der formelle Akt der Beendigung vollzogen werden, wobei die betroffene Partei die Kündigung der Teilnahme am ZEV schriftlich, begründet und unter Einhaltung einer Frist von drei Monaten gegenüber der Grundeigentümerschaft erklären muss.\", \"rechtsfolge\": \"Bei Vorliegen der genannten Gründe und Einhaltung der Frist/Form kann der Mieter oder Pächter die Teilnahme am ZEV beenden und wieder in die Grundversorgung des Netzbetreibers zurückkehren.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_17\", \"text\": \"Art. 17 EnG: Versorgung von Zusammenschlüssen zum Eigenverbrauch\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/763\", \"eid\": \"art_16\", \"text\": \"Art. 16 EnV: Regelung für Mieter und Pächter im ZEV\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 16 Abs. 6 EnV\", \"beschreibung\": \"Einhaltung der dreimonatigen Frist, Schriftlichkeit und Begründungspflicht für den Austritt aus dem ZEV.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 16 Abs. 5 EnV\", \"beschreibung\": \"Voraussetzung einer Pflichtverletzung (Versorgung oder Kostenverrechnung) durch die Grundeigentümerschaft.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.55
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 1.85
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.58
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.57
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_17"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.55
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "StromVG"
+      },
+      "cached": false,
+      "result_chars": 201,
+      "duration_s": 1.73
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.42
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung EnV SR 730.02"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.82
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.64
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.51
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_17"
+      },
+      "cached": true,
+      "result_chars": 262,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763/art_16"
+      },
+      "cached": false,
+      "result_chars": 447,
+      "duration_s": 0.16
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 1050,
+      "output_tokens": 465,
+      "total_tokens": 1515
+    },
+    "norm_finder": {
+      "input_tokens": 13406,
+      "output_tokens": 1251,
+      "total_tokens": 14657
+    },
+    "rule_extractor": {
+      "input_tokens": 9075,
+      "output_tokens": 1488,
+      "total_tokens": 10563
+    },
+    "context_agent": {
+      "input_tokens": 49386,
+      "output_tokens": 1457,
+      "total_tokens": 50843
+    },
+    "scope_agent": {
+      "input_tokens": 16625,
+      "output_tokens": 2290,
+      "total_tokens": 18915
+    },
+    "synthesizer": {
+      "input_tokens": 5197,
+      "output_tokens": 1317,
+      "total_tokens": 6514
+    },
+    "evaluator": {
+      "input_tokens": 2254,
+      "output_tokens": 470,
+      "total_tokens": 2724
+    }
+  }
+}

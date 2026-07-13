@@ -1,0 +1,174 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-19-B",
+  "level": "B",
+  "question": "Wie lautet die Formel für die Einspeiseprämie bei der Direktvermarktung von Elektrizität aus erneuerbaren Energien und welche Konsequenz ergibt sich, wenn der Referenz-Marktpreis den Vergütungssatz übersteigt?",
+  "timestamp": "2026-04-08T22:16:12.422909+00:00",
+  "hit": 0,
+  "candidate_match": 1,
+  "norm_distance": 1,
+  "recall": 0.0,
+  "precision_law": 0.0,
+  "precision_art": 0.2,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 52565,
+  "input_tokens": 47723,
+  "output_tokens": 4842,
+  "total_duration_s": 91.5,
+  "total_tool_calls": 16,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_21"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "732.11",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2005/68",
+      "heading": "Kernenergieverordnung vom 10. Dezember 2004 (KEV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "Energieverordnung vom 1. November 2017 (EnV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/28",
+      "heading": "Energieverordnung vom 7. Dezember 1998 (EnV)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "art_21",
+      "eli": "https://fedlex.admin.ch/eli/cc/2017/762/de",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "art_12",
+      "eli": "https://fedlex.admin.ch/eli/cc/2017/763/de",
+      "heading": "",
+      "in_force": ""
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 21 Abs. 4 EnG berechnet sich die Einspeiseprämie aus der Differenz zwischen dem Vergütungssatz und dem Referenz-Marktpreis. Gemäss Art. 21 Abs. 5 EnG fliesst der den Vergütungssatz übersteigende Teil des Erlöses dem Netzzuschlagsfonds zu, sofern der Referenz-Marktpreis den Vergütungssatz übersteigt.\", \"untersatz\": \"Die Rechtsfrage betrifft die finanzielle Kompensation bei der Direktvermarktung. Besteht eine Differenz zugunsten des Vergütungssatzes, ist die Einspeiseprämie zu zahlen. Übersteigt der erzielte Marktwert (Referenz-Marktpreis) den regulatorisch festgelegten Vergütungssatz, ist der Anspruch auf die Einspeiseprämie gegen null gehend erfüllt und der darüber hinausgehende Erlös ist gemäss Gesetz an den Netzzuschlagsfonds abzuführen.\", \"rechtsfolge\": \"Die Einspeiseprämie entspricht der Differenz (Vergütungssatz minus Referenz-Marktpreis). Übersteigt der Referenz-Marktpreis den Vergütungssatz, entfällt die Einspeiseprämie und der Mehrerlös fliesst vollumfänglich in den Netzzuschlagsfonds.\", \"quellen\": [{\"eli\": \"https://fedlex.admin.ch/eli/cc/2017/762/de\", \"eid\": \"art_21\", \"text\": \"Regelung der Direktvermarktung und Berechnung der Einspeiseprämie sowie Behandlung von Mehrerlösen.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 21 Abs. 2 EnG\", \"beschreibung\": \"Möglichkeit für den Bundesrat, für bestimmte Anlagen (z. B. kleine Anlagen) Ausnahmen von der Direktvermarktungspflicht vorzusehen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.77
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung EnV"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.53
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung"
+      },
+      "cached": false,
+      "result_chars": 474,
+      "duration_s": 1.64
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 0.72
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.29
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.admin.ch/eli/cc/2017/762/art_21"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.18
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 15.53
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 383,
+      "output_tokens": 224,
+      "total_tokens": 607
+    },
+    "norm_finder": {
+      "input_tokens": 7993,
+      "output_tokens": 839,
+      "total_tokens": 8832
+    },
+    "rule_extractor": {
+      "input_tokens": 21724,
+      "output_tokens": 1250,
+      "total_tokens": 22974
+    },
+    "context_agent": {
+      "input_tokens": 4469,
+      "output_tokens": 735,
+      "total_tokens": 5204
+    },
+    "scope_agent": {
+      "input_tokens": 9663,
+      "output_tokens": 1203,
+      "total_tokens": 10866
+    },
+    "synthesizer": {
+      "input_tokens": 2478,
+      "output_tokens": 498,
+      "total_tokens": 2976
+    },
+    "evaluator": {
+      "input_tokens": 1013,
+      "output_tokens": 93,
+      "total_tokens": 1106
+    }
+  }
+}

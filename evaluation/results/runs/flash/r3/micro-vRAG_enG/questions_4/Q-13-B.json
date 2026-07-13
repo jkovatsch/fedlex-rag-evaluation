@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r3",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-13-B",
+  "level": "B",
+  "question": "wie entscheidet man ob eine anlage groos genug ist für bevorzugte behandlung?",
+  "timestamp": "2026-04-08T08:20:08.420179+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 18548,
+  "input_tokens": 16710,
+  "output_tokens": 905,
+  "total_duration_s": 14.324,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_5",
+      "distance": 0.3582
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.3672
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "distance": 0.3675
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.372
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29",
+      "distance": 0.3739
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.3742
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_26",
+      "distance": 0.3743
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.3745
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_25",
+      "distance": 0.3748
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_27",
+      "distance": 0.3786
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) erfolgt die Beurteilung, ob eine Anlage gross genug für eine bevorzugte Behandlung (z. B. nationales Interesse oder spezifische Förderinstrumente) ist, nach folgenden Kriterien:\n\n### 1. Nationales Interesse (Art. 12)\nAnlagen zur Nutzung erneuerbarer Energien gelten ab einer bestimmten Grösse und Bedeutung als von **nationalem Interesse**. Dies hat zur Folge, dass dieses Interesse bei der Interessenabwägung anderen nationalen Interessen als gleichrangig betrachtet wird (Art. 12 Abs. 3).\n\n*   **Festlegung durch den Bundesrat:** Der Bundesrat legt die erforderliche Grösse und Bedeutung für Wasser-, Solar- und Windkraftanlagen fest (Art. 12 Abs. 4).\n*   **Beurteilungskriterien:** Bei dieser Festlegung berücksichtigt der Bundesrat insbesondere (Art. 12 Abs. 5):\n    *   Die Leistung der Anlage;\n    *   Die jährliche Produktion;\n    *   Die Produktion im Winterhalbjahr;\n    *   Die Fähigkeit, zeitlich flexibel und marktorientiert zu produzieren.\n\n### 2. Schwellenwerte für Förderinstrumente\nDas Gesetz legt spezifische Leistungsgrenzen fest, ab denen Anlagen Anspruch auf bestimmte Förderungen haben:\n\n*   **Wasserkraft:**\n    *   **Investitionsbeiträge:** Neue Anlagen benötigen eine Leistung von mindestens **1 MW**. Erhebliche Erweiterungen oder Erneuerungen müssen nach dem Umbau mindestens **300 kW** aufweisen (Art. 26 Abs. 1).\n    *   **Gleitende Marktprämie:** Es gelten dieselben Grenzen (neu ab 1 MW, Erweiterung/Erneuerung ab 300 kW) (Art. 29a Abs. 1).\n    *   **Marktprämie für Grosswasserkraft:** Diese ist für Anlagen mit einer Leistung von mehr als **10 MW** vorgesehen (Art. 30 Abs. 1).\n*   **Photovoltaik (PV):**\n    *   **Auktionen/Gleitende Marktprämie:** Für Anlagen ohne Eigenverbrauch gilt eine Grenze von mindestens **150 kW** (Art. 25a Abs. 1; Art. 29a Abs. 1 Bst. c).\n    *   **Photovoltaik-Grossanlagen (Art. 71a):** Diese geniessen eine stark bevorzugte Behandlung (keine Planungspflicht, Vorrang vor anderen Interessen), wenn sie:\n        1.  Eine jährliche Mindestproduktion von **10 GWh** aufweisen;\n        2.  Im Winterhalbjahr (1. Okt. – 31. März) mindestens **500 kWh pro 1 kW** installierter Leistung produzieren (Art. 71a Abs. 2).\n*   **Windenergie:**\n    *   **Investitionsbeiträge:** Erfordern eine Leistung von mindestens **2 MW** (Art. 27a Abs. 1).\n    *   **Besondere Verfahren (Art. 71c):** Windenergieanlagen von nationalem Interesse profitieren von beschleunigten Verfahren (kantonale Zuständigkeit für Baubewilligung), bis eine zusätzliche Leistung von 600 MW erreicht ist.\n\n### 3. Kompetenz zur Detailregelung (Art. 29)\nDer Bundesrat regelt die Einzelheiten darüber, wie Anlagen eingestuft werden. Er legt insbesondere fest:\n*   Die Kriterien zur Unterscheidung zwischen Neuanlagen und erheblichen Erweiterungen/Erneuerungen (Art. 29 Abs. 1 Bst. d und e).\n*   Die für eine Einmalvergütung nötige Mindestgrösse einer Anlage (Art. 29 Abs. 3 Bst. d).\n\n**Zusammenfassend:** Die Entscheidung über die \"bevorzugte Behandlung\" hängt primär von der **installierten Leistung** und der **(Winter-)Produktion** ab, wobei die genauen Grenzwerte je nach Technologie und Förderart im Gesetz festgeschrieben sind oder durch den Bundesrat präzisiert werden.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

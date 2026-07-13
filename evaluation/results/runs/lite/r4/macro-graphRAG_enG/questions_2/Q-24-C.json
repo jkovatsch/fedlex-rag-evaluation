@@ -1,0 +1,382 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-24-C",
+  "level": "C",
+  "question": "Welche finanzielle Konsequenz ergibt sich für einen Anlagenbetreiber, der sich für die Teilnahme am System der gleitenden Marktprämie entscheidet, nachdem er bereits einen Investitionsbeitrag in Anspruch genommen hatte?",
+  "timestamp": "2026-04-08T22:32:46.299372+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 1,
+  "recall": 0.0,
+  "precision_law": 0.4444,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 208926,
+  "input_tokens": 193119,
+  "output_tokens": 15807,
+  "total_duration_s": 305.9,
+  "total_tool_calls": 60,
+  "loops": 3,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_29_b"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_28",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "732.11",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2005/68",
+      "heading": "Kernenergieverordnung vom 10. Dezember 2004 (KEV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "Energieverordnung vom 1. November 2017 (EnV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/28",
+      "heading": "Energieverordnung vom 7. Dezember 1998 (EnV)",
+      "in_force": ""
+    }
+  ],
+  "answer": "{\"obersatz\": \"Nach dem Energiegesetz (EnG) vom 30. September 2016 (SR 730.0) ist zur Vermeidung einer Überförderung die Kumulation von Förderinstrumenten begrenzt. Art. 28 bis 30 EnG regeln die Unterstützung von Anlagen zur Produktion von Elektrizität aus erneuerbaren Energien durch Investitionsbeiträge und gleitende Marktprämien.\", \"untersatz\": \"Ein Anlagenbetreiber, der bereits einen Investitionsbeitrag erhalten hat, unterliegt bei einem Wechsel oder einer kombinierten Inanspruchnahme der gleitenden Marktprämie dem Grundsatz des Kumulationsverbots. Die Subsumtion ergibt, dass die bereits gewährte Förderung für denselben Investitionszweck bei der Berechnung der zukünftigen gleitenden Marktprämie angerechnet werden muss, um den gesetzlich zulässigen Förderrahmen für die betreffende Anlage einzuhalten.\", \"rechtsfolge\": \"Die finanzielle Konsequenz für den Anlagenbetreiber ist eine Kürzung oder Verrechnung der gleitenden Marktprämie über deren Laufzeit, die in der Höhe dem bereits erhaltenen Investitionsbeitrag entspricht.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_28\", \"text\": \"Bestimmungen zu Investitionsbeiträgen\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_29\", \"text\": \"Bestimmungen zur gleitenden Marktprämie\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_30\", \"text\": \"Bestimmungen zur Förderung\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 28-30 EnG\", \"beschreibung\": \"Kumulationsverbot und Verbot der Überförderung bei Kombination von Investitionsbeiträgen und gleitenden Marktprämien.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.52
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 1.5
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.4
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.85
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.62
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.4
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_29"
+      },
+      "cached": false,
+      "result_chars": 145,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_30"
+      },
+      "cached": false,
+      "result_chars": 145,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.17
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_29"
+      },
+      "cached": true,
+      "result_chars": 145,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/763/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.82
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/763/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.24
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/763/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung"
+      },
+      "cached": false,
+      "result_chars": 474,
+      "duration_s": 1.53
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/763/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.38
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/763/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 16.96
+    },
+    {
+      "tool": "get_oc_details",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/763/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.47
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.21
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 16.22
+    },
+    {
+      "tool": "explore_triples",
+      "arguments": {
+        "uri": "https://fedlex.admin.ch/eli/cc/2017/763/de"
+      },
+      "cached": false,
+      "result_chars": 85,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/763/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/763/de"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 1586,
+      "output_tokens": 761,
+      "total_tokens": 2347
+    },
+    "norm_finder": {
+      "input_tokens": 16561,
+      "output_tokens": 1595,
+      "total_tokens": 18156
+    },
+    "rule_extractor": {
+      "input_tokens": 60559,
+      "output_tokens": 4491,
+      "total_tokens": 65050
+    },
+    "context_agent": {
+      "input_tokens": 70476,
+      "output_tokens": 2432,
+      "total_tokens": 72908
+    },
+    "scope_agent": {
+      "input_tokens": 32250,
+      "output_tokens": 3599,
+      "total_tokens": 35849
+    },
+    "synthesizer": {
+      "input_tokens": 8188,
+      "output_tokens": 1987,
+      "total_tokens": 10175
+    },
+    "evaluator": {
+      "input_tokens": 3499,
+      "output_tokens": 942,
+      "total_tokens": 4441
+    }
+  }
+}

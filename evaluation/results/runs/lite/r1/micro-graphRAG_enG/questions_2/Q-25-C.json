@@ -1,0 +1,59 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-25-C",
+  "level": "C",
+  "question": "Erläutern Sie den Unterschied zwischen der Abnahme- und Vergütungspflicht und der Teilnahme am Einspeisevergütungssystem in Bezug auf die Art der Vergütung.",
+  "timestamp": "2026-04-08T07:45:54.843386+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 18356,
+  "input_tokens": 18127,
+  "output_tokens": 229,
+  "total_duration_s": 4.944,
+  "total_tool_calls": 3,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "answer": "Artikel: Art. 15\neId: art_15\nBegründung: Artikel 15 regelt die allgemeine Abnahme- und Vergütungspflicht für Netzbetreiber gegenüber Produzenten von Elektrizität aus erneuerbaren Energien (zu Marktpreisen bzw. Minimalvergütungen). Absatz 4 stellt klar, dass diese Bestimmungen nicht anwendbar sind, wenn der Produzent am Einspeisevergütungssystem nach Artikel 19 teilnimmt. Das Einspeisevergütungssystem bietet eine alternative, spezifische Vergütungsform (Einspeiseprämie), die die allgemeine Abnahme- und Vergütungspflicht nach Art. 15 ersetzt.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Abnahmepflicht Vergütungspflicht Einspeisevergütungssystem",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Einspeisevergütung",
+      "hits": 59
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_15",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

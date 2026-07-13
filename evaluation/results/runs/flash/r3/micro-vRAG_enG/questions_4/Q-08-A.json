@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r3",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-08-A",
+  "level": "A",
+  "question": "was passirt wenn man beim strom einspeisen betrugt?",
+  "timestamp": "2026-04-08T08:19:19.757579+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_70\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 22065,
+  "input_tokens": 20595,
+  "output_tokens": 690,
+  "total_duration_s": 11.145,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_70"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_70",
+      "distance": 0.3017
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_13",
+      "distance": 0.3148
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.3313
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.3453
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.3538
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.3575
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_20",
+      "distance": 0.36
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_1",
+      "distance": 0.3638
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.3641
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.3661
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG, SR 730.0) hat vorsätzliches oder fahrlässiges Fehlverhalten im Zusammenhang mit der Einspeisung von Strom (z. B. falsche Angaben zur Erlangung von Vergütungen) sowohl strafrechtliche als auch verwaltungsrechtliche Konsequenzen:\n\n### 1. Strafbestimmungen (Bussen)\nWer im Zusammenhang mit Einspeise- oder Fördersystemen unrichtige oder unvollständige Angaben macht, macht sich strafbar:\n\n*   **Vorsätzliche Begehung:** Wer vorsätzlich unrichtige oder unvollständige Angaben macht (insbesondere im Rahmen des Einspeisevergütungssystems nach Art. 19, der Investitionsbeiträge nach Art. 25–27b oder der Marktprämien nach Art. 30–31), wird mit einer **Busse bis zu 100 000 Franken** bestraft (**Art. 70 Abs. 1 Bst. b und c**).\n*   **Fahrlässige Begehung:** Wird die Tat fahrlässig begangen, beträgt die Busse bis zu **20 000 Franken** (**Art. 70 Abs. 2**).\n*   **Auskunftspflicht:** Auch wer der zuständigen Behörde verlangte Auskünfte verweigert oder dabei unrichtige/unvollständige Angaben macht, unterliegt denselben Strafandrohungen (**Art. 70 Abs. 1 Bst. f**).\n\n### 2. Rückforderung und Verlust von Ansprüchen\nNeben den Bussen sieht das Gesetz die Rückabwicklung unrechtmässig erlangter Vorteile vor:\n\n*   **Marktprämien:** Der Bundesrat regelt die spätere ganze oder teilweise Rückforderung der Marktprämie, insbesondere wenn diese aufgrund unrichtiger oder unvollständiger Angaben ausgezahlt wurde (**Art. 30 Abs. 4 Bst. h**).\n*   **Investitionsbeiträge:** Auch bei Einmalvergütungen oder Investitionsbeiträgen kann eine Rückforderung vorgesehen werden, namentlich wenn die Bedingungen des Energiemarktes zu einer übermässigen Rentabilität führen (**Art. 29 Abs. 3 Bst. c**).\n*   **Netzzuschlagsrückerstattung:** Unberechtigterweise erhaltene Rückerstattungen des Netzzuschlags müssen zurückbezahlt werden (**Art. 41 Abs. 3**).\n\n### 3. Verfolgung und Zuständigkeit\n*   Die Verfolgung und Beurteilung dieser Widerhandlungen richtet sich nach dem Bundesgesetz über das Verwaltungsstrafrecht (VStrR).\n*   Zuständige Behörde für die Verfolgung ist das **Bundesamt für Energie (BFE)** (**Art. 71 Abs. 1**).\n\nZusammenfassend führt \"Betrug\" (im Sinne von falschen Angaben) bei der Stromeinspeisung zu hohen Bussen bis 100 000 Franken und zur Verpflichtung, sämtliche unrechtmässig erhaltenen Fördergelder oder Vergütungen zurückzuzahlen.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

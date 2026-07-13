@@ -1,0 +1,406 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-13-B",
+  "level": "B",
+  "question": "wie entscheidet man ob eine anlage groos genug ist für bevorzugte behandlung?",
+  "timestamp": "2026-04-09T00:45:44.567968+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 1,
+  "recall": 0.0,
+  "precision_law": 0.5,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 235638,
+  "input_tokens": 219144,
+  "output_tokens": 16494,
+  "total_duration_s": 327.3,
+  "total_tool_calls": 69,
+  "loops": 3,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.03",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "Verordnung vom 1. November 2017 über die Förderung der Produktion von Elektrizität aus erneuerbaren Energien (Energieförderungsverordnung, EnFV)",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 29 des Energiegesetzes vom 30. September 2016 (EnG, SR 730.0) und den Konkretisierungen in der Energieförderungsverordnung (EnFV, SR 730.03) richtet sich die Förderberechtigung und die Zuteilung zu einer bestimmten Kategorie der Einmalvergütung nach der installierten Leistung der Anlage in Kilowatt (kW).\", \"untersatz\": \"Die Prüfung der Förderfähigkeit erfordert die Feststellung der installierten Leistung der Anlage. Eine Anlage gilt als förderberechtigt, sofern sie Elektrizität aus erneuerbaren Energien erzeugt und die in der EnFV definierten Schwellenwerte für die installierte Leistung erfüllt. Die Unterscheidung zwischen kleineren und grösseren Anlagen erfolgt anhand dieser technischen kW-Parameter, welche bestimmen, ob ein Anspruch auf Einmalvergütung (KLEIV oder GREIV) besteht.\", \"rechtsfolge\": \"Abhängig von der Einstufung basierend auf der installierten Leistung in kW wird die Höhe der Einmalvergütung festgesetzt oder der Zugang zu einem spezifischen Fördergefäss gewährt.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_29\", \"text\": \"Bestimmungen zur Einmalvergütung für Anlagen zur Stromerzeugung.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 19 EnG\", \"beschreibung\": \"Anlagen müssen der Produktion von Elektrizität aus erneuerbaren Energien dienen.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"EnFV (Diverse)\", \"beschreibung\": \"Ausschluss von Doppelförderungen und Erfüllung ökologischer Mindeststandards.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.67
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.54
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.62
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 2.23
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_19"
+      },
+      "cached": false,
+      "result_chars": 145,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.43
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.31
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 1.3
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.64
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 9908,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/766"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 1.18
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/766"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.54
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/765/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.74
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/765/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieförderungsverordnung"
+      },
+      "cached": false,
+      "result_chars": 257,
+      "duration_s": 1.46
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.52
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/765/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.21
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 14.53
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/765/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 14.13
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.admin.ch/eli/cc/2017/762/art_29"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.46
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.admin.ch/eli/cc/2017/765/art_3"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.admin.ch/eli/cc/2017/765/art_4"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieförderungsverordnung"
+      },
+      "cached": true,
+      "result_chars": 257,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 1511,
+      "output_tokens": 736,
+      "total_tokens": 2247
+    },
+    "norm_finder": {
+      "input_tokens": 29577,
+      "output_tokens": 1777,
+      "total_tokens": 31354
+    },
+    "rule_extractor": {
+      "input_tokens": 44530,
+      "output_tokens": 4874,
+      "total_tokens": 49404
+    },
+    "context_agent": {
+      "input_tokens": 95771,
+      "output_tokens": 2558,
+      "total_tokens": 98329
+    },
+    "scope_agent": {
+      "input_tokens": 36010,
+      "output_tokens": 3839,
+      "total_tokens": 39849
+    },
+    "synthesizer": {
+      "input_tokens": 8637,
+      "output_tokens": 1748,
+      "total_tokens": 10385
+    },
+    "evaluator": {
+      "input_tokens": 3108,
+      "output_tokens": 962,
+      "total_tokens": 4070
+    }
+  }
+}

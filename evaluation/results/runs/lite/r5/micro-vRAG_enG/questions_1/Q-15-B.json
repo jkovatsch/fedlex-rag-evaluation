@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r5",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-15-B",
+  "level": "B",
+  "question": "Welche beiden Hauptpflichten hat ein Lieferant, der Endverbraucherinnen und Endverbraucher beliefert, hinsichtlich Herkunftsnachweis/Kennzeichnung und Buchhaltung (Art. 9 Abs. 3)?",
+  "timestamp": "2026-04-08T13:40:50.704741+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_9\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 15279,
+  "input_tokens": 15187,
+  "output_tokens": 92,
+  "total_duration_s": 1.617,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_9"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_9",
+      "distance": 0.19
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_1",
+      "distance": 0.3353
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_57",
+      "distance": 0.3656
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_46_b",
+      "distance": 0.3759
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_41",
+      "distance": 0.3884
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_11",
+      "distance": 0.3898
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.3899
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_8",
+      "distance": 0.3921
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_59",
+      "distance": 0.395
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2",
+      "distance": 0.395
+    }
+  ],
+  "answer": "Gemäss Art. 9 Abs. 3 des Energiegesetzes (EnG) muss ein Lieferant, der Endverbraucherinnen und Endverbraucher beliefert, folgende zwei Hauptpflichten erfüllen:\n\na. eine Elektrizitätsbuchhaltung führen; und\nb. die Endverbraucherinnen und Endverbraucher über die Menge, die eingesetzten Energieträger und den Produktionsort der gelieferten Elektrizität informieren (Kennzeichnung).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

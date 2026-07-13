@@ -1,0 +1,113 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-27-C",
+  "level": "C",
+  "question": "Erklären Sie die Regelung zur Abgrenzung von Projekten bei der Förderung erneuerbarer Energien. Welche Konsequenz droht einem Investor, der mit dem Bau beginnt, bevor die zuständige Behörde die Zusicherung erteilt hat, und welcher Vorgang ist zur Vermeidung dieses Risikos vorgesehen?",
+  "timestamp": "2026-04-08T07:36:32.132416+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 4,
+  "recall": 0.0,
+  "precision_law": 0.0,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 702721,
+  "input_tokens": 702369,
+  "output_tokens": 352,
+  "total_duration_s": 22.533,
+  "total_tool_calls": 15,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_28"
+    }
+  ],
+  "sources": [],
+  "answer": "⚠️ Max turns erreicht.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Abgrenzung von Projekten Förderung erneuerbarer Energien Baubeginn Zusicherung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Baubeginn Zusicherung Förderung erneuerbare Energien",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Zusicherung Förderung erneuerbare Energien",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Investitionsbeiträge Baubeginn",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Förderung erneuerbare Energien Baubeginn",
+      "hits": 0
+    },
+    {
+      "tool": "get_document_structure",
+      "total_nodes": 780
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_29",
+      "found": true
+    },
+    {
+      "tool": "search_text",
+      "query": "Zusicherung Baubeginn Förderung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "\"vor dem Bau\" Förderung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "\"vor der Zusicherung\" Baubeginn",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "\"vor der Zusicherung\" Investitionsbeitrag",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "\"vor der Zusicherung\" Anlage",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "\"vor der Zusicherung\" erteilt",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "\"vor der Zusicherung\" begonnen",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "\"vor der Zusicherung\" Bau",
+      "hits": 0
+    }
+  ],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,230 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r3",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-29-C",
+  "level": "C",
+  "question": "Wer bekommt die Marktprämie für grosse Wasserkraftwerke wenn das finanzielle Risiko vertraglich vom Betreiber an den Eigentümer und weiter an den Stromversorger weitergegeben wurde?",
+  "timestamp": "2026-04-08T19:05:30.335795+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.25,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_30\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 122562,
+  "input_tokens": 113181,
+  "output_tokens": 9381,
+  "total_duration_s": 154.2,
+  "total_tool_calls": 27,
+  "loops": 2,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_30"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 30 Abs. 2 des Energiegesetzes vom 30. September 2016 (EnG; SR 730.0) steht die Marktprämie für Elektrizität aus Grosswasserkraftanlagen den Eignern zu, wenn diese das finanzielle Risiko der nicht gedeckten Gestehungskosten tragen. Tragen hingegen Elektrizitätsversorgungsunternehmen (EVU) dieses Risiko, weil sie vertraglich zum Bezug der Elektrizität zu Gestehungskosten oder ähnlichen Konditionen verpflichtet sind, so steht ihnen anstelle der Eigner die Marktprämie zu, sofern die Eigner die Risikotragung durch das EVU bestätigen.\", \"untersatz\": \"Im vorliegenden Fall wurde das finanzielle Risiko für das grosse Wasserkraftwerk vertraglich vom Betreiber an den Eigentümer und in weiterer Folge an das Elektrizitätsversorgungsunternehmen (EVU) übertragen. Da das EVU somit der tatsächliche Träger des wirtschaftlichen Risikos für die nicht gedeckten Gestehungskosten ist, erfüllt es die tatbestandlichen Voraussetzungen der Risikotragung nach Art. 30 Abs. 2 EnG, sofern die formelle Bestätigung der Risikotragung durch die Eigner gegenüber der Vollzugsbehörde vorliegt.\", \"rechtsfolge\": \"Das Elektrizitätsversorgungsunternehmen (EVU) ist anspruchsberechtigt für die Auszahlung der Marktprämie, vorausgesetzt, die notwendigen Nachweise über die vertragliche Risikotragungskette und die Bestätigung der Eigner wurden gemäss den gesetzlichen Anforderungen erbracht.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_30\", \"text\": \"Art. 30 EnG regelt die Marktprämie für Grosswasserkraftanlagen und die Anspruchsberechtigung bei Risikoübertragung.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 30 Abs. 1 EnG\", \"beschreibung\": \"Die Marktprämie wird nur für Grosswasserkraftanlagen (> 10 MW) gewährt und steht unter dem Vorbehalt, dass genügend Mittel zur Verfügung stehen.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 30 Abs. 2 EnG\", \"beschreibung\": \"Die Anspruchsberechtigung eines nachgelagerten EVU setzt zwingend eine Bestätigung der Risikotragung durch die Eigner voraus.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.39
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.87
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.59
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_30"
+      },
+      "cached": false,
+      "result_chars": 145,
+      "duration_s": 0.33
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 1.04
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.59
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.45
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 2.91
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_30"
+      },
+      "cached": true,
+      "result_chars": 145,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_oc_details",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 227,
+      "duration_s": 0.49
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 956,
+      "output_tokens": 404,
+      "total_tokens": 1360
+    },
+    "norm_finder": {
+      "input_tokens": 19672,
+      "output_tokens": 1220,
+      "total_tokens": 20892
+    },
+    "rule_extractor": {
+      "input_tokens": 11788,
+      "output_tokens": 1760,
+      "total_tokens": 13548
+    },
+    "context_agent": {
+      "input_tokens": 50603,
+      "output_tokens": 1519,
+      "total_tokens": 52122
+    },
+    "scope_agent": {
+      "input_tokens": 22569,
+      "output_tokens": 2837,
+      "total_tokens": 25406
+    },
+    "synthesizer": {
+      "input_tokens": 5341,
+      "output_tokens": 1254,
+      "total_tokens": 6595
+    },
+    "evaluator": {
+      "input_tokens": 2252,
+      "output_tokens": 387,
+      "total_tokens": 2639
+    }
+  }
+}

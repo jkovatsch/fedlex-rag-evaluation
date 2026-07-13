@@ -1,0 +1,56 @@
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP2
+  System:     macro-graphRAG
+  Modell:     gemini-3-flash-preview (flash)
+  Datensatz:  enG (30 Fragen)
+  Run-ID:     macro-graphRAG_enG_flash_r3
+════════════════════════════════════════════════════════════
+
+  [1/30] Q-01-A: Was ist der Zweck des Energiegesetzes?... ./macro-graphRAG-fedlex/src/agents/planner.py:76: UserWarning: Interactions usage is experimental and may change in future versions.
+  interaction = client.interactions.create(
+⏱️ TIMEOUT: TIMEOUT nach 360s
+  [2/30] Q-02-A: Welche Behörde erstellt die methodischen Grundlagen zur Unte... 💥 ERROR: planner: Gemini-API hat nach 120s nicht geantwortet
+  [3/30] Q-03-A: Wie hoch soll die Nettoproduktion von Elektrizität aus Wasse... ✅ 182.9s 164,079tok  recall=1.00 (1/1 Normen)
+  [4/30] Q-04-A: Welchen maximalen Betrag darf der Netzzuschlag pro Kilowatts... 💥 ERROR: scope_agent: Gemini-API hat nach 120s nicht geantwortet
+  [5/30] Q-05-A: Was gilt im Rahmen des Energiegesetzes als Eigenverbrauch?... ✅ 150.9s 105,738tok  recall=1.00 (1/1 Normen)
+  [6/30] Q-06-A: Welche Mindestleistung müssen neue Windenergieanlagen haben,... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [7/30] Q-07-A: Bis zu welchem Jahr wird die Marktprämie für Elektrizität au... ✅ 342.0s 303,717tok  recall=1.00 (1/1 Normen)
+  [8/30] Q-08-A: Wie hoch ist die maximale Busse für vorsätzliche Übertretung... ✅ 212.3s 139,375tok  recall=1.00 (1/1 Normen)
+  [9/30] Q-09-A: Welche Endverbraucherinnen und Endverbraucher erhalten den b... ✅ 207.5s 179,768tok  recall=1.00 (1/1 Normen)
+  [10/30] Q-10-A: Für welche Anlagenkategorien gilt die Pflicht zur Abnahme un... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [11/30] Q-11-B: Nennen Sie die drei Hauptziele, die mit dem Energiegesetz ve... ✅ 186.1s 151,085tok  recall=1.00 (1/1 Normen)
+  [12/30] Q-12-B: Welche beiden Bedingungen müssen erfüllt sein, damit der Bun... ✅ 198.7s 173,454tok  recall=1.00 (1/1 Normen)
+  [13/30] Q-13-B: Welche Kriterien (mindestens drei) berücksichtigt der Bundes... ✅ 178.0s 111,355tok  recall=1.00 (1/1 Normen)
+  [14/30] Q-14-B: Welche fünf Verwendungszwecke (neben Vollzugskosten) des Net... ✅ 208.9s 187,578tok  recall=1.00 (1/1 Normen)
+  [15/30] Q-15-B: Welche beiden Hauptpflichten hat ein Lieferant, der Endverbr... ✅ 262.4s 203,749tok  recall=1.00 (1/1 Normen)
+  [16/30] Q-16-B: Welche vier Bedingungen müssen für die Rückerstattung des Ne... ✅ 163.9s 120,458tok  recall=1.00 (1/1 Normen)
+  [17/30] Q-17-B: Welche Anlagekategorien sind vom Einspeisevergütungssystem a... ✅ 188.6s 126,261tok  recall=1.00 (1/1 Normen)
+  [18/30] Q-18-B: Für welche drei Fälle gilt der grundsätzliche Ausschluss von... ✅ 216.9s 194,274tok  recall=1.00 (1/1 Normen)
+  [19/30] Q-19-B: Wie lautet die Formel für die Einspeiseprämie bei der Direkt... ✅ 212.2s 113,494tok  recall=1.00 (1/1 Normen)
+  [20/30] Q-20-B: Unter welchen Voraussetzungen müssen die Kantone bei der Ber...   ⚠ Quelle entfernt (eId nicht verifiziert): https://fedlex.data.admin.ch/eli/cc/2017/762 / art_77
+✅ 185.2s 156,445tok  recall=1.00 (1/1 Normen)
+  [21/30] Q-21-C: Vergleichen Sie die Verbrauchsziele für den durchschnittlich... ✅ 272.3s 281,980tok  recall=1.00 (1/1 Normen)
+  [22/30] Q-22-C: Angenommen, ein Windkraftprojekt ist von nationalem Interess... ✅ 233.1s 158,971tok  recall=1.00 (1/1 Normen)
+  [23/30] Q-23-C: Interpretieren Sie die Regelung bezüglich der Kostenüberwälz... ✅ 128.2s 97,744tok  recall=1.00 (1/1 Normen)
+  [24/30] Q-24-C: Welche finanzielle Konsequenz ergibt sich für einen Anlagenb... 💥 ERROR: rule_extractor: Gemini-API hat nach 120s nicht geantwortet
+  [25/30] Q-25-C: Erläutern Sie den Unterschied zwischen der Abnahme- und Verg... ✅ 262.8s 254,317tok  recall=1.00 (1/1 Normen)
+  [26/30] Q-26-C: Unter welcher Bedingung können Mieter und Pächter zu einem s...   ⚠ Quelle entfernt (eId nicht verifiziert): https://fedlex.data.admin.ch/eli/cc/2007/418 / art_13
+✅ 189.6s 118,480tok  recall=1.00 (1/1 Normen)
+  [27/30] Q-27-C: Erklären Sie die Regelung zur Abgrenzung von Projekten bei d... 💥 ERROR: scope_agent: Gemini-API hat nach 120s nicht geantwortet
+  [28/30] Q-28-C: ⏭ übersprungen (existiert bereits)
+  [29/30] Q-29-C: Analysieren Sie die Regelungen zur Marktprämie für Grosswass... ✅ 204.2s 229,807tok  recall=1.00 (1/1 Normen)
+  [30/30] Q-30-C: Unter welchen drei Umständen können die Kantone Ausnahmen vo... ✅ 226.7s 175,577tok  recall=1.00 (1/1 Normen)
+
+────────────────────────────────────────────────────────────
+  Übersprungen: 1/30 (bereits vorhanden)
+  Normen:     23/30 gefunden (77%)
+  Ø Recall:   0.77
+  Vollst.:    23/30 Fragen alle Normen (77%)
+  Errors:     7/30
+  Ø Tokens:   129,471
+  Ø Latenz:   224.5s
+  Ergebnisse: ./evaluation/results/runs/flash/r3/macro-graphRAG_enG/questions_2
+  CSV:        ./evaluation/results/runs/all_results.csv
+────────────────────────────────────────────────────────────
+

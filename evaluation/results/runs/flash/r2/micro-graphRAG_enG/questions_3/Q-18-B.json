@@ -1,0 +1,61 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r2",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-18-B",
+  "level": "B",
+  "question": "In welchen drei Ausnahmefällen dürfen trotz des grundsätzlichen Verbots neue Energieanlagen in geschützten Biotopen gebaut werden?",
+  "timestamp": "2026-04-08T08:05:50.751018+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 11896,
+  "input_tokens": 11637,
+  "output_tokens": 259,
+  "total_duration_s": 7.29,
+  "total_tool_calls": 3,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "answer": "Artikel: Art. 12\neId: art_12\nBegründung: Art. 12 Abs. 2bis EnG regelt das Verbot von neuen Anlagen zur Nutzung erneuerbarer Energien in Biotopen von nationaler Bedeutung und in Wasser- und Zugvogelreservaten. Er nennt explizit drei Ausnahmefälle, in denen der Bau dennoch zulässig ist: \na. in Auengebieten, die Gletschervorfelder oder alpine Schwemmebenen sind und erst nach dem 1. Januar 2023 in das entsprechende Bundesinventar aufgenommen wurden; \nb. bei Schwall-Ausleitkraftwerken, die der ökologischen Sanierung dienen, sofern wesentliche Beeinträchtigungen der Schutzziele beseitigt werden; \nc. in Fällen, in denen lediglich die Restwasserstrecke der Anlage innerhalb des Schutzobjekts liegt.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Biotop",
+      "hits": 13
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_12",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_12",
+      "articles": [
+        "art_12"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

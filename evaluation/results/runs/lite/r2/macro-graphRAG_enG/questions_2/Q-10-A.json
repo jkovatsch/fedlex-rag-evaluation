@@ -1,0 +1,341 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r2",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-10-A",
+  "level": "A",
+  "question": "Für welche Anlagenkategorien gilt die Pflicht zur Abnahme und Vergütung von Elektrizität durch Netzbetreiber nicht?",
+  "timestamp": "2026-04-08T12:28:19.086390+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.2857,
+  "precision_art": 0.1429,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 202248,
+  "input_tokens": 188816,
+  "output_tokens": 13432,
+  "total_duration_s": 232.5,
+  "total_tool_calls": 51,
+  "loops": 3,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "732.11",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2005/68",
+      "heading": "Kernenergieverordnung vom 10. Dezember 2004 (KEV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "Energieverordnung vom 1. November 2017 (EnV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/28",
+      "heading": "Energieverordnung vom 7. Dezember 1998 (EnV)",
+      "in_force": ""
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 15 Abs. 1 des Energiegesetzes (EnG) vom 30. September 2016 sind Netzbetreiber verpflichtet, Elektrizität aus erneuerbaren Energien oder aus fossil bzw. teilweise fossil befeuerten Wärme-Kraft-Kopplungsanlagen sowie Biogas abzunehmen und zu vergüten. Art. 15 Abs. 2 und 4 EnG legen jedoch die Tatbestandsmerkmale fest, bei deren Vorliegen diese Pflicht entfällt.\", \"untersatz\": \"Die Abnahme- und Vergütungspflicht entfällt, sofern eine der folgenden Voraussetzungen erfüllt ist: 1. Die Anlage weist eine Leistung von mehr als 3 MW auf (Art. 15 Abs. 2 EnG). 2. Die jährliche Produktion der Anlage (abzüglich Eigenverbrauch) überschreitet 5000 MWh (Art. 15 Abs. 2 EnG). 3. Der Produzent nimmt am Einspeisevergütungssystem nach Art. 19 EnG teil (Art. 15 Abs. 4 EnG). Sind diese Schwellenwerte überschritten oder nimmt der Produzent am genannten Vergütungssystem teil, greift die Abnahme- und Vergütungspflicht gemäss Art. 15 Abs. 1 EnG für den jeweiligen Netzbetreiber nicht.\", \"rechtsfolge\": \"Besteht eine der genannten Ausnahmen, so ist der Netzbetreiber nicht verpflichtet, die Elektrizität der betroffenen Anlage abzunehmen oder zu vergüten.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_15\", \"text\": \"Art. 15 EnG: Abnahme- und Vergütungspflicht\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 15 Abs. 2 EnG\", \"beschreibung\": \"Ausnahme für Anlagen mit einer Leistung von mehr als 3 MW\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 15 Abs. 2 EnG\", \"beschreibung\": \"Ausnahme für Anlagen mit einer jährlichen Produktion von mehr als 5000 MWh\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 15 Abs. 4 EnG\", \"beschreibung\": \"Ausnahme bei Teilnahme am Einspeisevergütungssystem nach Art. 19 EnG\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.42
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.72
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.53
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_15"
+      },
+      "cached": false,
+      "result_chars": 551,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.39
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 20.7
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.63
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/763/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.67
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_15"
+      },
+      "cached": true,
+      "result_chars": 551,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763/art_8"
+      },
+      "cached": false,
+      "result_chars": 149,
+      "duration_s": 0.18
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/763/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung"
+      },
+      "cached": false,
+      "result_chars": 474,
+      "duration_s": 1.75
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 0.93
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_15"
+      },
+      "cached": true,
+      "result_chars": 551,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 1572,
+      "output_tokens": 662,
+      "total_tokens": 2234
+    },
+    "norm_finder": {
+      "input_tokens": 15270,
+      "output_tokens": 1479,
+      "total_tokens": 16749
+    },
+    "rule_extractor": {
+      "input_tokens": 43413,
+      "output_tokens": 3271,
+      "total_tokens": 46684
+    },
+    "context_agent": {
+      "input_tokens": 82036,
+      "output_tokens": 2277,
+      "total_tokens": 84313
+    },
+    "scope_agent": {
+      "input_tokens": 35739,
+      "output_tokens": 3232,
+      "total_tokens": 38971
+    },
+    "synthesizer": {
+      "input_tokens": 7576,
+      "output_tokens": 1755,
+      "total_tokens": 9331
+    },
+    "evaluator": {
+      "input_tokens": 3210,
+      "output_tokens": 756,
+      "total_tokens": 3966
+    }
+  }
+}

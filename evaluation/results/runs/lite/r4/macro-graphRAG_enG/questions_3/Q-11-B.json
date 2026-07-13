@@ -1,0 +1,201 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-11-B",
+  "level": "B",
+  "question": "Was will die Schweiz mit ihrer Energiepolitik grundsätzlich erreichen?",
+  "timestamp": "2026-04-08T23:12:30.240652+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6,
+  "precision_art": 0.2,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_1\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 87001,
+  "input_tokens": 82923,
+  "output_tokens": 4078,
+  "total_duration_s": 100.9,
+  "total_tool_calls": 17,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_1"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_1",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_2",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 1 Abs. 1 des Energiegesetzes (EnG) vom 30. September 2016 verfolgt der Bund das Ziel, die Energieversorgung nachhaltig zu gestalten. Sie soll insbesondere ausreichend, breit gefächert, sicher, wirtschaftlich und umweltverträglich sein. Gemäss Art. 1 Abs. 2 EnG dient das Gesetz namentlich dazu, die Energieeffizienz zu steigern, erneuerbare Energien zu fördern sowie die wirtschaftliche und umweltverträgliche Bereitstellung und Verteilung von Energie sicherzustellen.\", \"untersatz\": \"Die Schweiz setzt diesen gesetzlichen Auftrag durch das Energiegesetz (EnG) um, indem sie den Fokus auf den Übergang zu einem Energiesystem legt, das stärker auf erneuerbaren Energien basiert. Die Subsumtion unter Art. 1 EnG zeigt, dass das Gesetz als Rahmen dient, um die Energieversorgung durch die Förderung von Effizienzmassnahmen und den Ausbau einheimischer erneuerbarer Energien strukturell an die genannten Anforderungen der Nachhaltigkeit, Versorgungssicherheit und Umweltverträglichkeit anzupassen.\", \"rechtsfolge\": \"Die Rechtsfolge besteht in einer staatlich gesteuerten Transformation der Energieversorgung hin zu einer nachhaltigen, effizienten und sichereren Struktur unter Nutzung erneuerbarer Energiequellen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_1\", \"text\": \"Zweck des Energiegesetzes\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_2\", \"text\": \"Grundsätze der Energiepolitik\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 2 Abs. 2 Energiegesetz (EnG)\", \"beschreibung\": \"Die Wasserkraft ist von den allgemeinen Ausbauzielen für erneuerbare Energien ausgenommen, da für diese spezifische Richtwerte gelten.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.53
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Bundesgesetz über eine sichere Stromversorgung mit erneuerbaren Energien"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.54
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiestrategie 2050"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.4
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 1.99
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.54
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.33
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_1"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.43
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.48
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 338,
+      "output_tokens": 209,
+      "total_tokens": 547
+    },
+    "norm_finder": {
+      "input_tokens": 10959,
+      "output_tokens": 508,
+      "total_tokens": 11467
+    },
+    "rule_extractor": {
+      "input_tokens": 15348,
+      "output_tokens": 707,
+      "total_tokens": 16055
+    },
+    "context_agent": {
+      "input_tokens": 31431,
+      "output_tokens": 795,
+      "total_tokens": 32226
+    },
+    "scope_agent": {
+      "input_tokens": 21575,
+      "output_tokens": 1250,
+      "total_tokens": 22825
+    },
+    "synthesizer": {
+      "input_tokens": 2286,
+      "output_tokens": 516,
+      "total_tokens": 2802
+    },
+    "evaluator": {
+      "input_tokens": 986,
+      "output_tokens": 93,
+      "total_tokens": 1079
+    }
+  }
+}

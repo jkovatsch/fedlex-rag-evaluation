@@ -1,0 +1,84 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r2",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-22-C",
+  "level": "C",
+  "question": "Wie wichtig ist ein grosses Windkraftprojekt gegenüber Naturschutz und anderen lokalen Interessen?",
+  "timestamp": "2026-04-08T13:35:41.179731+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 17028,
+  "input_tokens": 16752,
+  "output_tokens": 276,
+  "total_duration_s": 10.73,
+  "total_tool_calls": 8,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "answer": "Artikel: Art. 12\neId: art_12\nBegründung: Dieser Artikel regelt das nationale Interesse an der Nutzung erneuerbarer Energien. Er legt fest, dass Windkraftanlagen ab einer bestimmten Grösse und Bedeutung von nationalem Interesse sind (Abs. 2). Bei der Interessenabwägung ist dieses nationale Interesse als gleichrangig mit anderen nationalen Interessen zu betrachten und geht entgegenstehenden Interessen von kantonaler, regionaler oder lokaler Bedeutung vor (Abs. 3).",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Windkraft Naturschutz Interessenabwägung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Windkraft Interessenabwägung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Windkraftanlagen Interessen",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Windenergieanlagen Interessenabwägung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Windenergieanlagen nationales Interesse",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "nationales Interesse Windenergie",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Windenergieanlagen",
+      "hits": 27
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_12",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

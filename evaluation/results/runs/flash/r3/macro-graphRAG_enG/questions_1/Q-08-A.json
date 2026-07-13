@@ -1,0 +1,254 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r3",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-08-A",
+  "level": "A",
+  "question": "Wie hoch ist die maximale Busse für vorsätzliche Übertretungen (z.B. falsche Angaben im Rahmen des Einspeisevergütungssystems) gemäß Art. 70 Abs. 1?",
+  "timestamp": "2026-04-08T14:41:54.511215+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_70\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 122082,
+  "input_tokens": 108047,
+  "output_tokens": 5734,
+  "total_duration_s": 163.7,
+  "total_tool_calls": 23,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_70"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_70",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_2",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_71",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "313.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857",
+      "heading": "Bundesgesetz vom 22. März 1974 über das Verwaltungsstrafrecht (VStrR)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2000/181",
+      "heading": "Verordnung vom 6. März 2000 über das Informationssystem der Eidgenössischen Zollverwaltung für Strafsachen",
+      "in_force": ""
+    },
+    {
+      "sr": "313.041",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2013/639",
+      "heading": "Verordnung vom 20. September 2013 über das Informationssystem für Strafsachen des Bundesamts für Zoll und Grenzsicherheit (IStrV-BAZG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_1",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 70 Abs. 1 des Energiegesetzes vom 30. September 2016 (EnG) wird mit einer Busse bis zu 100'000 Franken bestraft, wer vorsätzlich unrichtige oder unvollständige Angaben macht, insbesondere im Rahmen des Einspeisevergütungssystems (Art. 19), der Einmalvergütung oder von Investitionsbeiträgen, oder wer Vorschriften über Herkunftsnachweise oder die Kennzeichnung verletzt.\", \"untersatz\": \"Im vorliegenden Fall wird die Abgabe falscher Angaben im Rahmen des Einspeisevergütungssystems (Art. 19 EnG) untersucht. Da die Handlung explizit als vorsätzlich qualifiziert wird, erfüllt sie den subjektiven Tatbestand von Art. 70 Abs. 1 EnG. Der objektive Tatbestand ist durch das Machen unrichtiger Angaben zur Erlangung von Vorteilen im Fördersystem (Einspeisevergütung) gemäss Art. 70 Abs. 1 Bst. b EnG erfüllt.\", \"rechtsfolge\": \"Die Rechtsfolge für eine vorsätzliche Übertretung nach Art. 70 Abs. 1 EnG ist eine Busse in der Höhe von maximal 100'000 Franken.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_70\", \"text\": \"Wer vorsätzlich unrichtige oder unvollständige Angaben macht [...] wird mit Busse bis zu 100 000 Franken bestraft.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_71\", \"text\": \"Die Verfolgung und die Beurteilung der Widerhandlungen richten sich nach dem Bundesgesetz vom 22. März 1974 über das Verwaltungsstrafrecht.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 70 Abs. 2 EnG\", \"beschreibung\": \"Wird die Tat fahrlässig begangen, so beträgt die Busse höchstens 20 000 Franken.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 71 Abs. 2 EnG\", \"beschreibung\": \"Kann keine natürliche Person verfolgt werden, ohne dass Ermittlungsmassnahmen eingeleitet werden müssten, die im Hinblick auf die verwirkte Busse unverhältnismässig wären, so kann von einer Verfolgung der natürlichen Personen abgesehen und an ihrer Stelle der Geschäftsbetrieb zur Bezah­lung der Busse verurteilt werden (Ersatzhaftung des Unternehmens bei Bussen bis 20 000 CHF).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 70 Abs. 1 Bst. g EnG\", \"beschreibung\": \"Bei Widerhandlungen gegen Verfügungen ist die Strafe nur zulässig, wenn die Verfügung unter Hinweis auf die Strafandrohung dieses Artikels ergangen ist.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.85
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.36
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.72
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 3.32
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 20563,
+      "duration_s": 0.44
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.72
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_70"
+      },
+      "cached": false,
+      "result_chars": 145,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 23.68
+    },
+    {
+      "tool": "get_drafts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 6072,
+      "duration_s": 0.86
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "313.0"
+      },
+      "cached": false,
+      "result_chars": 660,
+      "duration_s": 5.52
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 373,
+      "output_tokens": 123,
+      "total_tokens": 913
+    },
+    "norm_finder": {
+      "input_tokens": 25938,
+      "output_tokens": 593,
+      "total_tokens": 27924
+    },
+    "rule_extractor": {
+      "input_tokens": 6693,
+      "output_tokens": 954,
+      "total_tokens": 8625
+    },
+    "context_agent": {
+      "input_tokens": 35244,
+      "output_tokens": 958,
+      "total_tokens": 37431
+    },
+    "scope_agent": {
+      "input_tokens": 35209,
+      "output_tokens": 2229,
+      "total_tokens": 40034
+    },
+    "synthesizer": {
+      "input_tokens": 3301,
+      "output_tokens": 784,
+      "total_tokens": 4854
+    },
+    "evaluator": {
+      "input_tokens": 1289,
+      "output_tokens": 93,
+      "total_tokens": 2301
+    }
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-15-B",
+  "level": "B",
+  "question": "Welche beiden Hauptpflichten hat ein Lieferant, der Endverbraucherinnen und Endverbraucher beliefert, hinsichtlich Herkunftsnachweis beziehungsweise Kennzeichnung und Buchhaltung?",
+  "timestamp": "2026-04-09T03:23:53.971276+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6,
+  "precision_art": 0.2,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_9\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 58820,
+  "input_tokens": 55000,
+  "output_tokens": 3820,
+  "total_duration_s": 86.6,
+  "total_tool_calls": 12,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_9"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_9",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_10",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 9 Abs. 3 des Energiegesetzes vom 30. September 2016 (EnG, SR 730.0) müssen Lieferanten, die Endverbraucherinnen und Endverbraucher mit Elektrizität beliefern: a) eine Elektrizitätsbuchhaltung führen, in welcher insbesondere die Menge, die eingesetzten Energieträger und der Produktionsort der gelieferten Elektrizität auszuweisen sind (Art. 9 Abs. 4 EnG); b) die Endverbraucherinnen und Endverbraucher über die Menge, die eingesetzten Energieträger und den Produktionsort der gelieferten Elektrizität informieren (Kennzeichnungspflicht).\", \"untersatz\": \"Die Rechtsfrage betrifft Lieferanten, die Endverbraucher beliefern. Diese erfüllen den Tatbestand des Art. 9 Abs. 3 EnG. Daraus folgt für den Lieferanten die kumulative Pflicht zur Führung einer Elektrizitätsbuchhaltung zur Dokumentation der Herkunft und Zusammensetzung des Stroms sowie die Pflicht zur transparenten Information der Endkunden über diese Parameter.\", \"rechtsfolge\": \"Der Lieferant ist verpflichtet, eine Elektrizitätsbuchhaltung zu führen (belegt durch Herkunftsnachweise gemäss Art. 9 Abs. 4 EnG) und seine Endkunden hinsichtlich der gelieferten Elektrizitätsmenge, der Energieträger und des Produktionsorts zu informieren.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_9\", \"text\": \"Pflichten der Lieferanten von Elektrizität gegenüber Endverbrauchern\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 9 Abs. 2 EnG\", \"beschreibung\": \"Ausnahme von der Handelbarkeit und Übertragung für Elektrizität, für die eine Einspeisevergütung entrichtet wird.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 9 Abs. 5 EnG\", \"beschreibung\": \"Ermächtigung des Bundesrates, Ausnahmen von der Kennzeichnungs- und Herkunftsnachweispflicht festzulegen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.39
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.74
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.53
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.41
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_9"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 17.44
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 364,
+      "output_tokens": 160,
+      "total_tokens": 524
+    },
+    "norm_finder": {
+      "input_tokens": 7917,
+      "output_tokens": 471,
+      "total_tokens": 8388
+    },
+    "rule_extractor": {
+      "input_tokens": 4046,
+      "output_tokens": 813,
+      "total_tokens": 4859
+    },
+    "context_agent": {
+      "input_tokens": 31259,
+      "output_tokens": 630,
+      "total_tokens": 31889
+    },
+    "scope_agent": {
+      "input_tokens": 7970,
+      "output_tokens": 1102,
+      "total_tokens": 9072
+    },
+    "synthesizer": {
+      "input_tokens": 2397,
+      "output_tokens": 551,
+      "total_tokens": 2948
+    },
+    "evaluator": {
+      "input_tokens": 1047,
+      "output_tokens": 93,
+      "total_tokens": 1140
+    }
+  }
+}

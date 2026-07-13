@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-14-B",
+  "level": "B",
+  "question": "Welche fünf Verwendungszwecke (neben Vollzugskosten) des Netzzuschlags (Art. 35) sind gemäß Art. 35 Abs. 2 Bst. d, dter, e, h, hbis im 5., 5a. und 6. Kapitel des Gesetzes verankert?",
+  "timestamp": "2026-04-08T07:35:49.153154+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_35\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 23799,
+  "input_tokens": 23545,
+  "output_tokens": 254,
+  "total_duration_s": 2.586,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "distance": 0.1997
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_1",
+      "distance": 0.212
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.2162
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_37",
+      "distance": 0.2766
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_2",
+      "distance": 0.2876
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5",
+      "distance": 0.2936
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_14",
+      "distance": 0.2947
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_12",
+      "distance": 0.2992
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.3012
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_1",
+      "distance": 0.3019
+    }
+  ],
+  "answer": "Basierend auf Artikel 35 Absatz 2 des Energiegesetzes (EnG) und den entsprechenden Kapiteln ergeben sich für die genannten Buchstaben folgende Verwendungszwecke:\n\n*   **Buchstabe d (5. Kapitel):** Investitionsbeiträge für Anlagen zur Erzeugung von Elektrizität aus erneuerbaren Energien (Photovoltaik-, Wasserkraft-, Biomasse-, Windenergie- und Geothermieanlagen).\n*   **Buchstabe dter (5a. Kapitel):** Die gleitende Marktprämie (gemäss Art. 35 Abs. 2 Bst. dter i.V.m. dem 5a. Kapitel).\n*   **Buchstabe e (6. Kapitel):** Die Marktprämie für Elektrizität aus Grosswasserkraftanlagen nach Artikel 30.\n*   **Buchstabe h (6. Kapitel):** Die Entschädigung nach Artikel 34 (für Massnahmen nach der Gewässerschutz- und Fischereigesetzgebung).\n*   **Buchstabe hbis (6. Kapitel):** Die Betriebskostenbeiträge für Biomasseanlagen nach Artikel 33a.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

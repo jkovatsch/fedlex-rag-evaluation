@@ -1,0 +1,86 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-19-B",
+  "level": "B",
+  "question": "wie rechnet man den zuschuss aus wenn ökostrom direkt verkauft wird?",
+  "timestamp": "2026-04-08T03:22:27.418078+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_21\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 29395,
+  "input_tokens": 29010,
+  "output_tokens": 385,
+  "total_duration_s": 14.712,
+  "total_tool_calls": 8,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_21"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_21"
+    }
+  ],
+  "answer": "Bei der Direktvermarktung von Elektrizität aus erneuerbaren Energien wird der Zuschuss (die sogenannte Einspeiseprämie) gemäss Art. 21 des Energiegesetzes berechnet.\n\nDie Einspeiseprämie entspricht der Differenz zwischen dem festgelegten Vergütungssatz (der sich an den Gestehungskosten orientiert) und dem Referenz-Marktpreis. Der Gesamterlös für den Betreiber setzt sich dann aus dem am Markt erzielten Erlös und dieser Einspeiseprämie zusammen.\n\nArtikel: Art. 21\neId: art_21\nBegründung: Art. 21 Abs. 4 EnG legt explizit fest, dass sich die Einspeiseprämie (der Zuschuss bei Direktvermarktung) aus der Differenz zwischen dem Vergütungssatz und dem Referenz-Marktpreis ergibt.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Direktvermarktung",
+      "hits": 10
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_21",
+      "articles": [
+        "art_21"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_21",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_22",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_29_c",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_29_b",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_29_a",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_29_d",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

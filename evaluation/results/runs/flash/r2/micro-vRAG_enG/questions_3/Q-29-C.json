@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r2",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-29-C",
+  "level": "C",
+  "question": "Wer bekommt die Marktprämie für grosse Wasserkraftwerke wenn das finanzielle Risiko vertraglich vom Betreiber an den Eigentümer und weiter an den Stromversorger weitergegeben wurde?",
+  "timestamp": "2026-04-08T08:02:20.981041+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_30\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 14382,
+  "input_tokens": 13577,
+  "output_tokens": 324,
+  "total_duration_s": 6.693,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_30"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "distance": 0.2221
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.2737
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.3112
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.3172
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_d",
+      "distance": 0.3232
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_a",
+      "distance": 0.3263
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_31",
+      "distance": 0.3322
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_b",
+      "distance": 0.336
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.3363
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "distance": 0.3385
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG, SR 730.0) gilt für diesen Fall folgende Regelung:\n\nIn der von Ihnen beschriebenen Konstellation steht die Marktprämie dem **Elektrizitätsversorgungsunternehmen (EVU)** zu.\n\nDie rechtliche Grundlage hierfür ist **Art. 30 Abs. 2 EnG**:\n\n1.  **Übertragung vom Betreiber auf den Eigner:** Wenn nicht der Betreiber selbst, sondern der Eigner das Risiko der nicht gedeckten Gestehungskosten trägt, steht diesem die Marktprämie zu (Art. 30 Abs. 2 Satz 1 EnG).\n2.  **Übertragung vom Eigner auf das EVU:** Wenn wiederum nicht der Eigner das Risiko trägt, sondern ein Elektrizitätsversorgungsunternehmen, weil dieses vertraglich verpflichtet ist, die Elektrizität zu Gestehungskosten oder ähnlichen Konditionen zu beziehen, so steht die Marktprämie diesem Unternehmen zu (Art. 30 Abs. 2 Satz 2 EnG).\n\n**Voraussetzung für die Auszahlung:**\nDamit das Elektrizitätsversorgungsunternehmen die Prämie erhält, muss der Eigner diese Risikotragung bestätigen (**Art. 30 Abs. 2 Satz 2 EnG**). Ebenso müsste im ersten Schritt der Betreiber die Risikotragung durch den Eigner bestätigt haben (**Art. 30 Abs. 2 Satz 1 EnG**).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

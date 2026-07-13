@@ -1,0 +1,296 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-19-B",
+  "level": "B",
+  "question": "wie rechnet man den zuschuss aus wenn ökostrom direkt verkauft wird?",
+  "timestamp": "2026-04-09T01:01:01.891883+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5714,
+  "precision_art": 0.1429,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_21\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 164412,
+  "input_tokens": 153644,
+  "output_tokens": 10768,
+  "total_duration_s": 175.8,
+  "total_tool_calls": 35,
+  "loops": 2,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_21"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_14",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_23",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 21 Abs. 3 des Energiegesetzes vom 30. September 2016 (EnG) wird die Direktvermarktung von Strom durch eine Einspeiseprämie gefördert, die zusätzlich zum am Markt erzielten Erlös ausgerichtet wird. Die Prämie entspricht der Differenz zwischen dem Vergütungssatz und dem Referenz-Marktpreis nach Art. 23 EnG.\", \"untersatz\": \"Ein Anlagenbetreiber, der an der Direktvermarktung teilnimmt (Art. 21 Abs. 1 EnG), verkauft seine Elektrizität eigenständig am Markt. Die Berechnung des finanziellen Zuschusses (Einspeiseprämie) erfolgt, indem der am Markt erzielte individuelle Erlös durch die Einspeiseprämie ergänzt wird. Dabei ist der Referenz-Marktpreis gemäss Art. 23 EnG massgebend für die Differenzbildung zum gesetzlichen Vergütungssatz.\", \"rechtsfolge\": \"Der Betreiber erhält eine Einspeiseprämie in Höhe der Differenz zwischen dem gesetzlichen Vergütungssatz und dem Referenz-Marktpreis. Übersteigt der Referenz-Marktpreis den Vergütungssatz, entfällt der Anspruch auf die Prämie gemäss Art. 21 Abs. 5 EnG.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_21\", \"text\": \"Regelungen zur Direktvermarktung und Einspeiseprämie.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_23\", \"text\": \"Festlegung und Methodik des Referenz-Marktpreises.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 21 Abs. 2 EnG\", \"beschreibung\": \"Ausnahme für kleine Anlagen, bei denen der Aufwand für die Direktvermarktung unverhältnismässig wäre; diese erhalten stattdessen den Referenz-Marktpreis.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 21 Abs. 5 EnG\", \"beschreibung\": \"Entfall der Prämie, wenn der Referenz-Marktpreis den Vergütungssatz übersteigt; Überschusserlöse fliessen in den Netzzuschlagsfonds.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 2.05
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.55
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.62
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 2.42
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.5
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_30"
+      },
+      "cached": false,
+      "result_chars": 145,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_36"
+      },
+      "cached": false,
+      "result_chars": 407,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 17.74
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 385,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.44
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 9908,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_21"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_23"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 995,
+      "output_tokens": 541,
+      "total_tokens": 1536
+    },
+    "norm_finder": {
+      "input_tokens": 26644,
+      "output_tokens": 1667,
+      "total_tokens": 28311
+    },
+    "rule_extractor": {
+      "input_tokens": 37280,
+      "output_tokens": 2858,
+      "total_tokens": 40138
+    },
+    "context_agent": {
+      "input_tokens": 63629,
+      "output_tokens": 1764,
+      "total_tokens": 65393
+    },
+    "scope_agent": {
+      "input_tokens": 17266,
+      "output_tokens": 2269,
+      "total_tokens": 19535
+    },
+    "synthesizer": {
+      "input_tokens": 5686,
+      "output_tokens": 1192,
+      "total_tokens": 6878
+    },
+    "evaluator": {
+      "input_tokens": 2144,
+      "output_tokens": 477,
+      "total_tokens": 2621
+    }
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-20-B",
+  "level": "B",
+  "question": "Wann müssen Kantone bei Gebäudeabständen eine Ausnahme machen für Wärmedämmung oder Solaranlagen?",
+  "timestamp": "2026-04-08T23:36:24.842067+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.3333,
+  "precision_art": 0.1667,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_45\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 88043,
+  "input_tokens": 81322,
+  "output_tokens": 6721,
+  "total_duration_s": 140.2,
+  "total_tool_calls": 32,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_45"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "700",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573",
+      "heading": "Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "700",
+      "eid": "art_18a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 45 Abs. 4 des Energiegesetzes vom 30. September 2016 (EnG) haben die Kantone vorzusehen, dass bei beheizten Gebäuden, die mindestens den Minergie-, MuKEn- oder einen vergleichbaren Standard erreichen, eine Überschreitung der baurechtlichen Masse (wie Gebäudeabstände) von bis zu 20 cm aufgrund verbesserter Wärmedämmung oder Anlagen zur Nutzung erneuerbarer Energien nicht mitgezählt wird. Ergänzend sieht Art. 18a des Raumplanungsgesetzes (RPG) vor, dass Solaranlagen auf Dächern, die genügend angepasst sind, in Bau- und Landwirtschaftszonen nur meldepflichtig sind, sofern keine überwiegenden Interessen an Kultur- oder Naturdenkmälern entgegenstehen.\", \"untersatz\": \"Die Subsumtion erfolgt zweistufig: Erstens bei energetischen Sanierungen von beheizten Gebäuden, die den definierten Standard (z.B. Minergie) erfüllen, führt jede Überschreitung der baurechtlichen Abstände, die maximal 20 cm durch Dämmung oder Energiegewinnungsanlagen beträgt, zwingend dazu, dass diese nicht als Verletzung der kantonalen Abstandsregeln gewertet werden darf. Zweitens bei Solaranlagen auf Dächern entfällt in Bau- und Landwirtschaftszonen grundsätzlich die Baubewilligungspflicht durch die Kantone, sofern das Objekt nicht als Kultur- oder Naturdenkmal von kantonaler oder nationaler Bedeutung eingestuft ist.\", \"rechtsfolge\": \"Die Kantone sind verpflichtet, in ihren Bauvorschriften eine Ausnahme von bis zu 20 cm bei Gebäudeabständen für energetische Massnahmen zuzulassen und für genügend angepasste Solaranlagen in Bau- und Landwirtschaftszonen von der Baubewilligungspflicht (Meldepflicht) abzusehen, sofern keine Denkmalschutzinteressen überwiegen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_45\", \"text\": \"Überschreitung baurechtlicher Masse von maximal 20 cm bei energetischen Massnahmen.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573\", \"eid\": \"art_18a\", \"text\": \"Meldepflicht statt Baubewilligung für Solaranlagen in Bau- und Landwirtschaftszonen.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 45 Abs. 4 EnG\", \"beschreibung\": \"Die Ausnahme von 20 cm gilt nur für beheizte Gebäude, die einen definierten Standard (z.B. Minergie) einhalten.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 18a Abs. 3 RPG\", \"beschreibung\": \"Kultur- und Naturdenkmäler von kantonaler oder nationaler Bedeutung sind von der Erleichterung ausgenommen und unterliegen einer Baubewilligungspflicht.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/1979/1573_1573_1573"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.55
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.58
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/1979/1573_1573_1573"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.13
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.13
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/1979/1573_1573_1573"
+      },
+      "cached": false,
+      "result_chars": 393,
+      "duration_s": 1.51
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 382,
+      "duration_s": 1.57
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Raumplanungsgesetz"
+      },
+      "cached": false,
+      "result_chars": 198,
+      "duration_s": 1.42
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.46
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.72
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
+      },
+      "cached": false,
+      "result_chars": 832,
+      "duration_s": 0.62
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_45"
+      },
+      "cached": false,
+      "result_chars": 448,
+      "duration_s": 0.28
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/art_18a"
+      },
+      "cached": false,
+      "result_chars": 447,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.7
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.97
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
+      },
+      "cached": true,
+      "result_chars": 832,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 348,
+      "output_tokens": 303,
+      "total_tokens": 651
+    },
+    "norm_finder": {
+      "input_tokens": 8077,
+      "output_tokens": 737,
+      "total_tokens": 8814
+    },
+    "rule_extractor": {
+      "input_tokens": 13381,
+      "output_tokens": 2073,
+      "total_tokens": 15454
+    },
+    "context_agent": {
+      "input_tokens": 35071,
+      "output_tokens": 849,
+      "total_tokens": 35920
+    },
+    "scope_agent": {
+      "input_tokens": 20203,
+      "output_tokens": 1878,
+      "total_tokens": 22081
+    },
+    "synthesizer": {
+      "input_tokens": 2974,
+      "output_tokens": 788,
+      "total_tokens": 3762
+    },
+    "evaluator": {
+      "input_tokens": 1268,
+      "output_tokens": 93,
+      "total_tokens": 1361
+    }
+  }
+}

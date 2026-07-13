@@ -1,0 +1,257 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-03-A",
+  "level": "A",
+  "question": "Wie hoch soll die Nettoproduktion von Elektrizität aus Wasserkraft im Jahr 2050 gemäß Art. 2 Abs. 2 mindestens betragen?",
+  "timestamp": "2026-04-08T20:35:19.574938+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.25,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_2\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 87530,
+  "input_tokens": 80410,
+  "output_tokens": 7120,
+  "total_duration_s": 167.7,
+  "total_tool_calls": 30,
+  "loops": 2,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_2"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_2",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Art. 2 Abs. 2 des Energiegesetzes vom 30. September 2016 (EnG) legt fest: 'Bei der Produktion von Elektrizität aus Wasserkraft ist ein Ausbau anzustreben, mit dem die durchschnittliche inländische Produktion im Jahr 2035 bei mindestens 37 400 GWh liegt.'\", \"untersatz\": \"Die Prüfung der Rechtsfrage ergibt, dass das geltende Energiegesetz keine Zielvorgabe für die Nettoproduktion von Elektrizität aus Wasserkraft für das Jahr 2050 enthält. Der Gesetzgeber hat den Zeithorizont für die Zielgrösse von mindestens 37 400 GWh explizit auf das Jahr 2035 begrenzt.\", \"rechtsfolge\": \"Aufgrund des Gesetzeswortlauts lässt sich kein Zielwert für das Jahr 2050 ableiten; die gesetzliche Normierung erschöpft sich im Zielwert für das Jahr 2035.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_2\", \"text\": \"Art. 2 Abs. 2 EnG zur Zielgrösse Wasserkraft 2035.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 2 Abs. 2 Satz 2 EnG\", \"beschreibung\": \"Bei Pumpspeicherkraftwerken ist nur die Produktion aufgrund von natürlichen Zuflüssen in den Richtwerten enthalten.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 2 Abs. 2 EnG\", \"beschreibung\": \"Die Zielvorgabe bezieht sich ausschliesslich auf das Jahr 2035; für 2050 existiert keine gesetzliche Vorgabe.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.76
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.29
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.38
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.52
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 395,
+      "duration_s": 1.84
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.19
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.46
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de/art_2"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 14.86
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 395,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.43
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.82
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_2"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 17.08
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 917,
+      "output_tokens": 394,
+      "total_tokens": 1311
+    },
+    "norm_finder": {
+      "input_tokens": 15501,
+      "output_tokens": 888,
+      "total_tokens": 16389
+    },
+    "rule_extractor": {
+      "input_tokens": 21249,
+      "output_tokens": 1498,
+      "total_tokens": 22747
+    },
+    "context_agent": {
+      "input_tokens": 23997,
+      "output_tokens": 1401,
+      "total_tokens": 25398
+    },
+    "scope_agent": {
+      "input_tokens": 12656,
+      "output_tokens": 1677,
+      "total_tokens": 14333
+    },
+    "synthesizer": {
+      "input_tokens": 4280,
+      "output_tokens": 901,
+      "total_tokens": 5181
+    },
+    "evaluator": {
+      "input_tokens": 1810,
+      "output_tokens": 361,
+      "total_tokens": 2171
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r5",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-10-A",
+  "level": "A",
+  "question": "wer muss seinen strom nicht an den netzbetreiber verkaufen?",
+  "timestamp": "2026-04-08T09:58:17.795288+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 16684,
+  "input_tokens": 15150,
+  "output_tokens": 670,
+  "total_duration_s": 10.946,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.2606
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.2852
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "distance": 0.2919
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "distance": 0.2952
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.31
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.3179
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_18_a",
+      "distance": 0.3228
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_39",
+      "distance": 0.3322
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.3336
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_d",
+      "distance": 0.3354
+    }
+  ],
+  "answer": "Basierend auf den vorliegenden Gesetzestexten des Energiegesetzes (EnG) müssen folgende Personen oder Einheiten ihren Strom nicht (oder nicht zwingend) an den Netzbetreiber verkaufen:\n\n1.  **Eigenverbraucher (Art. 16 Abs. 1):** Betreiber von Anlagen dürfen die selbst produzierte Energie am Ort der Produktion ganz oder teilweise selber verbrauchen oder zum Verbrauch am Ort der Produktion veräussern. In diesem Umfang besteht keine Pflicht zur Einspeisung oder zum Verkauf an den Netzbetreiber.\n2.  **Zusammenschlüsse zum Eigenverbrauch (Art. 17 Abs. 1):** Mehrere Endverbraucher können sich am Ort der Produktion zusammenschliessen, um die Energie gemeinsam selbst zu verbrauchen, anstatt sie ins Netz einzuspeisen.\n3.  **Direktvermarkter im Einspeisevergütungssystem (Art. 21 Abs. 1):** Betreiber, die am Einspeisevergütungssystem teilnehmen, verkaufen ihre Elektrizität grundsätzlich selber am Markt. Eine Ausnahme besteht nur für kleine Anlagen, bei denen die Direktvermarktung unverhältnismässig wäre (Art. 21 Abs. 2).\n4.  **Direktvermarkter im System der gleitenden Marktprämie (Art. 29d Abs. 1):** Auch für Betreiber im System der gleitenden Marktprämie gilt der Grundsatz der Direktvermarktung (Verkauf am Markt), wobei die Bestimmungen von Artikel 21 sinngemäss Anwendung finden.\n5.  **Der Bund (Art. 18a Abs. 1):** Der Bund darf Elektrizität, die er zur Deckung des Eigenbedarfs seiner Verwaltungseinheiten produziert und nicht selbst verwenden kann, zu Marktpreisen verkaufen (anstatt sie dem Netzbetreiber zur Pflichtabnahme anzubieten).\n6.  **Anlagenbetreiber ausserhalb der Abnahmepflicht (Art. 15 Abs. 2):** Die Pflicht des Netzbetreibers zur Abnahme und Vergütung gilt nur für Anlagen mit einer Leistung von höchstens 3 MW oder einer jährlichen Produktion (abzüglich Eigenverbrauch) von höchstens 5000 MWh. Betreiber grösserer Anlagen, die nicht unter die Fördersysteme fallen, müssen ihren Strom ohnehin anderweitig am Markt absetzen.\n7.  **Wahlberechtigte nach bisherigem Recht (Art. 72 Abs. 5):** Betreiber, die bereits eine Vergütung nach altem Recht erhalten, können wählen, ob sie an der Direktvermarktung teilnehmen (und somit selbst am Markt verkaufen) oder nicht.\n\nZusammenfassend lässt sich sagen: Wer den Strom selbst verbraucht (Art. 16/17) oder wer gesetzlich zur Direktvermarktung verpflichtet ist bzw. sich dafür entscheidet (Art. 21, 29d, 72), verkauft seinen Strom nicht an den Netzbetreiber, sondern nutzt ihn selbst oder veräusserst ihn direkt am Markt.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

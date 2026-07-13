@@ -1,0 +1,324 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-24-C",
+  "level": "C",
+  "question": "Welche finanzielle Konsequenz ergibt sich für einen Anlagenbetreiber, der sich für die Teilnahme am System der gleitenden Marktprämie entscheidet, nachdem er bereits einen Investitionsbeitrag in Anspruch genommen hatte?",
+  "timestamp": "2026-04-09T04:48:48.935452+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6364,
+  "precision_art": 0.0909,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_29_b\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 195274,
+  "input_tokens": 183550,
+  "output_tokens": 11724,
+  "total_duration_s": 227.8,
+  "total_tool_calls": 46,
+  "loops": 2,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_29_b"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_25",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_26",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_24",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "Stromversorgungsverordnung vom 14. März 2008 (StromVV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_b",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 29b des Energiegesetzes (EnG) vom 30. September 2016 (Stand 1. Januar 2025) müssen Anlagenbetreiber, die bereits einen Investitionsbeitrag nach Art. 24 EnG erhalten haben und sich für die Teilnahme am System der gleitenden Marktprämie entscheiden, die bereits in Anspruch genommenen Investitionsbeiträge dem Netzzuschlagsfonds zurückerstatten.\", \"untersatz\": \"Ein Anlagenbetreiber, der für eine Anlage gemäss Art. 29a EnG sowohl einen Investitionsbeitrag bezogen hat als auch die gleitende Marktprämie beanspruchen möchte, unterliegt dem Kumulierungsverbot. Die Tatbestandsmerkmale des Bezugs von Investitionsbeiträgen sowie der Wechsel zum System der gleitenden Marktprämie führen zur Anwendung der Rückerstattungspflicht gemäss Art. 29b EnG.\", \"rechtsfolge\": \"Der Anlagenbetreiber ist verpflichtet, die bereits erhaltenen Investitionsbeiträge dem Netzzuschlagsfonds zurückzuerstatten, um die Berechtigung für die gleitende Marktprämie zu erlangen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_24\", \"text\": \"Investitionsbeiträge\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_29_a\", \"text\": \"Gleitende Marktprämie\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_29_b\", \"text\": \"Rückerstattungspflicht bei Wechsel zur gleitenden Marktprämie\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 29b EnG\", \"beschreibung\": \"Die Rückerstattungspflicht greift nur, sofern der Betreiber effektiv in das System der gleitenden Marktprämie wechselt.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.55
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 1.3
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.31
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.32
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.53
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.3
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 19.35
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_30"
+      },
+      "cached": false,
+      "result_chars": 145,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_25"
+      },
+      "cached": false,
+      "result_chars": 145,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_26"
+      },
+      "cached": false,
+      "result_chars": 407,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG SR 730.0"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 2.29
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Mantelerlass Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.41
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Bundesgesetz über eine sichere Stromversorgung mit erneuerbaren Energien"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.38
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgung"
+      },
+      "cached": false,
+      "result_chars": 368,
+      "duration_s": 1.46
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 1052,
+      "output_tokens": 481,
+      "total_tokens": 1533
+    },
+    "norm_finder": {
+      "input_tokens": 22763,
+      "output_tokens": 1267,
+      "total_tokens": 24030
+    },
+    "rule_extractor": {
+      "input_tokens": 62161,
+      "output_tokens": 3453,
+      "total_tokens": 65614
+    },
+    "context_agent": {
+      "input_tokens": 48697,
+      "output_tokens": 1728,
+      "total_tokens": 50425
+    },
+    "scope_agent": {
+      "input_tokens": 40858,
+      "output_tokens": 3069,
+      "total_tokens": 43927
+    },
+    "synthesizer": {
+      "input_tokens": 5770,
+      "output_tokens": 1242,
+      "total_tokens": 7012
+    },
+    "evaluator": {
+      "input_tokens": 2249,
+      "output_tokens": 484,
+      "total_tokens": 2733
+    }
+  }
+}

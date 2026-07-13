@@ -1,0 +1,156 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-12-B",
+  "level": "B",
+  "question": "Welche beiden Bedingungen müssen erfüllt sein, damit der Bundesrat einer Anlage zur Nutzung erneuerbarer Energien trotz Nichterreichens der erforderlichen Grösse ein nationales Interesse zuerkennen kann?",
+  "timestamp": "2026-04-08T22:03:55.359047+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6,
+  "precision_art": 0.2,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_13\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 51039,
+  "input_tokens": 47915,
+  "output_tokens": 3124,
+  "total_duration_s": 68.8,
+  "total_tool_calls": 9,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_13"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_13",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 13 Abs. 1 des Energiegesetzes vom 30. September 2016 (EnG) kann der Bundesrat Anlagen zur Nutzung erneuerbarer Energien, welche die Kriterien für ein nationales Interesse nach Art. 12 EnG betreffend Grösse und Bedeutung nicht erfüllen, ein nationales Interesse zuerkennen, sofern sie einen zentralen Beitrag zur Erreichung der Ausbaurichtwerte nach Art. 2 EnG leisten und der Standortkanton einen entsprechenden Antrag stellt.\", \"untersatz\": \"Die Subsumtion erfordert die Prüfung zweier kumulativer Tatbestandsmerkmale: Erstens muss die Anlage einen zentralen Beitrag zur Erreichung der Ausbaurichtwerte gemäss Art. 2 EnG erbringen (Art. 13 Abs. 1 Bst. a EnG). Zweitens muss zwingend ein förmlicher Antrag des betroffenen Standortkantons an den Bundesrat vorliegen (Art. 13 Abs. 1 Bst. b EnG). Ergänzend hat der Bundesrat bei der Entscheidfindung die Verfügbarkeit von Alternativstandorten gemäss Art. 13 Abs. 2 EnG zu prüfen.\", \"rechtsfolge\": \"Sind beide genannten Bedingungen erfüllt, kann der Bundesrat der Anlage trotz Nichterreichens der Grössen- oder Bedeutungskriterien ein nationales Interesse gemäss Art. 12 EnG zuerkennen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_13\", \"text\": \"Art. 13 EnG regelt die Zuerkennung des nationalen Interesses trotz Nichterreichens der erforderlichen Grösse.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_12\", \"text\": \"Art. 12 EnG definiert das nationale Interesse bei Anlagen zur Nutzung erneuerbarer Energien.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 13 Abs. 2 EnG\", \"beschreibung\": \"Verpflichtung des Bundesrates, bei der Beurteilung die Verfügbarkeit von Alternativstandorten zu berücksichtigen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.44
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.43
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_13"
+      },
+      "cached": false,
+      "result_chars": 406,
+      "duration_s": 0.24
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.72
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 367,
+      "output_tokens": 143,
+      "total_tokens": 510
+    },
+    "norm_finder": {
+      "input_tokens": 6457,
+      "output_tokens": 445,
+      "total_tokens": 6902
+    },
+    "rule_extractor": {
+      "input_tokens": 15346,
+      "output_tokens": 835,
+      "total_tokens": 16181
+    },
+    "context_agent": {
+      "input_tokens": 18623,
+      "output_tokens": 499,
+      "total_tokens": 19122
+    },
+    "scope_agent": {
+      "input_tokens": 4123,
+      "output_tokens": 536,
+      "total_tokens": 4659
+    },
+    "synthesizer": {
+      "input_tokens": 1927,
+      "output_tokens": 573,
+      "total_tokens": 2500
+    },
+    "evaluator": {
+      "input_tokens": 1072,
+      "output_tokens": 93,
+      "total_tokens": 1165
+    }
+  }
+}

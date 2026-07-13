@@ -1,0 +1,56 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r3",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-17-B",
+  "level": "B",
+  "question": "Welche Anlagekategorien sind gemäß Art. 19 Abs. 4 vom Einspeisevergütungssystem ausgeschlossen (mindestens drei Beispiele)?",
+  "timestamp": "2026-04-08T08:20:58.324060+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_19\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 5487,
+  "input_tokens": 5261,
+  "output_tokens": 226,
+  "total_duration_s": 5.585,
+  "total_tool_calls": 2,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_19"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_19"
+    }
+  ],
+  "answer": "Artikel: Art. 19\neId: art_19\nBegründung: Gemäss Art. 19 Abs. 4 EnG sind folgende Anlagekategorien vom Einspeisevergütungssystem ausgeschlossen:\n1. Wasserkraftanlagen mit einer Leistung von weniger als 1 MW oder mehr als 10 MW (Bst. a).\n2. Photovoltaikanlagen mit einer Leistung von weniger als 30 kW (Bst. b).\n3. Verbrennungsanlagen für Siedlungsabfälle (Kehrichtverbrennungsanlagen) (Bst. c).\n4. Schlammverbrennungs-, Klärgas- und Deponiegasanlagen (Bst. d).\n5. Anlagen, die teilweise fossile Brenn- oder Treibstoffe nutzen (Bst. e).",
+  "tool_log": [
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_19",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_19",
+      "articles": [
+        "art_19"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,61 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-05-A",
+  "level": "A",
+  "question": "darf ich meinen eignen solarstrom selber verbrauchen?",
+  "timestamp": "2026-04-08T10:15:23.871448+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_16\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 12904,
+  "input_tokens": 12747,
+  "output_tokens": 157,
+  "total_duration_s": 6.47,
+  "total_tool_calls": 3,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_16"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_16"
+    }
+  ],
+  "answer": "Artikel: Art. 16\neId: art_16\nBegründung: Artikel 16 Absatz 1 des Energiegesetzes hält explizit fest, dass Anlagenbetreiber die von ihnen produzierte Energie am Ort der Produktion ganz oder teilweise selber verbrauchen dürfen. Dies gilt gemäss Absatz 2 auch dann, wenn die Anlage Förderungen (wie die Einspeisevergütung oder Investitionsbeiträge) erhält.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Eigenverbrauch",
+      "hits": 25
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_16",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_16",
+      "articles": [
+        "art_16"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,410 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r3",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-05-A",
+  "level": "A",
+  "question": "darf ich meinen eignen solarstrom selber verbrauchen?",
+  "timestamp": "2026-04-08T16:14:42.199358+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.1818,
+  "precision_art": 0.0455,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_16\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 111976,
+  "input_tokens": 95597,
+  "output_tokens": 8011,
+  "total_duration_s": 160.9,
+  "total_tool_calls": 37,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_16"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.03",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "Verordnung vom 1. November 2017 über die Förderung der Produktion von Elektrizität aus erneuerbaren Energien (Energieförderungsverordnung, EnFV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1993/2463_2463_2463",
+      "heading": "Verordnung vom 7. Juli 1993 über das energietechnische Prüfverfahren für Wassererwärmer, Warmwasser- und Wärmespeicher",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2016/440",
+      "heading": "Verordnung des UVEK vom 1. Juli 2016 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2003/148",
+      "heading": "Verordnung vom 15. April 2003 über das energietechnische Prüfverfahren für Wassererwärmer, Warmwasser- und Wärmespeicher",
+      "in_force": ""
+    },
+    {
+      "sr": "0.730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734",
+      "heading": "Vertrag vom 17. Dezember 1994 über die Energiecharta (mit Anlagen, Beschlüssen und Schlussakte)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1992/397_397_397",
+      "heading": "Verordnung vom 22. Januar 1992 über eine sparsame und rationelle Energienutzung (Energienutzungsverordnung, ENV)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.010.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/764",
+      "heading": "Verordnung des UVEK vom 1. November 2017 über den Herkunftsnachweis und die Stromkennzeichnung (HKSV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2019/655",
+      "heading": "Verordnung des UVEK vom 7. November 2019 über Angaben zur Energieeffizienz neuer Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2011/472",
+      "heading": "Verordnung des UVEK vom 5. Juli 2011 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.014.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2016/168",
+      "heading": "Verordnung des UVEK vom 11. März 2016 über die Berechnung der anrechenbaren Kosten von betrieblichen Sanierungsmassnahmen bei Wasserkraftwerken (VKSWk)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "Energieverordnung vom 1. November 2017 (EnV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1994/2133_2133_2133",
+      "heading": "Verordnung vom 29. August 1994 über das energietechnische Prüfverfahren für Drucker",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1994/2140_2140_2140",
+      "heading": "Verordnung vom 29. August 1994 über das energietechnische Prüfverfahren für Heim-Videorecorder",
+      "in_force": ""
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_14",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_15",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_18",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_16",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 16 Abs. 1 und 2 des Energiegesetzes (EnG) dürfen Betreiber von Energieerzeugungsanlagen die selbst produzierte Energie am Ort der Produktion ganz oder teilweise selber verbrauchen oder zum Verbrauch am Ort der Produktion veräussern. Der 'Ort der Produktion' wird in Art. 14 der Energieverordnung (EnV) präzisiert und umfasst das Grundstück der Anlage sowie unmittelbar angrenzende Grundstücke, sofern das öffentliche Verteilnetz nicht beansprucht wird.\", \"untersatz\": \"Ein Betreiber einer Photovoltaikanlage, der den erzeugten Strom auf seinem eigenen Grundstück oder auf direkt angrenzenden Grundstücken nutzt, ohne dabei das öffentliche Stromnetz in Anspruch zu nehmen, erfüllt die Tatbestandsmerkmale des Eigenverbrauchs nach Art. 16 EnG und Art. 14 EnV. Dies gilt auch für Zusammenschlüsse zum Eigenverbrauch (ZEV) nach Art. 17 EnG, sofern die Produktionsleistung mindestens 10 % der Anschlussleistung beträgt (Art. 15 EnV).\", \"rechtsfolge\": \"Der Betreiber ist rechtlich befugt, seinen Solarstrom selbst zu nutzen. In diesem Fall entfallen für den selbst verbrauchten Anteil die Netznutzungskosten. Bei einem ZEV tritt die Gemeinschaft gegenüber dem Netzbetreiber rechtlich als ein einziger Endverbraucher auf.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_16\", \"text\": \"Betreiber dürfen die selbst produzierte Energie am Ort der Produktion ganz oder teilweise selber verbrauchen.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/763\", \"eid\": \"art_14\", \"text\": \"Ort der Produktion ist das Grundstück, auf dem die Anlage liegt, oder zusammenhängende Grundstücke ohne Netznutzung.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_17\", \"text\": \"Endverbraucher können sich am Ort der Produktion zu einem Zusammenschluss zum Eigenverbrauch (ZEV) vereinigen.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 14 Abs. 3 EnV\", \"beschreibung\": \"Verbot der Inanspruchnahme des öffentlichen Verteilnetzes für den privilegierten Eigenverbrauch.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 15 Abs. 1 EnV\", \"beschreibung\": \"Mindestleistung von 10 % der Anschlussleistung für die Bildung eines Zusammenschlusses (ZEV).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 16 Abs. 3 EnV\", \"beschreibung\": \"Preisdeckelung für Mieter: Solarstrom darf nicht teurer sein als das externe Standardprodukt.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.05
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung EnV"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.91
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "730.0"
+      },
+      "cached": false,
+      "result_chars": 2219,
+      "duration_s": 1.46
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "730.01"
+      },
+      "cached": false,
+      "result_chars": 2230,
+      "duration_s": 1.16
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz 2016"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 3.15
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 1.01
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 1.26
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.41
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_16"
+      },
+      "cached": false,
+      "result_chars": 407,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_17"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_18"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.26
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.62
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": true,
+      "result_chars": 751,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.37
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763/art_14"
+      },
+      "cached": false,
+      "result_chars": 298,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763/art_15"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.13
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763/art_16"
+      },
+      "cached": false,
+      "result_chars": 447,
+      "duration_s": 0.32
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsgesetz"
+      },
+      "cached": false,
+      "result_chars": 201,
+      "duration_s": 1.46
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 803,
+      "duration_s": 0.71
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 340,
+      "output_tokens": 217,
+      "total_tokens": 957
+    },
+    "norm_finder": {
+      "input_tokens": 11465,
+      "output_tokens": 856,
+      "total_tokens": 13237
+    },
+    "rule_extractor": {
+      "input_tokens": 8713,
+      "output_tokens": 1953,
+      "total_tokens": 11842
+    },
+    "context_agent": {
+      "input_tokens": 49217,
+      "output_tokens": 1310,
+      "total_tokens": 51435
+    },
+    "scope_agent": {
+      "input_tokens": 19879,
+      "output_tokens": 2820,
+      "total_tokens": 24620
+    },
+    "synthesizer": {
+      "input_tokens": 4749,
+      "output_tokens": 762,
+      "total_tokens": 6733
+    },
+    "evaluator": {
+      "input_tokens": 1234,
+      "output_tokens": 93,
+      "total_tokens": 3152
+    }
+  }
+}

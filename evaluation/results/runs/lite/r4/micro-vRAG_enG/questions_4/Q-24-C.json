@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r4",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-24-C",
+  "level": "C",
+  "question": "was passiert mit dem geld wenn ein kraftwerk zuerst investitionszuschuss bekomt und dan zur marktprämie wechselt?",
+  "timestamp": "2026-04-08T13:39:59.013562+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_29_b\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 16839,
+  "input_tokens": 16770,
+  "output_tokens": 69,
+  "total_duration_s": 1.832,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_29_b"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_29_b",
+      "distance": 0.216
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.2772
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.2798
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.282
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "distance": 0.286
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_75_a",
+      "distance": 0.2908
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.3024
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_1",
+      "distance": 0.3036
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_a",
+      "distance": 0.3045
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.3054
+    }
+  ],
+  "answer": "Wenn sich der Betreiber einer Anlage, der bereits einen Investitionsbeitrag erhalten hat, für die Teilnahme am System der gleitenden Marktprämie entscheidet, so stehen die bereits in Anspruch genommenen Investitionsbeiträge dem Netzzuschlagsfonds zu (Art. 29b Abs. 2 EnG).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

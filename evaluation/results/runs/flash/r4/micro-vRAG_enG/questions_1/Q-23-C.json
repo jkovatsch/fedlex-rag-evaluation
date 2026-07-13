@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-23-C",
+  "level": "C",
+  "question": "Interpretieren Sie die Regelung in Art. 17 Abs. 4 bezüglich der Kostenüberwälzung beim Zusammenschluss zum Eigenverbrauch auf Mieter und Pächter. Welcher Grundsatz soll damit geschützt werden?",
+  "timestamp": "2026-04-08T08:25:02.326468+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_17\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 20208,
+  "input_tokens": 18643,
+  "output_tokens": 626,
+  "total_duration_s": 12.097,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "distance": 0.1892
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_18",
+      "distance": 0.275
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.3134
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_5",
+      "distance": 0.3151
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "distance": 0.3436
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_1",
+      "distance": 0.3476
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_1",
+      "distance": 0.3513
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.3574
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_75",
+      "distance": 0.36
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2",
+      "distance": 0.3602
+    }
+  ],
+  "answer": "Basierend auf den bereitgestellten Gesetzestexten des Energiegesetzes (EnG) lässt sich die Regelung in **Art. 17 Abs. 4 EnG** wie folgt interpretieren:\n\n### 1. Inhalt der Regelung zur Kostenüberwälzung\n*   **Kostentragungspflicht:** Die Grundeigentümerinnen und Grundeigentümer sind verpflichtet, die Kosten, die mit der **Einführung** des gemeinsamen Eigenverbrauchs (Zusammenschluss zum Eigenverbrauch, ZEV) verbunden sind, selbst zu tragen (Art. 17 Abs. 4 Satz 1 EnG).\n*   **Überwälzungsverbot:** Es ist ausdrücklich untersagt, diese Einführungskosten **unmittelbar** auf die Mieterinnen und Mieter oder Pächterinnen und Pächter zu übertragen (Art. 17 Abs. 4 Satz 2 EnG).\n*   **Ausnahme:** Kosten sind nur insoweit von den Eigentümern zu tragen, als sie nicht bereits durch das Netznutzungsentgelt nach Art. 14 StromVG gedeckt sind (Art. 17 Abs. 4 Satz 1 EnG).\n\n### 2. Geschützte Grundsätze\nHinter dieser Regelung stehen insbesondere folgende Ziele und Grundsätze:\n\n*   **Prävention von Missbräuchen (Missbrauchsschutz):** Gemäss **Art. 18 Abs. 2 lit. a EnG** hat der Gesetzgeber den Schutz der Mieter und Pächter im Fokus. Das Überwälzungsverbot verhindert, dass die Mieterschaft finanziell für die investiven Initialkosten oder administrativen Umstellungskosten aufkommen muss, die durch den Entscheid der Eigentümerschaft zur Bildung eines ZEV entstehen.\n*   **Verursacherprinzip (in spezifischer Ausprägung):** Obwohl **Art. 5 Abs. 1 lit. c EnG** allgemein festhält, dass die Kosten der Energienutzung nach dem Verursacherprinzip zu tragen sind, legt Art. 17 Abs. 4 EnG fest, dass die Kosten der *Einführung* (die Systemumstellung) vom Initiator (der Grundeigentümerschaft) zu tragen sind.\n*   **Wirtschaftliche Tragbarkeit für Endverbraucher:** Die Regelung stellt sicher, dass der Übergang zu einer Eigenversorgung für die Mieterschaft nicht mit einer unmittelbaren Kostensteigerung durch die Infrastrukturerstellung verbunden ist, was den Zielen einer wirtschaftlichen Energieversorgung (Art. 1 Abs. 2 lit. a EnG) entspricht.\n\nZusammenfassend dient Art. 17 Abs. 4 EnG primär dem **Schutz der wirtschaftlich schwächeren Vertragspartei (Mieter/Pächter)** vor den Investitionskosten der Grundeigentümer bei der Etablierung neuer Eigenverbrauchsmodelle.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

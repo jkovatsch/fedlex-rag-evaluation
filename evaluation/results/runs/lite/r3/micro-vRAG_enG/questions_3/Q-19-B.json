@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r3",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-19-B",
+  "level": "B",
+  "question": "Wie wird der Zuschuss berechnet wenn Ökostrom direkt am Markt verkauft wird statt über eine feste Vergütung?",
+  "timestamp": "2026-04-08T13:32:02.995243+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_21\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 13692,
+  "input_tokens": 13299,
+  "output_tokens": 393,
+  "total_duration_s": 4.045,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_21"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.2343
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_d",
+      "distance": 0.2631
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.2775
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.2817
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.2854
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_c",
+      "distance": 0.2883
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "distance": 0.2888
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_31",
+      "distance": 0.2917
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_23",
+      "distance": 0.3011
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_e",
+      "distance": 0.3071
+    }
+  ],
+  "answer": "Wenn Sie Ökostrom im Rahmen der Direktvermarktung (Einspeisevergütungssystem) verkaufen, setzt sich die Vergütung für den einzelnen Betreiber aus zwei Komponenten zusammen (Art. 21 Abs. 3 EnG):\n\n1.  **Markterlös:** Dem von Ihnen am Markt erzielten Erlös für die Elektrizität.\n2.  **Einspeiseprämie:** Einer zusätzlichen Prämie, die den Differenzbetrag ausgleicht.\n\nDie **Einspeiseprämie** wird gemäss Art. 21 Abs. 4 EnG wie folgt berechnet:\n*   **Differenz zwischen dem Vergütungssatz und dem Referenz-Marktpreis.**\n\n**Wichtige ergänzende Bestimmungen:**\n*   **Übersteigender Referenz-Marktpreis:** Sollte der Referenz-Marktpreis den Vergütungssatz übersteigen, steht dieser übersteigende Teil dem Netzzuschlagsfonds zu (Art. 21 Abs. 5 EnG).\n*   **System der gleitenden Marktprämie:** Falls Ihre Anlage unter das System der gleitenden Marktprämie (5a. Kapitel) fällt, gelten diese Regeln sinngemäss (Art. 29d Abs. 1 EnG). Hier gibt es jedoch eine Besonderheit für die Wintermonate: In den Monaten Dezember bis März kann der Betreiber 10 bis 40 Prozent des übersteigenden Teils einbehalten, wobei der genaue Anteil vom Bundesrat festgelegt wird (Art. 29d Abs. 3 EnG).\n\n*Hinweis: Der Vergütungssatz orientiert sich gemäss Art. 22 Abs. 1 EnG an den Gestehungskosten von Referenzanlagen.*",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

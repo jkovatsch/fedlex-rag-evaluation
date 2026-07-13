@@ -1,0 +1,433 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-23-C",
+  "level": "C",
+  "question": "Wie werden Mieter geschützt wenn der Vermieter eine Solaranlage installiert und die Kosten auf sie abwälzt?",
+  "timestamp": "2026-04-08T23:49:39.179296+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 1,
+  "recall": 0.0,
+  "precision_law": 0.0,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 204127,
+  "input_tokens": 186490,
+  "output_tokens": 17637,
+  "total_duration_s": 341.3,
+  "total_tool_calls": 64,
+  "loops": 3,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "220",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377",
+      "heading": "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/5/635_577_577",
+      "heading": "Bundesgesetz über das Obligationenrecht",
+      "in_force": ""
+    },
+    {
+      "sr": "220",
+      "eid": "art_260a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "220",
+      "eid": "art_269a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "220",
+      "eid": "art_269d",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "220",
+      "eid": "art_253b",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Art. 260a OR regelt bauliche Änderungen durch den Mieter sowie die Zustimmung des Vermieters zu wertvermehrenden Investitionen. Art. 269a lit. b OR bestimmt, dass Mietzinse insbesondere dann nicht als missbräuchlich gelten, wenn sie auf wertvermehrenden Investitionen beruhen. Art. 269d OR schreibt das Verfahren für Mietzinsänderungen mittels amtlichem Formular vor.\", \"untersatz\": \"Die Installation einer Solaranlage stellt eine bauliche Massnahme dar, die als wertvermehrende Investition im Sinne von Art. 269a lit. b OR qualifiziert werden kann, sofern sie den Wohnwert steigert oder Energie spart. Der Vermieter ist verpflichtet, dem Mieter die Massnahme anzukündigen und gemäss Art. 269d OR unter Verwendung des amtlichen Formulars über die Mietzinserhöhung zu informieren. Der Mieter kann die Erhöhung bei der Schlichtungsbehörde anfechten, sofern die Voraussetzungen der Wertvermehrung nicht erfüllt sind oder die Kostenberechnung inklusive Förderbeiträgen fehlerhaft ist.\", \"rechtsfolge\": \"Der Vermieter ist zur moderaten Erhöhung des Mietzinses berechtigt, wenn die Massnahme den Wohnwert steigert oder Energie spart, vorausgesetzt, das Verfahren gemäss Art. 269d OR wurde korrekt eingehalten und der Mieter erhebt keinen begründeten Einspruch.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/27/317_321_377\", \"eid\": \"art_260a\", \"text\": \"Bauliche Änderungen durch den Mieter\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/27/317_321_377\", \"eid\": \"art_269a\", \"text\": \"Missbräuchliche Mietzinse\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/27/317_321_377\", \"eid\": \"art_269d\", \"text\": \"Anfechtung von Mietzinserhöhungen\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 269d OR\", \"beschreibung\": \"Zwingende Verwendung des amtlichen Formulars zur Ankündigung der Mietzinserhöhung.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 269a lit. b OR\", \"beschreibung\": \"Mietzinserhöhung ist nur zulässig, sofern eine tatsächliche Wertvermehrung vorliegt.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Obligationenrecht"
+      },
+      "cached": false,
+      "result_chars": 394,
+      "duration_s": 1.64
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
+      },
+      "cached": false,
+      "result_chars": 861,
+      "duration_s": 0.62
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 2.91
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.49
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/art_260a"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/art_269"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/art_269a"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 19.09
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Obligationenrecht SR 220"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.4
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Obligationenrecht"
+      },
+      "cached": true,
+      "result_chars": 394,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
+      },
+      "cached": true,
+      "result_chars": 861,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/art_269a"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/art_269d"
+      },
+      "cached": false,
+      "result_chars": 173,
+      "duration_s": 0.43
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/art_260a"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/1990/807_807_807/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.59
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Obligationenrecht"
+      },
+      "cached": true,
+      "result_chars": 394,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/1990/807_807_807/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/1990/807_807_807/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.23
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/27/317_321_377/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.26
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/1990/807_807_807/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.19
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/27/317_321_377/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 14.7
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/1990/807_807_807/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 14.41
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/27/317_321_377/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.43
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/1990/807_807_807/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "explore_triples",
+      "arguments": {
+        "uri": "https://fedlex.admin.ch/eli/cc/27/317_321_377/de"
+      },
+      "cached": false,
+      "result_chars": 91,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "explore_triples",
+      "arguments": {
+        "uri": "https://fedlex.admin.ch/eli/cc/1990/807_807_807/de"
+      },
+      "cached": false,
+      "result_chars": 93,
+      "duration_s": 0.13
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Obligationenrecht"
+      },
+      "cached": true,
+      "result_chars": 394,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 1609,
+      "output_tokens": 1010,
+      "total_tokens": 2619
+    },
+    "norm_finder": {
+      "input_tokens": 45264,
+      "output_tokens": 1920,
+      "total_tokens": 47184
+    },
+    "rule_extractor": {
+      "input_tokens": 36559,
+      "output_tokens": 4441,
+      "total_tokens": 41000
+    },
+    "context_agent": {
+      "input_tokens": 59949,
+      "output_tokens": 2781,
+      "total_tokens": 62730
+    },
+    "scope_agent": {
+      "input_tokens": 31146,
+      "output_tokens": 4118,
+      "total_tokens": 35264
+    },
+    "synthesizer": {
+      "input_tokens": 8453,
+      "output_tokens": 2269,
+      "total_tokens": 10722
+    },
+    "evaluator": {
+      "input_tokens": 3510,
+      "output_tokens": 1098,
+      "total_tokens": 4608
+    }
+  }
+}

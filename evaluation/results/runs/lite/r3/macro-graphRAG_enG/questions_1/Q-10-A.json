@@ -1,0 +1,302 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r3",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-10-A",
+  "level": "A",
+  "question": "Für welche Anlagenkategorien gilt die Pflicht zur Abnahme und Vergütung von Elektrizität durch Netzbetreiber gemäß Art. 15 Abs. 2 nicht?",
+  "timestamp": "2026-04-08T16:00:49.644183+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.25,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 132908,
+  "input_tokens": 121753,
+  "output_tokens": 11155,
+  "total_duration_s": 182.5,
+  "total_tool_calls": 28,
+  "loops": 3,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 15 Abs. 2 des Energiegesetzes vom 30. September 2016 (EnG) gilt die Pflicht der Netzbetreiber zur Abnahme und Vergütung von Elektrizität nur für Anlagen mit einer installierten Leistung von höchstens 3 MW oder einer jährlichen Produktion (abzüglich eines allfälligen Eigenverbrauchs) von höchstens 5000 MWh.\", \"untersatz\": \"Die Pflicht zur Abnahme und Vergütung entfällt für Anlagen, welche die genannten Schwellenwerte kumulativ überschreiten. Konkret unterliegen Anlagen, deren installierte Leistung mehr als 3 MW beträgt UND deren jährliche Produktion (netto, nach Abzug des Eigenverbrauchs) 5000 MWh übersteigt, nicht der Abnahme- und Vergütungspflicht nach dieser Bestimmung. Zudem schliesst Art. 15 Abs. 4 EnG die Pflicht aus, solange Produzenten am Einspeisevergütungssystem gemäss Art. 19 EnG teilnehmen.\", \"rechtsfolge\": \"Für Anlagen mit einer Leistung von über 3 MW und einer jährlichen Produktion von über 5000 MWh besteht keine gesetzliche Pflicht des Netzbetreibers zur Abnahme und Vergütung der produzierten Elektrizität nach Art. 15 Abs. 2 EnG.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_15\", \"text\": \"Abnahme- und Vergütungspflicht nach Art. 15 EnG\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 15 Abs. 2 EnG\", \"beschreibung\": \"Ausschluss bei Überschreitung der Grenzwerte von 3 MW Leistung und 5000 MWh Jahresproduktion\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 15 Abs. 4 EnG\", \"beschreibung\": \"Ausschluss bei Teilnahme am Einspeisevergütungssystem\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.79
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.13
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 389,
+      "duration_s": 1.69
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.8
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.55
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.68
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_15"
+      },
+      "cached": false,
+      "result_chars": 551,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 17.93
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.59
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.32
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_15"
+      },
+      "cached": true,
+      "result_chars": 551,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.92
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 389,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz SR 730.0"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_15"
+      },
+      "cached": true,
+      "result_chars": 551,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 1576,
+      "output_tokens": 682,
+      "total_tokens": 2258
+    },
+    "norm_finder": {
+      "input_tokens": 29994,
+      "output_tokens": 1708,
+      "total_tokens": 31702
+    },
+    "rule_extractor": {
+      "input_tokens": 11659,
+      "output_tokens": 2126,
+      "total_tokens": 13785
+    },
+    "context_agent": {
+      "input_tokens": 54776,
+      "output_tokens": 2025,
+      "total_tokens": 56801
+    },
+    "scope_agent": {
+      "input_tokens": 13542,
+      "output_tokens": 1964,
+      "total_tokens": 15506
+    },
+    "synthesizer": {
+      "input_tokens": 7035,
+      "output_tokens": 1686,
+      "total_tokens": 8721
+    },
+    "evaluator": {
+      "input_tokens": 3171,
+      "output_tokens": 964,
+      "total_tokens": 4135
+    }
+  }
+}

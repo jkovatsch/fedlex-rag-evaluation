@@ -1,0 +1,619 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r1",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-13-B",
+  "level": "B",
+  "question": "Wie wird entschieden ob eine Energieanlage gross und wichtig genug ist um bevorzugt behandelt zu werden?",
+  "timestamp": "2026-04-08T10:18:49.404760+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.1667,
+  "precision_art": 0.0333,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 374827,
+  "input_tokens": 346390,
+  "output_tokens": 11469,
+  "total_duration_s": 328.5,
+  "total_tool_calls": 75,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.03",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "Verordnung vom 1. November 2017 über die Förderung der Produktion von Elektrizität aus erneuerbaren Energien (Energieförderungsverordnung, EnFV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1993/2463_2463_2463",
+      "heading": "Verordnung vom 7. Juli 1993 über das energietechnische Prüfverfahren für Wassererwärmer, Warmwasser- und Wärmespeicher",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2016/440",
+      "heading": "Verordnung des UVEK vom 1. Juli 2016 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2003/148",
+      "heading": "Verordnung vom 15. April 2003 über das energietechnische Prüfverfahren für Wassererwärmer, Warmwasser- und Wärmespeicher",
+      "in_force": ""
+    },
+    {
+      "sr": "0.730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734",
+      "heading": "Vertrag vom 17. Dezember 1994 über die Energiecharta (mit Anlagen, Beschlüssen und Schlussakte)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1992/397_397_397",
+      "heading": "Verordnung vom 22. Januar 1992 über eine sparsame und rationelle Energienutzung (Energienutzungsverordnung, ENV)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.010.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/764",
+      "heading": "Verordnung des UVEK vom 1. November 2017 über den Herkunftsnachweis und die Stromkennzeichnung (HKSV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2019/655",
+      "heading": "Verordnung des UVEK vom 7. November 2019 über Angaben zur Energieeffizienz neuer Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2011/472",
+      "heading": "Verordnung des UVEK vom 5. Juli 2011 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "732.11",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2005/68",
+      "heading": "Kernenergieverordnung vom 10. Dezember 2004 (KEV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "Energieverordnung vom 1. November 2017 (EnV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/28",
+      "heading": "Energieverordnung vom 7. Dezember 1998 (EnV)",
+      "in_force": ""
+    },
+    {
+      "sr": "734.7",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_13",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_8",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_9",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_10",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_9_a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_9b",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_71a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_13a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "mod_u6",
+      "eli": "https://fedlex.data.admin.ch/eli/oc/2024/679",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "mod_u7",
+      "eli": "https://fedlex.data.admin.ch/eli/oc/2024/679",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_9i",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_9j",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_9a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Eine Energieanlage gilt als gross und wichtig genug für eine bevorzugte Behandlung, wenn ihr ein nationales Interesse zukommt. Gemäss Art. 12 EnG sind Anlagen zur Nutzung erneuerbarer Energien von nationalem Interesse, sofern sie bestimmte Mindestgrössen und Mindestbedeutungen erreichen. Diese Schwellenwerte werden durch den Bundesrat in der Energieverordnung (EnV) festgelegt. Anlagen, die diese Kriterien erfüllen, sind bei der Interessenabwägung gemäss Art. 13 EnG anderen nationalen Interessen (wie dem Naturschutz) in der Regel gleichrangig oder unter bestimmten Bedingungen vorrangig zu behandeln.\", \"untersatz\": \"Die Entscheidung über die 'Grösse' erfolgt quantitativ anhand der in den Art. 8, 9 und 10 EnV definierten Schwellenwerte. Eine Wasserkraftanlage ist beispielsweise gross genug, wenn sie eine erwartete mittlere jährliche Produktion von mindestens 20 GWh aufweist (Art. 8 EnV). Windkraftanlagen müssen eine Produktion von mindestens 20 GWh pro Jahr erzielen (Art. 9 EnV), und für Photovoltaikanlagen gelten spezifische Werte gemäss Art. 10 EnV. Die 'Wichtigkeit' wird rechtlich durch die Zuerkennung des Status des nationalen Interesses nach Art. 12 EnG manifestiert, was insbesondere bei Anlagen, die einen wesentlichen Beitrag zur Erreichung der Ausbaurichtwerte leisten, bejaht wird. In Ausnahmefällen kann der Bundesrat gemäss Art. 13 EnG auch Anlagen unterhalb der Schwellenwerte dieses Interesse zuerkennen, wenn der Standortkanton dies beantragt.\", \"rechtsfolge\": \"Erreicht eine Anlage die gesetzlichen Schwellenwerte, wird ihr das nationale Interesse zuerkannt. Dies führt dazu, dass die Anlage in der Interessenabwägung gegenüber anderen Schutzinteressen (z.B. Landschaftsschutz) gestärkt wird und von der Pflicht zur ungeschmälerten Erhaltung von Objekten in Bundesinventaren abgewichen werden kann (Art. 12 Abs. 3 EnG). Zudem können für solche Anlagen erleichterte Planungsbedingungen und spezifische Fördermassnahmen (z.B. Solar-Express gemäss Art. 71a EnG) greifen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_12\", \"text\": \"Bestimmt das nationale Interesse an der Nutzung erneuerbarer Energien und den Vorrang gegenüber anderen Interessen.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_13\", \"text\": \"Regelt die Interessenabwägung und die Zuerkennung des nationalen Interesses im Einzelfall.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/763\", \"eid\": \"art_8\", \"text\": \"Legt die Schwellenwerte (Produktion/Leistung) für Wasserkraftanlagen fest.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/763\", \"eid\": \"art_9\", \"text\": \"Legt die Schwellenwerte für Windenergieanlagen fest.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/763\", \"eid\": \"art_10\", \"text\": \"Legt die Schwellenwerte für Photovoltaikanlagen fest.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_71a\", \"text\": \"Besondere Bestimmungen für alpine Photovoltaik-Grossanlagen (Solar-Express).\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 12 Abs. 2 EnG\", \"beschreibung\": \"Ausschlussgebiete: In Biotopen von nationaler Bedeutung und Wasser-/Zugvogelreservaten ist der Bau neuer Anlagen trotz nationalem Interesse untersagt.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 71a EnG\", \"beschreibung\": \"Zeitliche Befristung für alpine Grossanlagen (Teileinspeisung bis Ende 2025 erforderlich).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 12 Abs. 3 EnG\", \"beschreibung\": \"Abwägungspflicht: Das nationale Interesse bedeutet keinen absoluten Vorrang, sondern eine Gleichrangigkeit, die im Einzelfall geprüft werden muss.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "730.0"
+      },
+      "cached": false,
+      "result_chars": 2219,
+      "duration_s": 0.8
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz 2016"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.62
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz vom 30. September 2016"
+      },
+      "cached": false,
+      "result_chars": 154,
+      "duration_s": 1.38
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung"
+      },
+      "cached": false,
+      "result_chars": 474,
+      "duration_s": 1.63
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.57
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 0.52
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "730.0"
+      },
+      "cached": true,
+      "result_chars": 2219,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "sichere Stromversorgung mit erneuerbaren Energien"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.38
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsgesetz"
+      },
+      "cached": false,
+      "result_chars": 201,
+      "duration_s": 1.39
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.64
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": true,
+      "result_chars": 751,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 20563,
+      "duration_s": 0.32
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_12"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.28
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 25382,
+      "duration_s": 0.34
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung"
+      },
+      "cached": true,
+      "result_chars": 474,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2024/274"
+      },
+      "cached": false,
+      "result_chars": 840,
+      "duration_s": 0.53
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2024/679"
+      },
+      "cached": false,
+      "result_chars": 830,
+      "duration_s": 0.81
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.62
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_12"
+      },
+      "cached": true,
+      "result_chars": 262,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_13"
+      },
+      "cached": false,
+      "result_chars": 406,
+      "duration_s": 0.19
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763/art_8"
+      },
+      "cached": false,
+      "result_chars": 149,
+      "duration_s": 0.26
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763/art_9"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.41
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763/art_10"
+      },
+      "cached": false,
+      "result_chars": 298,
+      "duration_s": 0.19
+    },
+    {
+      "tool": "get_oc_details",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2024/679"
+      },
+      "cached": false,
+      "result_chars": 303,
+      "duration_s": 0.47
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 17.27
+    },
+    {
+      "tool": "get_oc_details",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2024/274"
+      },
+      "cached": false,
+      "result_chars": 303,
+      "duration_s": 0.43
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": true,
+      "result_chars": 751,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.51
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 20563,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2024/274"
+      },
+      "cached": true,
+      "result_chars": 840,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "sichere Stromversorgung mit erneuerbaren Energien"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Bundesgesetz über eine sichere Stromversorgung"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.49
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": true,
+      "result_chars": 25382,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 346,
+      "output_tokens": 188,
+      "total_tokens": 887
+    },
+    "norm_finder": {
+      "input_tokens": 40781,
+      "output_tokens": 1350,
+      "total_tokens": 43838
+    },
+    "rule_extractor": {
+      "input_tokens": 144350,
+      "output_tokens": 3562,
+      "total_tokens": 154587
+    },
+    "context_agent": {
+      "input_tokens": 51090,
+      "output_tokens": 1413,
+      "total_tokens": 54320
+    },
+    "scope_agent": {
+      "input_tokens": 104190,
+      "output_tokens": 3684,
+      "total_tokens": 112312
+    },
+    "synthesizer": {
+      "input_tokens": 3976,
+      "output_tokens": 1179,
+      "total_tokens": 6253
+    },
+    "evaluator": {
+      "input_tokens": 1657,
+      "output_tokens": 93,
+      "total_tokens": 2630
+    }
+  }
+}

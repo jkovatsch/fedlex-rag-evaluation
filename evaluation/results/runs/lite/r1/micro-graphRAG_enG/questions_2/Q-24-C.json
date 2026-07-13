@@ -1,0 +1,85 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-24-C",
+  "level": "C",
+  "question": "Welche finanzielle Konsequenz ergibt sich für einen Anlagenbetreiber, der sich für die Teilnahme am System der gleitenden Marktprämie entscheidet, nachdem er bereits einen Investitionsbeitrag in Anspruch genommen hatte?",
+  "timestamp": "2026-04-08T07:45:46.240411+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_29_b\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 15837,
+  "input_tokens": 15572,
+  "output_tokens": 265,
+  "total_duration_s": 8.573,
+  "total_tool_calls": 7,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_29_b"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_29_b"
+    }
+  ],
+  "answer": "Artikel: Art. 29b\neId: art_29_b\nBegründung: Gemäss Art. 29b Abs. 2 EnG müssen Betreiber, die sich für die Teilnahme am System der gleitenden Marktprämie entscheiden, bereits in Anspruch genommene Investitionsbeiträge an den Netzzuschlagsfonds zurückerstatten (bzw. diese stehen dem Fonds zu).",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "gleitende Marktprämie Investitionsbeitrag Rückerstattung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "gleitende Marktprämie Investitionsbeitrag",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Marktprämie Investitionsbeitrag",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Investitionsbeitrag Rückerstattung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "gleitende Marktprämie",
+      "hits": 18
+    },
+    {
+      "tool": "get_section_articles",
+      "section_eid": "chap_5_a",
+      "articles": [
+        "art_29_a",
+        "art_29_b",
+        "art_29_c",
+        "art_29_d",
+        "art_29_e"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_29_b",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

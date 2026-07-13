@@ -1,0 +1,80 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r3",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-26-C",
+  "level": "C",
+  "question": "können mieter die bei einem solar zusammenschluss mitmachen wider zurück zum normalen stromanbieter?",
+  "timestamp": "2026-04-08T09:54:13.306159+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_17\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 95525,
+  "input_tokens": 95207,
+  "output_tokens": 318,
+  "total_duration_s": 13.778,
+  "total_tool_calls": 7,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "answer": "Artikel: Art. 17\neId: art_17\nBegründung: Gemäss Art. 17 Abs. 3 EnG haben Mieterinnen und Mieter bei der Einführung eines Zusammenschlusses zum Eigenverbrauch (ZEV) die Wahl, ob sie daran teilnehmen oder weiterhin die Grundversorgung durch den lokalen Netzbetreiber beziehen wollen. Haben sie sich einmal für die Teilnahme am ZEV entschieden, können sie den Anspruch auf die Grundversorgung zu einem späteren Zeitpunkt nur dann wieder geltend machen, wenn die Grundeigentümerin oder der Grundeigentümer ihre Pflichten (z. B. die ordnungsgemässe Versorgung oder Einhaltung der Preisvorschriften) nicht erfüllt. Ein grundloser Wechsel zurück zum normalen Stromanbieter ist für Mieter nach dem Beitritt also grundsätzlich nicht vorgesehen.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Zusammenschluss zum Eigenverbrauch",
+      "hits": 7
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_17",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_17",
+      "articles": [
+        "art_17"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_18",
+      "found": true
+    },
+    {
+      "tool": "search_text",
+      "query": "Lokale Elektrizitätsgemeinschaft",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Gemeinschaft",
+      "hits": 0
+    },
+    {
+      "tool": "get_document_structure",
+      "total_nodes": 780
+    }
+  ],
+  "usage_by_agent": {}
+}

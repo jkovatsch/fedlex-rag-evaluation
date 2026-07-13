@@ -1,0 +1,237 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-29-C",
+  "level": "C",
+  "question": "Analysieren Sie die Regelungen zur Marktprämie für Grosswasserkraftanlagen: Wer ist Anspruchsberechtigter der Marktprämie, wenn das Risiko nicht gedeckter Gestehungskosten vertraglich von den Betreibern auf die Eigner und von diesen weiter auf Elektrizitätsversorgungsunternehmen übertragen wurde?",
+  "timestamp": "2026-04-09T02:51:20.664836+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6,
+  "precision_art": 0.2,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_30\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 105216,
+  "input_tokens": 96393,
+  "output_tokens": 8823,
+  "total_duration_s": 154.6,
+  "total_tool_calls": 24,
+  "loops": 2,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_30"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Art. 30 Abs. 1 und 2 des Energiegesetzes vom 30. September 2016 (EnG) regeln die Anspruchsberechtigung auf eine Marktprämie für Grosswasserkraftanlagen. Abs. 1 sieht die Prämie für Betreiber von Anlagen mit einer Leistung von über 10 MW vor. Abs. 2 bestimmt: Tragen die Eigner der Anlage das Risiko nicht gedeckter Gestehungskosten, so steht ihnen die Marktprämie anstelle der Betreiber zu, sofern die Betreiber dies bestätigen. Tragen Elektrizitätsversorgungsunternehmen (EVU) das Risiko, weil sie vertraglich zum Bezug der Elektrizität zu Gestehungskosten verpflichtet sind, steht ihnen die Marktprämie anstelle der Eigner zu, sofern die Eigner dies bestätigen.\", \"untersatz\": \"Im vorliegenden Fall wurde das Risiko nicht gedeckter Gestehungskosten vertraglich vom Betreiber auf die Eigner und von diesen auf ein Elektrizitätsversorgungsunternehmen (EVU) übertragen. Gemäss Art. 30 Abs. 2 EnG ist die Anspruchsberechtigung auf denjenigen Akteur zu verlagern, der das wirtschaftliche Risiko tatsächlich trägt. Voraussetzung ist die Bestätigung der Risikotragung in der Kette: Der Betreiber muss die Risikotragung der Eigner bestätigen, und die Eigner müssen die Risikotragung der EVU bestätigen. Sind diese Bestätigungen vorhanden, erfüllt das EVU die Tatbestandsmerkmale des tatsächlichen Risikoträgers gemäss Art. 30 Abs. 2 EnG.\", \"rechtsfolge\": \"Das Elektrizitätsversorgungsunternehmen (EVU) ist anstelle der Betreiber und Eigner anspruchsberechtigt für die Auszahlung der Marktprämie, sofern die vertraglichen Bestätigungen gemäss Art. 30 Abs. 2 EnG vorliegen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_30\", \"text\": \"Art. 30 Abs. 1 und 2 EnG zur Anspruchsberechtigung und Risikoübertragung.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 30 Abs. 1 EnG\", \"beschreibung\": \"Begrenzung auf Anlagen über 10 MW und Budgetvorbehalt sowie Höchstbetrag von 1,0 Rappen/kWh.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 30 Abs. 2 EnG\", \"beschreibung\": \"Anspruchsberechtigung erfordert die formale Bestätigung der Risikotragung innerhalb der Kette (Betreiber zu Eigner, Eigner zu EVU).\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.49
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.58
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.57
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 2.38
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.67
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_30"
+      },
+      "cached": false,
+      "result_chars": 145,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_30"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 14.25
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.53
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 395,
+      "duration_s": 1.55
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_30"
+      },
+      "cached": true,
+      "result_chars": 145,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 14.96
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 997,
+      "output_tokens": 408,
+      "total_tokens": 1405
+    },
+    "norm_finder": {
+      "input_tokens": 21325,
+      "output_tokens": 1262,
+      "total_tokens": 22587
+    },
+    "rule_extractor": {
+      "input_tokens": 15105,
+      "output_tokens": 1811,
+      "total_tokens": 16916
+    },
+    "context_agent": {
+      "input_tokens": 35957,
+      "output_tokens": 1340,
+      "total_tokens": 37297
+    },
+    "scope_agent": {
+      "input_tokens": 15334,
+      "output_tokens": 2307,
+      "total_tokens": 17641
+    },
+    "synthesizer": {
+      "input_tokens": 5286,
+      "output_tokens": 1329,
+      "total_tokens": 6615
+    },
+    "evaluator": {
+      "input_tokens": 2389,
+      "output_tokens": 366,
+      "total_tokens": 2755
+    }
+  }
+}

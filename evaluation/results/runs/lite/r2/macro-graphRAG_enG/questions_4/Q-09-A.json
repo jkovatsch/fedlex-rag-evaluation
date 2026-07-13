@@ -1,0 +1,183 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r2",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-09-A",
+  "level": "A",
+  "question": "welche firmen kriegen den netz zuschlag zurük?",
+  "timestamp": "2026-04-08T14:42:30.931097+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6,
+  "precision_art": 0.2,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_39\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 53634,
+  "input_tokens": 49187,
+  "output_tokens": 4447,
+  "total_duration_s": 98.1,
+  "total_tool_calls": 14,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_39"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_39",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_40",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 39 Abs. 1 und 2 EnG haben Endverbraucher Anspruch auf Rückerstattung des Netzzuschlags, wenn ihre Elektrizitätskosten mindestens 5 % ihrer Bruttowertschöpfung ausmachen. Art. 40 EnG setzt zudem kumulativ den Abschluss einer Zielvereinbarung, eine Berichtspflicht, die fristgerechte Einreichung eines Gesuchs und einen Mindestrückerstattungsbetrag von 20'000 Franken voraus.\", \"untersatz\": \"Die Rückerstattung des Netzzuschlags setzt voraus, dass ein Endverbraucher keinem Ausschlussgrund unterliegt (keine überwiegende Wahrnehmung öffentlich-rechtlicher Aufgaben gemäss Art. 39 Abs. 3 EnG), die erforderliche Stromintensität von mindestens 5 % nachweist (Art. 39 Abs. 1 und 2 EnG) und die verfahrensrechtlichen Pflichten wie den Abschluss einer Zielvereinbarung zur Energieeffizienz und die regelmässige Berichterstattung erfüllt (Art. 40 lit. a und b EnG). Zudem muss der berechnete Rückerstattungsbetrag mindestens 20'000 Franken erreichen (Art. 40 lit. d EnG).\", \"rechtsfolge\": \"Unternehmen erhalten bei einer Stromintensität von mindestens 10 % den Netzzuschlag vollumfänglich und bei einer Intensität von mindestens 5 % bis unter 10 % anteilsmässig zurückerstattet, sofern alle kumulativen Voraussetzungen der Artikel 39 und 40 EnG erfüllt sind.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_39\", \"text\": \"Anspruch auf Rückerstattung des Netzzuschlags bei Stromintensität von mindestens 5%.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_40\", \"text\": \"Voraussetzungen wie Zielvereinbarung, Berichtspflicht, Gesuch und Mindestbetrag.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 39 Abs. 3 EnG\", \"beschreibung\": \"Ausschluss für Endverbraucher, die überwiegend öffentlich-rechtliche Aufgaben wahrnehmen (Ausnahme für Grossforschungsanlagen).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 40 lit. d EnG\", \"beschreibung\": \"Mindestrückerstattungsbetrag von 20'000 Franken pro Geschäftsjahr.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 40 lit. a und b EnG\", \"beschreibung\": \"Verpflichtung zum Abschluss einer Zielvereinbarung und Berichtspflicht.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 5.12
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Netzzuschlagsverordnung"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 4.76
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 1.43
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Verordnung über die Rückerstattung des Netzzuschlags"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 3.53
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 3.34
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_39"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.33
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_40"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.2
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 23.72
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 341,
+      "output_tokens": 205,
+      "total_tokens": 546
+    },
+    "norm_finder": {
+      "input_tokens": 10263,
+      "output_tokens": 530,
+      "total_tokens": 10793
+    },
+    "rule_extractor": {
+      "input_tokens": 11384,
+      "output_tokens": 1260,
+      "total_tokens": 12644
+    },
+    "context_agent": {
+      "input_tokens": 18746,
+      "output_tokens": 697,
+      "total_tokens": 19443
+    },
+    "scope_agent": {
+      "input_tokens": 4675,
+      "output_tokens": 933,
+      "total_tokens": 5608
+    },
+    "synthesizer": {
+      "input_tokens": 2576,
+      "output_tokens": 729,
+      "total_tokens": 3305
+    },
+    "evaluator": {
+      "input_tokens": 1202,
+      "output_tokens": 93,
+      "total_tokens": 1295
+    }
+  }
+}

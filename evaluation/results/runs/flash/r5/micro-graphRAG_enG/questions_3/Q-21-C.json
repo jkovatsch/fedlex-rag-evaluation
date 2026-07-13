@@ -1,0 +1,66 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r5",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-21-C",
+  "level": "C",
+  "question": "Soll die Schweiz bis 2050 mehr beim Stromverbrauch oder mehr beim Gesamtenergieverbrauch einsparen?",
+  "timestamp": "2026-04-08T10:37:40.157324+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_3\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 35745,
+  "input_tokens": 35458,
+  "output_tokens": 287,
+  "total_duration_s": 8.927,
+  "total_tool_calls": 4,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_3"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_3"
+    }
+  ],
+  "answer": "Gemäss dem Energiegesetz soll die Schweiz beim **Gesamtenergieverbrauch** deutlich mehr einsparen als beim Stromverbrauch.\n\nArtikel 3 legt die Verbrauchsziele pro Person und Jahr gegenüber dem Stand im Jahr 2000 wie folgt fest:\n- Der **durchschnittliche Energieverbrauch** soll bis 2050 um **53 Prozent** gesenkt werden (Art. 3 Abs. 1).\n- Der **durchschnittliche Elektrizitätsverbrauch** soll bis 2050 lediglich um **5 Prozent** gesenkt werden (Art. 3 Abs. 2).\n\nArtikel: Art. 3\neId: art_3\nBegründung: Dieser Artikel legt die verbindlichen Verbrauchsziele für den durchschnittlichen Energie- und Elektrizitätsverbrauch pro Person bis zum Jahr 2050 fest und zeigt, dass die Einsparziele für die Gesamtenergie (53 %) wesentlich höher sind als für Elektrizität (5 %).",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Richtwerte",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Verbrauch",
+      "hits": 98
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_3",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_3",
+      "articles": [
+        "art_3"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

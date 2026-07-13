@@ -1,0 +1,486 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r3",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-09-A",
+  "level": "A",
+  "question": "Welche Stromkonsumenten bekommen die bezahlten Netzgebühren vollständig zurück?",
+  "timestamp": "2026-04-08T16:16:41.869341+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 1,
+  "recall": 0.0,
+  "precision_law": 0.0,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 300626,
+  "input_tokens": 273461,
+  "output_tokens": 11553,
+  "total_duration_s": 323.0,
+  "total_tool_calls": 70,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_39"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "734.7",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "Stromversorgungsverordnung vom 14. März 2008 (StromVV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_14",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_18",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_4",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_15",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_18_a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_13",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_14",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_17_a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_31_f",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_18a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_17a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_17a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_17b",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_15a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_15_b",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_17_a_17_b",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_19",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_11",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_4_a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_4_b",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_4_c",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_21",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_15",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_31_e",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.03",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "Verordnung vom 1. November 2017 über die Förderung der Produktion von Elektrizität aus erneuerbaren Energien (Energieförderungsverordnung, EnFV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1993/2463_2463_2463",
+      "heading": "Verordnung vom 7. Juli 1993 über das energietechnische Prüfverfahren für Wassererwärmer, Warmwasser- und Wärmespeicher",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2016/440",
+      "heading": "Verordnung des UVEK vom 1. Juli 2016 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2003/148",
+      "heading": "Verordnung vom 15. April 2003 über das energietechnische Prüfverfahren für Wassererwärmer, Warmwasser- und Wärmespeicher",
+      "in_force": ""
+    },
+    {
+      "sr": "0.730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734",
+      "heading": "Vertrag vom 17. Dezember 1994 über die Energiecharta (mit Anlagen, Beschlüssen und Schlussakte)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1992/397_397_397",
+      "heading": "Verordnung vom 22. Januar 1992 über eine sparsame und rationelle Energienutzung (Energienutzungsverordnung, ENV)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.010.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/764",
+      "heading": "Verordnung des UVEK vom 1. November 2017 über den Herkunftsnachweis und die Stromkennzeichnung (HKSV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2019/655",
+      "heading": "Verordnung des UVEK vom 7. November 2019 über Angaben zur Energieeffizienz neuer Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2011/472",
+      "heading": "Verordnung des UVEK vom 5. Juli 2011 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)",
+      "in_force": ""
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 14 des Stromversorgungsgesetzes (StromVG) und ergänzend Art. 18 der Stromversorgungsverordnung (StromVV) werden Netznutzungstarife für die Inanspruchnahme der Netze erhoben. Für die Speicherung von Elektrizität sieht das Gesetz vor, dass die bezahlten Netznutzungsentgelte unter bestimmten Voraussetzungen zurückerstattet werden können. Die gesetzliche Grundlage hierfür bildet Art. 14 Abs. 1 StromVG (i.V.m. der kommenden Revision durch den Mantelerlass) sowie die Detailregelung in Art. 18 StromVV, welche den Netznutzungstarif für Speicher festlegt.\", \"untersatz\": \"Die vollständige Rückerstattung der Netzgebühren setzt voraus, dass Elektrizität aus dem Netz entnommen, in einem Speicher zwischengespeichert und zu einem späteren Zeitpunkt wieder in dasselbe Netz eingespeist wird. Aktuell wird gemäss Art. 18 StromVV eine Rückerstattung gewährt, wobei ein Abzug für den Endverbrauch erfolgt. Eine 'vollständige' Rückerstattung im Sinne der Vermeidung von Doppelbelastungen wird insbesondere durch die Revision des StromVG (Art. 14) per 1. Januar 2026 (Mantelerlass) für Speicher ohne Endverbrauch gesetzlich präzisiert. Hierbei müssen die Speicherbetreiber nachweisen, dass die entnommene Energie ohne Endverbrauch wieder dem Netz zugeführt wird.\", \"rechtsfolge\": \"Stromkonsumenten bzw. Anlagenbetreiber, die Speichertechnologien einsetzen und die Energie ohne eigenen Endverbrauch wieder in das Netz zurückspeisen, erhalten die für die Speicherung entrichteten Netznutzungsentgelte zurück. Dies stellt sicher, dass für die gleiche Energieeinheit nicht mehrfach Netzkosten anfallen (Vermeidung von Doppelbelastung).\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2007/418\", \"eid\": \"art_14\", \"text\": \"Grundsätze für die Netznutzungstarife und Rückerstattungsmechanismen.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2008/226\", \"eid\": \"art_18\", \"text\": \"Regelt den Netznutzungstarif für Speicher und die Rückerstattung der Entgelte.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2007/418\", \"eid\": \"art_4\", \"text\": \"Begriffsdefinitionen zum Endverbrauch und Netzanschluss.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 14 StromVG (Revision 2026)\", \"beschreibung\": \"Umfassende Neuregelung der Rückerstattung für Speicher ohne Endverbrauch tritt erst per 01.01.2026 in Kraft.\", \"geltung\": \"noch_nicht_in_kraft\"}, {\"norm\": \"Art. 18 StromVV\", \"beschreibung\": \"Rückerstattung ist an den Nachweis gebunden, dass kein Endverbrauch vorliegt; Verluste beim Speichervorgang können die Rückerstattungshöhe beeinflussen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "StromVG"
+      },
+      "cached": false,
+      "result_chars": 201,
+      "duration_s": 2.06
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "StromVV"
+      },
+      "cached": false,
+      "result_chars": 167,
+      "duration_s": 2.79
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 803,
+      "duration_s": 1.57
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2008/226"
+      },
+      "cached": false,
+      "result_chars": 761,
+      "duration_s": 1.1
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsverordnung"
+      },
+      "cached": false,
+      "result_chars": 167,
+      "duration_s": 1.45
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2008/226"
+      },
+      "cached": true,
+      "result_chars": 761,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_oc_details",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 227,
+      "duration_s": 0.31
+    },
+    {
+      "tool": "get_oc_details",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2008/226"
+      },
+      "cached": false,
+      "result_chars": 227,
+      "duration_s": 0.31
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.51
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2008/226"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.33
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/art_14"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.21
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2008/226/art_18"
+      },
+      "cached": false,
+      "result_chars": 162,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.51
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2008/226"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 17.53
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "730.0"
+      },
+      "cached": false,
+      "result_chars": 2219,
+      "duration_s": 0.69
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.66
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 343,
+      "output_tokens": 241,
+      "total_tokens": 1230
+    },
+    "norm_finder": {
+      "input_tokens": 5904,
+      "output_tokens": 747,
+      "total_tokens": 7171
+    },
+    "rule_extractor": {
+      "input_tokens": 92582,
+      "output_tokens": 3278,
+      "total_tokens": 100686
+    },
+    "context_agent": {
+      "input_tokens": 60926,
+      "output_tokens": 1146,
+      "total_tokens": 63123
+    },
+    "scope_agent": {
+      "input_tokens": 109361,
+      "output_tokens": 5190,
+      "total_tokens": 119023
+    },
+    "synthesizer": {
+      "input_tokens": 3048,
+      "output_tokens": 823,
+      "total_tokens": 5144
+    },
+    "evaluator": {
+      "input_tokens": 1297,
+      "output_tokens": 128,
+      "total_tokens": 4249
+    }
+  }
+}

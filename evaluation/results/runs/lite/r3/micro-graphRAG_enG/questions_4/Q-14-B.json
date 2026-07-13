@@ -1,0 +1,71 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r3",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-14-B",
+  "level": "B",
+  "question": "wofür wird das geld vom stromzuschlag eigentlich ausgegben?",
+  "timestamp": "2026-04-08T13:59:28.961568+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_35\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 26411,
+  "input_tokens": 26180,
+  "output_tokens": 231,
+  "total_duration_s": 6.092,
+  "total_tool_calls": 5,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "answer": "Artikel: Art. 35\neId: art_35\nBegründung: Artikel 35 Absatz 2 des Energiegesetzes (EnG) listet detailliert auf, wofür die Mittel aus dem Netzzuschlag (umgangssprachlich oft Stromzuschlag genannt) verwendet werden. Dazu gehören unter anderem die Finanzierung der Einspeiseprämien, Investitionsbeiträge für erneuerbare Energien, Marktprämien für Grosswasserkraftanlagen, Kosten für wettbewerbliche Ausschreibungen sowie die damit verbundenen Vollzugskosten.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Stromzuschlag Verwendung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Netzzuschlag Verwendung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Netzzuschlag",
+      "hits": 58
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_35",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_35",
+      "articles": [
+        "art_35"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

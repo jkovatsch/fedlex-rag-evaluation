@@ -1,0 +1,1 @@
+Alle Analyse-Skripte wurden entsprechend der CRISP-DM-Struktur in die passenden Unterordner verschoben. Diese Datei dient als Hinweis für Nachvollziehbarkeit und Ordnung.

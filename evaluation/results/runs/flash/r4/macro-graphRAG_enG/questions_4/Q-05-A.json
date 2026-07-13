@@ -1,0 +1,287 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-05-A",
+  "level": "A",
+  "question": "darf ich meinen eignen solarstrom selber verbrauchen?",
+  "timestamp": "2026-04-08T18:09:24.281573+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.0625,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_16\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 95937,
+  "input_tokens": 79375,
+  "output_tokens": 9303,
+  "total_duration_s": 143.5,
+  "total_tool_calls": 33,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_16"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_18",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_14",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_15",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_16",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_18",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_15_a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_1",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_2",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_73",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_75",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 16 Abs. 1 EnG (SR 730.0) ist der Betreiber einer Energieerzeugungsanlage berechtigt, die am Ort der Produktion erzeugte Energie am Ort der Produktion ganz oder teilweise selbst zu verbrauchen oder für den Verbrauch vor Ort zu veräussern. Der 'Ort der Produktion' wird gemäss Art. 14 Abs. 1 und 3 EnV (SR 730.01) als das Grundstück der Anlage oder unmittelbar angrenzende Grundstücke definiert, sofern für den Transport der Elektrizität zwischen Anlage und Verbrauch das Verteilnetz des Netzbetreibers nicht in Anspruch genommen wird.\", \"untersatz\": \"Produziert eine Person auf ihrem eigenen Grundstück Solarstrom und verbraucht diesen direkt am selben Standort (oder auf unmittelbar angrenzenden Parzellen ohne Nutzung des öffentlichen Netzes), so erfüllt dies den Tatbestand des Eigenverbrauchs nach Art. 16 EnG. Schliessen sich mehrere Endverbraucher zusammen (Zusammenschluss zum Eigenverbrauch, ZEV), muss die Produktionsleistung der Anlage zusätzlich mindestens 10 % der Anschlussleistung des Zusammenschlusses betragen (Art. 15 Abs. 1 EnV).\", \"rechtsfolge\": \"Der Eigenverbrauch des selbst produzierten Solarstroms ist rechtlich zulässig. Der Betreiber ist von der Pflicht entbunden, diesen Strom über das öffentliche Netz zu beziehen, wodurch Netznutzungsentgelte und netzgebundene Abgaben für den selbst verbrauchten Strom entfallen. Bei Mietverhältnissen ist der Preis für den Solarstrom nach oben begrenzt (Art. 16 Abs. 3 EnV).\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_16\", \"text\": \"Betreiber von Energieerzeugungsanlagen sind berechtigt, die am Ort der Produktion erzeugte Energie am Ort der Produktion ganz oder teilweise selbst zu verbrauchen.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/763\", \"eid\": \"art_14\", \"text\": \"Als Ort der Produktion gilt das Grundstück, auf dem die Energieerzeugungsanlage steht, sowie unmittelbar angrenzende Grundstücke, sofern das Verteilnetz nicht beansprucht wird.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/763\", \"eid\": \"art_15\", \"text\": \"Ein Zusammenschluss ist zulässig, wenn die Produktionsleistung der Anlage mindestens 10 Prozent der Anschlussleistung des Zusammenschlusses beträgt.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 14 Abs. 3 EnV\", \"beschreibung\": \"Verbot der Inanspruchnahme des öffentlichen Verteilnetzes für den Transport zwischen Anlage und Verbrauch.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 15 Abs. 1 EnV\", \"beschreibung\": \"Mindestleistung von 10 % der Anschlussleistung bei Zusammenschlüssen (ZEV).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 16 Abs. 3 EnV\", \"beschreibung\": \"Preisdeckelung für Solarstrom gegenüber Mietern (darf Kosten eines Standardstromprodukts nicht übersteigen).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 17 Abs. 3 EnG\", \"beschreibung\": \"Einmaliges Wahlrecht für Mieter, bei Einführung eines ZEV weiterhin in der Grundversorgung zu verbleiben.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.46
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.64
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.74
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 3.67
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.5
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_16"
+      },
+      "cached": false,
+      "result_chars": 407,
+      "duration_s": 0.18
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_17"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.43
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763/art_14"
+      },
+      "cached": false,
+      "result_chars": 298,
+      "duration_s": 0.27
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.37
+    },
+    {
+      "tool": "get_drafts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 6072,
+      "duration_s": 0.49
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 340,
+      "output_tokens": 109,
+      "total_tokens": 816
+    },
+    "norm_finder": {
+      "input_tokens": 13467,
+      "output_tokens": 1075,
+      "total_tokens": 15700
+    },
+    "rule_extractor": {
+      "input_tokens": 9963,
+      "output_tokens": 2364,
+      "total_tokens": 13389
+    },
+    "context_agent": {
+      "input_tokens": 36032,
+      "output_tokens": 1221,
+      "total_tokens": 38216
+    },
+    "scope_agent": {
+      "input_tokens": 13467,
+      "output_tokens": 3518,
+      "total_tokens": 18359
+    },
+    "synthesizer": {
+      "input_tokens": 4711,
+      "output_tokens": 923,
+      "total_tokens": 7012
+    },
+    "evaluator": {
+      "input_tokens": 1395,
+      "output_tokens": 93,
+      "total_tokens": 2445
+    }
+  }
+}

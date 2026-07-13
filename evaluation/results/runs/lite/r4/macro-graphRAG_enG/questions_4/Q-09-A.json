@@ -1,0 +1,229 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-09-A",
+  "level": "A",
+  "question": "welche firmen kriegen den netz zuschlag zurük?",
+  "timestamp": "2026-04-09T00:37:30.705643+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.4444,
+  "precision_art": 0.1111,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_39\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 65676,
+  "input_tokens": 60269,
+  "output_tokens": 5407,
+  "total_duration_s": 126.6,
+  "total_tool_calls": 22,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_39"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "734.7",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_28",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_28a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_28_Energiegesetz",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_39",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_40",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Nach Art. 39 Abs. 1 und 2 EnG haben Endverbraucher Anspruch auf Rückerstattung des Netzzuschlags, sofern ihre Stromkosten mindestens 5 % ihrer Bruttowertschöpfung betragen. Art. 40 EnG setzt zudem voraus, dass eine Zielvereinbarung mit dem Bund besteht, Bericht über die Zielerreichung erstattet wird, ein jährliches Gesuch vorliegt und der Rückerstattungsbetrag mindestens 20'000 Franken erreicht.\", \"untersatz\": \"Ein Unternehmen ist anspruchsberechtigt, wenn es nachweist, dass seine Stromkosten einen Anteil von mindestens 5 % bis 10 % (teilweise Rückerstattung) oder über 10 % (vollständige Rückerstattung) der Bruttowertschöpfung ausmachen (Art. 39 EnG). Zusätzlich muss das Unternehmen kumulativ die Anforderungen an Energieeffizienzmassnahmen durch eine Zielvereinbarung erfüllen, regelmässig Bericht erstatten, ein fristgerechtes Gesuch einreichen und einen Mindestrückerstattungsbetrag von 20'000 Franken pro Geschäftsjahr erreichen (Art. 40 EnG). Von der Rückerstattung ausgeschlossen sind Unternehmen, die überwiegend öffentlich-rechtliche Aufgaben wahrnehmen, ausser sie betreiben Grossforschungsanlagen von nationaler Bedeutung (Art. 39 Abs. 3 EnG).\", \"rechtsfolge\": \"Bei Erfüllung aller Voraussetzungen gemäss Art. 39 und Art. 40 EnG erfolgt eine vollständige oder teilweise Rückerstattung des bezahlten Netzzuschlags an den jeweiligen Endverbraucher.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_39\", \"text\": \"Anspruchsberechtigung für stromintensive Unternehmen und Ausschluss bei öffentlicher Aufgabenerfüllung.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_40\", \"text\": \"Voraussetzungen wie Zielvereinbarung, Berichterstattung, Gesuchsstellung und Mindestbetrag.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 39 Abs. 3 EnG\", \"beschreibung\": \"Ausschluss für Unternehmen, die überwiegend öffentlich-rechtliche Aufgaben wahrnehmen, vorbehaltlich spezieller Forschungsanlagen.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 40 Bst. d EnG\", \"beschreibung\": \"Mindestbetrag von 20'000 Franken pro Geschäftsjahr für eine Rückerstattung erforderlich.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.56
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.13
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 1.97
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsgesetz"
+      },
+      "cached": false,
+      "result_chars": 201,
+      "duration_s": 1.43
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 803,
+      "duration_s": 0.75
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.33
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.82
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_39"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_40"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.35
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 341,
+      "output_tokens": 207,
+      "total_tokens": 548
+    },
+    "norm_finder": {
+      "input_tokens": 9395,
+      "output_tokens": 610,
+      "total_tokens": 10005
+    },
+    "rule_extractor": {
+      "input_tokens": 22749,
+      "output_tokens": 2150,
+      "total_tokens": 24899
+    },
+    "context_agent": {
+      "input_tokens": 19152,
+      "output_tokens": 743,
+      "total_tokens": 19895
+    },
+    "scope_agent": {
+      "input_tokens": 4731,
+      "output_tokens": 920,
+      "total_tokens": 5651
+    },
+    "synthesizer": {
+      "input_tokens": 2744,
+      "output_tokens": 684,
+      "total_tokens": 3428
+    },
+    "evaluator": {
+      "input_tokens": 1157,
+      "output_tokens": 93,
+      "total_tokens": 1250
+    }
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-23-C",
+  "level": "C",
+  "question": "Interpretieren Sie die Regelung in Art. 17 Abs. 4 bezüglich der Kostenüberwälzung beim Zusammenschluss zum Eigenverbrauch auf Mieter und Pächter. Welcher Grundsatz soll damit geschützt werden?",
+  "timestamp": "2026-04-08T21:16:49.671391+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.25,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_17\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 39438,
+  "input_tokens": 36128,
+  "output_tokens": 3310,
+  "total_duration_s": 62.6,
+  "total_tool_calls": 6,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Art. 17 Abs. 4 Energiegesetz (EnG) vom 30. September 2016 bestimmt: Die Grundeigentümerinnen und Grundeigentümer tragen die Kosten für die Einführung des gemeinsamen Eigenverbrauchs. Sie dürfen diese Kosten nicht auf Mieterinnen und Mieter oder Pächterinnen und Pächter überwälzen.\", \"untersatz\": \"Die Norm verpflichtet die Grundeigentümer, die spezifischen Kosten für die Einrichtung und den Betrieb eines Zusammenschlusses zum Eigenverbrauch (ZEV) selbst zu finanzieren. Dies schließt Investitionen ein, die nicht bereits durch das Netznutzungsentgelt nach Stromversorgungsgesetz gedeckt sind. Das Verbot zielt darauf ab, die strukturell unterlegene Mieterschaft und Pächterschaft vor der einseitigen Abwälzung von Investitionsrisiken der Eigentümer im Bereich der Energieproduktion zu schützen.\", \"rechtsfolge\": \"Ein striktes Verbot der Kostenüberwälzung von ZEV-Einführungskosten auf Mieter und Pächter. Die Grundeigentümer sind zur Eigenfinanzierung dieser Kosten verpflichtet.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_17\", \"text\": \"Art. 17 Abs. 4 EnG: Kostenüberwälzungsverbot beim Eigenverbrauch.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 17 Abs. 4 EnG\", \"beschreibung\": \"Das Verbot gilt nur für Kosten des Eigenverbrauchs, die nicht durch das reguläre Netznutzungsentgelt gedeckt sind.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.68
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.53
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_17/paragraph_4"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.71
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 377,
+      "output_tokens": 179,
+      "total_tokens": 556
+    },
+    "norm_finder": {
+      "input_tokens": 5058,
+      "output_tokens": 422,
+      "total_tokens": 5480
+    },
+    "rule_extractor": {
+      "input_tokens": 3976,
+      "output_tokens": 722,
+      "total_tokens": 4698
+    },
+    "context_agent": {
+      "input_tokens": 18658,
+      "output_tokens": 653,
+      "total_tokens": 19311
+    },
+    "scope_agent": {
+      "input_tokens": 4617,
+      "output_tokens": 804,
+      "total_tokens": 5421
+    },
+    "synthesizer": {
+      "input_tokens": 2496,
+      "output_tokens": 437,
+      "total_tokens": 2933
+    },
+    "evaluator": {
+      "input_tokens": 946,
+      "output_tokens": 93,
+      "total_tokens": 1039
+    }
+  }
+}

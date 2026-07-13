@@ -1,0 +1,45 @@
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP2
+  System:     macro-graphRAG
+  Modell:     gemini-3.1-flash-lite-preview (lite)
+  Datensatz:  enG (30 Fragen)
+  Run-ID:     macro-graphRAG_enG_lite_r1
+════════════════════════════════════════════════════════════
+
+  [1/30] Q-01-A: ⏭ übersprungen (existiert bereits)
+  [2/30] Q-02-A: ⏭ übersprungen (existiert bereits)
+  [3/30] Q-03-A: ⏭ übersprungen (existiert bereits)
+  [4/30] Q-04-A: ⏭ übersprungen (existiert bereits)
+  [5/30] Q-05-A: ⏭ übersprungen (existiert bereits)
+  [6/30] Q-06-A: ⏭ übersprungen (existiert bereits)
+  [7/30] Q-07-A: ⏭ übersprungen (existiert bereits)
+  [8/30] Q-08-A: ⏭ übersprungen (existiert bereits)
+  [9/30] Q-09-A: ⏭ übersprungen (existiert bereits)
+  [10/30] Q-10-A: ⏭ übersprungen (existiert bereits)
+  [11/30] Q-11-B: ⏭ übersprungen (existiert bereits)
+  [12/30] Q-12-B: ⏭ übersprungen (existiert bereits)
+  [13/30] Q-13-B: ⏭ übersprungen (existiert bereits)
+  [14/30] Q-14-B: ⏭ übersprungen (existiert bereits)
+  [15/30] Q-15-B: ⏭ übersprungen (existiert bereits)
+  [16/30] Q-16-B: ⏭ übersprungen (existiert bereits)
+  [17/30] Q-17-B: ⏭ übersprungen (existiert bereits)
+  [18/30] Q-18-B: Für welche drei Fälle gilt der grundsätzliche Ausschluss von... ./macro-graphRAG-fedlex/src/agents/planner.py:76: UserWarning: Interactions usage is experimental and may change in future versions.
+  interaction = client.interactions.create(
+Traceback (most recent call last):
+  File "./evaluation/experiment/macro_graphRAG/run_exp_enG.py", line 32, in <module>
+    main()
+    ~~~~^^
+  File "./evaluation/experiment/macro_graphRAG/run_exp_enG.py", line 28, in main
+    run_experiment(system=SYSTEM, dataset="enG", model_key=args.model,
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                   run_id=run_id, questions_file=qf)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./evaluation/experiment/run.py", line 667, in run_experiment
+    result = future.result(timeout=QUESTION_TIMEOUT_S)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/_base.py", line 451, in result
+    self._condition.wait(timeout)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/threading.py", line 363, in wait
+    gotit = waiter.acquire(True, timeout)
+KeyboardInterrupt

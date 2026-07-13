@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r4",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-14-B",
+  "level": "B",
+  "question": "Welche fünf Verwendungszwecke (neben Vollzugskosten) des Netzzuschlags sind im 5., 5a. und 6. Kapitel des Energiegesetzes verankert?",
+  "timestamp": "2026-04-08T13:35:58.298463+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_35\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 26572,
+  "input_tokens": 26257,
+  "output_tokens": 315,
+  "total_duration_s": 2.67,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.2152
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_1",
+      "distance": 0.2227
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "distance": 0.2285
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_12",
+      "distance": 0.2649
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_14",
+      "distance": 0.2671
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_2",
+      "distance": 0.2695
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_1",
+      "distance": 0.271
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2",
+      "distance": 0.2748
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5",
+      "distance": 0.275
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_9",
+      "distance": 0.2782
+    }
+  ],
+  "answer": "Basierend auf den gelieferten Texten des Energiegesetzes (EnG) sind im 5., 5a. und 6. Kapitel folgende fünf Verwendungszwecke für den Netzzuschlag verankert (neben den Vollzugskosten gemäss Art. 35 Abs. 2):\n\n1. **Investitionsbeiträge für Photovoltaik-, Wasserkraft-, Biomasse-, Windenergie- und Geothermieanlagen** (gemäss 5. Kapitel, Art. 24 ff. EnG).\n2. **Gleitende Marktprämie** (gemäss 5a. Kapitel, Art. 35 Abs. 2 Bst. dter EnG).\n3. **Marktprämie für Elektrizität aus Grosswasserkraftanlagen** (gemäss 6. Kapitel, Art. 30 EnG).\n4. **Wettbewerbliche Ausschreibungen für Effizienzmassnahmen** (gemäss 6. Kapitel, Art. 32 EnG).\n5. **Geothermie-Garantien** zur Risikoabsicherung (gemäss 6. Kapitel, Art. 33 EnG).\n\n*(Hinweis: Ebenfalls im 6. Kapitel unter Art. 33a aufgeführt sind Betriebskostenbeiträge für Biomasseanlagen, die ebenfalls als Verwendungszweck gemäss Art. 35 Abs. 2 Bst. hbis EnG dienen.)*",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

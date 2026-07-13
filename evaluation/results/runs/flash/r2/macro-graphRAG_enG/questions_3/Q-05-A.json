@@ -1,0 +1,323 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r2",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-05-A",
+  "level": "A",
+  "question": "Wann darf man den selbst produzierten Strom selber brauchen statt ins Netz einzuspeisen?",
+  "timestamp": "2026-04-08T14:02:17.578132+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.3125,
+  "precision_art": 0.0625,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_16\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 127899,
+  "input_tokens": 108508,
+  "output_tokens": 9986,
+  "total_duration_s": 190.1,
+  "total_tool_calls": 42,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_16"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "732.11",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2005/68",
+      "heading": "Kernenergieverordnung vom 10. Dezember 2004 (KEV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "Energieverordnung vom 1. November 2017 (EnV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/28",
+      "heading": "Energieverordnung vom 7. Dezember 1998 (EnV)",
+      "in_force": ""
+    },
+    {
+      "sr": "734.71",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "Stromversorgungsverordnung vom 14. März 2008 (StromVV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_18",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_14",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_15",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_16",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_18",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 16 Abs. 1 EnG dürfen Erzeuger die von ihnen produzierte Energie am Ort der Produktion ganz oder teilweise selbst verbrauchen oder zum Verbrauch am Ort der Produktion veräussern. Ergänzend präzisiert Art. 14 Abs. 3 EnV, dass Eigenverbrauch nur vorliegt, wenn die Energie zwischen Produktion und Verbrauch das öffentliche Verteilnetz nicht in Anspruch nimmt.\", \"untersatz\": \"Ein Eigenverbrauch ist zulässig, wenn die Energie auf demselben Grundstück oder auf angrenzenden Grundstücken verbraucht wird, sofern diese durch die Eigentümer gemeinsam genutzt werden (Art. 14 Abs. 1 und 2 EnV). Schliessen sich mehrere Endverbraucher zu einem Zusammenschluss zum Eigenverbrauch (ZEV) zusammen, muss die Produktionsleistung der Anlage mindestens 10 % der Anschlussleistung des gesamten Zusammenschlusses betragen (Art. 15 Abs. 1 EnV). Zudem dürfen Mieter und Pächter gemäss Art. 17 Abs. 3 EnG wählen, ob sie am ZEV teilnehmen oder die Grundversorgung beanspruchen möchten.\", \"rechtsfolge\": \"Sofern die räumlichen Voraussetzungen (keine Netznutzung, Grundstücksnähe) und bei Zusammenschlüssen die quantitativen Schranken (10 %-Regel) erfüllt sind, besteht ein gesetzlicher Anspruch auf Eigenverbrauch. Dies entbindet den Erzeuger für diesen Anteil von der Pflicht zur Netzeinspeisung und von Netznutzungsgebühren.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_16\", \"text\": \"Erzeuger dürfen die von ihnen produzierte Energie am Ort der Produktion ganz oder teilweise selbst verbrauchen.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_17\", \"text\": \"Mehrere Endverbraucher können sich zu einem Zusammenschluss zum Eigenverbrauch zusammenschliessen.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/763\", \"eid\": \"art_14\", \"text\": \"Eigenverbrauch liegt vor, wenn die Energie das Verteilnetz nicht in Anspruch nimmt.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/763\", \"eid\": \"art_15\", \"text\": \"Die Produktionsleistung muss mindestens 10 % der Anschlussleistung betragen.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 14 Abs. 3 EnV\", \"beschreibung\": \"Verbot der Inanspruchnahme des öffentlichen Verteilnetzes für den Eigenverbrauch.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 15 Abs. 1 EnV\", \"beschreibung\": \"Mindestleistung von 10 % der Anschlussleistung bei einem Zusammenschluss (ZEV).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 17 Abs. 3 EnG\", \"beschreibung\": \"Wahlrecht für Mieter und Pächter, nicht am ZEV teilnehmen zu müssen (Opt-out).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 16 Abs. 3 EnV\", \"beschreibung\": \"Kostendeckelung: Interner Strompreis darf externe Standardprodukte nicht überschreiten.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 2.83
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung"
+      },
+      "cached": false,
+      "result_chars": 474,
+      "duration_s": 2.99
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 1.33
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 1.74
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsverordnung"
+      },
+      "cached": false,
+      "result_chars": 167,
+      "duration_s": 2.73
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2008/226"
+      },
+      "cached": false,
+      "result_chars": 761,
+      "duration_s": 1.1
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": true,
+      "result_chars": 751,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.97
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.49
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_16"
+      },
+      "cached": false,
+      "result_chars": 407,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_17"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.31
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763/art_14"
+      },
+      "cached": false,
+      "result_chars": 298,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 26.09
+    },
+    {
+      "tool": "get_oc_details",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2024/679"
+      },
+      "cached": false,
+      "result_chars": 303,
+      "duration_s": 0.32
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 346,
+      "output_tokens": 165,
+      "total_tokens": 973
+    },
+    "norm_finder": {
+      "input_tokens": 10939,
+      "output_tokens": 1026,
+      "total_tokens": 13405
+    },
+    "rule_extractor": {
+      "input_tokens": 9619,
+      "output_tokens": 2444,
+      "total_tokens": 13350
+    },
+    "context_agent": {
+      "input_tokens": 49890,
+      "output_tokens": 1216,
+      "total_tokens": 52344
+    },
+    "scope_agent": {
+      "input_tokens": 31778,
+      "output_tokens": 4052,
+      "total_tokens": 38684
+    },
+    "synthesizer": {
+      "input_tokens": 4542,
+      "output_tokens": 916,
+      "total_tokens": 6284
+    },
+    "evaluator": {
+      "input_tokens": 1394,
+      "output_tokens": 167,
+      "total_tokens": 2859
+    }
+  }
+}

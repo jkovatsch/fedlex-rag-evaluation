@@ -1,0 +1,185 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r2",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-23-C",
+  "level": "C",
+  "question": "Interpretieren Sie die Regelung in Art. 17 Abs. 4 bezüglich der Kostenüberwälzung beim Zusammenschluss zum Eigenverbrauch auf Mieter und Pächter. Welcher Grundsatz soll damit geschützt werden?",
+  "timestamp": "2026-04-08T11:52:14.302004+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.25,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_17\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 46926,
+  "input_tokens": 43443,
+  "output_tokens": 3483,
+  "total_duration_s": 79.3,
+  "total_tool_calls": 11,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Art. 17 Abs. 4 des Energiegesetzes vom 30. September 2016 (EnG) legt fest: Die Grundeigentümerinnen und Grundeigentümer tragen die Kosten für die Einführung des Eigenverbrauchs, soweit diese nicht durch das Netznutzungsentgelt gedeckt sind. Diese Kosten dürfen nicht auf die Mieterinnen und Mieter oder die Pächterinnen und Pächter überwälzt werden.\", \"untersatz\": \"Im Falle eines Zusammenschlusses zum Eigenverbrauch (ZEV) agieren die Grundeigentümer als Initiatoren. Das Gesetz untersagt die Abwälzung jener Kosten, die für die Realisierung des ZEV anfallen und nicht ohnehin über das Netznutzungsentgelt gemäss StromVG abgegolten werden. Damit wird das Schutzbedürfnis von Mieterinnen, Mietern und Pächtern adressiert, die in einem Abhängigkeitsverhältnis stehen und vor einer einseitigen finanziellen Belastung durch Investitionsentscheidungen der Grundeigentümerschaft geschützt werden sollen.\", \"rechtsfolge\": \"Den Grundeigentümerinnen und Grundeigentümern ist es rechtlich untersagt, Investitionskosten für die Einführung des ZEV auf Mieterinnen, Mieter oder Pächterinnen und Pächter zu übertragen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_17\", \"text\": \"Regelung zur Kostentragung bei Zusammenschluss zum Eigenverbrauch und Überwälzungsverbot.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 17 Abs. 3 EnG\", \"beschreibung\": \"Wahlrecht der Mieter/Pächter, sich gegen den ZEV und für die Grundversorgung zu entscheiden.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 17 Abs. 4 EnG (analog StromVG)\", \"beschreibung\": \"Kosten, die durch das Netznutzungsentgelt gemäss StromVG gedeckt sind, fallen nicht unter das Überwälzungsverbot.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.9
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 1.71
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.31
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.52
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.53
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_17"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_17"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 16.97
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.31
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 377,
+      "output_tokens": 155,
+      "total_tokens": 532
+    },
+    "norm_finder": {
+      "input_tokens": 10973,
+      "output_tokens": 586,
+      "total_tokens": 11559
+    },
+    "rule_extractor": {
+      "input_tokens": 3989,
+      "output_tokens": 723,
+      "total_tokens": 4712
+    },
+    "context_agent": {
+      "input_tokens": 20040,
+      "output_tokens": 598,
+      "total_tokens": 20638
+    },
+    "scope_agent": {
+      "input_tokens": 4631,
+      "output_tokens": 782,
+      "total_tokens": 5413
+    },
+    "synthesizer": {
+      "input_tokens": 2378,
+      "output_tokens": 546,
+      "total_tokens": 2924
+    },
+    "evaluator": {
+      "input_tokens": 1055,
+      "output_tokens": 93,
+      "total_tokens": 1148
+    }
+  }
+}

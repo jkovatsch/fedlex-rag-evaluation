@@ -1,0 +1,298 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-20-B",
+  "level": "B",
+  "question": "Wann müssen Kantone bei Gebäudeabständen eine Ausnahme machen für Wärmedämmung oder Solaranlagen?",
+  "timestamp": "2026-04-09T05:17:51.996173+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.3333,
+  "precision_art": 0.1667,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_45\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 112429,
+  "input_tokens": 103580,
+  "output_tokens": 8849,
+  "total_duration_s": 154.5,
+  "total_tool_calls": 28,
+  "loops": 2,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_45"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "700",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573",
+      "heading": "Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "700",
+      "eid": "art_18a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 45 Abs. 4 des Energiegesetzes vom 30. September 2016 (EnG) dürfen bei beheizten Gebäuden, die mindestens den Minergie-, den MuKEn-Standard oder einen vergleichbaren Baustandard erreichen, Überschreitungen von Gebäudeabständen, Gebäudehöhen, Grenz-, Gewässer-, Strassen- oder Parkplatzabständen sowie Baulinien durch Wärmedämmungen oder Anlagen zur Nutzung erneuerbarer Energien von höchstens 20 cm bei der Berechnung der Abstände nicht mitgezählt werden.\", \"untersatz\": \"Die Subsumtion setzt voraus, dass (1) ein beheiztes Gebäude vorliegt, (2) der geforderte energetische Baustandard (Minergie, MuKEn oder vergleichbar) erfüllt ist, (3) die Überschreitung des Grenzabstandes kausal auf eine Wärmedämmung oder eine Anlage zur Nutzung erneuerbarer Energien zurückzuführen ist und (4) das Ausmass der Überschreitung maximal 20 cm beträgt. Sind diese kumulativen Tatbestandsmerkmale erfüllt, greift die bundesrechtliche Privilegierung.\", \"rechtsfolge\": \"Die Kantone sind verpflichtet, diese Überschreitungen bei der Berechnung der genannten Abstände sowie der Gebäudehöhe nicht mitzuzählen, sofern die genannten Voraussetzungen vorliegen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_45\", \"text\": \"Art. 45 Abs. 4 EnG regelt die Nichtanrechnung von Gebäudeabstandsüberschreitungen durch energetische Massnahmen bis 20 cm bei Einhaltung gewisser Baustandards.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 45 Abs. 2 EnG\", \"beschreibung\": \"Den Kantonen bleibt vorbehalten, den Anliegen des Ortsbild-, Heimat- und Denkmalschutzes bei der Ausgestaltung der Vorschriften angemessen Rechnung zu tragen, was im Einzelfall eine Schranke bilden kann.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/1979/1573_1573_1573/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.62
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/1979/1573_1573_1573/de"
+      },
+      "cached": false,
+      "result_chars": 396,
+      "duration_s": 1.47
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Raumplanungsgesetz"
+      },
+      "cached": false,
+      "result_chars": 198,
+      "duration_s": 1.44
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
+      },
+      "cached": false,
+      "result_chars": 832,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
+      },
+      "cached": true,
+      "result_chars": 832,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.3
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/art_18a"
+      },
+      "cached": false,
+      "result_chars": 447,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.54
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/1979/1573_1573_1573/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.72
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/1979/1573_1573_1573/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.19
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.13
+    },
+    {
+      "tool": "explore_triples",
+      "arguments": {
+        "uri": "https://fedlex.admin.ch/eli/cc/1979/1573_1573_1573/de"
+      },
+      "cached": false,
+      "result_chars": 96,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "explore_triples",
+      "arguments": {
+        "uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 85,
+      "duration_s": 0.19
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Raumplanungsgesetz"
+      },
+      "cached": true,
+      "result_chars": 198,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.37
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
+      },
+      "cached": true,
+      "result_chars": 832,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_45"
+      },
+      "cached": false,
+      "result_chars": 448,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.6
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 995,
+      "output_tokens": 544,
+      "total_tokens": 1539
+    },
+    "norm_finder": {
+      "input_tokens": 18130,
+      "output_tokens": 1529,
+      "total_tokens": 19659
+    },
+    "rule_extractor": {
+      "input_tokens": 12972,
+      "output_tokens": 1786,
+      "total_tokens": 14758
+    },
+    "context_agent": {
+      "input_tokens": 53080,
+      "output_tokens": 1493,
+      "total_tokens": 54573
+    },
+    "scope_agent": {
+      "input_tokens": 11422,
+      "output_tokens": 1845,
+      "total_tokens": 13267
+    },
+    "synthesizer": {
+      "input_tokens": 4916,
+      "output_tokens": 1185,
+      "total_tokens": 6101
+    },
+    "evaluator": {
+      "input_tokens": 2065,
+      "output_tokens": 467,
+      "total_tokens": 2532
+    }
+  }
+}

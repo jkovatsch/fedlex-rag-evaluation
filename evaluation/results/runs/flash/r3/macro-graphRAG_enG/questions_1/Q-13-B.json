@@ -1,0 +1,252 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r3",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-13-B",
+  "level": "B",
+  "question": "Welche Kriterien (mindestens drei) berücksichtigt der Bundesrat bei der Festlegung der erforderlichen Grösse und Bedeutung von Anlagen nach Art. 12 Abs. 4 (Art. 12 Abs. 5)?",
+  "timestamp": "2026-04-08T15:00:12.790862+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.3636,
+  "precision_art": 0.0909,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 130051,
+  "input_tokens": 113773,
+  "output_tokens": 7197,
+  "total_duration_s": 162.8,
+  "total_tool_calls": 27,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_8",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_9",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_10",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_11",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_75",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_76",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_9_a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 12 Abs. 5 des Energiegesetzes (EnG) legt der Bundesrat die erforderliche Grösse und Bedeutung von Anlagen zur Nutzung erneuerbarer Energien fest. Er berücksichtigt dabei insbesondere die folgenden drei Kriterien: 1. die Leistung (Kapazität), 2. die Produktion (jährliche Energiemenge) und 3. die Fähigkeit, zeitlich flexibel und marktorientiert zu produzieren (Flexibilität).\", \"untersatz\": \"Die Konkretisierung dieser Kriterien erfolgt in der Energieverordnung (EnV). Für das Kriterium der Leistung wird beispielsweise bei Pumpspeicherkraftwerken ein Schwellenwert von mindestens 100 MW festgelegt (Art. 8 Abs. 4 EnV). Hinsichtlich der Produktion gilt für neue Wasserkraft- und Windkraftanlagen in der Regel ein Schwellenwert von jährlich mindestens 20 GWh (Art. 8 Abs. 1 und Art. 9 Abs. 2 EnV). Das Kriterium der Flexibilität wird unter anderem durch den Stauinhalt bei Vollleistung (z. B. 800 Stunden bei Wasserkraft) berücksichtigt, was eine Reduktion der geforderten Produktionsmenge auf 10 GWh ermöglichen kann (Art. 8 Abs. 1 Bst. b EnV).\", \"rechtsfolge\": \"Anlagen, welche die vom Bundesrat festgelegten Kriterien bezüglich Grösse und Bedeutung erfüllen, gelten als Anlagen von nationalem Interesse im Sinne von Art. 6 Abs. 2 des Natur- und Heimatschutzgesetzes (NHG) und geniessen eine prioritäre Stellung bei der Interessenabwägung.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_12\", \"text\": \"Art. 12 Abs. 5 EnG: Der Bundesrat legt die erforderliche Grösse und Bedeutung fest. Er berücksichtigt dabei namentlich die Leistung, die Produktion oder die Fähigkeit, zeitlich flexibel und marktorientiert zu produzieren.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/763\", \"eid\": \"art_8\", \"text\": \"Art. 8 EnV: Festlegung der Schwellenwerte für Wasserkraftanlagen (Leistung, Produktion und Stauinhalt).\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/763\", \"eid\": \"art_9\", \"text\": \"Art. 9 EnV: Festlegung des Produktions-Schwellenwerts für Windenergieanlagen (20 GWh).\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 12 Abs. 2 EnG\", \"beschreibung\": \"Ausschluss neuer Anlagen in Biotopen von nationaler Bedeutung und Wasser- und Zugvogelreservaten.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 12 Abs. 3 EnG\", \"beschreibung\": \"Das nationale Interesse an erneuerbaren Energien ist gegenüber anderen nationalen Interessen (z.B. Naturschutz) als gleichrangig zu betrachten.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 8 Abs. 2 EnV\", \"beschreibung\": \"Erleichterte Bedingungen (niedrigere Schwellenwerte) für die Erweiterung oder Erneuerung bestehender Anlagen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.58
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 3.57
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 0.51
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_12"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.49
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763/art_8"
+      },
+      "cached": false,
+      "result_chars": 149,
+      "duration_s": 0.29
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763/art_9"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 26.81
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 9908,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 374,
+      "output_tokens": 117,
+      "total_tokens": 1037
+    },
+    "norm_finder": {
+      "input_tokens": 11737,
+      "output_tokens": 800,
+      "total_tokens": 13693
+    },
+    "rule_extractor": {
+      "input_tokens": 14762,
+      "output_tokens": 1593,
+      "total_tokens": 17635
+    },
+    "context_agent": {
+      "input_tokens": 49748,
+      "output_tokens": 1165,
+      "total_tokens": 52164
+    },
+    "scope_agent": {
+      "input_tokens": 32161,
+      "output_tokens": 2553,
+      "total_tokens": 37125
+    },
+    "synthesizer": {
+      "input_tokens": 3609,
+      "output_tokens": 876,
+      "total_tokens": 5633
+    },
+    "evaluator": {
+      "input_tokens": 1382,
+      "output_tokens": 93,
+      "total_tokens": 2764
+    }
+  }
+}

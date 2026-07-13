@@ -1,0 +1,388 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-14-B",
+  "level": "B",
+  "question": "Welche fünf Verwendungszwecke (neben Vollzugskosten) des Netzzuschlags (Art. 35) sind gemäß Art. 35 Abs. 2 Bst. d, dter, e, h, hbis im 5., 5a. und 6. Kapitel des Gesetzes verankert?",
+  "timestamp": "2026-04-08T20:56:56.035184+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.3333,
+  "precision_art": 0.3333,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_35\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 244057,
+  "input_tokens": 229933,
+  "output_tokens": 14124,
+  "total_duration_s": 271.1,
+  "total_tool_calls": 54,
+  "loops": 3,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "art_35",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2017-762-20210101-de-xml-1.xml",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "734.7",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Der Netzzuschlag gemäss Art. 35 Abs. 2 des Energiegesetzes vom 30. September 2016 (EnG) dient gemäss den genannten Buchstaben der Finanzierung spezifischer Massnahmen: Bst. d (Investitionsbeiträge gemäss 5. Kapitel), Bst. dter (Finanzhilfen für alpine Photovoltaikanlagen gemäss 5a. Kapitel), Bst. e (Marktprämie gemäss 6. Kapitel), Bst. h (Entschädigungen) und Bst. hbis (Betriebskostenbeiträge).\", \"untersatz\": \"Die Mittel aus dem gemäss Art. 35 Abs. 1 EnG erhobenen Netzzuschlag sind zweckgebunden. Die Verwendung erfolgt gemäss Art. 35 Abs. 2 EnG für die Investitionsbeiträge für erneuerbare Energien (5. Kapitel), die spezifischen Finanzhilfen für alpine Photovoltaikanlagen (5a. Kapitel) sowie die Marktprämien für Grosswasserkraftanlagen (6. Kapitel). Ergänzend dienen die Mittel zur Finanzierung von Entschädigungen (Bst. h) und Betriebskostenbeiträgen (Bst. hbis). Damit erfüllt die Verwendung die gesetzlichen Tatbestandsmerkmale des Art. 35 Abs. 2 EnG.\", \"rechtsfolge\": \"Die erhobenen Gelder aus dem Netzzuschlag dürfen ausschliesslich für die in Art. 35 Abs. 2 Bst. d, dter, e, h und hbis EnG aufgeführten Zwecke verwendet werden, wobei die Obergrenze von 2,3 Rappen pro Kilowattstunde gemäss Art. 35 Abs. 3 EnG zu beachten ist.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_35\", \"text\": \"Finanzierung der Massnahmen mittels Netzzuschlag gemäss Art. 35 EnG.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 35 Abs. 3 EnG\", \"beschreibung\": \"Die Höhe des Netzzuschlags darf maximal 2,3 Rappen pro Kilowattstunde betragen.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 35 Abs. 2 EnG\", \"beschreibung\": \"Strikte Zweckbindung der Mittel auf die im Gesetz abschliessend aufgezählten Bereiche.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.57
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.87
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.66
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz Änderung 2023"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.4
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Bundesgesetz über eine sichere Stromversorgung mit erneuerbaren Energien"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.42
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsgesetz"
+      },
+      "cached": false,
+      "result_chars": 201,
+      "duration_s": 1.45
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.47
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/20250101"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/20250101"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "explore_triples",
+      "arguments": {
+        "uri": "https://fedlex.admin.ch/eli/cc/2017/762/20250101/art_35"
+      },
+      "cached": false,
+      "result_chars": 98,
+      "duration_s": 0.36
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.admin.ch/eli/cc/2017/762/20250101/art_35"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.32
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energierecht EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.68
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz Netzzuschlag dter"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.64
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.53
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 389,
+      "duration_s": 2.43
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.15
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.51
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_35"
+      },
+      "cached": false,
+      "result_chars": 893,
+      "duration_s": 0.52
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 17.06
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 1749,
+      "output_tokens": 933,
+      "total_tokens": 2682
+    },
+    "norm_finder": {
+      "input_tokens": 26800,
+      "output_tokens": 1627,
+      "total_tokens": 28427
+    },
+    "rule_extractor": {
+      "input_tokens": 92858,
+      "output_tokens": 4554,
+      "total_tokens": 97412
+    },
+    "context_agent": {
+      "input_tokens": 65261,
+      "output_tokens": 1852,
+      "total_tokens": 67113
+    },
+    "scope_agent": {
+      "input_tokens": 32369,
+      "output_tokens": 2548,
+      "total_tokens": 34917
+    },
+    "synthesizer": {
+      "input_tokens": 7671,
+      "output_tokens": 1632,
+      "total_tokens": 9303
+    },
+    "evaluator": {
+      "input_tokens": 3225,
+      "output_tokens": 978,
+      "total_tokens": 4203
+    }
+  }
+}

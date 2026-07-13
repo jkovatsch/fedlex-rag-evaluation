@@ -1,0 +1,100 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r4",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-16-B",
+  "level": "B",
+  "question": "wann bekommt eine firma den strom zuschlag zurück erstatet?",
+  "timestamp": "2026-04-08T14:20:19.101648+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 1,
+  "recall": 0.0,
+  "precision_law": 1.0,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 490658,
+  "input_tokens": 490292,
+  "output_tokens": 366,
+  "total_duration_s": 19.594,
+  "total_tool_calls": 11,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_40"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_39"
+    }
+  ],
+  "answer": "Artikel: Art. 39\neId: art_39\nBegründung: Artikel 39 des Energiegesetzes (EnG) regelt die Anspruchsberechtigung für die Rückerstattung des Netzzuschlags. Unternehmen (Endverbraucher) haben Anspruch darauf, wenn ihre Elektrizitätskosten einen bestimmten Anteil (mindestens 5 % bzw. 10 %) ihrer Bruttowertschöpfung ausmachen. Die weiteren Voraussetzungen für die Rückerstattung sind in Art. 40 EnG aufgeführt (u.a. Zielvereinbarung zur Energieeffizienz, Mindestbetrag).",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Rückerstattung Netzzuschlag",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Netzzuschlag Rückerstattung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Zuschlag Strom Rückerstattung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Netzzuschlag Unternehmen",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Zuschlag Strom",
+      "hits": 0
+    },
+    {
+      "tool": "get_document_structure",
+      "total_nodes": 780
+    },
+    {
+      "tool": "search_text",
+      "query": "Rückerstattung Netzzuschlag",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Zuschlag",
+      "hits": 64
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_39",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_39",
+      "articles": [
+        "art_39"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_40",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

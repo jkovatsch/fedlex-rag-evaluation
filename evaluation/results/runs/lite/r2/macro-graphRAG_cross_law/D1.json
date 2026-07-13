@@ -1,0 +1,221 @@
+{
+  "run_id": "macro-graphRAG_cross_law_lite_r2",
+  "experiment": "EXP3",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions.json",
+  "question_id": "D1",
+  "level": "D",
+  "question": "Darf Frau Müller bei der Einführung des ZEV die Teilnahme verweigern, und welcher Artikel verpflichtet den lokalen Netzbetreiber, sie in diesem Fall weiterhin zu beliefern?",
+  "timestamp": "2026-04-08T15:49:39.614005+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6667,
+  "precision_art": 0.3333,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_17\"}, {\"sr\": \"734.7\", \"eid\": \"art_6\"}]",
+  "expected_norms_count": 2,
+  "total_tokens": 70248,
+  "input_tokens": 65612,
+  "output_tokens": 4636,
+  "total_duration_s": 123.2,
+  "total_tool_calls": 16,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_6"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_6",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäß Art. 17 Abs. 3 des Energiegesetzes (EnG) vom 30. September 2016 haben Mieterinnen und Mieter oder Pächterinnen und Pächter bei der Einführung eines Zusammenschlusses zum Eigenverbrauch (ZEV) das Recht, sich gegen den ZEV und für die Fortführung der Grundversorgung durch den lokalen Netzbetreiber zu entscheiden. Gemäß Art. 6 des Stromversorgungsgesetzes (StromVG) vom 23. März 2007 sind Netzbetreiber verpflichtet, alle Endverbraucherinnen und Endverbraucher in ihrem Netzgebiet im Rahmen der Grundversorgung zu den festgelegten Tarifen mit Strom zu versorgen.\", \"untersatz\": \"Frau Müller ist Mieterin/Pächterin in einer Liegenschaft, in der ein ZEV eingeführt werden soll. Aufgrund des Wahlrechts nach Art. 17 Abs. 3 EnG ist sie nicht verpflichtet, am ZEV teilzunehmen. Sie kann bei der Einführung des ZEV ausdrücklich erklären, dass sie in der Grundversorgung verbleiben möchte. Der lokale Netzbetreiber unterliegt nach Art. 6 StromVG der allgemeinen Grundversorgungspflicht für Endverbraucher in seinem Netzgebiet, die durch das Verbleiben in der Grundversorgung von Frau Müller weiterhin aktiviert bleibt.\", \"rechtsfolge\": \"Frau Müller darf die Teilnahme am ZEV verweigern. Bei Ausübung dieses Rechts bei Einführung des ZEV ist der lokale Netzbetreiber verpflichtet, Frau Müller weiterhin in der Grundversorgung nach den Bestimmungen des Stromversorgungsgesetzes zu beliefern.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_17\", \"text\": \"Art. 17 Abs. 3 EnG: Mieterinnen und Mieter oder Pächterinnen und Pächter können sich gegen den Zusammenschluss entscheiden.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2007/418\", \"eid\": \"art_6\", \"text\": \"Art. 6 StromVG: Grundversorgungspflicht der Netzbetreiber.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 17 Abs. 3 EnG\", \"beschreibung\": \"Das Wahlrecht muss bei Einführung des ZEV ausgeübt werden. Ein nachträglicher Wechsel zurück in die Grundversorgung ist nur möglich, wenn die Grundeigentümerschaft ihre Versorgungspflichten nicht erfüllt.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 6 Abs. 2 StromVG\", \"beschreibung\": \"Die Grundversorgungspflicht gilt für feste Endverbraucher (Haushalte und kleine Endverbraucher unter 100 MWh Jahresverbrauch).\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.85
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 2.29
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.55
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.97
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsgesetz"
+      },
+      "cached": false,
+      "result_chars": 201,
+      "duration_s": 1.95
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 803,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_17/abs_3"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.18
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/art_6"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.98
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 29.77
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 362,
+      "output_tokens": 234,
+      "total_tokens": 596
+    },
+    "norm_finder": {
+      "input_tokens": 12873,
+      "output_tokens": 778,
+      "total_tokens": 13651
+    },
+    "rule_extractor": {
+      "input_tokens": 7632,
+      "output_tokens": 1073,
+      "total_tokens": 8705
+    },
+    "context_agent": {
+      "input_tokens": 33500,
+      "output_tokens": 801,
+      "total_tokens": 34301
+    },
+    "scope_agent": {
+      "input_tokens": 7358,
+      "output_tokens": 956,
+      "total_tokens": 8314
+    },
+    "synthesizer": {
+      "input_tokens": 2692,
+      "output_tokens": 701,
+      "total_tokens": 3393
+    },
+    "evaluator": {
+      "input_tokens": 1195,
+      "output_tokens": 93,
+      "total_tokens": 1288
+    }
+  }
+}

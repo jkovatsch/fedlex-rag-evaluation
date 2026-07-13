@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r3",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-19-B",
+  "level": "B",
+  "question": "Wie wird der Zuschuss berechnet wenn Ökostrom direkt am Markt verkauft wird statt über eine feste Vergütung?",
+  "timestamp": "2026-04-08T08:16:43.544509+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_21\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 14961,
+  "input_tokens": 13299,
+  "output_tokens": 750,
+  "total_duration_s": 10.736,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_21"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.2343
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_d",
+      "distance": 0.2631
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.2775
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.2817
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.2854
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_c",
+      "distance": 0.2883
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "distance": 0.2888
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_31",
+      "distance": 0.2917
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_23",
+      "distance": 0.3011
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_e",
+      "distance": 0.3071
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) wird der Zuschuss bei der Direktvermarktung von Elektrizität aus erneuerbaren Energien wie folgt berechnet:\n\n### 1. Im Einspeisevergütungssystem (Art. 21 EnG)\nWenn ein Betreiber seine Elektrizität direkt am Markt verkauft, setzt sich die gesamte Vergütung aus zwei Komponenten zusammen:\n*   Dem **am Markt erzielten Erlös** des Betreibers.\n*   Der **Einspeiseprämie** (Art. 21 Abs. 3 EnG).\n\n**Berechnung der Einspeiseprämie:**\nDie Einspeiseprämie entspricht der Differenz zwischen dem festgelegten Vergütungssatz und dem Referenz-Marktpreis (Art. 21 Abs. 4 EnG).\n*   **Formel:** *Einspeiseprämie = Vergütungssatz - Referenz-Marktpreis*\n\n**Besonderheit bei hohen Marktpreisen:**\nÜbersteigt der Referenz-Marktpreis den Vergütungssatz, so steht der übersteigende Teil dem Netzzuschlagsfonds zu (Art. 21 Abs. 5 EnG).\n\n### 2. Im System der gleitenden Marktprämie (Art. 29d EnG)\nFür Anlagen im System der gleitenden Marktprämie gelten die Bestimmungen von Artikel 21 Absätze 1–4 sinngemäss (Art. 29d Abs. 1 EnG). Auch hier ergibt sich der Zuschuss aus der Differenz zwischen Vergütungssatz und Referenz-Marktpreis.\n\n**Sonderregelung für Wintermonate:**\nWenn der Referenz-Marktpreis den Vergütungssatz übersteigt, gilt grundsätzlich auch hier, dass der Überschuss an den Netzzuschlagsfonds geht (Art. 29d Abs. 2 EnG). Jedoch gibt es eine Ausnahme für die Wintermonate:\n*   In den Monaten **Dezember bis März** darf der Betreiber **10 bis 40 Prozent** des übersteigenden Teils einbehalten. Den genauen Prozentsatz setzt der Bundesrat fest (Art. 29d Abs. 3 EnG).\n\n### 3. Definitionen der Berechnungsgrundlagen\n*   **Vergütungssatz:** Dieser orientiert sich an den Gestehungskosten von Referenzanlagen (Art. 22 Abs. 1 EnG) bzw. an den massgeblichen und angemessenen Gestehungskosten bei Inbetriebnahme (Art. 29e Abs. 1 EnG).\n*   **Referenz-Marktpreis:** Dies ist ein für einen bestimmten Zeitraum gemittelter Marktpreis (Art. 23 Abs. 1 EnG). Bei der gleitenden Marktprämie kann der Bundesrat zudem mögliche Zusatzerlöse mitberücksichtigen (Art. 29c Abs. 2 EnG).\n\n### 4. Betriebskostenbeiträge für Biomasse (Art. 33a EnG)\nFür Biomasseanlagen wird der Beitrag ähnlich berechnet:\n*   Der Betriebskostenbeitrag bestimmt sich nach dem **Beitragssatz abzüglich des Referenz-Marktpreises** pro eingespeiste Kilowattstunde (Art. 33a Abs. 2 EnG).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

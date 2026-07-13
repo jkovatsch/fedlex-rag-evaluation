@@ -1,0 +1,474 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-30-C",
+  "level": "C",
+  "question": "Unter welchen drei Umständen können die Kantone Ausnahmen von der Pflicht zur Erstellung einer Solaranlage bei neuen Gebäuden mit mehr als 300 m² anrechenbarer Gebäudefläche vorsehen?",
+  "timestamp": "2026-04-08T19:19:59.360313+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.1923,
+  "precision_art": 0.0385,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_45_a\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 218525,
+  "input_tokens": 198921,
+  "output_tokens": 7720,
+  "total_duration_s": 231.8,
+  "total_tool_calls": 43,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_45_a"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2025/867",
+      "heading": "Notenaustausch vom 12. Dezember 2025 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der delegierten Verordnung (EU) 2025/1411 zur Änderung der Verordnung (EU) 2018/1240 hinsichtlich der Reisegenehmigungsgebühr des Europäischen Reiseinformations- und -genehmigungssystems (ETIAS) (Weiterentwicklung des Schengen-Besitzstands)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/18/616_551_591",
+      "heading": "Bundesratsbeschluss betreffend die Organisation und den Betrieb des eidgenössischen Hengsten- und Fohlendepots in Avenches",
+      "in_force": ""
+    },
+    {
+      "sr": "741.511",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997",
+      "heading": "Verordnung vom 19. Juni 1995 über die Typengenehmigung von Strassenfahrzeugen (TGV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/683",
+      "heading": "Verordnung des EDI vom 21. Oktober 2004 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells für den Studiengang zum eidgenössischen Apothekerdiplom an der Universität Basel, der Ecole de Pharmacie Genève-Lausanne und der Eidgenössischen Technischen Hochschule Zürich",
+      "in_force": ""
+    },
+    {
+      "sr": "811.115.4",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/542",
+      "heading": "Verordnung des EDI vom 20. August 2007 über die anerkannten Studiengänge für Chiropraktik ausländischer universitärer Hochschulen",
+      "in_force": "Nicht mehr in Kraft"
+    },
+    {
+      "sr": "0.362.380.076",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2018/430",
+      "heading": "Notenaustausch vom 19. September 2017 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) Nr. 514/2014 zur Festlegung allgemeiner Bestimmungen für den Asyl-, Migrations- und Integrationsfonds (Weiterentwicklung des Schengen-Besitzstands)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "0.741.611.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933",
+      "heading": "Protokoll vom 5. Juli 1978 zum Übereinkommen über den Beförderungsvertrag im internationalen Strassengüterverkehr (CMR)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1988/158_158_158",
+      "heading": "Verordnung vom 28. Dezember 1987 über die Festsetzung der Einfuhrmengen von Importpferden",
+      "in_force": ""
+    },
+    {
+      "sr": "0.632.401.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1990/478_478_478",
+      "heading": "Zusatzprotokoll vom 12. Juli 1989 zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft betreffend die Beseitigung bestehender und Verhinderung neuer mengenmässiger Beschränkungen bei der Ausfuhr sowie von Massnahmen gleicher Wirkung (mit Prot. Nr. 6 und Erkl.)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1998/1614_1614_1614",
+      "heading": "Verordnung vom 8. Juni 1998 über das Abmessen und die Mengendeklaration von Waren in Handel und Verkehr (Deklarationsverordnung)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.03",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "Verordnung vom 1. November 2017 über die Förderung der Produktion von Elektrizität aus erneuerbaren Energien (Energieförderungsverordnung, EnFV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1993/2463_2463_2463",
+      "heading": "Verordnung vom 7. Juli 1993 über das energietechnische Prüfverfahren für Wassererwärmer, Warmwasser- und Wärmespeicher",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2016/440",
+      "heading": "Verordnung des UVEK vom 1. Juli 2016 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2003/148",
+      "heading": "Verordnung vom 15. April 2003 über das energietechnische Prüfverfahren für Wassererwärmer, Warmwasser- und Wärmespeicher",
+      "in_force": ""
+    },
+    {
+      "sr": "0.730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734",
+      "heading": "Vertrag vom 17. Dezember 1994 über die Energiecharta (mit Anlagen, Beschlüssen und Schlussakte)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1992/397_397_397",
+      "heading": "Verordnung vom 22. Januar 1992 über eine sparsame und rationelle Energienutzung (Energienutzungsverordnung, ENV)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.010.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/764",
+      "heading": "Verordnung des UVEK vom 1. November 2017 über den Herkunftsnachweis und die Stromkennzeichnung (HKSV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2019/655",
+      "heading": "Verordnung des UVEK vom 7. November 2019 über Angaben zur Energieeffizienz neuer Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2011/472",
+      "heading": "Verordnung des UVEK vom 5. Juli 2011 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_2",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_46",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 45a Abs. 1 des Energiegesetzes (EnG) vom 30. September 2016 muss beim Bau von neuen Gebäuden mit einer anrechenbaren Gebäudefläche von mehr als 300 m² auf den Dächern oder an den Fassaden eine Solaranlage, wie zum Beispiel eine Photovoltaik- oder Solarthermieanlage, erstellt werden. Art. 45a Abs. 2 EnG verpflichtet die Kantone, Ausnahmen von dieser Pflicht vorzusehen, wenn bestimmte gesetzlich definierte Tatbestandsmerkmale erfüllt sind.\", \"untersatz\": \"Die Rechtsfrage zielt auf die spezifischen Bedingungen ab, unter denen Kantone von der Solarpflicht befreien können. Nach Art. 45a Abs. 2 Bst. a–c EnG müssen Ausnahmen in folgenden drei Fällen vorgesehen werden: Erstens, wenn die Erstellung einer Solaranlage anderen öffentlich-rechtlichen Vorschriften (wie etwa dem Natur- und Heimatschutz oder dem Denkmalschutz) widerspricht. Zweitens, wenn die Erstellung technisch unmöglich ist (z. B. aufgrund statischer Probleme oder extremer Verschattung). Drittens, wenn die Erstellung wirtschaftlich unverhältnismässig ist.\", \"rechtsfolge\": \"Die Kantone können (und müssen) demnach Ausnahmen von der Solarpflicht für Neubauten über 300 m² vorsehen, sofern ein Widerspruch zu anderen öffentlich-rechtlichen Vorschriften, eine technische Unmöglichkeit oder eine wirtschaftliche Unverhältnismässigkeit vorliegt.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_45a\", \"text\": \"Art. 45a EnG regelt die Pflicht zur Erstellung von Solaranlagen bei Neubauten und die entsprechenden Ausnahmen (Abs. 2).\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 45a Abs. 4 EnG\", \"beschreibung\": \"Kantone, die bis zum 1. Januar 2023 Eigenstromerzeugungsvorschriften gemäss MuKEn 2014 (Teil E) eingeführt haben, sind von der Umsetzung befreit.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Übergangsbestimmung zur Änderung vom 30.09.2022\", \"beschreibung\": \"Die Bestimmung ist befristet und tritt am 31. Dezember 2025 ausser Kraft.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.44
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "EnG"
+      },
+      "cached": false,
+      "result_chars": 3097,
+      "duration_s": 0.2
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.44
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.7
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 20563,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 3.79
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 0.79
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "730.0"
+      },
+      "cached": false,
+      "result_chars": 2219,
+      "duration_s": 0.97
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "dringliche Massnahmen Stromversorgung"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.47
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "EnG"
+      },
+      "cached": true,
+      "result_chars": 3097,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 20563,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": true,
+      "result_chars": 751,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.43
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_45a"
+      },
+      "cached": false,
+      "result_chars": 748,
+      "duration_s": 0.18
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.21
+    },
+    {
+      "tool": "get_oc_details",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2022/543"
+      },
+      "cached": false,
+      "result_chars": 303,
+      "duration_s": 0.34
+    },
+    {
+      "tool": "get_oc_details",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2024/679"
+      },
+      "cached": false,
+      "result_chars": 303,
+      "duration_s": 0.69
+    },
+    {
+      "tool": "get_drafts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 6072,
+      "duration_s": 0.73
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": true,
+      "result_chars": 751,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "dringliche Massnahmen Stromversorgung Winter"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.57
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Bundesgesetz über dringliche Massnahmen zur kurzfristigen Bereitstellung einer sicheren Stromversorgung im Winter"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.39
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 373,
+      "output_tokens": 157,
+      "total_tokens": 1030
+    },
+    "norm_finder": {
+      "input_tokens": 30573,
+      "output_tokens": 1021,
+      "total_tokens": 32851
+    },
+    "rule_extractor": {
+      "input_tokens": 46807,
+      "output_tokens": 1395,
+      "total_tokens": 51486
+    },
+    "context_agent": {
+      "input_tokens": 37903,
+      "output_tokens": 1040,
+      "total_tokens": 40162
+    },
+    "scope_agent": {
+      "input_tokens": 77458,
+      "output_tokens": 3376,
+      "total_tokens": 85068
+    },
+    "synthesizer": {
+      "input_tokens": 4664,
+      "output_tokens": 638,
+      "total_tokens": 5924
+    },
+    "evaluator": {
+      "input_tokens": 1143,
+      "output_tokens": 93,
+      "total_tokens": 2004
+    }
+  }
+}

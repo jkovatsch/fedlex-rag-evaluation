@@ -1,0 +1,93 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-06-A",
+  "level": "A",
+  "question": "Ab welcher Grösse werden Windräder vom Bund finanziell unterstützt?",
+  "timestamp": "2026-04-08T03:13:06.463074+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_27_a\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 71833,
+  "input_tokens": 71425,
+  "output_tokens": 408,
+  "total_duration_s": 48.007,
+  "total_tool_calls": 9,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_27_a"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_27_a"
+    }
+  ],
+  "answer": "Für die finanzielle Unterstützung von Windenergieanlagen in Form von **Investitionsbeiträgen** sieht das Energiegesetz eine Mindestgrösse vor.\n\nGemäss **Art. 27a Abs. 1 EnG** können Investitionsbeiträge für die Erstellung neuer Windenergieanlagen in Anspruch genommen werden, wenn diese eine Leistung von **mindestens 2 MW** aufweisen.\n\nZusätzlich können für die Projektierung solcher Anlagen Beiträge beansprucht werden (Art. 27a Abs. 3 EnG). Für Anlagen von nationalem Interesse (die gemäss Verordnung meist eine noch höhere Leistung oder Produktion aufweisen müssen) bestehen zudem besondere Bestimmungen und Fördersätze (vgl. auch Art. 71c EnG für beschleunigte Verfahren).\n\nArtikel: Art. 27a\neId: art_27_a\nBegründung: Dieser Artikel legt explizit fest, dass neue Windenergieanlagen eine Leistung von mindestens 2 MW aufweisen müssen, um einen Investitionsbeitrag vom Bund erhalten zu können.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Windenergie",
+      "hits": 31
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_27_a",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_19",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_29_a",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_27",
+      "articles": [
+        "art_27",
+        "art_27_a",
+        "art_27_b"
+      ]
+    },
+    {
+      "tool": "search_text",
+      "query": "Windkraft",
+      "hits": 12
+    },
+    {
+      "tool": "search_text",
+      "query": "Kleinwind",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Leistung Windenergieanlage",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Leistung Wind",
+      "hits": 0
+    }
+  ],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,49 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-11-B",
+  "level": "B",
+  "question": "Nennen Sie die drei Hauptziele, die mit dem Energiegesetz gemäß Art. 1 Abs. 2 Bst. a-c verfolgt werden.",
+  "timestamp": "2026-04-08T10:01:45.661570+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_1\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 2438,
+  "input_tokens": 2254,
+  "output_tokens": 184,
+  "total_duration_s": 3.539,
+  "total_tool_calls": 1,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_1"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_1"
+    }
+  ],
+  "answer": "Die drei Hauptziele gemäß Art. 1 Abs. 2 Bst. a–c EnG sind:\n\n1. Die Sicherstellung einer wirtschaftlichen und umweltverträglichen Bereitstellung und Verteilung der Energie (Bst. a).\n2. Die sparsame und effiziente Energienutzung (Bst. b).\n3. Der Übergang hin zu einer Energieversorgung, die stärker auf der Nutzung erneuerbarer Energien, insbesondere einheimischer erneuerbarer Energien, gründet (Bst. c).\n\nArtikel: Art. 1\neId: art_1\nBegründung: Art. 1 Abs. 2 des Energiegesetzes legt explizit die Zwecke des Gesetzes in den Buchstaben a bis c fest.",
+  "tool_log": [
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_1",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

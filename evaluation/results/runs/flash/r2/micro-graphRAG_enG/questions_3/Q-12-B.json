@@ -1,0 +1,75 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r2",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-12-B",
+  "level": "B",
+  "question": "Unter welchen Umständen kann eine kleinere Energieanlage trotzdem als national wichtig eingestuft werden?",
+  "timestamp": "2026-04-08T08:04:17.831858+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_13\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 8777,
+  "input_tokens": 8581,
+  "output_tokens": 196,
+  "total_duration_s": 7.905,
+  "total_tool_calls": 4,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_13"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_13"
+    }
+  ],
+  "answer": "Artikel: Art. 13\neId: art_13\nBegründung: Art. 13 EnG regelt die Zuerkennung des nationalen Interesses in weiteren Fällen. Eine Anlage kann trotz Nichterreichens der erforderlichen Grösse und Bedeutung als national wichtig eingestuft werden, wenn die Ausbauziele für erneuerbare Energien noch nicht erreicht sind, die Anlage einen zentralen Beitrag zu diesen Zielen leistet und der Standortkanton einen entsprechenden Antrag stellt.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "nationales Interesse",
+      "hits": 7
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_13",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_13",
+      "articles": [
+        "art_13"
+      ]
+    },
+    {
+      "tool": "get_section_articles",
+      "section_eid": "chap_2/sec_2",
+      "articles": [
+        "art_10",
+        "art_11",
+        "art_12",
+        "art_13",
+        "art_14",
+        "art_14_a",
+        "art_14_b",
+        "art_14_c"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

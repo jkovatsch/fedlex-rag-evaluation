@@ -1,0 +1,190 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-28-C",
+  "level": "C",
+  "question": "Was ist der Unterschied zwischen den pauschalen Zuschüssen die der Bund den Kantonen gibt und der direkten Förderung einzelner Energieprojekte?",
+  "timestamp": "2026-04-09T00:06:59.677158+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 1,
+  "recall": 0.0,
+  "precision_law": 0.6667,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 145686,
+  "input_tokens": 139736,
+  "output_tokens": 5950,
+  "total_duration_s": 120.5,
+  "total_tool_calls": 22,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_51"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_4",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_34",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Die Zusammenarbeit zwischen Bund und Kantonen im Energiebereich ist gemäss Art. 4 EnG (SR 730.0) als Programmvereinbarung gestaltet, während die direkte Förderung von Energieprojekten in den Kapiteln 4-6 EnG, insbesondere unter Berücksichtigung der Teilnahmebedingungen und Mittelbeschränkungen gemäss Art. 19 EnG, geregelt ist.\", \"untersatz\": \"Die Unterscheidung erfolgt nach Subjekten und Instrumenten: Während Art. 4 EnG den Bund verpflichtet, mit Kantonen zusammenzuarbeiten und Ziele in Form von Programmvereinbarungen zu setzen (indirekte Steuerung), adressiert Art. 19 EnG direkt die Anlagenbetreiber und knüpft die Förderung von Energieprojekten an spezifische technische Kriterien sowie eine Mittelbeschränkung im Rahmen der zur Verfügung stehenden Finanzen.\", \"rechtsfolge\": \"Die Rechtsfolge differenziert zwischen globalen Programmbeiträgen an die Kantone zur Umsetzung kantonaler Massnahmen und individualisierten Förderbeiträgen (z. B. Einspeise- oder Einmalvergütungen) an die Betreiber von Energieanlagen bei Erfüllung der gesetzlichen Voraussetzungen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_4\", \"text\": \"Zusammenarbeit zwischen Bund und Kantonen sowie Programmvereinbarungen.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_19\", \"text\": \"Teilnahmebedingungen und Mittelbeschränkung für die Förderung einzelner Energieprojekte.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 19 EnG\", \"beschreibung\": \"Mittelbeschränkung für die direkte Förderung von Energieprojekten sowie Ausschluss bestimmter Anlagentypen.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 4 EnG\", \"beschreibung\": \"Verpflichtung zur Prüfung freiwilliger Massnahmen vor Erlass eigener Ausführungsvorschriften.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.31
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.32
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 2.34
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.7
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/766"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.66
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.35
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.4
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 357,
+      "output_tokens": 186,
+      "total_tokens": 543
+    },
+    "norm_finder": {
+      "input_tokens": 11693,
+      "output_tokens": 793,
+      "total_tokens": 12486
+    },
+    "rule_extractor": {
+      "input_tokens": 44066,
+      "output_tokens": 2124,
+      "total_tokens": 46190
+    },
+    "context_agent": {
+      "input_tokens": 57425,
+      "output_tokens": 822,
+      "total_tokens": 58247
+    },
+    "scope_agent": {
+      "input_tokens": 22256,
+      "output_tokens": 1384,
+      "total_tokens": 23640
+    },
+    "synthesizer": {
+      "input_tokens": 2902,
+      "output_tokens": 548,
+      "total_tokens": 3450
+    },
+    "evaluator": {
+      "input_tokens": 1037,
+      "output_tokens": 93,
+      "total_tokens": 1130
+    }
+  }
+}

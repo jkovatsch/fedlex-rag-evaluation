@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r4",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-15-B",
+  "level": "B",
+  "question": "was muss ein stromversorger seinen kunden sagen und aufschreiben?",
+  "timestamp": "2026-04-08T13:39:28.451630+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_9\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 18617,
+  "input_tokens": 18306,
+  "output_tokens": 311,
+  "total_duration_s": 3.563,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_9"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_9",
+      "distance": 0.3019
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_1",
+      "distance": 0.3097
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_18",
+      "distance": 0.3234
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_57",
+      "distance": 0.3282
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_46_b",
+      "distance": 0.3326
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_59",
+      "distance": 0.3372
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.3429
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_8",
+      "distance": 0.3443
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2",
+      "distance": 0.348
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_11",
+      "distance": 0.3558
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) gelten für Stromversorger (Lieferanten von Endverbraucherinnen und Endverbrauchern) folgende Pflichten bezüglich Information und Buchhaltung:\n\n**1. Informationspflicht gegenüber Endverbrauchern (Kennzeichnung)**\nGemäss **Art. 9 Abs. 3 Bst. b** muss der Stromversorger seine Endverbraucherinnen und Endverbraucher über folgende Punkte informieren (Kennzeichnung):\n*   Die Menge der gelieferten Elektrizität.\n*   Die eingesetzten Energieträger.\n*   Den Produktionsort der gelieferten Elektrizität.\n\n**2. Pflicht zur Elektrizitätsbuchhaltung**\nGemäss **Art. 9 Abs. 3 Bst. a** ist der Stromversorger verpflichtet, eine Elektrizitätsbuchhaltung zu führen. In dieser Buchhaltung sind gemäss **Art. 9 Abs. 4** insbesondere folgende Angaben auszuweisen:\n*   Die Menge der gelieferten Elektrizität.\n*   Die eingesetzten Energieträger.\n*   Der Produktionsort der gelieferten Elektrizität.\n\nDiese Angaben müssen in geeigneter Form belegt werden, in der Regel durch Herkunftsnachweise (**Art. 9 Abs. 4**).\n\nZusätzlich ist zu beachten, dass Herkunftsnachweise für die Deklaration einer entsprechenden Menge Elektrizität nur einmal verwendet werden dürfen (**Art. 9 Abs. 2**).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

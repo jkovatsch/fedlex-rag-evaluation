@@ -1,0 +1,167 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r3",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-26-C",
+  "level": "C",
+  "question": "Unter welcher Bedingung können Mieter und Pächter zu einem späteren Zeitpunkt den Anspruch auf Grundversorgung durch den Netzbetreiber noch geltend machen, nachdem ein Zusammenschluss zum Eigenverbrauch (ZEV) eingeführt wurde?",
+  "timestamp": "2026-04-08T16:40:35.807242+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.25,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_17\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 47965,
+  "input_tokens": 44216,
+  "output_tokens": 3749,
+  "total_duration_s": 79.2,
+  "total_tool_calls": 11,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 17 Abs. 3 Satz 2 des Energiegesetzes vom 30. September 2016 (EnG) können Mieter und Pächter, die Teil eines Zusammenschlusses zum Eigenverbrauch sind, den Anspruch auf Grundversorgung nach dem Stromversorgungsgesetz nur dann geltend machen, wenn die Grundeigentümerin oder der Grundeigentümer ihren Pflichten nach Absatz 2 nicht nachkommt.\", \"untersatz\": \"Die Subsumtion setzt voraus, dass der Mieter oder Pächter bereits in einen Zusammenschluss zum Eigenverbrauch (ZEV) integriert ist. Der Anspruch auf Rückkehr in die Grundversorgung ist jedoch nicht frei wählbar, sondern an eine negative Bedingung geknüpft: Es muss eine Pflichtverletzung der Grundeigentümerin oder des Grundeigentümers bezüglich der Versorgung der am Zusammenschluss Beteiligten vorliegen (Art. 17 Abs. 2 EnG). Ohne ein solches Versäumnis in der Erfüllung der Versorgungspflichten ist der Anspruch auf Rückfall in die Grundversorgung nicht gegeben.\", \"rechtsfolge\": \"Der Mieter oder Pächter hat bei Nichterfüllung der Versorgungspflichten seitens der Grundeigentümerseite einen begründeten Anspruch darauf, vom Netzbetreiber wieder in die Grundversorgung aufgenommen zu werden.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_17\", \"text\": \"Art. 17 Abs. 3 EnG: Mieter und Pächter können den Anspruch auf Grundversorgung [...] nur dann geltend machen, wenn die Grundeigentümerin oder der Grundeigentümer ihren Pflichten nach Absatz 2 nicht nachkommt.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 17 Abs. 4 EnG\", \"beschreibung\": \"Verbot der Überwälzung von Kosten für die Einführung des Zusammenschlusses zum Eigenverbrauch auf die Mieter oder Pächter.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 17 Abs. 2 Satz 3 EnG\", \"beschreibung\": \"Der Bundesrat kann Ausnahmen von den Pflichten der Grundeigentümer bezüglich der Versorgung vorsehen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.56
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.3
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 1.67
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.35
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.7
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_17"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.95
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 374,
+      "output_tokens": 200,
+      "total_tokens": 574
+    },
+    "norm_finder": {
+      "input_tokens": 9562,
+      "output_tokens": 558,
+      "total_tokens": 10120
+    },
+    "rule_extractor": {
+      "input_tokens": 7642,
+      "output_tokens": 948,
+      "total_tokens": 8590
+    },
+    "context_agent": {
+      "input_tokens": 18677,
+      "output_tokens": 587,
+      "total_tokens": 19264
+    },
+    "scope_agent": {
+      "input_tokens": 4545,
+      "output_tokens": 779,
+      "total_tokens": 5324
+    },
+    "synthesizer": {
+      "input_tokens": 2326,
+      "output_tokens": 584,
+      "total_tokens": 2910
+    },
+    "evaluator": {
+      "input_tokens": 1090,
+      "output_tokens": 93,
+      "total_tokens": 1183
+    }
+  }
+}

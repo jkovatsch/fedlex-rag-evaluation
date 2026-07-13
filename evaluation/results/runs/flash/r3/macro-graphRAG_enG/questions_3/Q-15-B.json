@@ -1,0 +1,500 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r3",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-15-B",
+  "level": "B",
+  "question": "Was muss ein Stromversorger bezüglich Transparenz und Buchführung gegenüber seinen Kunden einhalten?",
+  "timestamp": "2026-04-08T16:49:47.449490+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.0909,
+  "precision_art": 0.0455,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_9\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 212633,
+  "input_tokens": 189700,
+  "output_tokens": 12007,
+  "total_duration_s": 254.0,
+  "total_tool_calls": 61,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_9"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "734.71",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "Stromversorgungsverordnung vom 14. März 2008 (StromVV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.010.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/764",
+      "heading": "Verordnung des UVEK vom 1. November 2017 über den Herkunftsnachweis und die Stromkennzeichnung (HKSV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_10",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_11",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_12",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_10",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_11",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_7",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_8",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_9",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.010.1",
+      "eid": "art_8",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/764",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.010.1",
+      "eid": "art_9",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/764",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.010.1",
+      "eid": "art_1",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/764",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_9",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_2",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "732.11",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2005/68",
+      "heading": "Kernenergieverordnung vom 10. Dezember 2004 (KEV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "Energieverordnung vom 1. November 2017 (EnV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/28",
+      "heading": "Energieverordnung vom 7. Dezember 1998 (EnV)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_4",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Stromversorgungsunternehmen unterliegen strengen gesetzlichen Anforderungen an die Transparenz und Buchführung. Gemäss Art. 10 und 11 StromVG (SR 734.7) müssen Netzbetrieb und Energielieferung buchhalterisch entflochten werden. Art. 12 StromVG schreibt die Transparenz der Rechnungsstellung und Veröffentlichungspflichten vor. Ergänzend verlangt Art. 9 EnG (SR 730.0) eine Elektrizitätsbuchhaltung über Menge und Herkunft, während Art. 8 HKSV (SR 730.010.1) die jährliche Stromkennzeichnung gegenüber Endverbrauchern regelt.\", \"untersatz\": \"Ein Stromversorger, der sowohl ein Netz betreibt als auch Kunden mit Energie beliefert, erfüllt den Tatbestand eines Elektrizitätsversorgungsunternehmens. Er muss daher für jeden Bereich (Netz vs. Lieferung) eine eigene Kostenrechnung führen (Art. 11 StromVG) und diese bis zum 31. August der ElCom vorlegen (Art. 7 StromVV). Gegenüber dem Kunden muss er auf der Rechnung Netznutzung und Energielieferung sowie Abgaben separat ausweisen (Art. 12 Abs. 2 StromVG). Zudem muss er gestützt auf seine Elektrizitätsbuchhaltung (Art. 9 EnG) die Kunden mindestens einmal jährlich über den gelieferten Strommix (Energieträger, Herkunft) informieren (Art. 8 HKSV). Die Tarife und Jahresrechnungen sind öffentlich zugänglich zu machen (Art. 10 StromVV).\", \"rechtsfolge\": \"Der Stromversorger ist verpflichtet, eine strikte buchhalterische Trennung seiner Geschäftsbereiche einzuhalten, sämtliche Kostenpositionen gegenüber der Regulierungsbehörde ElCom offenzulegen und dem Endverbraucher eine transparente, nach Netznutzung und Energie getrennte Abrechnung inklusive der jährlichen Stromkennzeichnung zuzustellen. Die Nichtbeachtung dieser Transparenz- und Publikationspflichten stellt eine Verletzung der spezialgesetzlichen Vorgaben dar.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2007/418\", \"eid\": \"art_10\", \"text\": \"Unabhängigkeit des Netzbetriebs und Quersubventionierungsverbot.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2007/418\", \"eid\": \"art_11\", \"text\": \"Rechnungslegung: Getrennte Jahres- und Kostenrechnung für jedes Netz.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2007/418\", \"eid\": \"art_12\", \"text\": \"Transparenz: Pflicht zur Veröffentlichung von Tarifen und zum getrennten Ausweis auf Rechnungen.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_9\", \"text\": \"Elektrizitätsbuchhaltung über Menge, Energieträger und Produktionsort.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/764\", \"eid\": \"art_8\", \"text\": \"Stromkennzeichnung: Jährliche Information der Kunden auf oder mit der Rechnung.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2008/226\", \"eid\": \"art_7\", \"text\": \"Kostenrechnung: Einreichung an die ElCom bis zum 31. August.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 4 Abs. 4 EnV (SR 730.01)\", \"beschreibung\": \"Bagatellgrenze: Unternehmen mit Lieferungen < 500 MWh/Jahr sind von der Internetpublikation des Mixes befreit.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 2 Abs. 1 StromVG\", \"beschreibung\": \"Geltungsbereichsbeschränkung auf Elektrizitätsnetze mit 50 Hz Wechselstrom.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 10 Abs. 2 StromVG\", \"beschreibung\": \"Geheimhaltungspflicht für wirtschaftlich sensible Informationen des Netzbetriebs (Vertraulichkeitsvorbehalt).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 10 StromVV\", \"beschreibung\": \"Die spezifische Publikationspflicht an einer Internetadresse wird per 01.01.2025 aufgehoben (Revision Mantelerlass).\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 803,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/419"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.53
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsverordnung"
+      },
+      "cached": false,
+      "result_chars": 167,
+      "duration_s": 1.44
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2008/226"
+      },
+      "cached": false,
+      "result_chars": 761,
+      "duration_s": 0.59
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 10969,
+      "duration_s": 2.29
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromkennzeichnung"
+      },
+      "cached": false,
+      "result_chars": 217,
+      "duration_s": 1.97
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Rechnungslegung Stromversorgung"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.5
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/764"
+      },
+      "cached": false,
+      "result_chars": 810,
+      "duration_s": 0.58
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.73
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.53
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": true,
+      "result_chars": 803,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2008/226"
+      },
+      "cached": true,
+      "result_chars": 761,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/764"
+      },
+      "cached": true,
+      "result_chars": 810,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.32
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2008/226"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.48
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/764"
+      },
+      "cached": false,
+      "result_chars": 18449,
+      "duration_s": 0.23
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/art_12"
+      },
+      "cached": false,
+      "result_chars": 1128,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2008/226/art_10"
+      },
+      "cached": false,
+      "result_chars": 163,
+      "duration_s": 0.21
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_9"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/764/art_8"
+      },
+      "cached": false,
+      "result_chars": 355,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/art_12"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 21.17
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_9"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 15.26
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 17706,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/764"
+      },
+      "cached": true,
+      "result_chars": 810,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung"
+      },
+      "cached": false,
+      "result_chars": 474,
+      "duration_s": 1.37
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 0.6
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 348,
+      "output_tokens": 301,
+      "total_tokens": 1368
+    },
+    "norm_finder": {
+      "input_tokens": 19774,
+      "output_tokens": 1416,
+      "total_tokens": 22614
+    },
+    "rule_extractor": {
+      "input_tokens": 39001,
+      "output_tokens": 3724,
+      "total_tokens": 45445
+    },
+    "context_agent": {
+      "input_tokens": 71395,
+      "output_tokens": 1522,
+      "total_tokens": 74871
+    },
+    "scope_agent": {
+      "input_tokens": 52482,
+      "output_tokens": 3748,
+      "total_tokens": 59039
+    },
+    "synthesizer": {
+      "input_tokens": 5017,
+      "output_tokens": 1203,
+      "total_tokens": 6834
+    },
+    "evaluator": {
+      "input_tokens": 1683,
+      "output_tokens": 93,
+      "total_tokens": 2462
+    }
+  }
+}

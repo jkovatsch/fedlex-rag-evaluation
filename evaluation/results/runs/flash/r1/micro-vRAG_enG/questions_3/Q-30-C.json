@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-30-C",
+  "level": "C",
+  "question": "Wann muss man bei einem Neubau mit grossem Dach keine Solaranlage installieren obwohl es eigentlich Pflicht wäre?",
+  "timestamp": "2026-04-08T01:55:54.876765+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_45_a\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 19875,
+  "input_tokens": 18787,
+  "output_tokens": 510,
+  "total_duration_s": 8.426,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_45_a"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_45_a",
+      "distance": 0.217
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45_b",
+      "distance": 0.2912
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_71_a",
+      "distance": 0.3257
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_28",
+      "distance": 0.3328
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_25",
+      "distance": 0.3407
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "distance": 0.3413
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_2",
+      "distance": 0.345
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_8",
+      "distance": 0.3452
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_25_a",
+      "distance": 0.3466
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_a",
+      "distance": 0.3471
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) gibt es mehrere Situationen, in denen trotz der grundsätzlichen Pflicht (bei einer anrechenbaren Gebäudefläche von mehr als 300 m²) keine Solaranlage installiert werden muss:\n\n**1. Gesetzliche Ausnahmebereiche (Art. 45a Abs. 2)**\nDie Kantone regeln die Ausnahmen von der Pflicht. Eine Solaranlage muss insbesondere dann nicht erstellt werden, wenn:\n*   das Erstellen anderen **öffentlich-rechtlichen Vorschriften** widerspricht (Art. 45a Abs. 2 Bst. a);\n*   die Installation **technisch nicht möglich** ist (Art. 45a Abs. 2 Bst. b);\n*   die Erstellung **wirtschaftlich unverhältnismässig** ist (Art. 45a Abs. 2 Bst. c).\n\n**2. Befreiung aufgrund kantonaler Vorreiterrolle (Art. 45a Abs. 4)**\nKantone sind von der Umsetzung dieser Pflicht komplett befreit, wenn sie bereits bis zum 1. Januar 2023 Anforderungen zur Eigenstromerzeugung bei Neubauten eingeführt haben, die den **MuKEn 2014 Teil E** entsprechen oder darüber hinausgehen.\n\n**3. Schutz von Ortsbild, Heimat und Denkmal (Art. 45 Abs. 2)**\nDie Kantone müssen bei ihren Vorschriften den Anliegen des Ortsbild-, Heimat- und Denkmalschutzes angemessen Rechnung tragen. Dies kann im Einzelfall dazu führen, dass keine Anlage installiert werden muss.\n\n**4. Infrastrukturen des Bundes (Art. 45b Abs. 2)**\nHandelt es sich um eine Infrastruktur der Bundesverwaltung oder eines bundesnahen Betriebs, regelt der Bundesrat die Ausnahmen. Diese entsprechen inhaltlich den oben genannten Punkten (Widerspruch zu Vorschriften, technische Unmöglichkeit oder wirtschaftliche Unverhältnismässigkeit).\n\n**Zusammenfassend:** Eine Ausnahme besteht vor allem bei technischer Unmöglichkeit, wirtschaftlicher Unzumutbarkeit, Konflikten mit anderen Gesetzen (z. B. Denkmalschutz) oder wenn das Gebäude in einem Kanton steht, der bereits vor 2023 strenge Eigenstromregeln (MuKEn 2014) hatte.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-13-B",
+  "level": "B",
+  "question": "Welche Kriterien (mindestens drei) berücksichtigt der Bundesrat bei der Festlegung der erforderlichen Grösse und Bedeutung von Anlagen von nationalem Interesse?",
+  "timestamp": "2026-04-08T07:36:58.472422+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 16533,
+  "input_tokens": 16424,
+  "output_tokens": 109,
+  "total_duration_s": 1.844,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "distance": 0.2268
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_13",
+      "distance": 0.2349
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29",
+      "distance": 0.2701
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2",
+      "distance": 0.2743
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_2",
+      "distance": 0.2895
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_14_a",
+      "distance": 0.3148
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_44",
+      "distance": 0.3271
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_71_a",
+      "distance": 0.3279
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_8",
+      "distance": 0.3307
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_1",
+      "distance": 0.3312
+    }
+  ],
+  "answer": "Gemäss Artikel 12 Absatz 5 des Energiegesetzes (EnG, SR 730.0) berücksichtigt der Bundesrat bei der Festlegung der erforderlichen Grösse und Bedeutung von Anlagen von nationalem Interesse unter anderem folgende Kriterien:\n\n1.  **Leistung** der Anlage;\n2.  **Produktion** (der Anlage);\n3.  **Produktion im Winter**;\n4.  **Fähigkeit, zeitlich flexibel und marktorientiert zu produzieren.**",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

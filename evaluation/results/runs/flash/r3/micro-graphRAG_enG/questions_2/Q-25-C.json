@@ -1,0 +1,83 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r3",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-25-C",
+  "level": "C",
+  "question": "Erläutern Sie den Unterschied zwischen der Abnahme- und Vergütungspflicht und der Teilnahme am Einspeisevergütungssystem in Bezug auf die Art der Vergütung.",
+  "timestamp": "2026-04-08T09:40:54.400993+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 29130,
+  "input_tokens": 28816,
+  "output_tokens": 314,
+  "total_duration_s": 13.61,
+  "total_tool_calls": 7,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "answer": "Artikel: Art. 15\neId: art_15\nBegründung: Dieser Artikel regelt die allgemeine Abnahme- und Vergütungspflicht der Netzbetreiber. Er legt fest, dass die Vergütung sich grundsätzlich nach dem Marktpreis richtet (Abs. 1bis), während für kleine Anlagen Minimalvergütungen gelten. Zudem bestimmt Abs. 4 explizit, dass diese Regelungen nicht gelten, wenn Produzenten am Einspeisevergütungssystem nach Art. 19 teilnehmen, welches stattdessen auf einer Einspeiseprämie zur Erreichung eines festen Vergütungssatzes basiert (vgl. Art. 21).",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Abnahme- und Vergütungspflicht",
+      "hits": 3
+    },
+    {
+      "tool": "search_text",
+      "query": "Einspeisevergütungssystem",
+      "hits": 50
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_15",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_19",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_21",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_15",
+      "articles": [
+        "art_15"
+      ]
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_19",
+      "articles": [
+        "art_19"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

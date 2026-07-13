@@ -1,0 +1,37 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r3",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-18-B",
+  "level": "B",
+  "question": "Für welche drei Fälle gilt der grundsätzliche Ausschluss von neuen Anlagen zur Nutzung erneuerbarer Energien in Biotopen von nationaler Bedeutung (Art. 12 Abs. 2bis) nicht?",
+  "timestamp": "2026-04-08T16:18:28.640778+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 4,
+  "recall": 0.0,
+  "precision_law": 0.0,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "total_duration_s": 360.005,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 1,
+  "error_message": "TIMEOUT nach 360s",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [],
+  "answer": "",
+  "traceback": "Traceback (most recent call last):\n  File \"./evaluation/experiment/run.py\", line 667, in run_experiment\n    result = future.result(timeout=QUESTION_TIMEOUT_S)\n  File \"/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/_base.py\", line 458, in result\n    raise TimeoutError()\nTimeoutError\n"
+}

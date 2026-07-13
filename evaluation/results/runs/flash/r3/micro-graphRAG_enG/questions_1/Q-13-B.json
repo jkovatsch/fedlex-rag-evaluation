@@ -1,0 +1,56 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r3",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-13-B",
+  "level": "B",
+  "question": "Welche Kriterien (mindestens drei) berücksichtigt der Bundesrat bei der Festlegung der erforderlichen Grösse und Bedeutung von Anlagen nach Art. 12 Abs. 4 (Art. 12 Abs. 5)?",
+  "timestamp": "2026-04-08T08:20:31.789595+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 6640,
+  "input_tokens": 6502,
+  "output_tokens": 138,
+  "total_duration_s": 5.164,
+  "total_tool_calls": 2,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "answer": "Artikel: Art. 12\neId: art_12\nBegründung: Gemäss Art. 12 Abs. 5 EnG berücksichtigt der Bundesrat bei der Festlegung der erforderlichen Grösse und Bedeutung von Anlagen (nach Abs. 4) folgende Kriterien: die Leistung, die Produktion, die Produktion im Winter sowie die Fähigkeit, zeitlich flexibel und marktorientiert zu produzieren.",
+  "tool_log": [
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_12",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_12",
+      "articles": [
+        "art_12"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

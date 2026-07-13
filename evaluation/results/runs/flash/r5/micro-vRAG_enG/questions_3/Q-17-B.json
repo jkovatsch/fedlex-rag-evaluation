@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r5",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-17-B",
+  "level": "B",
+  "question": "Welche Arten von Kraftwerken bekommen keine Einspeisevergütung vom Bund?",
+  "timestamp": "2026-04-08T09:55:10.422762+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_19\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 19803,
+  "input_tokens": 18146,
+  "output_tokens": 679,
+  "total_duration_s": 11.488,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_19"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.2389
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "distance": 0.2466
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.2833
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.2931
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.2937
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5",
+      "distance": 0.2993
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.3002
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.3021
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "distance": 0.3023
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_a",
+      "distance": 0.3031
+    }
+  ],
+  "answer": "Basierend auf den vorliegenden Gesetzestexten des Energiegesetzes (EnG) erhalten folgende Arten von Kraftwerken **keine** Einspeisevergütung:\n\n**1. Spezifische Ausschlüsse nach Art. 19 Abs. 4:**\n*   **Wasserkraftanlagen:** Anlagen mit einer Leistung von weniger als 1 MW oder von mehr als 10 MW (Art. 19 Abs. 4 Bst. a).\n    *   *Ausnahme:* Wasserkraftanlagen, die mit Trinkwasserversorgungs- oder Abwasseranlagen verbunden sind, können auch unter 1 MW teilnehmen (Art. 19 Abs. 5).\n*   **Photovoltaikanlagen:** Anlagen mit einer Leistung von weniger als 30 kW (Art. 19 Abs. 4 Bst. b).\n*   **Abfallverbrennungsanlagen:** Verbrennungsanlagen für Siedlungsabfälle (Kehrichtverbrennungsanlagen) (Art. 19 Abs. 4 Bst. c).\n*   **Spezifische Gasanlagen:** Schlammverbrennungs-, Klärgas- und Deponiegasanlagen (Art. 19 Abs. 4 Bst. d).\n*   **Fossile Mitverbrennung:** Anlagen, die teilweise fossile Brenn- oder Treibstoffe nutzen (Art. 19 Abs. 4 Bst. e).\n\n**2. Ausschluss aufgrund des Inbetriebnahmedatums (Art. 19 Abs. 3):**\n*   Anlagen, die **vor dem 1. Januar 2013** in Betrieb genommen worden sind, gelten nicht als Neuanlagen und sind somit grundsätzlich von der Teilnahme ausgeschlossen.\n\n**3. Ausschluss aufgrund fehlender technologischer Eignung (Art. 19 Abs. 1):**\n*   Alle Anlagen, die Elektrizität **nicht** aus Wasserkraft, Sonnenenergie, Windenergie, Geothermie oder Biomasse erzeugen, sind nicht zur Teilnahme zugelassen.\n\n**4. Zeitlicher Ausschluss für neue Verpflichtungen (Art. 38 Abs. 1 Bst. a):**\n*   Seit dem **sechsten Jahr nach Inkrafttreten** des Gesetzes (das Gesetz trat am 1. Januar 2018 in Kraft, somit seit dem 1. Januar 2023) werden keine neuen Verpflichtungen für das Einspeisevergütungssystem mehr eingegangen.\n\n**5. Ausschluss bei unzureichenden Mitteln (Art. 19 Abs. 2):**\n*   Eine Teilnahme ist nur möglich, soweit die Mittel aus dem Netzzuschlagsfonds reichen (unter Verweis auf Art. 35 und 36).\n\n**6. Ausschluss bei Wahl der Einmalvergütung (Art. 19 Abs. 6):**\n*   Gibt es eine Überschneidung mit der Einmalvergütung, können Betreiber wählen. Wer sich für die Einmalvergütung entscheidet, erhält keine Einspeisevergütung.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

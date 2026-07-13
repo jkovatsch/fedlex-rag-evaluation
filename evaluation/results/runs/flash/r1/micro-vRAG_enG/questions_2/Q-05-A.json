@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-05-A",
+  "level": "A",
+  "question": "Was gilt im Rahmen des Energiegesetzes als Eigenverbrauch?",
+  "timestamp": "2026-04-08T01:40:06.437866+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_16\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 18821,
+  "input_tokens": 17486,
+  "output_tokens": 584,
+  "total_duration_s": 9.809,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_16"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "distance": 0.2116
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.2336
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_1",
+      "distance": 0.3003
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_8",
+      "distance": 0.3018
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_1",
+      "distance": 0.3066
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_1",
+      "distance": 0.3138
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2",
+      "distance": 0.3148
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.3166
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_6",
+      "distance": 0.3195
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "distance": 0.3244
+    }
+  ],
+  "answer": "Basierend auf den Bestimmungen des Energiegesetzes (EnG) gilt Folgendes als Eigenverbrauch:\n\n**1. Grunddefinition (Art. 16 Abs. 1)**\nEigenverbrauch liegt in zwei Fällen vor:\n*   Wenn Betreiber von Anlagen die selbst produzierte Energie am **Ort der Produktion** ganz oder teilweise selber verbrauchen.\n*   Wenn Betreiber die selbst produzierte Energie zum Verbrauch am Ort der Produktion ganz oder teilweise veräussern.\n\n**2. Zusammenschluss zum Eigenverbrauch (Art. 17)**\nMehrere Endverbraucher können sich am Ort der Produktion zum gemeinsamen Eigenverbrauch zusammenschliessen (sog. ZEV). Dies ist unter folgenden Bedingungen möglich:\n*   **Erhebliche Produktionsleistung:** Die gesamte Produktionsleistung muss im Verhältnis zur Anschlussleistung des Zusammenschlusses erheblich sein (Art. 17 Abs. 1).\n*   **Teilnehmer:** Es können sich mehrere Grundeigentümerinnen und Grundeigentümer zusammenschliessen. Diese können den Eigenverbrauch auch für Personen vorsehen, die zu ihnen in einem Miet- oder Pachtverhältnis stehen (Art. 17 Abs. 1 und 2).\n*   **Rechtliche Behandlung:** Ein solcher Zusammenschluss wird gegenüber dem Netzbetreiber hinsichtlich des Elektrizitätsbezugs aus dem Netz wie eine einzige Endverbraucherin oder ein einziger Endverbraucher behandelt (Art. 18 Abs. 1).\n\n**3. Geltungsbereich für geförderte Anlagen (Art. 16 Abs. 2)**\nDas Recht auf Eigenverbrauch gilt auch für Betreiber von Anlagen, die staatliche Förderungen in Anspruch nehmen, namentlich:\n*   Teilnehmer am Einspeisevergütungssystem (Art. 19);\n*   Empfänger von Investitionsbeiträgen (5. Kapitel);\n*   Empfänger von Betriebskostenbeiträgen (Art. 33a).\n\n**4. Einschränkungen und Kompetenzen**\n*   **Ort der Produktion:** Die genaue Definition und Eingrenzung des «Orts der Produktion» wird durch den Bundesrat festgelegt (Art. 16 Abs. 1).\n*   **Teilweise Teilnahme:** Der Bundesrat kann für grosse Anlagen vorsehen, dass diese nur mit einem Teil der produzierten Elektrizität, die nicht selbst verbraucht wird, am Einspeisevergütungssystem teilnehmen können (Art. 20 Abs. 1).\n*   **Eigenverbrauch beim Bund:** Der Bund darf Energie, die er zur Deckung des Bedarfs seiner Verwaltungseinheiten produziert, nur dann verkaufen, wenn er diese nicht selbst verwenden kann (Art. 18a Abs. 1).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

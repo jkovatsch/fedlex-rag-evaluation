@@ -1,0 +1,79 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-24-C",
+  "level": "C",
+  "question": "was passiert mit dem geld wenn ein kraftwerk zuerst investitionszuschuss bekomt und dan zur marktprämie wechselt?",
+  "timestamp": "2026-04-08T07:57:49.244462+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_29_b\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 18446,
+  "input_tokens": 18197,
+  "output_tokens": 249,
+  "total_duration_s": 6.885,
+  "total_tool_calls": 7,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_29_b"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_29_b"
+    }
+  ],
+  "answer": "Artikel: Art. 29b\neId: art_29_b\nBegründung: Artikel 29b Absatz 2 regelt explizit, dass bei einem Wechsel zur gleitenden Marktprämie die bereits in Anspruch genommenen Investitionsbeiträge dem Netzzuschlagsfonds zustehen (d.h. sie müssen zurückerstattet werden).",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Investitionszuschuss Marktprämie Rückerstattung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Investitionszuschuss Marktprämie Wechsel",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Investitionszuschuss Rückerstattung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Investitionsbeitrag Rückerstattung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Investitionsbeitrag Marktprämie",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Investitionsbeitrag",
+      "hits": 46
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_29_b",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

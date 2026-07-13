@@ -1,0 +1,125 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-07-A",
+  "level": "A",
+  "question": "bis wan bekommen grosse wasserkraftwerke noch förderung?",
+  "timestamp": "2026-04-08T03:19:51.213529+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_38\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 140336,
+  "input_tokens": 139944,
+  "output_tokens": 392,
+  "total_duration_s": 21.42,
+  "total_tool_calls": 12,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_38"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_38"
+    }
+  ],
+  "answer": "Artikel: Art. 38\neId: art_38\nBegründung: Gemäss Art. 38 Abs. 2 EnG wird die Marktprämie für Grosswasserkraftanlagen (nach Art. 30 EnG) letztmals für das Jahr 2030 ausgerichtet. Für Investitionsbeiträge (z. B. für Erweiterungen oder Erneuerungen) werden neue Verpflichtungen gemäss Art. 38 Abs. 1 Bst. b Ziff. 2 EnG noch bis zum Jahr 2036 eingegangen.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Wasserkraft Förderung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Wasserkraft",
+      "hits": 74
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_30",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_31",
+      "found": true
+    },
+    {
+      "tool": "get_section_articles",
+      "section_eid": "chap_6",
+      "articles": [
+        "art_30",
+        "art_31",
+        "art_32",
+        "art_33",
+        "art_33_a",
+        "art_34"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_73",
+      "found": true
+    },
+    {
+      "tool": "search_text",
+      "query": "Marktprämie Befristung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Marktprämie Dauer",
+      "hits": 0
+    },
+    {
+      "tool": "get_section_articles",
+      "section_eid": "chap_14",
+      "articles": [
+        "art_71_a",
+        "art_71_b",
+        "art_71_c",
+        "art_72",
+        "art_73",
+        "art_74",
+        "art_75",
+        "art_75_a",
+        "art_75_b",
+        "art_75_c",
+        "art_75_d",
+        "art_76",
+        "art_77"
+      ]
+    },
+    {
+      "tool": "search_text",
+      "query": "Marktprämie 2030",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Marktprämie",
+      "hits": 52
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_38",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

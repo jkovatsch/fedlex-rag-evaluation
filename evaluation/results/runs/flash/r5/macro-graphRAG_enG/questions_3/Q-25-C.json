@@ -1,0 +1,474 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-25-C",
+  "level": "C",
+  "question": "Was ist der Unterschied zwischen der normalen Pflicht Strom abzunehmen und dem Einspeisevergütungssystem?",
+  "timestamp": "2026-04-08T21:36:38.059146+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.2286,
+  "precision_art": 0.0286,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 106195,
+  "input_tokens": 88268,
+  "output_tokens": 9174,
+  "total_duration_s": 149.0,
+  "total_tool_calls": 34,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2025/867",
+      "heading": "Notenaustausch vom 12. Dezember 2025 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der delegierten Verordnung (EU) 2025/1411 zur Änderung der Verordnung (EU) 2018/1240 hinsichtlich der Reisegenehmigungsgebühr des Europäischen Reiseinformations- und -genehmigungssystems (ETIAS) (Weiterentwicklung des Schengen-Besitzstands)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/18/616_551_591",
+      "heading": "Bundesratsbeschluss betreffend die Organisation und den Betrieb des eidgenössischen Hengsten- und Fohlendepots in Avenches",
+      "in_force": ""
+    },
+    {
+      "sr": "741.511",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997",
+      "heading": "Verordnung vom 19. Juni 1995 über die Typengenehmigung von Strassenfahrzeugen (TGV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/683",
+      "heading": "Verordnung des EDI vom 21. Oktober 2004 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells für den Studiengang zum eidgenössischen Apothekerdiplom an der Universität Basel, der Ecole de Pharmacie Genève-Lausanne und der Eidgenössischen Technischen Hochschule Zürich",
+      "in_force": ""
+    },
+    {
+      "sr": "811.115.4",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/542",
+      "heading": "Verordnung des EDI vom 20. August 2007 über die anerkannten Studiengänge für Chiropraktik ausländischer universitärer Hochschulen",
+      "in_force": "Nicht mehr in Kraft"
+    },
+    {
+      "sr": "0.362.380.076",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2018/430",
+      "heading": "Notenaustausch vom 19. September 2017 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) Nr. 514/2014 zur Festlegung allgemeiner Bestimmungen für den Asyl-, Migrations- und Integrationsfonds (Weiterentwicklung des Schengen-Besitzstands)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "0.741.611.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933",
+      "heading": "Protokoll vom 5. Juli 1978 zum Übereinkommen über den Beförderungsvertrag im internationalen Strassengüterverkehr (CMR)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1988/158_158_158",
+      "heading": "Verordnung vom 28. Dezember 1987 über die Festsetzung der Einfuhrmengen von Importpferden",
+      "in_force": ""
+    },
+    {
+      "sr": "0.632.401.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1990/478_478_478",
+      "heading": "Zusatzprotokoll vom 12. Juli 1989 zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft betreffend die Beseitigung bestehender und Verhinderung neuer mengenmässiger Beschränkungen bei der Ausfuhr sowie von Massnahmen gleicher Wirkung (mit Prot. Nr. 6 und Erkl.)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1998/1614_1614_1614",
+      "heading": "Verordnung vom 8. Juni 1998 über das Abmessen und die Mengendeklaration von Waren in Handel und Verkehr (Deklarationsverordnung)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.03",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "Verordnung vom 1. November 2017 über die Förderung der Produktion von Elektrizität aus erneuerbaren Energien (Energieförderungsverordnung, EnFV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1993/2463_2463_2463",
+      "heading": "Verordnung vom 7. Juli 1993 über das energietechnische Prüfverfahren für Wassererwärmer, Warmwasser- und Wärmespeicher",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2016/440",
+      "heading": "Verordnung des UVEK vom 1. Juli 2016 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2003/148",
+      "heading": "Verordnung vom 15. April 2003 über das energietechnische Prüfverfahren für Wassererwärmer, Warmwasser- und Wärmespeicher",
+      "in_force": ""
+    },
+    {
+      "sr": "0.730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734",
+      "heading": "Vertrag vom 17. Dezember 1994 über die Energiecharta (mit Anlagen, Beschlüssen und Schlussakte)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1992/397_397_397",
+      "heading": "Verordnung vom 22. Januar 1992 über eine sparsame und rationelle Energienutzung (Energienutzungsverordnung, ENV)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.010.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/764",
+      "heading": "Verordnung des UVEK vom 1. November 2017 über den Herkunftsnachweis und die Stromkennzeichnung (HKSV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2019/655",
+      "heading": "Verordnung des UVEK vom 7. November 2019 über Angaben zur Energieeffizienz neuer Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2011/472",
+      "heading": "Verordnung des UVEK vom 5. Juli 2011 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.014.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2016/168",
+      "heading": "Verordnung des UVEK vom 11. März 2016 über die Berechnung der anrechenbaren Kosten von betrieblichen Sanierungsmassnahmen bei Wasserkraftwerken (VKSWk)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "Energieverordnung vom 1. November 2017 (EnV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1994/2133_2133_2133",
+      "heading": "Verordnung vom 29. August 1994 über das energietechnische Prüfverfahren für Drucker",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1994/2140_2140_2140",
+      "heading": "Verordnung vom 29. August 1994 über das energietechnische Prüfverfahren für Heim-Videorecorder",
+      "in_force": ""
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_20",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_22",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_12",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_13",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_33",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Die rechtlichen Grundlagen finden sich im Energiegesetz (EnG) sowie der Energieverordnung (EnV). Nach Art. 15 Abs. 1 EnG sind Netzbetreiber zur Abnahme von Elektrizität aus erneuerbaren Energien in ihrem Netzgebiet verpflichtet. Die Vergütung dafür richtet sich gemäss Art. 15 Abs. 3 Bst. a EnG nach den vermiedenen Kosten des Netzbetreibers. Davon zu unterscheiden ist das Einspeisevergütungssystem (EVS) nach Art. 19 ff. EnG, welches als spezifisches Förderinstrument für Neuanlagen konzipiert ist und Vergütungen basierend auf den Gestehungskosten vorsieht (Art. 22 EnG).\", \"untersatz\": \"Die normale Abnahmepflicht (Art. 15 EnG) fungiert als lokales Sicherheitsnetz für Produzenten bis zu einer Leistung von 3 MW oder 5000 MWh/Jahr (Art. 15 Abs. 2 EnG), wobei die Vergütungshöhe variabel ist und den Kosten entspricht, die der Netzbetreiber beim Einkauf bei Dritten einspart (Art. 12 Abs. 1 EnV). Im Gegensatz dazu ist das EVS (Art. 19 EnG) ein national koordiniertes System, das über den Netzzuschlagsfonds finanziert wird. Es ist auf Neuanlagen (Inbetriebnahme nach 01.01.2013) beschränkt und bietet eine garantierte Vergütung über einen längeren Zeitraum (Art. 21 EnG). Gemäss Art. 15 Abs. 4 EnG schliesst die Teilnahme am EVS die allgemeine Abnahmepflicht aus.\", \"rechtsfolge\": \"Der wesentliche Unterschied liegt in der Zielsetzung und Preisbildung: Die normale Abnahmepflicht sichert lediglich den Marktzugang zum Marktwert (Vermeidungskosten) durch den lokalen Versorger, während das EVS eine staatlich garantierte Förderung zur Deckung der Produktionskosten (Gestehungskosten) darstellt. Das EVS ist jedoch kontingentiert und steht nur für bestimmte Neuanlagen zur Verfügung, während die allgemeine Abnahmepflicht ein gesetzliches Dauerrecht für Kleinanlagen im Netzgebiet darstellt.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_15\", \"text\": \"Netzbetreiber sind verpflichtet, in ihrem Netzgebiet die ihnen angebotene Elektrizität aus erneuerbaren Energien abzunehmen und zu vergüten.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_19\", \"text\": \"Betreibern von neuen Anlagen wird für die ins Netz eingespeiste Elektrizität eine Einspeisevergütung gewährt.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_22\", \"text\": \"Die Einspeisevergütung orientiert sich an den Gestehungskosten von Referenzanlagen.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/763\", \"eid\": \"art_12\", \"text\": \"Die Vergütung richtet sich nach den Kosten, die dem Netzbetreiber für den Bezug gleichwertiger Elektrizität bei Dritten entstehen würden.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 15 Abs. 4 EnG\", \"beschreibung\": \"Ausschluss der allgemeinen Abnahmepflicht während der Teilnahme am Einspeisevergütungssystem.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 15 Abs. 2 EnG\", \"beschreibung\": \"Leistungsgrenze für die allgemeine Abnahmepflicht (max. 3 MW oder 5000 MWh pro Jahr).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 19 Abs. 2 EnG\", \"beschreibung\": \"EVS-Anspruch besteht nur, soweit die Mittel aus dem Netzzuschlagsfonds ausreichen (Kontingentierung).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 19 Abs. 3 EnG\", \"beschreibung\": \"EVS nur für Neuanlagen (Inbetriebnahme nach dem 1. Januar 2013).\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "EnG"
+      },
+      "cached": false,
+      "result_chars": 3097,
+      "duration_s": 0.23
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "730.0"
+      },
+      "cached": false,
+      "result_chars": 2219,
+      "duration_s": 0.81
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz 2016"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.52
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz 30. September 2016"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.52
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.49
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "730.01"
+      },
+      "cached": false,
+      "result_chars": 2230,
+      "duration_s": 1.04
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 0.86
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/766"
+      },
+      "cached": false,
+      "result_chars": 851,
+      "duration_s": 0.74
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.47
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_15"
+      },
+      "cached": false,
+      "result_chars": 551,
+      "duration_s": 0.19
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_19"
+      },
+      "cached": false,
+      "result_chars": 145,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_21"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_22"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": true,
+      "result_chars": 751,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763/art_12"
+      },
+      "cached": false,
+      "result_chars": 298,
+      "duration_s": 0.16
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 348,
+      "output_tokens": 198,
+      "total_tokens": 1041
+    },
+    "norm_finder": {
+      "input_tokens": 24487,
+      "output_tokens": 1459,
+      "total_tokens": 27258
+    },
+    "rule_extractor": {
+      "input_tokens": 12170,
+      "output_tokens": 2328,
+      "total_tokens": 15988
+    },
+    "context_agent": {
+      "input_tokens": 20028,
+      "output_tokens": 1297,
+      "total_tokens": 22497
+    },
+    "scope_agent": {
+      "input_tokens": 23472,
+      "output_tokens": 2668,
+      "total_tokens": 27895
+    },
+    "synthesizer": {
+      "input_tokens": 6142,
+      "output_tokens": 1141,
+      "total_tokens": 8453
+    },
+    "evaluator": {
+      "input_tokens": 1621,
+      "output_tokens": 83,
+      "total_tokens": 3063
+    }
+  }
+}

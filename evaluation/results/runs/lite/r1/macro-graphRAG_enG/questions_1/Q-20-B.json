@@ -1,0 +1,185 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r1",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-20-B",
+  "level": "B",
+  "question": "Unter welchen Voraussetzungen müssen die Kantone gemäß EnGArt. 45 Abs. 4 bei der Berechnung von Abständen eine durch Wärmedämmung oder Anlagen zur besseren Nutzung einheimischer erneuerbarer Energien verursachte Überschreitung von maximal 20 cm nicht mitzählen?",
+  "timestamp": "2026-04-08T09:40:21.890036+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.25,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_45\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 47036,
+  "input_tokens": 43519,
+  "output_tokens": 3517,
+  "total_duration_s": 77.0,
+  "total_tool_calls": 11,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_45"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 45 Abs. 4 des Energiegesetzes (EnG) vom 30. September 2016 (SR 730.0) müssen die Kantone in ihren Vorschriften vorsehen, dass eine Überschreitung der zulässigen Gebäudehöhe oder der zulässigen Gebäude-, Grenz-, Gewässer-, Strassen- oder Parkplatzabstände sowie der Baulinien um maximal 20 cm bei beheizten Gebäuden nicht mitgezählt wird, sofern diese Überschreitung durch eine Wärmedämmung oder durch Anlagen zur besseren Nutzung einheimischer erneuerbarer Energien verursacht wird und das Gebäude mindestens einem energetischen Standard (wie Minergie oder MuKEn) entspricht.\", \"untersatz\": \"Die Subsumtion setzt voraus, dass das betreffende Bauvorhaben an einem beheizten Gebäude vorgenommen wird, das einen energetischen Mindeststandard (Minergie, MuKEn oder vergleichbar) einhält. Die Überschreitung der baurechtlich zulässigen Masse darf maximal 20 cm betragen und muss zwingend kausal auf eine energetische Sanierung durch Wärmedämmung oder die Installation von Anlagen zur Nutzung einheimischer erneuerbarer Energien zurückzuführen sein.\", \"rechtsfolge\": \"Sind diese Voraussetzungen kumulativ erfüllt, ist die bauliche Überschreitung von maximal 20 cm bei der Berechnung der massgeblichen Gebäudehöhen, Abstände und Baulinien in den kantonalen Bauvorschriften nicht zu berücksichtigen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_45\", \"text\": \"Art. 45 Abs. 4 EnG: Die Kantone sehen in ihren Vorschriften vor, dass bei beheizten Gebäuden eine Überschreitung der zulässigen Gebäudehöhe oder der zulässigen Gebäude-, Grenz-, Gewässer-, Strassen- oder Parkplatzabstände sowie der Baulinien um maximal 20 cm nicht mitgezählt wird, wenn sie durch eine Wärmedämmung oder durch Anlagen zur besseren Nutzung einheimischer erneuerbarer Energien verursacht wird und das Gebäude mindestens einem energetischen Standard entspricht.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 45 Abs. 4 EnG\", \"beschreibung\": \"Die Erleichterung gilt nur für beheizte Gebäude, die einen energetischen Standard erfüllen und bei denen die Überschreitung kausal auf Wärmedämmung oder erneuerbare Energien zurückzuführen ist.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.51
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de/art_45"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.33
+    },
+    {
+      "tool": "explore_triples",
+      "arguments": {
+        "uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 85,
+      "duration_s": 0.13
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.5
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.42
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.52
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_45"
+      },
+      "cached": false,
+      "result_chars": 448,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 20.66
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 388,
+      "output_tokens": 210,
+      "total_tokens": 598
+    },
+    "norm_finder": {
+      "input_tokens": 12368,
+      "output_tokens": 616,
+      "total_tokens": 12984
+    },
+    "rule_extractor": {
+      "input_tokens": 4027,
+      "output_tokens": 612,
+      "total_tokens": 4639
+    },
+    "context_agent": {
+      "input_tokens": 18728,
+      "output_tokens": 571,
+      "total_tokens": 19299
+    },
+    "scope_agent": {
+      "input_tokens": 4558,
+      "output_tokens": 802,
+      "total_tokens": 5360
+    },
+    "synthesizer": {
+      "input_tokens": 2317,
+      "output_tokens": 613,
+      "total_tokens": 2930
+    },
+    "evaluator": {
+      "input_tokens": 1133,
+      "output_tokens": 93,
+      "total_tokens": 1226
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-05-A",
+  "level": "A",
+  "question": "Was gilt im Rahmen des Energiegesetzes als Eigenverbrauch?",
+  "timestamp": "2026-04-08T07:38:09.089944+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_16\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 12025,
+  "input_tokens": 11876,
+  "output_tokens": 149,
+  "total_duration_s": 4.694,
+  "total_tool_calls": 3,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_16"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_16"
+    }
+  ],
+  "answer": "Artikel: Art. 16\neId: art_16\nBegründung: Art. 16 des Energiegesetzes definiert den Eigenverbrauch als den Eigenverbrauch von selbst produzierter Energie am Ort der Produktion sowie die Veräusserung dieser Energie zum Verbrauch am Ort der Produktion. Zudem ermächtigt er den Bundesrat, den Ort der Produktion näher zu definieren und einzugrenzen.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Eigenverbrauch",
+      "hits": 25
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_16",
+      "articles": [
+        "art_16"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_16",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

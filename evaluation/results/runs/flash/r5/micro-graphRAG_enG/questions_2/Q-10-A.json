@@ -1,0 +1,76 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r5",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-10-A",
+  "level": "A",
+  "question": "Für welche Anlagenkategorien gilt die Pflicht zur Abnahme und Vergütung von Elektrizität durch Netzbetreiber nicht?",
+  "timestamp": "2026-04-08T10:30:29.796042+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 26991,
+  "input_tokens": 26509,
+  "output_tokens": 482,
+  "total_duration_s": 15.71,
+  "total_tool_calls": 6,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "answer": "Die Pflicht zur Abnahme und Vergütung von Elektrizität durch Netzbetreiber gilt gemäss dem Energiegesetz für bestimmte Anlagenkategorien nicht. Die massgebliche Bestimmung findet sich in **Artikel 15 EnG**.\n\nGemäss **Art. 15 Abs. 2 EnG** gilt die Pflicht nur für Anlagen, die:\n*   eine Leistung von höchstens **3 MW** aufweisen **oder**\n*   eine jährliche Produktion (abzüglich Eigenverbrauch) von höchstens **5000 MWh** haben.\n\nDaraus folgt im Umkehrschluss, dass die Pflicht für Anlagen, die **beide Schwellenwerte überschreiten** (also > 3 MW Leistung und > 5000 MWh Produktion), **nicht** gilt.\n\nZudem ist die Abnahme- und Vergütungspflicht gemäss **Art. 15 Abs. 4 EnG** für folgende Kategorien ausgeschlossen:\n*   Produzenten, die am **Einspeisevergütungssystem** (nach Art. 19 EnG) teilnehmen.\n*   Produzenten, die **Betriebskostenbeiträge** (nach Art. 33a EnG) erhalten.\n\nArtikel: Art. 15\neId: art_15\nBegründung: Dieser Artikel regelt die Abnahme- und Vergütungspflicht und legt in den Absätzen 2 und 4 explizit fest, für welche Anlagen (basierend auf Leistung/Produktion oder Teilnahme an anderen Fördersystemen) diese Pflicht nicht bzw. nur eingeschränkt gilt.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Abnahme und Vergütung",
+      "hits": 12
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_15",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_15",
+      "articles": [
+        "art_15"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_21",
+      "found": true
+    },
+    {
+      "tool": "search_text",
+      "query": "Abnahmepflicht",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Abnahme- und Vergütungspflicht",
+      "hits": 3
+    }
+  ],
+  "usage_by_agent": {}
+}

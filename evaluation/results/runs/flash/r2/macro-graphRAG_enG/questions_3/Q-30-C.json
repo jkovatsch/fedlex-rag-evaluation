@@ -1,0 +1,416 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r2",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-30-C",
+  "level": "C",
+  "question": "Wann muss man bei einem Neubau mit grossem Dach keine Solaranlage installieren obwohl es eigentlich Pflicht wäre?",
+  "timestamp": "2026-04-08T15:55:02.865007+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.0357,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_45_a\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 209840,
+  "input_tokens": 187800,
+  "output_tokens": 9831,
+  "total_duration_s": 239.7,
+  "total_tool_calls": 46,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_45_a"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "732.11",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2005/68",
+      "heading": "Kernenergieverordnung vom 10. Dezember 2004 (KEV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "Energieverordnung vom 1. November 2017 (EnV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/28",
+      "heading": "Energieverordnung vom 7. Dezember 1998 (EnV)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45_b",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1993/2463_2463_2463",
+      "heading": "Verordnung vom 7. Juli 1993 über das energietechnische Prüfverfahren für Wassererwärmer, Warmwasser- und Wärmespeicher",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2016/440",
+      "heading": "Verordnung des UVEK vom 1. Juli 2016 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2003/148",
+      "heading": "Verordnung vom 15. April 2003 über das energietechnische Prüfverfahren für Wassererwärmer, Warmwasser- und Wärmespeicher",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1992/397_397_397",
+      "heading": "Verordnung vom 22. Januar 1992 über eine sparsame und rationelle Energienutzung (Energienutzungsverordnung, ENV)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.010.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/764",
+      "heading": "Verordnung des UVEK vom 1. November 2017 über den Herkunftsnachweis und die Stromkennzeichnung (HKSV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2011/472",
+      "heading": "Verordnung des UVEK vom 5. Juli 2011 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.014.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2016/168",
+      "heading": "Verordnung des UVEK vom 11. März 2016 über die Berechnung der anrechenbaren Kosten von betrieblichen Sanierungsmassnahmen bei Wasserkraftwerken (VKSWk)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1994/2133_2133_2133",
+      "heading": "Verordnung vom 29. August 1994 über das energietechnische Prüfverfahren für Drucker",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1994/2140_2140_2140",
+      "heading": "Verordnung vom 29. August 1994 über das energietechnische Prüfverfahren für Heim-Videorecorder",
+      "in_force": ""
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_46",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_75",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_73",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45_c",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45_d",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_76",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_77",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_78",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_75_a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_75_b",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_75_c",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 45a Abs. 1 des Energiegesetzes (EnG) muss bei Neubauten mit einer anrechenbaren Gebäudefläche von mehr als 300 m2 auf den Dächern oder an den Fassaden eine Solaranlage erstellt werden. Nach Art. 45a Abs. 2 EnG sehen die Kantone Ausnahmen vor, insbesondere wenn die Erstellung einer Solaranlage anderen öffentlich-rechtlichen Vorschriften widerspricht oder technisch unmöglich oder wirtschaftlich unverhältnismässig ist. Zudem befreit Art. 45a Abs. 4 EnG jene Kantone von der Umsetzung dieser bundesrechtlichen Pflicht, die bereits vor dem 1. Januar 2023 Anforderungen zur Eigenstromerzeugung eingeführt haben, die mindestens den Mustervorschriften der Kantone im Energiebereich (MuKEn 2014) entsprechen.\", \"untersatz\": \"Obwohl ein Neubau die Flächenschwelle von 300 m2 überschreitet, entfällt die Installationspflicht in drei Hauptszenarien: Erstens, wenn spezifische Hindernisse wie Denkmalschutz, statische Probleme oder eine nachgewiesene wirtschaftliche Unrentabilität vorliegen. Zweitens, wenn das Gebäude in einem Kanton liegt, der aufgrund seiner bereits existierenden strengen Eigenstromvorschriften (MuKEn-Standard) vom Bundesrecht gemäss Art. 45a Abs. 4 EnG befreit ist. Drittens greift die Pflicht zeitlich nicht, wenn das Baugesuch gemäss Art. 75b EnG bereits vor dem 1. Januar 2023 eingereicht wurde.\", \"rechtsfolge\": \"In den genannten Fällen besteht keine rechtliche Verpflichtung zur Installation einer Solaranlage auf dem Dach oder an der Fassade des Neubaus, trotz Überschreitung der Flächenschwelle von 300 m2.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_45a\", \"text\": \"Art. 45a EnG: Erstellung von Solaranlagen bei Neubauten; Ausnahmen für Technik, Wirtschaftlichkeit und kantonale Autonomie.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 45a Abs. 2 EnG\", \"beschreibung\": \"Widerspruch zu anderen öffentlich-rechtlichen Vorschriften (z.B. Denkmalschutz, Brandschutz).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 45a Abs. 2 EnG\", \"beschreibung\": \"Technische Unmöglichkeit (z.B. mangelnde Statik oder extreme Verschattung).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 45a Abs. 2 EnG\", \"beschreibung\": \"Wirtschaftliche Unverhältnismässigkeit der Investition.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 45a Abs. 4 EnG\", \"beschreibung\": \"Befreiung von Kantonen mit MuKEn 2014-Standard per 01.01.2023.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 75b EnG\", \"beschreibung\": \"Zeitliche Schranke: Baugesuch eingereicht vor dem 01.01.2023.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.44
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung"
+      },
+      "cached": false,
+      "result_chars": 474,
+      "duration_s": 1.39
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.66
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 0.58
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 4.23
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "730.01"
+      },
+      "cached": false,
+      "result_chars": 2230,
+      "duration_s": 1.08
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": true,
+      "result_chars": 751,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": true,
+      "result_chars": 751,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 20563,
+      "duration_s": 0.39
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_45a"
+      },
+      "cached": false,
+      "result_chars": 748,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.73
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_45a"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 15.62
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 25382,
+      "duration_s": 0.29
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2022/543"
+      },
+      "cached": false,
+      "result_chars": 834,
+      "duration_s": 1.15
+    },
+    {
+      "tool": "explore_triples",
+      "arguments": {
+        "uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_45a"
+      },
+      "cached": false,
+      "result_chars": 1802,
+      "duration_s": 0.42
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 349,
+      "output_tokens": 195,
+      "total_tokens": 1046
+    },
+    "norm_finder": {
+      "input_tokens": 10172,
+      "output_tokens": 932,
+      "total_tokens": 12186
+    },
+    "rule_extractor": {
+      "input_tokens": 44406,
+      "output_tokens": 2046,
+      "total_tokens": 48624
+    },
+    "context_agent": {
+      "input_tokens": 50810,
+      "output_tokens": 1241,
+      "total_tokens": 54252
+    },
+    "scope_agent": {
+      "input_tokens": 76030,
+      "output_tokens": 4348,
+      "total_tokens": 82936
+    },
+    "synthesizer": {
+      "input_tokens": 4689,
+      "output_tokens": 953,
+      "total_tokens": 6441
+    },
+    "evaluator": {
+      "input_tokens": 1344,
+      "output_tokens": 116,
+      "total_tokens": 4355
+    }
+  }
+}

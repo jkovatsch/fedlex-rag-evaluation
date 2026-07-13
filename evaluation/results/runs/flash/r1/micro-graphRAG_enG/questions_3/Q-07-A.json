@@ -1,0 +1,127 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-07-A",
+  "level": "A",
+  "question": "Wie lange bekommen grosse Wasserkraftwerke noch eine finanzielle Unterstützung vom Bund?",
+  "timestamp": "2026-04-08T03:13:54.492256+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_38\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 135250,
+  "input_tokens": 134680,
+  "output_tokens": 570,
+  "total_duration_s": 24.553,
+  "total_tool_calls": 12,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_38"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_38"
+    }
+  ],
+  "answer": "Gemäss dem Energiegesetz (EnG) ist die finanzielle Unterstützung für grosse Wasserkraftwerke zeitlich befristet. Dabei muss zwischen der Marktprämie für bestehende Grosswasserkraftwerke und den Investitionsbeiträgen für neue oder erweiterte Anlagen unterschieden werden:\n\n1.  **Marktprämie:** Die Marktprämie für Elektrizität aus Grosswasserkraftanlagen (Anlagen mit einer Leistung von mehr als 10 MW), die ihre Energie am Markt unter den Gestehungskosten verkaufen müssen, wird gemäss Art. 38 Abs. 2 EnG **letztmals für das Jahr 2030** ausgerichtet.\n2.  **Investitionsbeiträge:** Für den Neubau oder die erhebliche Erweiterung/Erneuerung von Wasserkraftanlagen werden neue Verpflichtungen für Investitionsbeiträge längstens bis zum **31. Dezember 2035** eingegangen (Art. 38 Abs. 1 Bst. b Ziff. 2 EnG).\n\nArtikel: Art. 38\neId: art_38\nBegründung: Dieser Artikel regelt unter dem Titel «Auslaufen der Unterstützungen» explizit die Enddaten für die verschiedenen Fördermassnahmen, einschliesslich der Marktprämie (Abs. 2) und der Investitionsbeiträge (Abs. 1) für die Wasserkraft.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Wasserkraft Marktprämie",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Wasserkraft",
+      "hits": 74
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_30",
+      "found": true
+    },
+    {
+      "tool": "get_section_articles",
+      "section_eid": "chap_6",
+      "articles": [
+        "art_30",
+        "art_31",
+        "art_32",
+        "art_33",
+        "art_33_a",
+        "art_34"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_31",
+      "found": true
+    },
+    {
+      "tool": "search_text",
+      "query": "31. Dezember",
+      "hits": 0
+    },
+    {
+      "tool": "get_section_articles",
+      "section_eid": "chap_14",
+      "articles": [
+        "art_71_a",
+        "art_71_b",
+        "art_71_c",
+        "art_72",
+        "art_73",
+        "art_74",
+        "art_75",
+        "art_75_a",
+        "art_75_b",
+        "art_75_c",
+        "art_75_d",
+        "art_76",
+        "art_77"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_73",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_36",
+      "found": true
+    },
+    {
+      "tool": "search_text",
+      "query": "2030",
+      "hits": 5
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_38",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_38",
+      "articles": [
+        "art_38"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r4",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-21-C",
+  "level": "C",
+  "question": "muss die schweiz mer strom oder mer gesamtenergie einsparen bis 2050?",
+  "timestamp": "2026-04-08T13:39:48.987669+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_3\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 14554,
+  "input_tokens": 14381,
+  "output_tokens": 173,
+  "total_duration_s": 2.157,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_3"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_1",
+      "distance": 0.2218
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_3",
+      "distance": 0.2349
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_46_a",
+      "distance": 0.237
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_8",
+      "distance": 0.2569
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_2",
+      "distance": 0.2696
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_50",
+      "distance": 0.2786
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_5",
+      "distance": 0.2806
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_46",
+      "distance": 0.2862
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_8",
+      "distance": 0.2915
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_46_b",
+      "distance": 0.2981
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) müssen sowohl der Energieverbrauch als auch der Elektrizitätsverbrauch gesenkt werden. Die Zielvorgaben für das Jahr 2050 im Vergleich zum Stand im Jahr 2000 lauten gemäss **Art. 3**:\n\n*   **Gesamtenergieverbrauch:** Dieser ist bis zum Jahr 2050 um **53 Prozent** zu senken (**Art. 3 Abs. 1**).\n*   **Elektrizitätsverbrauch:** Dieser ist bis zum Jahr 2050 um **5 Prozent** zu senken (**Art. 3 Abs. 2**).\n\nDie Schweiz muss somit prozentual gesehen eine deutlich stärkere Senkung beim Gesamtenergieverbrauch (53 %) als beim Elektrizitätsverbrauch (5 %) erreichen.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

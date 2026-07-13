@@ -1,0 +1,88 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-18-B",
+  "level": "B",
+  "question": "Für welche drei Fälle gilt der grundsätzliche Ausschluss von neuen Anlagen zur Nutzung erneuerbarer Energien in Biotopen von nationaler Bedeutung nicht?",
+  "timestamp": "2026-04-08T07:44:46.763081+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 464331,
+  "input_tokens": 464061,
+  "output_tokens": 270,
+  "total_duration_s": 13.577,
+  "total_tool_calls": 9,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "answer": "Artikel: Art. 12\neId: art_12\nBegründung: Artikel 12 Absatz 2bis regelt den Ausschluss von neuen Anlagen zur Nutzung erneuerbarer Energien in Biotopen von nationaler Bedeutung und nennt unter den Buchstaben a, b und c die drei Ausnahmefälle, in denen dieser Ausschluss nicht gilt.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Biotope von nationaler Bedeutung Ausschluss erneuerbare Energien",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Biotope nationaler Bedeutung Anlagen erneuerbare Energien",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Biotope nationaler Bedeutung",
+      "hits": 0
+    },
+    {
+      "tool": "get_document_structure",
+      "total_nodes": 780
+    },
+    {
+      "tool": "search_text",
+      "query": "Biotope nationaler Bedeutung Anlagen",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Ausschluss Anlagen erneuerbare Energien",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Anlagen erneuerbare Energien Biotope",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Biotope",
+      "hits": 11
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_12",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

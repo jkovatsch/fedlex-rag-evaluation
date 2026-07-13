@@ -1,0 +1,167 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r3",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-07-A",
+  "level": "A",
+  "question": "Bis zu welchem Jahr wird die Marktprämie für Elektrizität aus Grosswasserkraftanlagen letztmals ausgerichtet?",
+  "timestamp": "2026-04-08T16:59:41.700392+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.25,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_38\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 43183,
+  "input_tokens": 39902,
+  "output_tokens": 3281,
+  "total_duration_s": 55.7,
+  "total_tool_calls": 10,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_38"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_38",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 38 Abs. 2 des Energiegesetzes (EnG) vom 30. September 2016 (SR 730.0) können ab dem 1. Januar des sechsten Jahres nach Inkrafttreten des Gesetzes keine Marktprämien nach Art. 30 EnG mehr ausgerichtet werden.\", \"untersatz\": \"Das Energiegesetz ist am 1. Januar 2018 in Kraft getreten. Das sechste Jahr nach Inkrafttreten beginnt somit am 1. Januar 2024. Nach dieser Bestimmung endet die Berechtigung zur Ausrichtung der Marktprämie für Elektrizität aus Grosswasserkraftanlagen mit Ablauf des Jahres 2023.\", \"rechtsfolge\": \"Die Marktprämie konnte letztmals für das Kalenderjahr 2023 ausgerichtet werden. Ab dem 1. Januar 2024 besteht kein Anspruch mehr auf die Marktprämie.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_38\", \"text\": \"Art. 38 Abs. 2 EnG: Nach Ablauf des fünften Jahres nach Inkrafttreten dieses Gesetzes können keine Marktprämien mehr ausgerichtet werden.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 38 Abs. 2 EnG\", \"beschreibung\": \"Zeitliche Befristung der Ausrichtung der Marktprämie auf maximal fünf Jahre nach Inkrafttreten des Energiegesetzes (bis 31. Dezember 2023).\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 3.74
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 3.28
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.63
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_38"
+      },
+      "cached": false,
+      "result_chars": 407,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_30"
+      },
+      "cached": false,
+      "result_chars": 145,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.49
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 352,
+      "output_tokens": 141,
+      "total_tokens": 493
+    },
+    "norm_finder": {
+      "input_tokens": 6440,
+      "output_tokens": 461,
+      "total_tokens": 6901
+    },
+    "rule_extractor": {
+      "input_tokens": 8848,
+      "output_tokens": 782,
+      "total_tokens": 9630
+    },
+    "context_agent": {
+      "input_tokens": 16913,
+      "output_tokens": 706,
+      "total_tokens": 17619
+    },
+    "scope_agent": {
+      "input_tokens": 4218,
+      "output_tokens": 674,
+      "total_tokens": 4892
+    },
+    "synthesizer": {
+      "input_tokens": 2223,
+      "output_tokens": 424,
+      "total_tokens": 2647
+    },
+    "evaluator": {
+      "input_tokens": 908,
+      "output_tokens": 93,
+      "total_tokens": 1001
+    }
+  }
+}

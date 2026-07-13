@@ -1,0 +1,197 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r2",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-14-B",
+  "level": "B",
+  "question": "Wofür wird das Geld aus dem Stromzuschlag eigentlich verwendet?",
+  "timestamp": "2026-04-08T13:40:33.881199+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.4286,
+  "precision_art": 0.1429,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_35\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 56037,
+  "input_tokens": 51674,
+  "output_tokens": 4363,
+  "total_duration_s": 68.4,
+  "total_tool_calls": 13,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "734.7",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_28",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_36",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 35 Abs. 1 und 2 EnG (SR 730.0) erhebt die Vollzugsstelle einen Zuschlag auf die Übertragungsnetzkosten, um Massnahmen zur Förderung der erneuerbaren Energien, Marktprämien für Grosswasserkraftwerke, die Deckung von Vollzugskosten sowie die Kosten des Bundesamtes für Energie zu finanzieren.\", \"untersatz\": \"Die Verwendung des Netzzuschlags (Stromzuschlag) ist auf die gesetzlich enumerativ aufgeführten Zwecke beschränkt. Er dient der Finanzierung von Investitionsbeiträgen, Einspeisevergütungen, Marktprämien für Grosswasserkraft sowie der Administration des Vollzugssystems durch die zuständigen Behörden (BFE und Vollzugsstelle).\", \"rechtsfolge\": \"Die eingenommenen Mittel fliessen in den Netzzuschlagsfonds und dürfen ausschliesslich für die in Art. 35 Abs. 2 EnG definierten Zwecke verwendet werden, wobei für einzelne Kategorien spezifische Höchstanteile gemäss Art. 36 EnG sowie eine Gesamtobergrenze von 2,3 Rappen pro Kilowattstunde gemäss Art. 35 Abs. 3 EnG gelten.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_35\", \"text\": \"Erhebung des Netzzuschlags und Verwendungszwecke.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_36\", \"text\": \"Höchstanteile am Netzzuschlag.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 35 Abs. 3 EnG\", \"beschreibung\": \"Maximale Obergrenze des Zuschlags von 2,3 Rappen pro Kilowattstunde.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 36 Abs. 1 EnG\", \"beschreibung\": \"Spezifische Höchstanteile am Netzzuschlag für einzelne Förderinstrumente (z.B. 0,1 Rappen für wettbewerbliche Ausschreibungen).\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsgesetz"
+      },
+      "cached": false,
+      "result_chars": 201,
+      "duration_s": 2.9
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.91
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 803,
+      "duration_s": 0.82
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.8
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.31
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_35"
+      },
+      "cached": false,
+      "result_chars": 893,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_36"
+      },
+      "cached": false,
+      "result_chars": 407,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.19
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 342,
+      "output_tokens": 207,
+      "total_tokens": 549
+    },
+    "norm_finder": {
+      "input_tokens": 5487,
+      "output_tokens": 610,
+      "total_tokens": 6097
+    },
+    "rule_extractor": {
+      "input_tokens": 4686,
+      "output_tokens": 1139,
+      "total_tokens": 5825
+    },
+    "context_agent": {
+      "input_tokens": 32039,
+      "output_tokens": 745,
+      "total_tokens": 32784
+    },
+    "scope_agent": {
+      "input_tokens": 5308,
+      "output_tokens": 972,
+      "total_tokens": 6280
+    },
+    "synthesizer": {
+      "input_tokens": 2741,
+      "output_tokens": 597,
+      "total_tokens": 3338
+    },
+    "evaluator": {
+      "input_tokens": 1071,
+      "output_tokens": 93,
+      "total_tokens": 1164
+    }
+  }
+}

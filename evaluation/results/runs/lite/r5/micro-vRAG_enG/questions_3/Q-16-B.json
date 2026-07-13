@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r5",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-16-B",
+  "level": "B",
+  "question": "Unter welchen Voraussetzungen bekommt ein Unternehmen den bezahlten Stromzuschlag zurückerstattet?",
+  "timestamp": "2026-04-08T13:43:49.174305+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_40\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 14383,
+  "input_tokens": 13762,
+  "output_tokens": 621,
+  "total_duration_s": 5.116,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_40"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_2",
+      "distance": 0.2353
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_40",
+      "distance": 0.2517
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_39",
+      "distance": 0.26
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.2665
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_75",
+      "distance": 0.318
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_42",
+      "distance": 0.3187
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.3222
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_1",
+      "distance": 0.3227
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "distance": 0.3237
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_41",
+      "distance": 0.3288
+    }
+  ],
+  "answer": "Gemäss dem Energiegesetz (EnG) haben Endverbraucherinnen und Endverbraucher unter folgenden Voraussetzungen Anspruch auf eine Rückerstattung des Netzzuschlags:\n\n### 1. Stromintensität (Art. 39)\n*   **Vollständige Rückerstattung:** Wenn die Elektrizitätskosten mindestens **10 Prozent** der Bruttowertschöpfung ausmachen.\n*   **Teilweise Rückerstattung:** Wenn die Elektrizitätskosten mindestens **5 Prozent**, aber weniger als 10 Prozent der Bruttowertschöpfung ausmachen. Der Betrag richtet sich nach dem Verhältnis zwischen Elektrizitätskosten und Bruttowertschöpfung.\n*   **Ausschluss:** Keinen Anspruch haben Endverbraucher, die überwiegend eine gesetzlich oder vertraglich übertragene öffentlich-rechtliche Aufgabe wahrnehmen (Ausnahme: Betrieb von Grossforschungsanlagen in Forschungseinrichtungen mit nationaler Bedeutung).\n\n### 2. Formelle Voraussetzungen (Art. 40)\nDer Netzzuschlag wird nur zurückerstattet, wenn:\n*   **a.** sich die Endverbraucherin oder der Endverbraucher in einer **Zielvereinbarung** mit dem Bund dazu verpflichtet hat, die Energieeffizienz zu steigern;\n*   **b.** regelmässig über die Einhaltung der Zielvereinbarung Bericht erstattet wird;\n*   **c.** für das betreffende Geschäftsjahr ein **Gesuch** gestellt wird;\n*   **d.** der Rückerstattungsbetrag im betreffenden Geschäftsjahr mindestens **20 000 Franken** beträgt.\n\n### 3. Anforderungen an die Zielvereinbarung (Art. 41)\n*   Die Zielvereinbarung muss spätestens in dem Geschäftsjahr abgeschlossen worden sein, für das die Rückerstattung beantragt wird.\n*   Sie muss wirtschaftlich tragbare Massnahmen zur sparsamen und effizienten Energienutzung umfassen.\n*   Die Einhaltung der Zielvereinbarung wird durch das BFE überprüft; die Unterlagen müssen zur Verfügung gestellt und Zutritt zu den Einrichtungen gewährt werden.\n*   Bei Nichteinhaltung der Verpflichtungen entfällt der Anspruch, und bereits erhaltene Rückerstattungen müssen zurückbezahlt werden.\n\n### 4. Härtefallregelung (Art. 42)\nDer Bundesrat kann in Härtefällen auch für andere Endverbraucher, die nicht die Kriterien nach Art. 39 erfüllen, eine teilweise Rückerstattung vorsehen, sofern sie durch den Netzzuschlag in ihrer Wettbewerbsfähigkeit erheblich beeinträchtigt würden.\n\n### 5. Verfahren (Art. 43)\nDas Verfahren sowie die Frist zur Einreichung des Gesuchs werden durch den Bundesrat geregelt. Zudem können Gebühren für Dienstleistungen im Zusammenhang mit der Rückerstattung erhoben werden (Art. 61).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

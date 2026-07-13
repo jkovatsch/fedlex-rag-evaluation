@@ -1,0 +1,38 @@
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP2
+  System:     macro-graphRAG
+  Modell:     gemini-3.1-flash-lite-preview (lite)
+  Datensatz:  enG (30 Fragen)
+  Run-ID:     macro-graphRAG_enG_lite_r1
+════════════════════════════════════════════════════════════
+
+  [1/30] Q-01-A: ⏭ übersprungen (existiert bereits)
+  [2/30] Q-02-A: ⏭ übersprungen (existiert bereits)
+  [3/30] Q-03-A: ⏭ übersprungen (existiert bereits)
+  [4/30] Q-04-A: ⏭ übersprungen (existiert bereits)
+  [5/30] Q-05-A: ⏭ übersprungen (existiert bereits)
+  [6/30] Q-06-A: ⏭ übersprungen (existiert bereits)
+  [7/30] Q-07-A: Bis zu welchem Jahr wird die Marktprämie für Elektrizität au... ./macro-graphRAG-fedlex/src/agents/planner.py:76: UserWarning: Interactions usage is experimental and may change in future versions.
+  interaction = client.interactions.create(
+✅ 97.0s 77,267tok  recall=1.00 (1/1 Normen)
+  [8/30] Q-08-A: Wie hoch ist die maximale Busse für vorsätzliche Übertretung... ✅ 64.1s 51,892tok  recall=1.00 (1/1 Normen)
+  [9/30] Q-09-A: Welche Endverbraucherinnen und Endverbraucher erhalten den b... ✅ 70.1s 52,795tok  recall=1.00 (1/1 Normen)
+  [10/30] Q-10-A: Für welche Anlagenkategorien gilt die Pflicht zur Abnahme un... ✅ 73.4s 58,055tok  recall=1.00 (1/1 Normen)
+  [11/30] Q-11-B: Nennen Sie die drei Hauptziele, die mit dem Energiegesetz ge... Traceback (most recent call last):
+  File "./evaluation/experiment/macro_graphRAG/run_exp_enG.py", line 32, in <module>
+    main()
+    ~~~~^^
+  File "./evaluation/experiment/macro_graphRAG/run_exp_enG.py", line 28, in main
+    run_experiment(system=SYSTEM, dataset="enG", model_key=args.model,
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                   run_id=run_id, questions_file=qf)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./evaluation/experiment/run.py", line 667, in run_experiment
+    result = future.result(timeout=QUESTION_TIMEOUT_S)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/_base.py", line 451, in result
+    self._condition.wait(timeout)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/threading.py", line 363, in wait
+    gotit = waiter.acquire(True, timeout)
+KeyboardInterrupt

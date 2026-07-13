@@ -1,0 +1,88 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-11-B",
+  "level": "B",
+  "question": "Was will die Schweiz mit ihrer Energiepolitik grundsätzlich erreichen?",
+  "timestamp": "2026-04-08T10:11:13.365048+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_1\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 27399,
+  "input_tokens": 27151,
+  "output_tokens": 248,
+  "total_duration_s": 11.033,
+  "total_tool_calls": 7,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_1"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_1"
+    }
+  ],
+  "answer": "Artikel: Art. 1\neId: art_1\nBegründung: Dieser Artikel legt den Zweck des Energiegesetzes fest. Die Schweiz strebt demnach eine ausreichende, breit gefächerte, sichere, wirtschaftliche und umweltverträgliche Energieversorgung an. Zu den Kernzielen gehören die sparsame und effiziente Energienutzung sowie der Übergang zu einer Energieversorgung, die verstärkt auf erneuerbaren Energien basiert.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Zweck",
+      "hits": 18
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_1",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_1",
+      "articles": [
+        "art_1"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_2",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_3",
+      "found": true
+    },
+    {
+      "tool": "get_section_articles",
+      "section_eid": "chap_1",
+      "articles": [
+        "art_1",
+        "art_2",
+        "art_2_a",
+        "art_3",
+        "art_4",
+        "art_5"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_5",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,71 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r2",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-19-B",
+  "level": "B",
+  "question": "Wie lautet die Formel für die Einspeiseprämie bei der Direktvermarktung von Elektrizität aus erneuerbaren Energien und welche Konsequenz ergibt sich, wenn der Referenz-Marktpreis den Vergütungssatz übersteigt?",
+  "timestamp": "2026-04-08T13:28:37.362541+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_21\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 11648,
+  "input_tokens": 11419,
+  "output_tokens": 229,
+  "total_duration_s": 7.184,
+  "total_tool_calls": 5,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_21"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_21"
+    }
+  ],
+  "answer": "Artikel: Art. 21\neId: art_21\nBegründung: Artikel 21 Absatz 4 definiert die Einspeiseprämie als Differenz zwischen dem Vergütungssatz und dem Referenz-Marktpreis. Absatz 5 regelt die Konsequenz, wenn der Referenz-Marktpreis den Vergütungssatz übersteigt: Der übersteigende Teil steht dem Netzzuschlagsfonds zu.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Direktvermarktung Einspeiseprämie Referenz-Marktpreis",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Direktvermarktung Elektrizität erneuerbare Energien",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Einspeiseprämie",
+      "hits": 13
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_21",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_21",
+      "articles": [
+        "art_21"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

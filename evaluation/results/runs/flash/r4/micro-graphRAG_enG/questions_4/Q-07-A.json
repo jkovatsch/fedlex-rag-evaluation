@@ -1,0 +1,64 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-07-A",
+  "level": "A",
+  "question": "bis wan bekommen grosse wasserkraftwerke noch förderung?",
+  "timestamp": "2026-04-08T10:15:52.818896+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_38\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 26111,
+  "input_tokens": 25895,
+  "output_tokens": 216,
+  "total_duration_s": 11.386,
+  "total_tool_calls": 4,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_38"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_38"
+    }
+  ],
+  "answer": "Artikel: Art. 38\neId: art_38\nBegründung: Dieser Artikel regelt das Auslaufen der verschiedenen Unterstützungsmassnahmen. In Absatz 2 wird explizit festgelegt, dass die Marktprämie für Grosswasserkraftanlagen (gemäss Art. 30) letztmals für das Jahr 2030 ausgerichtet wird. Für neue Verpflichtungen bei Investitionsbeiträgen oder der gleitenden Marktprämie (die auch für Wasserkraft gelten können) liegt die Frist gemäss Absatz 1 Buchstabe b beim Jahr 2036.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Wasserkraft Förderung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Marktprämie",
+      "hits": 52
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_38",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_30",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r2",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-01-A",
+  "level": "A",
+  "question": "Warum gibt es eigentlich ein Energiegesetz in der Schweiz?",
+  "timestamp": "2026-04-08T13:24:59.193504+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_1\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 20227,
+  "input_tokens": 19976,
+  "output_tokens": 251,
+  "total_duration_s": 2.967,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_1"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_1",
+      "distance": 0.217
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_1",
+      "distance": 0.225
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_1",
+      "distance": 0.2341
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_8",
+      "distance": 0.2371
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2",
+      "distance": 0.2445
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_6",
+      "distance": 0.2528
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_9/sec_1",
+      "distance": 0.2579
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_9",
+      "distance": 0.2584
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_8",
+      "distance": 0.2691
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_46_a",
+      "distance": 0.2767
+    }
+  ],
+  "answer": "Das Energiegesetz (EnG, SR 730.0) hat gemäss **Art. 1** den Zweck, zu einer ausreichenden, breit gefächerten, sicheren, wirtschaftlichen und umweltverträglichen Energieversorgung der Schweiz beizutragen.\n\nDabei verfolgt das Gesetz konkret folgende Ziele:\n\n*   **Sicherstellung der Versorgung:** Die Bereitstellung und Verteilung von Energie soll wirtschaftlich und umweltverträglich erfolgen (**Art. 1 Abs. 2 lit. a**).\n*   **Effizienz:** Die Förderung einer sparsamen und effizienten Energienutzung (**Art. 1 Abs. 2 lit. b**).\n*   **Energiewende:** Der Übergang hin zu einer Energieversorgung, die stärker auf erneuerbaren Energien basiert, insbesondere auf einheimischen erneuerbaren Energien (**Art. 1 Abs. 2 lit. c**).\n\nZudem legt das Gesetz in **Art. 6 Abs. 2** fest, dass die Energieversorgung zwar Sache der Energiewirtschaft ist, Bund und Kantone jedoch die notwendigen Rahmenbedingungen schaffen müssen, damit diese Aufgabe im Gesamtinteresse optimal erfüllt werden kann.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,98 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r3",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-15-B",
+  "level": "B",
+  "question": "was muss ein stromversorger seinen kunden sagen und aufschreiben?",
+  "timestamp": "2026-04-08T09:52:19.017953+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_9\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 65693,
+  "input_tokens": 65395,
+  "output_tokens": 298,
+  "total_duration_s": 19.247,
+  "total_tool_calls": 10,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_9"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_9"
+    }
+  ],
+  "answer": "Artikel: Art. 9\neId: art_9\nBegründung: Dieser Artikel regelt die Kennzeichnungspflicht für Stromlieferanten. Gemäss Absatz 3 müssen Unternehmen, die Endverbraucher mit Elektrizität beliefern, eine Elektrizitätsbuchhaltung führen und ihre Kunden über die Menge, die eingesetzten Energieträger (z. B. Solar, Wind, Kernkraft) sowie den Produktionsort des gelieferten Stroms informieren.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Information",
+      "hits": 31
+    },
+    {
+      "tool": "search_text",
+      "query": "Bekanntgabe",
+      "hits": 3
+    },
+    {
+      "tool": "search_text",
+      "query": "Rechnung",
+      "hits": 36
+    },
+    {
+      "tool": "search_text",
+      "query": "Deklaration",
+      "hits": 5
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_9",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_59",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_6",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_9",
+      "articles": [
+        "art_9"
+      ]
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_59",
+      "articles": [
+        "art_59"
+      ]
+    },
+    {
+      "tool": "search_text",
+      "query": "Transparenz",
+      "hits": 5
+    }
+  ],
+  "usage_by_agent": {}
+}

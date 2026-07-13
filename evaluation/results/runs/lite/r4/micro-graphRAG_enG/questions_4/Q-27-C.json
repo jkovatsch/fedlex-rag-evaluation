@@ -1,0 +1,114 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r4",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-27-C",
+  "level": "C",
+  "question": "was passirt wenn man schon baut befor man die fördergelder genehmigt bekommt?",
+  "timestamp": "2026-04-08T14:22:09.055565+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 4,
+  "recall": 0.0,
+  "precision_law": 0.0,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 77014,
+  "input_tokens": 76655,
+  "output_tokens": 359,
+  "total_duration_s": 17.963,
+  "total_tool_calls": 15,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_28"
+    }
+  ],
+  "sources": [],
+  "answer": "⚠️ Max turns erreicht.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Förderung Baubeginn genehmigt",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Förderung Baubeginn",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Investitionsbeiträge Baubeginn",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Investitionsbeiträge",
+      "hits": 37
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_29",
+      "found": true
+    },
+    {
+      "tool": "search_text",
+      "query": "Baubeginn vor Gesuch Investitionsbeitrag",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "\"vor dem Gesuch\" Investitionsbeitrag",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "\"vor der Einreichung\" Investitionsbeitrag",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "\"vor der Genehmigung\" Investitionsbeitrag",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "\"Baubeginn\" Investitionsbeitrag",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "\"vor der Zusicherung\" Investitionsbeitrag",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "\"vor der Verfügung\" Investitionsbeitrag",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "\"vor der Einreichung des Gesuchs\"",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "\"vor der Einreichung\"",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "\"vor dem Baubeginn\"",
+      "hits": 0
+    }
+  ],
+  "usage_by_agent": {}
+}

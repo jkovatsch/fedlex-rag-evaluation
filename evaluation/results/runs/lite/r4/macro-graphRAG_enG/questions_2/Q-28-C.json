@@ -1,0 +1,305 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-28-C",
+  "level": "C",
+  "question": "Was ist der zentrale Unterschied zwischen der Förderung von Massnahmen zur Nutzung erneuerbarer Energien durch den Bund in Form von jährlichen Globalbeiträgen an die Kantone und Finanzhilfen an Einzelprojekte, und unter welchen Bedingungen werden in der Regel Finanzhilfen an Einzelprojekte gewährt?",
+  "timestamp": "2026-04-08T22:41:57.092443+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.7143,
+  "precision_art": 0.1429,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_51\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 174881,
+  "input_tokens": 161887,
+  "output_tokens": 12994,
+  "total_duration_s": 226.7,
+  "total_tool_calls": 38,
+  "loops": 3,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_51"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_34",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_51",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_48",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Der Bund kann Massnahmen zur Nutzung erneuerbarer Energien nach Artikel 50 EnG durch jährliche Globalbeiträge an die Kantone oder durch Finanzhilfen an Einzelprojekte fördern (Art. 51 Abs. 1 EnG). Finanzhilfen an Einzelprojekte werden dabei nur ausnahmsweise gewährt, sofern das Projekt von exemplarischer Bedeutung ist (lit. a) oder Teil eines Programms des Bundes zur Markteinführung neuer Technologien ist (lit. b).\", \"untersatz\": \"Die Subsumtion ergibt, dass die Förderform systemisch determiniert ist. Bei Massnahmen gemäss Art. 50 EnG besteht ein Grundsatz der Globalbeiträge. Die Finanzhilfe an ein Einzelprojekt stellt als Ausnahme eine besondere Förderform dar, die zwingend das Vorliegen einer exemplarischen Bedeutung oder die Einbettung in ein spezifisches Markteinführungsprogramm des Bundes verlangt.\", \"rechtsfolge\": \"Der Bund richtet entweder Globalbeiträge an Kantone zur Umsetzung ihrer Programme oder Finanzhilfen an Einzelprojekte aus, sofern die in Art. 51 Abs. 1 lit. a oder b EnG normierten Ausnahmevoraussetzungen erfüllt sind.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_51\", \"text\": \"Art. 51 EnG regelt die Finanzhilfen und Globalbeiträge des Bundes für Massnahmen nach den Artikeln 47, 48 und 50.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 51 Abs. 1 lit. a und b EnG\", \"beschreibung\": \"Finanzhilfen an Einzelprojekte bei Massnahmen nach Art. 50 EnG nur bei exemplarischer Bedeutung oder Teilnahme an einem Markteinführungsprogramm.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 51 Abs. 3 EnG\", \"beschreibung\": \"Für Massnahmen nach Art. 49 Abs. 1 EnG gelten die Bestimmungen des FIFG.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.7
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.12
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 1.55
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.54
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.43
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.36
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_51"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_52"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.24
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.43
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.44
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_51"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_52"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_51"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_51"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 15.77
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 1766,
+      "output_tokens": 882,
+      "total_tokens": 2648
+    },
+    "norm_finder": {
+      "input_tokens": 21222,
+      "output_tokens": 1540,
+      "total_tokens": 22762
+    },
+    "rule_extractor": {
+      "input_tokens": 60054,
+      "output_tokens": 3875,
+      "total_tokens": 63929
+    },
+    "context_agent": {
+      "input_tokens": 54654,
+      "output_tokens": 1949,
+      "total_tokens": 56603
+    },
+    "scope_agent": {
+      "input_tokens": 13559,
+      "output_tokens": 2319,
+      "total_tokens": 15878
+    },
+    "synthesizer": {
+      "input_tokens": 7485,
+      "output_tokens": 1590,
+      "total_tokens": 9075
+    },
+    "evaluator": {
+      "input_tokens": 3147,
+      "output_tokens": 839,
+      "total_tokens": 3986
+    }
+  }
+}

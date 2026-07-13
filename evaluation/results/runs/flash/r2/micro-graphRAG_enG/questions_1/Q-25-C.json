@@ -1,0 +1,76 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r2",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-25-C",
+  "level": "C",
+  "question": "Erläutern Sie den Unterschied zwischen der Abnahme- und Vergütungspflicht und der Teilnahme am Einspeisevergütungssystem in Bezug auf die Art der Vergütung.",
+  "timestamp": "2026-04-08T07:55:10.195808+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 30418,
+  "input_tokens": 29806,
+  "output_tokens": 612,
+  "total_duration_s": 20.634,
+  "total_tool_calls": 6,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "answer": "Der Unterschied zwischen der Abnahme- und Vergütungspflicht und der Teilnahme am Einspeisevergütungssystem liegt primär in der Art der Preisbildung und dem zahlungspflichtigen Akteur:\n\n1.  **Abnahme- und Vergütungspflicht (Art. 15 EnG):** Hier ist der lokale **Netzbetreiber** verpflichtet, die Elektrizität abzunehmen. Die Vergütung richtet sich nach dem **vierteljährlich gemittelten Marktpreis** zum Zeitpunkt der Einspeisung (Art. 15 Abs. 1<sup>bis</sup>). Für kleine Anlagen (< 150 kW) legt der Bundesrat zudem Minimalvergütungen fest, die sich an der Amortisation orientieren.\n2.  **Einspeisevergütungssystem (Art. 19 ff. EnG):** Hier vermarkten die Produzenten ihren Strom in der Regel selbst (**Direktvermarktung**). Die Vergütung besteht aus dem am Markt erzielten Erlös plus einer **Einspeiseprämie** (Art. 21 Abs. 3). Diese Prämie entspricht der Differenz zwischen einem festgesetzten Vergütungssatz (Gestehungskosten einer Referenzanlage) und dem Referenz-Marktpreis (Art. 21 Abs. 4). Die Mittel stammen aus dem Netzzuschlagsfonds, nicht direkt vom Netzbetreiber.\n\nGemäss Art. 15 Abs. 4 schliessen sich die beiden Systeme aus: Solange ein Produzent am Einspeisevergütungssystem teilnimmt, gilt die allgemeine Abnahme- und Vergütungspflicht des Netzbetreibers für ihn nicht.\n\nArtikel: Art. 15\neId: art_15\nBegründung: Dieser Artikel regelt die allgemeine Abnahme- und Vergütungspflicht der Netzbetreiber und grenzt diese in Absatz 4 explizit vom Einspeisevergütungssystem nach Artikel 19 ab. Zudem definiert er in den Absätzen 1bis und 1ter die Art der Vergütung (Marktpreis/Minimalvergütung) für die allgemeine Pflicht.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Abnahme- und Vergütungspflicht",
+      "hits": 3
+    },
+    {
+      "tool": "search_text",
+      "query": "Einspeisevergütungssystem",
+      "hits": 50
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_15",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_19",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_21",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_15",
+      "articles": [
+        "art_15"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

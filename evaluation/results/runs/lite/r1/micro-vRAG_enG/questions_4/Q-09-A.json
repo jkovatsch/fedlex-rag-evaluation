@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-09-A",
+  "level": "A",
+  "question": "welche firmen kriegen den netz zuschlag zurük?",
+  "timestamp": "2026-04-08T07:39:28.003634+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_39\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 13933,
+  "input_tokens": 13405,
+  "output_tokens": 528,
+  "total_duration_s": 4.184,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_39"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.2765
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "distance": 0.2844
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_2",
+      "distance": 0.2912
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_39",
+      "distance": 0.2926
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.3053
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_40",
+      "distance": 0.3107
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_1",
+      "distance": 0.3165
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_42",
+      "distance": 0.325
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_61",
+      "distance": 0.3348
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_75",
+      "distance": 0.3385
+    }
+  ],
+  "answer": "Gemäss dem Energiegesetz (EnG) haben Endverbraucherinnen und Endverbraucher einen Anspruch auf Rückerstattung des bezahlten Netzzuschlags, wenn sie bestimmte Voraussetzungen erfüllen. Es handelt sich dabei nicht um \"Firmen\" im allgemeinen Sinne, sondern um Endverbraucherinnen und Endverbraucher, die eine hohe Stromintensität aufweisen.\n\nDie massgeblichen Bestimmungen sind:\n\n**1. Anspruchsberechtigung (Art. 39 EnG):**\n*   **Vollständige Rückerstattung:** Endverbraucherinnen und Endverbraucher, deren Elektrizitätskosten mindestens **10 Prozent** ihrer Bruttowertschöpfung ausmachen.\n*   **Teilweise Rückerstattung:** Endverbraucherinnen und Endverbraucher, deren Elektrizitätskosten mindestens **5 Prozent**, aber weniger als **10 Prozent** ihrer Bruttowertschöpfung ausmachen. Der Betrag richtet sich nach dem Verhältnis zwischen Elektrizitätskosten und Bruttowertschöpfung.\n\n**2. Ausschlusskriterien (Art. 39 Abs. 3 EnG):**\nKeinen Anspruch haben Endverbraucherinnen oder Endverbraucher des öffentlichen oder privaten Rechts, die überwiegend eine ihnen gesetzlich oder vertraglich übertragene **öffentlich-rechtliche Aufgabe** wahrnehmen.\n*   *Ausnahme:* Diese erhalten den Netzzuschlag zurückerstattet, wenn sie ihn für den Betrieb von **Grossforschungsanlagen** in Forschungseinrichtungen mit nationaler Bedeutung bezahlt haben (die entsprechenden Anlagen werden vom Bundesrat bezeichnet).\n\n**3. Weitere Voraussetzungen (Art. 40 EnG):**\nDie Rückerstattung erfolgt nur, wenn:\n*   eine **Zielvereinbarung** mit dem Bund zur Steigerung der Energieeffizienz abgeschlossen wurde;\n*   regelmässig über die Einhaltung der Zielvereinbarung Bericht erstattet wird;\n*   für das betreffende Geschäftsjahr ein **Gesuch** gestellt wird;\n*   der Rückerstattungsbetrag im betreffenden Geschäftsjahr mindestens **20 000 Franken** beträgt.\n\n**4. Härtefallregelung (Art. 42 EnG):**\nDer Bundesrat kann in Härtefällen auch für andere Endverbraucherinnen und Endverbraucher, die nicht unter Artikel 39 fallen, eine teilweise Rückerstattung vorsehen, sofern sie durch den Netzzuschlag in ihrer Wettbewerbsfähigkeit erheblich beeinträchtigt würden.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

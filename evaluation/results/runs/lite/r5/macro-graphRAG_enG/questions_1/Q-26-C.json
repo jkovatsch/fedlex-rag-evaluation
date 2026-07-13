@@ -1,0 +1,307 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-26-C",
+  "level": "C",
+  "question": "Unter welcher Bedingung können Mieter und Pächter zu einem späteren Zeitpunkt den Anspruch auf Grundversorgung durch den Netzbetreiber noch geltend machen, nachdem ein Zusammenschluss zum Eigenverbrauch (ZEV) eingeführt wurde?",
+  "timestamp": "2026-04-09T02:44:12.742984+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.3333,
+  "precision_art": 0.1667,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_17\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 170668,
+  "input_tokens": 158355,
+  "output_tokens": 12313,
+  "total_duration_s": 198.5,
+  "total_tool_calls": 32,
+  "loops": 3,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_6",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 17 Abs. 3 des Energiegesetzes (EnG) vom 30. September 2016 (SR 730.0) können Mieterinnen und Mieter oder Pächterinnen und Pächter, die in einen Zusammenschluss zum Eigenverbrauch einbezogen sind, den Anspruch auf Grundversorgung nach den Artikeln 6 und 7 des Stromversorgungsgesetzes vom 23. März 2007 (StromVG) geltend machen, wenn die Grundeigentümerin oder der Grundeigentümer ihren Pflichten aus dem Zusammenschluss zum Eigenverbrauch nicht nachkommt.\", \"untersatz\": \"Die Anwendbarkeit der Norm setzt voraus, dass ein Zusammenschluss zum Eigenverbrauch (ZEV) vorliegt und die Grundeigentümerin oder der Grundeigentümer ihre spezifischen Versorgungs- und Verantwortlichkeitspflichten gegenüber den am ZEV beteiligten Mieter- oder Pächterparteien verletzt. Liegt ein solcher Sachverhalt der Nichterfüllung vor, ist die Bedingung für das Wiederaufleben des Anspruchs auf Grundversorgung durch den Netzbetreiber erfüllt.\", \"rechtsfolge\": \"Erfüllt die Grundeigentümerin oder der Grundeigentümer die Pflichten aus dem ZEV nicht, erhält der Mieter oder Pächter das Recht, sich für die Grundversorgung durch den lokalen Netzbetreiber zu entscheiden.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762/art_17/para_3\", \"eid\": \"art_17\", \"text\": \"Art. 17 Abs. 3 EnG - Anspruch auf Grundversorgung bei Nichterfüllung der Pflichten des Grundeigentümers.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2007/418/art_6\", \"eid\": \"art_6\", \"text\": \"Art. 6 StromVG - Regelung der Grundversorgung.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 17 Abs. 3 EnG\", \"beschreibung\": \"Anspruch auf Grundversorgung ist an das Kriterium der Nichterfüllung der Pflichten des Grundeigentümers gebunden.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 17 Abs. 3 Satz 3 EnG\", \"beschreibung\": \"Der allgemeine Anspruch auf Netzzugang nach StromVG bleibt durch die ZEV-Regelungen unberührt.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.36
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.54
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.62
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 2.57
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_17"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.36
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.31
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.9
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.33
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 1.27
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_17"
+      },
+      "cached": true,
+      "result_chars": 262,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsgesetz"
+      },
+      "cached": false,
+      "result_chars": 201,
+      "duration_s": 1.64
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.43
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.4
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_17/para_3"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.28
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 1625,
+      "output_tokens": 658,
+      "total_tokens": 2283
+    },
+    "norm_finder": {
+      "input_tokens": 29060,
+      "output_tokens": 2031,
+      "total_tokens": 31091
+    },
+    "rule_extractor": {
+      "input_tokens": 29783,
+      "output_tokens": 2406,
+      "total_tokens": 32189
+    },
+    "context_agent": {
+      "input_tokens": 68963,
+      "output_tokens": 2045,
+      "total_tokens": 71008
+    },
+    "scope_agent": {
+      "input_tokens": 18187,
+      "output_tokens": 2597,
+      "total_tokens": 20784
+    },
+    "synthesizer": {
+      "input_tokens": 7385,
+      "output_tokens": 1834,
+      "total_tokens": 9219
+    },
+    "evaluator": {
+      "input_tokens": 3352,
+      "output_tokens": 742,
+      "total_tokens": 4094
+    }
+  }
+}

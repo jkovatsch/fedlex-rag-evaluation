@@ -1,0 +1,70 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-13-B",
+  "level": "B",
+  "question": "wie entscheidet man ob eine anlage groos genug ist für bevorzugte behandlung?",
+  "timestamp": "2026-04-08T03:21:02.729566+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 235321,
+  "input_tokens": 235082,
+  "output_tokens": 239,
+  "total_duration_s": 17.591,
+  "total_tool_calls": 5,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "answer": "Artikel: Art. 12\neId: art_12\nBegründung: Art. 12 EnG regelt das nationale Interesse an Anlagen zur Nutzung erneuerbarer Energien, was rechtlich einer \"bevorzugten Behandlung\" in der Interessenabwägung entspricht (Abs. 3). Gemäss Abs. 4 ist der Bundesrat befugt, die erforderliche Grösse und Bedeutung für verschiedene Anlagetypen (Wasser, Solar, Wind) festzulegen. Abs. 5 definiert die Kriterien für diesen Entscheid: Leistung, Produktion (insbesondere im Winter) sowie die Fähigkeit zur flexiblen und marktorientierten Produktion.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "bevorzugte Behandlung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "nationale Bedeutung",
+      "hits": 0
+    },
+    {
+      "tool": "get_document_structure",
+      "total_nodes": 780
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_12",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_12",
+      "articles": [
+        "art_12"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

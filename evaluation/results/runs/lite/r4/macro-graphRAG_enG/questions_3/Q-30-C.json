@@ -1,0 +1,321 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-30-C",
+  "level": "C",
+  "question": "Wann muss man bei einem Neubau mit grossem Dach keine Solaranlage installieren obwohl es eigentlich Pflicht wäre?",
+  "timestamp": "2026-04-09T00:14:10.170789+00:00",
+  "hit": 0,
+  "candidate_match": 1,
+  "norm_distance": 1,
+  "recall": 0.0,
+  "precision_law": 0.125,
+  "precision_art": 0.125,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 169359,
+  "input_tokens": 159681,
+  "output_tokens": 9678,
+  "total_duration_s": 202.7,
+  "total_tool_calls": 37,
+  "loops": 2,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_45_a"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "732.11",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2005/68",
+      "heading": "Kernenergieverordnung vom 10. Dezember 2004 (KEV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "Energieverordnung vom 1. November 2017 (EnV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/28",
+      "heading": "Energieverordnung vom 7. Dezember 1998 (EnV)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "art_44a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762/20250101",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "art_45_a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762/20250101",
+      "heading": "",
+      "in_force": ""
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 45a Abs. 1 EnG sind Neubauten mit einer anrechenbaren Gebäudefläche von mehr als 300 m2 mit einer Solaranlage zur Stromerzeugung auszustatten. Art. 45a Abs. 2 EnG sieht vor, dass von dieser Pflicht abgewichen werden kann, wenn die Erstellung der Solaranlage den öffentlich-rechtlichen Vorschriften widerspricht, technisch nicht möglich ist oder eine wirtschaftliche Unverhältnismässigkeit vorliegt.\", \"untersatz\": \"Die Subsumtion erfolgt in zwei Schritten: Zunächst ist zu prüfen, ob die Schwelle der anrechenbaren Gebäudefläche von über 300 m2 überschritten ist. Liegt diese Voraussetzung vor, wird die Befreiung von der Pflicht geprüft. Diese greift, sofern das Vorhaben unter einen der Ausnahmetatbestände gemäss Art. 45a Abs. 2 EnG fällt: Erstens bei Konflikten mit anderen öffentlich-rechtlichen Vorschriften (z.B. Denkmalschutz), zweitens bei technischer Unmöglichkeit (z.B. statische Gründe) oder drittens bei wirtschaftlicher Unverhältnismässigkeit (Kosten-Nutzen-Verhältnis).\", \"rechtsfolge\": \"Sofern eine Ausnahme gemäss Art. 45a Abs. 2 EnG nachgewiesen wird, entfällt die gesetzliche Pflicht zur Installation einer Solaranlage für das betreffende Neubauvorhaben.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762/20250101\", \"eid\": \"art_45_a\", \"text\": \"Pflicht zur Nutzung von Solarenergie bei Neubauten und Ausnahmeregelungen.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 45a Abs. 2 EnG\", \"beschreibung\": \"Ausnahme bei Widerspruch zu öffentlich-rechtlichen Vorschriften, technischer Unmöglichkeit oder wirtschaftlicher Unverhältnismässigkeit.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 45a Abs. 4 EnG\", \"beschreibung\": \"Befreiung von der Umsetzung der Absätze 1-3 für Kantone mit bereits bestehenden, gleichwertigen Regelungen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.64
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.13
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 1.6
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.43
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.36
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung"
+      },
+      "cached": false,
+      "result_chars": 474,
+      "duration_s": 1.43
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_45"
+      },
+      "cached": false,
+      "result_chars": 448,
+      "duration_s": 0.35
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.34
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.62
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.43
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Mantelerlass Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.66
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Bundesgesetz über eine sichere Stromversorgung mit erneuerbaren Energien"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.44
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Solargesetz"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.43
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_44a"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.36
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 1034,
+      "output_tokens": 424,
+      "total_tokens": 1458
+    },
+    "norm_finder": {
+      "input_tokens": 20376,
+      "output_tokens": 1157,
+      "total_tokens": 21533
+    },
+    "rule_extractor": {
+      "input_tokens": 48796,
+      "output_tokens": 2763,
+      "total_tokens": 51559
+    },
+    "context_agent": {
+      "input_tokens": 50247,
+      "output_tokens": 1471,
+      "total_tokens": 51718
+    },
+    "scope_agent": {
+      "input_tokens": 31742,
+      "output_tokens": 2289,
+      "total_tokens": 34031
+    },
+    "synthesizer": {
+      "input_tokens": 5532,
+      "output_tokens": 1065,
+      "total_tokens": 6597
+    },
+    "evaluator": {
+      "input_tokens": 1954,
+      "output_tokens": 509,
+      "total_tokens": 2463
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-01-A",
+  "level": "A",
+  "question": "Was ist der Zweck des Energiegesetzes?",
+  "timestamp": "2026-04-08T07:37:45.017659+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_1\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 153958,
+  "input_tokens": 153824,
+  "output_tokens": 134,
+  "total_duration_s": 4.593,
+  "total_tool_calls": 3,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_1"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_1"
+    }
+  ],
+  "answer": "Artikel: Art. 1\neId: art_1\nBegründung: Artikel 1 des Energiegesetzes definiert explizit den Zweck des Gesetzes, nämlich zur sicheren, wirtschaftlichen und umweltverträglichen Energieversorgung beizutragen, die sparsame Energienutzung zu fördern und den Übergang zu erneuerbaren Energien zu unterstützen.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Zweck des Energiegesetzes",
+      "hits": 0
+    },
+    {
+      "tool": "get_document_structure",
+      "total_nodes": 780
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_1",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

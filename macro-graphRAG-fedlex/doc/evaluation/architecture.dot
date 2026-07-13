@@ -1,0 +1,122 @@
+digraph ansv_evaluation {
+    rankdir=LR;
+    fontname="Helvetica";
+    node [fontname="Helvetica", fontsize=11];
+    edge [fontname="Helvetica", fontsize=9];
+    compound=true;
+    newrank=true;
+
+    // ─── Benutzeranfrage ───
+    benutzer [
+        label="Benutzer-\nanfrage",
+        shape=plaintext,
+        fontsize=12
+    ];
+
+    // ─── Agenten-Schwarm (Subgraph) ───
+    subgraph cluster_schwarm {
+        label="Agenten-Schwarm";
+        style=filled;
+        fillcolor="#4285F4";
+        fontcolor=white;
+        fontsize=13;
+        color="#3367D6";
+        penwidth=2;
+
+        supervisor [
+            label="Supervisor\nAgent",
+            shape=box, style="filled,rounded",
+            fillcolor="#5A9CF5", fontcolor=white,
+            color="#3367D6"
+        ];
+
+        retrieval [
+            label="Retrieval\nAgent",
+            shape=box, style="filled,rounded",
+            fillcolor="#5A9CF5", fontcolor=white,
+            color="#3367D6"
+        ];
+
+        fedlex_db [
+            label="Fedlex /\nJOLux\nGraph",
+            shape=cylinder, style=filled,
+            fillcolor="#6BA8F7", fontcolor=white,
+            color="#3367D6"
+        ];
+
+        supervisor -> retrieval;
+        retrieval -> fedlex_db;
+        fedlex_db -> retrieval [style=dashed];
+    }
+
+    // ─── SHACL Validierungs-Checkpoint ───
+    shacl [
+        label="SHACL\nValidierungs-\nCheckpoint",
+        shape=box, style="filled,rounded",
+        fillcolor="#FBBC04", fontcolor="#333333",
+        color="#E8A800", penwidth=1.5
+    ];
+
+    // ─── Akoma Ntoso Parsing ───
+    akn [
+        label="Akoma Ntoso\nParsing",
+        shape=box, style="filled,rounded",
+        fillcolor="#FBBC04", fontcolor="#333333",
+        color="#E8A800", penwidth=1.5
+    ];
+
+    // ─── Generator Agent ───
+    generator [
+        label="Generator\nAgent",
+        shape=box, style="filled,rounded",
+        fillcolor="#4285F4", fontcolor=white,
+        color="#3367D6", penwidth=1.5
+    ];
+
+    // ─── Generierte Antwort ───
+    antwort [
+        label="Generierte\nAntwort",
+        shape=note, style=filled,
+        fillcolor="#F0F0F0", fontcolor="#333333",
+        color="#999999"
+    ];
+
+    // ─── Evaluationsschicht ───
+    eval [
+        label="Evaluationsschicht",
+        shape=box, style="filled,rounded",
+        fillcolor="#F4B400", fontcolor=white,
+        fontsize=13, color="#E8A800",
+        penwidth=2, width=6, fixedsize=false
+    ];
+
+    // ─── Hauptfluss ───
+    benutzer -> supervisor [lhead=cluster_schwarm];
+    fedlex_db -> shacl [ltail=cluster_schwarm];
+    fedlex_db -> akn [ltail=cluster_schwarm];
+    shacl -> generator;
+    akn -> generator;
+    fedlex_db -> generator [ltail=cluster_schwarm, style=dashed];
+    generator -> antwort;
+
+    // ─── Evaluations-Verbindungen (gestrichelt) ───
+    edge [style=dashed, color="#888888", arrowhead=none];
+
+    supervisor -> eval [
+        ltail=cluster_schwarm,
+        label="Koordinations-\nMetriken", fontsize=8
+    ];
+    fedlex_db -> eval [
+        ltail=cluster_schwarm,
+        label="Graph\nRecall", fontsize=8
+    ];
+    akn -> eval [
+        label="Kontext-\nPräzision", fontsize=8
+    ];
+    generator -> eval [
+        label="LLM-als-\nRichter", fontsize=8
+    ];
+    antwort -> eval [
+        label="Human-in-\nthe-Loop", fontsize=8
+    ];
+}

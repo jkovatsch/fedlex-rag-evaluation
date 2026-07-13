@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-20-B",
+  "level": "B",
+  "question": "Wann müssen Kantone bei Gebäudeabständen eine Ausnahme machen für Wärmedämmung oder Solaranlagen?",
+  "timestamp": "2026-04-08T01:54:34.594449+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_45\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 22375,
+  "input_tokens": 21593,
+  "output_tokens": 315,
+  "total_duration_s": 6.436,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_45"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_45_a",
+      "distance": 0.1959
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45",
+      "distance": 0.2417
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_8",
+      "distance": 0.2536
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_14_a",
+      "distance": 0.2545
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_2",
+      "distance": 0.2556
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45_b",
+      "distance": 0.2682
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_10",
+      "distance": 0.2763
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2",
+      "distance": 0.2806
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_69",
+      "distance": 0.3004
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_71_a",
+      "distance": 0.3071
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG, SR 730.0) gilt für die Berücksichtigung von Gebäudeabständen bei energetischen Massnahmen folgende Regelung:\n\nDie Kantone müssen sicherstellen, dass eine durch **Wärmedämmung** oder durch **Anlagen zur besseren Nutzung einheimischer erneuerbarer Energien** (wie Solaranlagen) verursachte Überschreitung der Abstände unter folgenden Bedingungen nicht mitgezählt wird:\n\n1.  **Gebäudestandard:** Das Gebäude muss beheizt sein und mindestens den **Minergiestandard**, den Standard der **Mustervorschriften der Kantone im Energiebereich (MuKEn)** oder einen vergleichbaren Baustandard erreichen (**Art. 45 Abs. 4 EnG**).\n2.  **Maximalmass:** Die Überschreitung darf maximal **20 cm** betragen (**Art. 45 Abs. 4 EnG**).\n3.  **Betroffene Abstände:** Diese Regelung gilt für die Berechnung der Gebäudehöhe, der Gebäude-, Grenz-, Gewässer-, Strassen- oder Parkplatzabstände sowie bei Baulinien (**Art. 45 Abs. 4 EnG**).\n\nZusammenfassend müssen die Kantone diese Ausnahme gewähren, wenn ein energetisch hochwertiger Baustandard (Minergie/MuKEn) vorliegt und die bauliche Massnahme die Abstände um nicht mehr als 20 cm überschreitet.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

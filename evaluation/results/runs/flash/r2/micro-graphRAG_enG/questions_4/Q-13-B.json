@@ -1,0 +1,78 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r2",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-13-B",
+  "level": "B",
+  "question": "wie entscheidet man ob eine anlage groos genug ist für bevorzugte behandlung?",
+  "timestamp": "2026-04-08T08:10:37.976011+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 7300,
+  "input_tokens": 7058,
+  "output_tokens": 242,
+  "total_duration_s": 7.423,
+  "total_tool_calls": 6,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "answer": "Artikel: Art. 12\neId: art_12\nBegründung: Dieser Artikel legt fest, dass Anlagen zur Nutzung erneuerbarer Energien ab einer bestimmten Grösse und Bedeutung von nationalem Interesse sind. Dieses nationale Interesse führt zu einer bevorzugten Behandlung bei der Interessenabwägung (gleichrangig mit anderen nationalen Interessen). Die konkreten Kriterien für die erforderliche Grösse und Bedeutung (wie Leistung oder Produktion) werden gemäss Absatz 4 und 5 durch den Bundesrat festgelegt.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "bevorzugte Behandlung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "nationales Interesse",
+      "hits": 7
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_12",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_13",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_12",
+      "articles": [
+        "art_12"
+      ]
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_13",
+      "articles": [
+        "art_13"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

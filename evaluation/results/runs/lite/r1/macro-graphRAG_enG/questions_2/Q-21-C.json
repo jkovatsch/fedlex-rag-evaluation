@@ -1,0 +1,230 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r1",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-21-C",
+  "level": "C",
+  "question": "Vergleichen Sie die Verbrauchsziele für den durchschnittlichen Energieverbrauch und den durchschnittlichen Elektrizitätsverbrauch pro Person bis zum Jahr 2050 im Vergleich zum Jahr 2000. Welche Schlussfolgerung kann hinsichtlich der relativen Sparsamkeit in den beiden Bereichen gezogen werden?",
+  "timestamp": "2026-04-08T10:07:22.504796+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.25,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_3\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 141950,
+  "input_tokens": 132815,
+  "output_tokens": 9135,
+  "total_duration_s": 130.9,
+  "total_tool_calls": 23,
+  "loops": 2,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_3"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_3",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 3 des Energiegesetzes vom 30. September 2016 (EnG, SR 730.0) sind als Verbrauchsrichtwerte für den durchschnittlichen Energie- und Elektrizitätsverbrauch pro Person im Vergleich zum Stand des Jahres 2000 bis zum Jahr 2035 eine Senkung des Energieverbrauchs um 43 % und des Elektrizitätsverbrauchs um 13 % anzustreben. Das Gesetz enthält keine expliziten Zielvorgaben für das Jahr 2050.\", \"untersatz\": \"Die Subsumtion ergibt, dass das Energiegesetz spezifische quantitative Ziele für die Jahre 2020 und 2035 festlegt, nicht jedoch für 2050. Die gesetzliche Systematik unterscheidet zwischen dem allgemeinen Energieverbrauch und dem Elektrizitätsverbrauch, wobei für den allgemeinen Energieverbrauch deutlich ambitioniertere Sparziele definiert sind. Dies begründet sich aus der energiepolitischen Notwendigkeit, fossile Energieträger zu reduzieren, während bei der Elektrizität aufgrund der Elektrifizierungsstrategie eine andere Dynamik vorliegt.\", \"rechtsfolge\": \"Die gesetzlichen Richtwerte dienen als Orientierung für die energiepolitische Zielerreichung. Hinsichtlich der relativen Sparsamkeit lässt sich schlussfolgern, dass der Gesetzgeber im Bereich des allgemeinen Energieverbrauchs ein wesentlich höheres Reduktionspotenzial vorsieht als im Bereich der Elektrizität, wo der Mehrbedarf durch die Energiewende die absoluten Sparbemühungen teilweise kompensiert.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_3\", \"text\": \"Festlegung der Verbrauchsrichtwerte für Energie und Elektrizität für die Jahre 2020 und 2035.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 3 EnG\", \"beschreibung\": \"Es handelt sich um unverbindliche Richtwerte zur Orientierung, die keinen direkt einklagbaren Anspruch auf individuelle Einsparung begründen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.58
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 1.29
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.43
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.36
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.53
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_3"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.12
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.34
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.15
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_3"
+      },
+      "cached": true,
+      "result_chars": 262,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 1125,
+      "output_tokens": 512,
+      "total_tokens": 1637
+    },
+    "norm_finder": {
+      "input_tokens": 15986,
+      "output_tokens": 1119,
+      "total_tokens": 17105
+    },
+    "rule_extractor": {
+      "input_tokens": 20809,
+      "output_tokens": 1997,
+      "total_tokens": 22806
+    },
+    "context_agent": {
+      "input_tokens": 63227,
+      "output_tokens": 1690,
+      "total_tokens": 64917
+    },
+    "scope_agent": {
+      "input_tokens": 23765,
+      "output_tokens": 2257,
+      "total_tokens": 26022
+    },
+    "synthesizer": {
+      "input_tokens": 5820,
+      "output_tokens": 1043,
+      "total_tokens": 6863
+    },
+    "evaluator": {
+      "input_tokens": 2083,
+      "output_tokens": 517,
+      "total_tokens": 2600
+    }
+  }
+}

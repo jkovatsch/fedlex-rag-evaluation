@@ -1,0 +1,193 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-27-C",
+  "level": "C",
+  "question": "Erklären Sie die Regelung zur Abgrenzung von Projekten bei der Förderung erneuerbarer Energien. Welche Konsequenz droht einem Investor, der mit dem Bau beginnt, bevor die zuständige Behörde die Zusicherung erteilt hat, und welcher Vorgang ist zur Vermeidung dieses Risikos vorgesehen?",
+  "timestamp": "2026-04-09T02:47:33.548086+00:00",
+  "hit": 0,
+  "candidate_match": 1,
+  "norm_distance": 1,
+  "recall": 0.0,
+  "precision_law": 0.0,
+  "precision_art": 0.1111,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 102038,
+  "input_tokens": 95179,
+  "output_tokens": 6859,
+  "total_duration_s": 123.9,
+  "total_tool_calls": 28,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_28"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "732.11",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2005/68",
+      "heading": "Kernenergieverordnung vom 10. Dezember 2004 (KEV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "Energieverordnung vom 1. November 2017 (EnV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/28",
+      "heading": "Energieverordnung vom 7. Dezember 1998 (EnV)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "art_29",
+      "eli": "https://fedlex.admin.ch/eli/cc/2017/762/de",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "art_25_a",
+      "eli": "https://fedlex.admin.ch/eli/cc/2017/762/de",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "art_25",
+      "eli": "https://fedlex.admin.ch/eli/cc/2017/762/de",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "art_26",
+      "eli": "https://fedlex.admin.ch/eli/cc/2017/762/de",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_57",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "art_28",
+      "eli": "https://fedlex.admin.ch/eli/cc/2017/762/de",
+      "heading": "",
+      "in_force": ""
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 28 Abs. 2 des Energiegesetzes (EnG) erhält die Gesuchstellerin oder der Gesuchsteller keinen Investitionsbeitrag, wenn mit den Bau-, Erweiterungs- oder Erneuerungsarbeiten begonnen wurde, bevor das Bundesamt für Energie (BFE) eine Zusicherung abgegeben hat.\", \"untersatz\": \"Der Investor hat mit den Bauarbeiten begonnen, bevor eine formelle Zusicherung durch das Bundesamt für Energie vorliegt. Da das Gesetz das Verbot des vorzeitigen Baubeginns explizit statuiert, um die Anreizwirkung der Förderung zu gewährleisten, und keine Ausnahmeregelung ohne vorgängige behördliche Bewilligung greift, ist die Tatbestandsvoraussetzung für den Anspruchsverlust erfüllt.\", \"rechtsfolge\": \"Die Folge des vorzeitigen Baubeginns ist der unwiderrufliche Ausschluss von der Förderung durch den Investitionsbeitrag.\", \"quellen\": [{\"eli\": \"https://fedlex.admin.ch/eli/cc/2017/762/de\", \"eid\": \"art_28\", \"text\": \"Regelung zum Baubeginn und Rechtsfolge bei vorzeitigem Beginn für Investitionsbeiträge\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 28 Abs. 1 EnG\", \"beschreibung\": \"Möglichkeit der Einholung einer expliziten Bewilligung für einen früheren Baubeginn durch das BFE zur Wahrung des Förderanspruchs.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 57 EnV\", \"beschreibung\": \"Besondere Anforderungen für kantonale Programme zur Förderung der Energie- und Abwärmenutzung, die ebenfalls eine Gesuchseinreichung vor Baubeginn erfordern.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.63
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung"
+      },
+      "cached": false,
+      "result_chars": 474,
+      "duration_s": 1.51
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 0.57
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.2
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.32
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 14.94
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 391,
+      "output_tokens": 231,
+      "total_tokens": 622
+    },
+    "norm_finder": {
+      "input_tokens": 6558,
+      "output_tokens": 739,
+      "total_tokens": 7297
+    },
+    "rule_extractor": {
+      "input_tokens": 54067,
+      "output_tokens": 3139,
+      "total_tokens": 57206
+    },
+    "context_agent": {
+      "input_tokens": 17924,
+      "output_tokens": 758,
+      "total_tokens": 18682
+    },
+    "scope_agent": {
+      "input_tokens": 12339,
+      "output_tokens": 1430,
+      "total_tokens": 13769
+    },
+    "synthesizer": {
+      "input_tokens": 2908,
+      "output_tokens": 469,
+      "total_tokens": 3377
+    },
+    "evaluator": {
+      "input_tokens": 992,
+      "output_tokens": 93,
+      "total_tokens": 1085
+    }
+  }
+}

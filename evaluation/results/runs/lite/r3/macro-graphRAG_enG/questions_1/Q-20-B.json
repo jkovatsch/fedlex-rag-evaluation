@@ -1,0 +1,320 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r3",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-20-B",
+  "level": "B",
+  "question": "Unter welchen Voraussetzungen müssen die Kantone gemäß EnGArt. 45 Abs. 4 bei der Berechnung von Abständen eine durch Wärmedämmung oder Anlagen zur besseren Nutzung einheimischer erneuerbarer Energien verursachte Überschreitung von maximal 20 cm nicht mitzählen?",
+  "timestamp": "2026-04-08T16:23:39.551856+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.25,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_45\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 108408,
+  "input_tokens": 100238,
+  "output_tokens": 8170,
+  "total_duration_s": 204.3,
+  "total_tool_calls": 41,
+  "loops": 2,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_45"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Art. 45 Abs. 4 des Energiegesetzes vom 30. September 2016 (EnG) lautet: Die Kantone sehen vor, dass bei der Berechnung von Abständen eine durch Wärmedämmung oder Anlagen zur besseren Nutzung einheimischer erneuerbarer Energien verursachte Überschreitung von maximal 20 cm nicht mitgezählt wird.\", \"untersatz\": \"Die Anwendbarkeit der Ausnahme setzt voraus, dass die bauliche Massnahme eine Wärmedämmung oder eine Anlage zur Nutzung einheimischer erneuerbarer Energien darstellt und die dadurch verursachte Abstandsüberschreitung den Wert von 20 cm nicht überschreitet. Wenn eine Massnahme diese Kriterien erfüllt, muss der Kanton die Überschreitung bei der bauabstandsrechtlichen Beurteilung ignorieren.\", \"rechtsfolge\": \"Die Kantone sind verpflichtet, eine durch die genannten Massnahmen verursachte Abstandsüberschreitung von maximal 20 cm bei der Berechnung der baurechtlichen Abstände nicht mitzuzählen, wodurch diese Überschreitung baurechtlich unbeachtlich bleibt.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_45\", \"text\": \"Art. 45 Abs. 4 EnG: Nichtanrechnung von Abstandsüberschreitungen bis 20 cm bei Wärmedämmung oder erneuerbaren Energien.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 45 Abs. 4 EnG\", \"beschreibung\": \"Sachliche Beschränkung auf Wärmedämmung und Anlagen zur Nutzung einheimischer erneuerbarer Energien; strikte Begrenzung der Überschreitung auf maximal 20 cm.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Kantonale Baugesetzgebung\", \"beschreibung\": \"Die kantonale Umsetzung muss die bundesrechtliche Vorgabe integrieren; kantonale Schutzzonen (z.B. Ortsbildschutz) können die Anwendung unter Umständen einschränken.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.57
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.admin.ch/eli/cc/2017/762/art_45"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 2.61
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 3.25
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 3.92
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 1.21
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_45"
+      },
+      "cached": false,
+      "result_chars": 448,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.58
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 1.05
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/763/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 1.23
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.57
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.19
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_45/para_4"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.3
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 17.11
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.34
+    },
+    {
+      "tool": "explore_triples",
+      "arguments": {
+        "uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_45"
+      },
+      "cached": false,
+      "result_chars": 1609,
+      "duration_s": 0.36
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 1111,
+      "output_tokens": 531,
+      "total_tokens": 1642
+    },
+    "norm_finder": {
+      "input_tokens": 15671,
+      "output_tokens": 1055,
+      "total_tokens": 16726
+    },
+    "rule_extractor": {
+      "input_tokens": 32631,
+      "output_tokens": 2071,
+      "total_tokens": 34702
+    },
+    "context_agent": {
+      "input_tokens": 26406,
+      "output_tokens": 1187,
+      "total_tokens": 27593
+    },
+    "scope_agent": {
+      "input_tokens": 17983,
+      "output_tokens": 1767,
+      "total_tokens": 19750
+    },
+    "synthesizer": {
+      "input_tokens": 4337,
+      "output_tokens": 1059,
+      "total_tokens": 5396
+    },
+    "evaluator": {
+      "input_tokens": 2099,
+      "output_tokens": 500,
+      "total_tokens": 2599
+    }
+  }
+}

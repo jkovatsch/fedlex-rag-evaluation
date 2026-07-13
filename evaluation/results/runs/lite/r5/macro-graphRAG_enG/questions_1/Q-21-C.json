@@ -1,0 +1,167 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-21-C",
+  "level": "C",
+  "question": "Vergleichen Sie die Verbrauchsziele für den durchschnittlichen Energieverbrauch und den durchschnittlichen Elektrizitätsverbrauch pro Person bis zum Jahr 2050 im Vergleich zum Jahr 2000 (Art. 3). Welche Schlussfolgerung kann hinsichtlich der relativen Sparsamkeit in den beiden Bereichen gezogen werden?",
+  "timestamp": "2026-04-09T02:27:43.957868+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.25,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_3\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 48111,
+  "input_tokens": 44272,
+  "output_tokens": 3839,
+  "total_duration_s": 76.5,
+  "total_tool_calls": 11,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_3"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_3",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Art. 3 des Energiegesetzes vom 30. September 2016 (EnG) legt Richtwerte für die Senkung des durchschnittlichen Energieverbrauchs und des durchschnittlichen Elektrizitätsverbrauchs pro Person und Jahr gegenüber dem Stand im Jahr 2000 fest. Gemäss Art. 3 Abs. 1 und 2 sind für das Jahr 2035 eine Senkung des Energieverbrauchs um 43 % und eine Senkung des Elektrizitätsverbrauchs um 13 % gegenüber dem Jahr 2000 anzustreben.\", \"untersatz\": \"Die Rechtsfrage zielt auf Werte für das Jahr 2050 ab. Eine Subsumtion auf diesen Zeitpunkt ist nicht möglich, da Art. 3 EnG keine gesetzlichen Richtwerte für das Jahr 2050 enthält; der gesetzliche Zielhorizont endet für diese Kennzahlen derzeit im Jahr 2035. Im Vergleich der bestehenden Etappenziele für 2035 zeigt sich, dass der Gesetzgeber eine deutlich höhere relative Sparsamkeit beim gesamten Energieverbrauch (43 %) als beim Elektrizitätsverbrauch (13 %) fordert.\", \"rechtsfolge\": \"Da für das Jahr 2050 keine gesetzlichen Richtwerte in Art. 3 EnG definiert sind, können für diesen Zeitpunkt keine rechtlichen Anforderungen aus dem Gesetzestext abgeleitet werden. Die geltenden Richtwerte bis 2035 dienen als politische Steuerungsgrössen und Indikatoren für das Monitoring gemäss Art. 55 EnG.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_3\", \"text\": \"Festlegung der Richtwerte für den Energie- und Elektrizitätsverbrauch gegenüber 2000.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 3 EnG\", \"beschreibung\": \"Die Zielvorgaben sind als Richtwerte ausgestaltet und stellen keine unmittelbar einklagbaren individuellen Pflichten dar, sondern dienen als gesamtschweizerische Durchschnittswerte für das Monitoring.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 55 EnG\", \"beschreibung\": \"Die Zielerreichung wird durch den Bundesrat überwacht; bei Nichterreichen erfolgt eine Überprüfung der Massnahmen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.53
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.33
+    },
+    {
+      "tool": "explore_triples",
+      "arguments": {
+        "uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 85,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.36
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.53
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_3"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.23
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.52
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 393,
+      "output_tokens": 190,
+      "total_tokens": 583
+    },
+    "norm_finder": {
+      "input_tokens": 9460,
+      "output_tokens": 542,
+      "total_tokens": 10002
+    },
+    "rule_extractor": {
+      "input_tokens": 5232,
+      "output_tokens": 928,
+      "total_tokens": 6160
+    },
+    "context_agent": {
+      "input_tokens": 18826,
+      "output_tokens": 601,
+      "total_tokens": 19427
+    },
+    "scope_agent": {
+      "input_tokens": 6769,
+      "output_tokens": 893,
+      "total_tokens": 7662
+    },
+    "synthesizer": {
+      "input_tokens": 2475,
+      "output_tokens": 592,
+      "total_tokens": 3067
+    },
+    "evaluator": {
+      "input_tokens": 1117,
+      "output_tokens": 93,
+      "total_tokens": 1210
+    }
+  }
+}

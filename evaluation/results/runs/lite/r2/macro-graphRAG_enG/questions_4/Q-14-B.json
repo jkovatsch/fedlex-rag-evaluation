@@ -1,0 +1,228 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r2",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-14-B",
+  "level": "B",
+  "question": "wofür wird das geld vom stromzuschlag eigentlich ausgegben?",
+  "timestamp": "2026-04-08T14:49:31.832374+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 4,
+  "recall": 0.0,
+  "precision_law": 0.0,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 49211,
+  "input_tokens": 44095,
+  "output_tokens": 5116,
+  "total_duration_s": 123.8,
+  "total_tool_calls": 29,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "sources": [],
+  "answer": "{\"obersatz\": \"Gemäss Art. 28 des Stromversorgungsgesetzes (StromVG, SR 734.7) wird zur Finanzierung der Förderung erneuerbarer Energien sowie zur Verbesserung der Energieeffizienz ein Netzzuschlag erhoben. Die Verwendung dieser Mittel erfolgt gemäss den Bestimmungen des Energiegesetzes (EnG, SR 730.0), insbesondere den Artikeln 35 ff., welche die förderberechtigten Massnahmen und Instrumente definieren.\", \"untersatz\": \"Die aus dem Netzzuschlag generierten Finanzmittel werden zweckgebunden für Investitionsbeiträge in erneuerbare Energien, Einspeisevergütungen, wettbewerbliche Ausschreibungen zur Effizienzsteigerung, die Unterstützung systemrelevanter Kraftwerke sowie für Pilot- und Demonstrationsanlagen eingesetzt. Die Subsumtion ergibt, dass eine Verwendung der Mittel nur zulässig ist, wenn sie direkt einer dieser gesetzlich normierten Förderkategorien zuzuordnen ist und dem Zweck der Energiewende dient.\", \"rechtsfolge\": \"Die Einnahmen aus dem Netzzuschlag sind strikt zweckgebunden. Eine zweckfremde Verwendung für allgemeine staatliche Aufgaben ist gesetzlich ausgeschlossen. Die Mittel dürfen ausschliesslich für die im EnG festgelegten Förderzwecke sowie die administrativen Vollzugskosten verwendet werden.\", \"quellen\": [{\"eli\": \"https://www.fedlex.admin.ch/eli/cc/2007/418/de\", \"eid\": \"art_28\", \"text\": \"Festlegung der Erhebung des Netzzuschlags und dessen Höchstgrenze.\"}, {\"eli\": \"https://www.fedlex.admin.ch/eli/cc/2017/762/de\", \"eid\": \"art_35\", \"text\": \"Regelungen zur Verwendung der Mittel aus dem Netzzuschlag für Förderzwecke.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 28 Abs. 2 StromVG\", \"beschreibung\": \"Deckelung des Netzzuschlags auf maximal 2,3 Rappen pro Kilowattstunde.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 28 Abs. 7 StromVG\", \"beschreibung\": \"Möglichkeit der Befreiung für stromintensive Unternehmen zur Wahrung der Wettbewerbsfähigkeit.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.79
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.55
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.56
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.56
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.19
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.22
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 16.49
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 18.35
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/art_28"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.33
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_35"
+      },
+      "cached": false,
+      "result_chars": 893,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 343,
+      "output_tokens": 260,
+      "total_tokens": 603
+    },
+    "norm_finder": {
+      "input_tokens": 4562,
+      "output_tokens": 532,
+      "total_tokens": 5094
+    },
+    "rule_extractor": {
+      "input_tokens": 12797,
+      "output_tokens": 1300,
+      "total_tokens": 14097
+    },
+    "context_agent": {
+      "input_tokens": 7647,
+      "output_tokens": 976,
+      "total_tokens": 8623
+    },
+    "scope_agent": {
+      "input_tokens": 15435,
+      "output_tokens": 1352,
+      "total_tokens": 16787
+    },
+    "synthesizer": {
+      "input_tokens": 2233,
+      "output_tokens": 603,
+      "total_tokens": 2836
+    },
+    "evaluator": {
+      "input_tokens": 1078,
+      "output_tokens": 93,
+      "total_tokens": 1171
+    }
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r1",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-15-B",
+  "level": "B",
+  "question": "Welche beiden Hauptpflichten hat ein Lieferant, der Endverbraucherinnen und Endverbraucher beliefert, hinsichtlich Herkunftsnachweis beziehungsweise Kennzeichnung und Buchhaltung?",
+  "timestamp": "2026-04-08T09:55:38.014669+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.2857,
+  "precision_art": 0.1429,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_9\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 76789,
+  "input_tokens": 72421,
+  "output_tokens": 4368,
+  "total_duration_s": 88.7,
+  "total_tool_calls": 17,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_9"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "734.7",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_9",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_9a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_9",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 9 Abs. 3 des Energiegesetzes (EnG, SR 730.0) sind Personen oder Unternehmungen, die Endverbraucherinnen und Endverbraucher mit Elektrizität beliefern, verpflichtet: a. eine Elektrizitätsbuchhaltung zu führen, in der insbesondere die Menge, die eingesetzten Energieträger und der Produktionsort der gelieferten Elektrizität ausgewiesen werden; b. die Endverbraucherinnen und Endverbraucher über die Menge, die eingesetzten Energieträger und den Produktionsort der gelieferten Elektrizität zu informieren.\", \"untersatz\": \"Ein Lieferant von Elektrizität an Endverbraucherinnen und Endverbraucher untersteht den in Art. 9 Abs. 3 EnG normierten Pflichten. Dies bedeutet für den Lieferanten, dass er erstens eine Elektrizitätsbuchhaltung führen muss, welche gemäss Abs. 4 durch Herkunftsnachweise zu belegen ist, und zweitens eine aktive Informationspflicht gegenüber seinen Endkunden hinsichtlich der gelieferten Strommenge, deren Produktionsort und der verwendeten Energieträger erfüllt werden muss.\", \"rechtsfolge\": \"Der Lieferant ist rechtlich dazu verpflichtet, eine lückenlose Elektrizitätsbuchhaltung zu führen, die als Grundlage für die verpflichtende Transparenz gegenüber den Endverbraucherinnen und Endverbrauchern dient, wobei die Angaben durch Herkunftsnachweise zu verifizieren sind.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_9\", \"text\": \"Art. 9 EnG: Herkunftsnachweis und Kennzeichnung der Elektrizität\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 9 Abs. 2 EnG\", \"beschreibung\": \"Herkunftsnachweise für Elektrizität, für die eine Einspeisevergütung entrichtet wird, sind vom Handel und der Übertragung ausgenommen.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 9 Abs. 5 EnG\", \"beschreibung\": \"Ermächtigung des Bundesrates, Ausnahmen von der Kennzeichnungs- und Herkunftsnachweispflicht zuzulassen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsgesetz StromVG SR 734.7"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.42
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsgesetz"
+      },
+      "cached": false,
+      "result_chars": 201,
+      "duration_s": 1.86
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 803,
+      "duration_s": 0.53
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.31
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.55
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_9"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.36
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.18
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 364,
+      "output_tokens": 162,
+      "total_tokens": 526
+    },
+    "norm_finder": {
+      "input_tokens": 6364,
+      "output_tokens": 512,
+      "total_tokens": 6876
+    },
+    "rule_extractor": {
+      "input_tokens": 35891,
+      "output_tokens": 1734,
+      "total_tokens": 37625
+    },
+    "context_agent": {
+      "input_tokens": 19027,
+      "output_tokens": 542,
+      "total_tokens": 19569
+    },
+    "scope_agent": {
+      "input_tokens": 7461,
+      "output_tokens": 762,
+      "total_tokens": 8223
+    },
+    "synthesizer": {
+      "input_tokens": 2255,
+      "output_tokens": 563,
+      "total_tokens": 2818
+    },
+    "evaluator": {
+      "input_tokens": 1059,
+      "output_tokens": 93,
+      "total_tokens": 1152
+    }
+  }
+}

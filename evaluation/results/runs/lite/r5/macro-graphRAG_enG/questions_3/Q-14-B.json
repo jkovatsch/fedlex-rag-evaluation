@@ -1,0 +1,174 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-14-B",
+  "level": "B",
+  "question": "Wofür wird das Geld aus dem Stromzuschlag eigentlich verwendet?",
+  "timestamp": "2026-04-09T05:00:49.997173+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6,
+  "precision_art": 0.2,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_35\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 60198,
+  "input_tokens": 55687,
+  "output_tokens": 4511,
+  "total_duration_s": 77.4,
+  "total_tool_calls": 12,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_36",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 35 Abs. 1 EnG wird ein Netzzuschlag auf dem Netznutzungsentgelt für das Übertragungsnetz erhoben. Die Mittel aus diesem Zuschlag sind gemäss Art. 35 Abs. 2 EnG zweckgebunden zur Finanzierung von Einspeisevergütungen, Investitionsbeiträgen für erneuerbare Energien, Marktprämien für Wasserkraft, wettbewerblichen Ausschreibungen, Geothermie-Beiträgen sowie Vollzugskosten des Bundesamtes für Energie und der Vollzugsstelle zu verwenden.\", \"untersatz\": \"Der Netzzuschlag wird von den Netzbetreibern eingezogen und auf die Endverbraucherinnen und Endverbraucher überwälzt (Art. 35 Abs. 1 EnG). Die so generierten Gelder werden im Netzzuschlagsfonds gesammelt und ausschliesslich für die gesetzlich definierten Fördermassnahmen zur Energiewende sowie die damit verbundenen administrativen Aufwendungen des Vollzugs verwendet. Die Verwendung unterliegt dabei spezifischen Höchstanteilen und Kontingentierungen gemäss Art. 36 EnG, um eine zielgerichtete Mittelverteilung zu gewährleisten.\", \"rechtsfolge\": \"Die Mittel aus dem Netzzuschlag dienen der finanziellen Unterstützung des Aufbaus und des Betriebs von Anlagen zur Nutzung erneuerbarer Energien sowie der Sicherstellung der Versorgungssicherheit, wobei die Verwendung durch das BFE und den Bundesrat bedarfsgerecht gesteuert und durch Budgetobergrenzen begrenzt wird.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_35\", \"text\": \"Erhebung des Netzzuschlags und Verwendung der Mittel für Förderungen.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_36\", \"text\": \"Begrenzung für einzelne Verwendungen und Wartelistenregelung.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 35 Abs. 3 EnG\", \"beschreibung\": \"Maximale Höhe des Netzzuschlags von 2,3 Rappen pro Kilowattstunde.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 36 Abs. 1 EnG\", \"beschreibung\": \"Festlegung von Höchstanteilen (z.B. 0,1 Rp./kWh für Ausschreibungen oder 0,2 Rp./kWh für Marktprämien Grosswasserkraft) sowie Kontingente für Photovoltaik.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 36 Abs. 4 EnG\", \"beschreibung\": \"Ermächtigung des Bundesrates zur Einführung von Wartelisten für Förderungen bei Ausschöpfung der Mittel.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.36
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.55
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.55
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.31
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_35"
+      },
+      "cached": false,
+      "result_chars": 893,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_36"
+      },
+      "cached": false,
+      "result_chars": 407,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.48
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 342,
+      "output_tokens": 177,
+      "total_tokens": 519
+    },
+    "norm_finder": {
+      "input_tokens": 6459,
+      "output_tokens": 476,
+      "total_tokens": 6935
+    },
+    "rule_extractor": {
+      "input_tokens": 4451,
+      "output_tokens": 1054,
+      "total_tokens": 5505
+    },
+    "context_agent": {
+      "input_tokens": 32007,
+      "output_tokens": 773,
+      "total_tokens": 32780
+    },
+    "scope_agent": {
+      "input_tokens": 8409,
+      "output_tokens": 1210,
+      "total_tokens": 9619
+    },
+    "synthesizer": {
+      "input_tokens": 2817,
+      "output_tokens": 728,
+      "total_tokens": 3545
+    },
+    "evaluator": {
+      "input_tokens": 1202,
+      "output_tokens": 93,
+      "total_tokens": 1295
+    }
+  }
+}

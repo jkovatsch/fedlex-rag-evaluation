@@ -1,0 +1,1806 @@
+{
+  "meta": {
+    "n_rows": 4920,
+    "n_runs": 80,
+    "run_ids": [
+      "macro-graphRAG_cross_law_flash_r1",
+      "macro-graphRAG_cross_law_flash_r2",
+      "macro-graphRAG_cross_law_flash_r3",
+      "macro-graphRAG_cross_law_flash_r4",
+      "macro-graphRAG_cross_law_flash_r5",
+      "macro-graphRAG_cross_law_lite_r1",
+      "macro-graphRAG_cross_law_lite_r2",
+      "macro-graphRAG_cross_law_lite_r3",
+      "macro-graphRAG_cross_law_lite_r4",
+      "macro-graphRAG_cross_law_lite_r5",
+      "macro-graphRAG_enG_flash_r1",
+      "macro-graphRAG_enG_flash_r2",
+      "macro-graphRAG_enG_flash_r3",
+      "macro-graphRAG_enG_flash_r4",
+      "macro-graphRAG_enG_flash_r5",
+      "macro-graphRAG_enG_lite_r1",
+      "macro-graphRAG_enG_lite_r2",
+      "macro-graphRAG_enG_lite_r3",
+      "macro-graphRAG_enG_lite_r4",
+      "macro-graphRAG_enG_lite_r5",
+      "macro-vRAG_cross_law_flash_r1",
+      "macro-vRAG_cross_law_flash_r2",
+      "macro-vRAG_cross_law_flash_r3",
+      "macro-vRAG_cross_law_flash_r4",
+      "macro-vRAG_cross_law_flash_r5",
+      "macro-vRAG_cross_law_lite_r1",
+      "macro-vRAG_cross_law_lite_r2",
+      "macro-vRAG_cross_law_lite_r3",
+      "macro-vRAG_cross_law_lite_r4",
+      "macro-vRAG_cross_law_lite_r5",
+      "macro-vRAG_enG_flash_r1",
+      "macro-vRAG_enG_flash_r2",
+      "macro-vRAG_enG_flash_r3",
+      "macro-vRAG_enG_flash_r4",
+      "macro-vRAG_enG_flash_r5",
+      "macro-vRAG_enG_lite_r1",
+      "macro-vRAG_enG_lite_r2",
+      "macro-vRAG_enG_lite_r3",
+      "macro-vRAG_enG_lite_r4",
+      "macro-vRAG_enG_lite_r5",
+      "micro-graphRAG_cross_law_flash_r1",
+      "micro-graphRAG_cross_law_flash_r2",
+      "micro-graphRAG_cross_law_flash_r3",
+      "micro-graphRAG_cross_law_flash_r4",
+      "micro-graphRAG_cross_law_flash_r5",
+      "micro-graphRAG_cross_law_lite_r1",
+      "micro-graphRAG_cross_law_lite_r2",
+      "micro-graphRAG_cross_law_lite_r3",
+      "micro-graphRAG_cross_law_lite_r4",
+      "micro-graphRAG_cross_law_lite_r5",
+      "micro-graphRAG_enG_flash_r1",
+      "micro-graphRAG_enG_flash_r2",
+      "micro-graphRAG_enG_flash_r3",
+      "micro-graphRAG_enG_flash_r4",
+      "micro-graphRAG_enG_flash_r5",
+      "micro-graphRAG_enG_lite_r1",
+      "micro-graphRAG_enG_lite_r2",
+      "micro-graphRAG_enG_lite_r3",
+      "micro-graphRAG_enG_lite_r4",
+      "micro-graphRAG_enG_lite_r5",
+      "micro-vRAG_cross_law_flash_r1",
+      "micro-vRAG_cross_law_flash_r2",
+      "micro-vRAG_cross_law_flash_r3",
+      "micro-vRAG_cross_law_flash_r4",
+      "micro-vRAG_cross_law_flash_r5",
+      "micro-vRAG_cross_law_lite_r1",
+      "micro-vRAG_cross_law_lite_r2",
+      "micro-vRAG_cross_law_lite_r3",
+      "micro-vRAG_cross_law_lite_r4",
+      "micro-vRAG_cross_law_lite_r5",
+      "micro-vRAG_enG_flash_r1",
+      "micro-vRAG_enG_flash_r2",
+      "micro-vRAG_enG_flash_r3",
+      "micro-vRAG_enG_flash_r4",
+      "micro-vRAG_enG_flash_r5",
+      "micro-vRAG_enG_lite_r1",
+      "micro-vRAG_enG_lite_r2",
+      "micro-vRAG_enG_lite_r3",
+      "micro-vRAG_enG_lite_r4",
+      "micro-vRAG_enG_lite_r5"
+    ],
+    "systems": [
+      "macro-graphRAG",
+      "macro-vRAG",
+      "micro-graphRAG",
+      "micro-vRAG"
+    ],
+    "experiments": [
+      "EXP1",
+      "EXP2",
+      "EXP3",
+      "EXP4"
+    ]
+  },
+  "d1_effectiveness": {
+    "EXP1_micro-graphRAG_flash_A": {
+      "experiment": "EXP1",
+      "system": "micro-graphRAG",
+      "model": "flash",
+      "level": "A",
+      "n": 200,
+      "recall_mean": 0.935,
+      "recall_perfect": 187,
+      "hit_at_1": 0.935,
+      "hit_at_1_count": 187,
+      "candidate_match_rate": 0.935,
+      "norm_distance_dist": {
+        "0": 187,
+        "1": 5,
+        "4": 8
+      },
+      "norm_distance_median": 0,
+      "precision_law_mean": 0.96,
+      "precision_art_mean": 0.935,
+      "error_rate": 0.01
+    },
+    "EXP1_micro-graphRAG_flash_B": {
+      "experiment": "EXP1",
+      "system": "micro-graphRAG",
+      "model": "flash",
+      "level": "B",
+      "n": 200,
+      "recall_mean": 0.975,
+      "recall_perfect": 195,
+      "hit_at_1": 0.975,
+      "hit_at_1_count": 195,
+      "candidate_match_rate": 0.975,
+      "norm_distance_dist": {
+        "0": 195,
+        "1": 4,
+        "4": 1
+      },
+      "norm_distance_median": 0,
+      "precision_law_mean": 0.995,
+      "precision_art_mean": 0.975,
+      "error_rate": 0.0
+    },
+    "EXP1_micro-graphRAG_flash_C": {
+      "experiment": "EXP1",
+      "system": "micro-graphRAG",
+      "model": "flash",
+      "level": "C",
+      "n": 200,
+      "recall_mean": 0.9,
+      "recall_perfect": 180,
+      "hit_at_1": 0.9,
+      "hit_at_1_count": 180,
+      "candidate_match_rate": 0.9,
+      "norm_distance_dist": {
+        "0": 180,
+        "1": 11,
+        "4": 9
+      },
+      "norm_distance_median": 0,
+      "precision_law_mean": 0.955,
+      "precision_art_mean": 0.9,
+      "error_rate": 0.0
+    },
+    "EXP1_micro-graphRAG_lite_A": {
+      "experiment": "EXP1",
+      "system": "micro-graphRAG",
+      "model": "lite",
+      "level": "A",
+      "n": 200,
+      "recall_mean": 0.9,
+      "recall_perfect": 180,
+      "hit_at_1": 0.9,
+      "hit_at_1_count": 180,
+      "candidate_match_rate": 0.9,
+      "norm_distance_dist": {
+        "0": 180,
+        "4": 20
+      },
+      "norm_distance_median": 0,
+      "precision_law_mean": 0.9,
+      "precision_art_mean": 0.9,
+      "error_rate": 0.0
+    },
+    "EXP1_micro-graphRAG_lite_B": {
+      "experiment": "EXP1",
+      "system": "micro-graphRAG",
+      "model": "lite",
+      "level": "B",
+      "n": 200,
+      "recall_mean": 0.875,
+      "recall_perfect": 175,
+      "hit_at_1": 0.875,
+      "hit_at_1_count": 175,
+      "candidate_match_rate": 0.875,
+      "norm_distance_dist": {
+        "0": 175,
+        "1": 15,
+        "4": 10
+      },
+      "norm_distance_median": 0,
+      "precision_law_mean": 0.95,
+      "precision_art_mean": 0.875,
+      "error_rate": 0.0
+    },
+    "EXP1_micro-graphRAG_lite_C": {
+      "experiment": "EXP1",
+      "system": "micro-graphRAG",
+      "model": "lite",
+      "level": "C",
+      "n": 200,
+      "recall_mean": 0.825,
+      "recall_perfect": 165,
+      "hit_at_1": 0.825,
+      "hit_at_1_count": 165,
+      "candidate_match_rate": 0.825,
+      "norm_distance_dist": {
+        "0": 165,
+        "4": 35
+      },
+      "norm_distance_median": 0,
+      "precision_law_mean": 0.825,
+      "precision_art_mean": 0.825,
+      "error_rate": 0.0
+    },
+    "EXP1_micro-vRAG_flash_A": {
+      "experiment": "EXP1",
+      "system": "micro-vRAG",
+      "model": "flash",
+      "level": "A",
+      "n": 200,
+      "recall_mean": 0.925,
+      "recall_perfect": 185,
+      "hit_at_1": 0.925,
+      "hit_at_1_count": 185,
+      "candidate_match_rate": 0.925,
+      "norm_distance_dist": {
+        "0": 185,
+        "1": 15
+      },
+      "norm_distance_median": 0,
+      "precision_law_mean": 1.0,
+      "precision_art_mean": 0.0925,
+      "error_rate": 0.0
+    },
+    "EXP1_micro-vRAG_flash_B": {
+      "experiment": "EXP1",
+      "system": "micro-vRAG",
+      "model": "flash",
+      "level": "B",
+      "n": 200,
+      "recall_mean": 0.995,
+      "recall_perfect": 199,
+      "hit_at_1": 0.995,
+      "hit_at_1_count": 199,
+      "candidate_match_rate": 0.995,
+      "norm_distance_dist": {
+        "0": 199,
+        "4": 1
+      },
+      "norm_distance_median": 0,
+      "precision_law_mean": 0.995,
+      "precision_art_mean": 0.0995,
+      "error_rate": 0.005
+    },
+    "EXP1_micro-vRAG_flash_C": {
+      "experiment": "EXP1",
+      "system": "micro-vRAG",
+      "model": "flash",
+      "level": "C",
+      "n": 200,
+      "recall_mean": 1.0,
+      "recall_perfect": 200,
+      "hit_at_1": 1.0,
+      "hit_at_1_count": 200,
+      "candidate_match_rate": 1.0,
+      "norm_distance_dist": {
+        "0": 200
+      },
+      "norm_distance_median": 0,
+      "precision_law_mean": 1.0,
+      "precision_art_mean": 0.1,
+      "error_rate": 0.0
+    },
+    "EXP1_micro-vRAG_lite_A": {
+      "experiment": "EXP1",
+      "system": "micro-vRAG",
+      "model": "lite",
+      "level": "A",
+      "n": 200,
+      "recall_mean": 0.925,
+      "recall_perfect": 185,
+      "hit_at_1": 0.925,
+      "hit_at_1_count": 185,
+      "candidate_match_rate": 0.925,
+      "norm_distance_dist": {
+        "0": 185,
+        "1": 15
+      },
+      "norm_distance_median": 0,
+      "precision_law_mean": 1.0,
+      "precision_art_mean": 0.0925,
+      "error_rate": 0.0
+    },
+    "EXP1_micro-vRAG_lite_B": {
+      "experiment": "EXP1",
+      "system": "micro-vRAG",
+      "model": "lite",
+      "level": "B",
+      "n": 200,
+      "recall_mean": 1.0,
+      "recall_perfect": 200,
+      "hit_at_1": 1.0,
+      "hit_at_1_count": 200,
+      "candidate_match_rate": 1.0,
+      "norm_distance_dist": {
+        "0": 200
+      },
+      "norm_distance_median": 0,
+      "precision_law_mean": 1.0,
+      "precision_art_mean": 0.1,
+      "error_rate": 0.0
+    },
+    "EXP1_micro-vRAG_lite_C": {
+      "experiment": "EXP1",
+      "system": "micro-vRAG",
+      "model": "lite",
+      "level": "C",
+      "n": 200,
+      "recall_mean": 1.0,
+      "recall_perfect": 200,
+      "hit_at_1": 1.0,
+      "hit_at_1_count": 200,
+      "candidate_match_rate": 1.0,
+      "norm_distance_dist": {
+        "0": 200
+      },
+      "norm_distance_median": 0,
+      "precision_law_mean": 1.0,
+      "precision_art_mean": 0.1,
+      "error_rate": 0.0
+    },
+    "EXP2_macro-graphRAG_flash_A": {
+      "experiment": "EXP2",
+      "system": "macro-graphRAG",
+      "model": "flash",
+      "level": "A",
+      "n": 200,
+      "recall_mean": 0.715,
+      "recall_perfect": 143,
+      "hit_at_1": 0.715,
+      "hit_at_1_count": 143,
+      "candidate_match_rate": 0.715,
+      "norm_distance_dist": {
+        "0": 143,
+        "1": 6,
+        "4": 51
+      },
+      "norm_distance_median": 0,
+      "precision_law_mean": 0.2059,
+      "precision_art_mean": 0.0441,
+      "error_rate": 0.255
+    },
+    "EXP2_macro-graphRAG_flash_B": {
+      "experiment": "EXP2",
+      "system": "macro-graphRAG",
+      "model": "flash",
+      "level": "B",
+      "n": 200,
+      "recall_mean": 0.705,
+      "recall_perfect": 141,
+      "hit_at_1": 0.705,
+      "hit_at_1_count": 141,
+      "candidate_match_rate": 0.715,
+      "norm_distance_dist": {
+        "0": 141,
+        "1": 4,
+        "4": 55
+      },
+      "norm_distance_median": 0,
+      "precision_law_mean": 0.1723,
+      "precision_art_mean": 0.038,
+      "error_rate": 0.275
+    },
+    "EXP2_macro-graphRAG_flash_C": {
+      "experiment": "EXP2",
+      "system": "macro-graphRAG",
+      "model": "flash",
+      "level": "C",
+      "n": 200,
+      "recall_mean": 0.665,
+      "recall_perfect": 133,
+      "hit_at_1": 0.665,
+      "hit_at_1_count": 133,
+      "candidate_match_rate": 0.67,
+      "norm_distance_dist": {
+        "0": 133,
+        "1": 7,
+        "3": 4,
+        "4": 56
+      },
+      "norm_distance_median": 0,
+      "precision_law_mean": 0.1703,
+      "precision_art_mean": 0.037,
+      "error_rate": 0.28
+    },
+    "EXP2_macro-graphRAG_lite_A": {
+      "experiment": "EXP2",
+      "system": "macro-graphRAG",
+      "model": "lite",
+      "level": "A",
+      "n": 200,
+      "recall_mean": 0.82,
+      "recall_perfect": 164,
+      "hit_at_1": 0.82,
+      "hit_at_1_count": 164,
+      "candidate_match_rate": 0.83,
+      "norm_distance_dist": {
+        "0": 164,
+        "1": 20,
+        "3": 6,
+        "4": 10
+      },
+      "norm_distance_median": 0,
+      "precision_law_mean": 0.4741,
+      "precision_art_mean": 0.1614,
+      "error_rate": 0.045
+    },
+    "EXP2_macro-graphRAG_lite_B": {
+      "experiment": "EXP2",
+      "system": "macro-graphRAG",
+      "model": "lite",
+      "level": "B",
+      "n": 200,
+      "recall_mean": 0.745,
+      "recall_perfect": 149,
+      "hit_at_1": 0.745,
+      "hit_at_1_count": 149,
+      "candidate_match_rate": 0.79,
+      "norm_distance_dist": {
+        "0": 149,
+        "1": 33,
+        "4": 18
+      },
+      "norm_distance_median": 0,
+      "precision_law_mean": 0.3904,
+      "precision_art_mean": 0.1519,
+      "error_rate": 0.075
+    },
+    "EXP2_macro-graphRAG_lite_C": {
+      "experiment": "EXP2",
+      "system": "macro-graphRAG",
+      "model": "lite",
+      "level": "C",
+      "n": 200,
+      "recall_mean": 0.695,
+      "recall_perfect": 139,
+      "hit_at_1": 0.695,
+      "hit_at_1_count": 139,
+      "candidate_match_rate": 0.73,
+      "norm_distance_dist": {
+        "0": 139,
+        "1": 32,
+        "3": 3,
+        "4": 26
+      },
+      "norm_distance_median": 0,
+      "precision_law_mean": 0.3927,
+      "precision_art_mean": 0.1388,
+      "error_rate": 0.13
+    },
+    "EXP2_macro-vRAG_flash_A": {
+      "experiment": "EXP2",
+      "system": "macro-vRAG",
+      "model": "flash",
+      "level": "A",
+      "n": 200,
+      "recall_mean": 0.875,
+      "recall_perfect": 175,
+      "hit_at_1": 0.875,
+      "hit_at_1_count": 175,
+      "candidate_match_rate": 0.9,
+      "norm_distance_dist": {
+        "0": 175,
+        "1": 25
+      },
+      "norm_distance_median": 0,
+      "precision_law_mean": 0.2116,
+      "precision_art_mean": 0.0145,
+      "error_rate": 0.0
+    },
+    "EXP2_macro-vRAG_flash_B": {
+      "experiment": "EXP2",
+      "system": "macro-vRAG",
+      "model": "flash",
+      "level": "B",
+      "n": 200,
+      "recall_mean": 0.825,
+      "recall_perfect": 165,
+      "hit_at_1": 0.825,
+      "hit_at_1_count": 165,
+      "candidate_match_rate": 0.85,
+      "norm_distance_dist": {
+        "0": 165,
+        "1": 35
+      },
+      "norm_distance_median": 0,
+      "precision_law_mean": 0.172,
+      "precision_art_mean": 0.0153,
+      "error_rate": 0.0
+    },
+    "EXP2_macro-vRAG_flash_C": {
+      "experiment": "EXP2",
+      "system": "macro-vRAG",
+      "model": "flash",
+      "level": "C",
+      "n": 200,
+      "recall_mean": 0.8,
+      "recall_perfect": 160,
+      "hit_at_1": 0.8,
+      "hit_at_1_count": 160,
+      "candidate_match_rate": 0.9,
+      "norm_distance_dist": {
+        "0": 160,
+        "1": 40
+      },
+      "norm_distance_median": 0,
+      "precision_law_mean": 0.1217,
+      "precision_art_mean": 0.0138,
+      "error_rate": 0.0
+    },
+    "EXP2_macro-vRAG_lite_A": {
+      "experiment": "EXP2",
+      "system": "macro-vRAG",
+      "model": "lite",
+      "level": "A",
+      "n": 200,
+      "recall_mean": 0.875,
+      "recall_perfect": 175,
+      "hit_at_1": 0.875,
+      "hit_at_1_count": 175,
+      "candidate_match_rate": 0.9,
+      "norm_distance_dist": {
+        "0": 175,
+        "1": 25
+      },
+      "norm_distance_median": 0,
+      "precision_law_mean": 0.2116,
+      "precision_art_mean": 0.0145,
+      "error_rate": 0.0
+    },
+    "EXP2_macro-vRAG_lite_B": {
+      "experiment": "EXP2",
+      "system": "macro-vRAG",
+      "model": "lite",
+      "level": "B",
+      "n": 200,
+      "recall_mean": 0.825,
+      "recall_perfect": 165,
+      "hit_at_1": 0.825,
+      "hit_at_1_count": 165,
+      "candidate_match_rate": 0.85,
+      "norm_distance_dist": {
+        "0": 165,
+        "1": 35
+      },
+      "norm_distance_median": 0,
+      "precision_law_mean": 0.172,
+      "precision_art_mean": 0.0153,
+      "error_rate": 0.0
+    },
+    "EXP2_macro-vRAG_lite_C": {
+      "experiment": "EXP2",
+      "system": "macro-vRAG",
+      "model": "lite",
+      "level": "C",
+      "n": 200,
+      "recall_mean": 0.8,
+      "recall_perfect": 160,
+      "hit_at_1": 0.8,
+      "hit_at_1_count": 160,
+      "candidate_match_rate": 0.9,
+      "norm_distance_dist": {
+        "0": 160,
+        "1": 40
+      },
+      "norm_distance_median": 0,
+      "precision_law_mean": 0.1217,
+      "precision_art_mean": 0.0138,
+      "error_rate": 0.0
+    },
+    "EXP3_macro-graphRAG_flash_D": {
+      "experiment": "EXP3",
+      "system": "macro-graphRAG",
+      "model": "flash",
+      "level": "D",
+      "n": 15,
+      "recall_mean": 0.7611,
+      "recall_perfect": 8,
+      "hit_at_1": 0.5333,
+      "hit_at_1_count": 8,
+      "candidate_match_rate": 0.8667,
+      "norm_distance_dist": {
+        "0": 8,
+        "4": 7
+      },
+      "norm_distance_median": 0,
+      "precision_law_mean": 0.3679,
+      "precision_art_mean": 0.0944,
+      "error_rate": 0.1333
+    },
+    "EXP3_macro-graphRAG_lite_D": {
+      "experiment": "EXP3",
+      "system": "macro-graphRAG",
+      "model": "lite",
+      "level": "D",
+      "n": 15,
+      "recall_mean": 0.4278,
+      "recall_perfect": 4,
+      "hit_at_1": 0.2667,
+      "hit_at_1_count": 4,
+      "candidate_match_rate": 0.8,
+      "norm_distance_dist": {
+        "0": 4,
+        "4": 11
+      },
+      "norm_distance_median": 4,
+      "precision_law_mean": 0.5817,
+      "precision_art_mean": 0.2316,
+      "error_rate": 0.0667
+    },
+    "EXP3_macro-vRAG_flash_D": {
+      "experiment": "EXP3",
+      "system": "macro-vRAG",
+      "model": "flash",
+      "level": "D",
+      "n": 15,
+      "recall_mean": 0.7222,
+      "recall_perfect": 5,
+      "hit_at_1": 0.3333,
+      "hit_at_1_count": 5,
+      "candidate_match_rate": 1.0,
+      "norm_distance_dist": {
+        "0": 5,
+        "4": 10
+      },
+      "norm_distance_median": 4,
+      "precision_law_mean": 0.4769,
+      "precision_art_mean": 0.0899,
+      "error_rate": 0.0
+    },
+    "EXP3_macro-vRAG_lite_D": {
+      "experiment": "EXP3",
+      "system": "macro-vRAG",
+      "model": "lite",
+      "level": "D",
+      "n": 15,
+      "recall_mean": 0.7222,
+      "recall_perfect": 5,
+      "hit_at_1": 0.3333,
+      "hit_at_1_count": 5,
+      "candidate_match_rate": 1.0,
+      "norm_distance_dist": {
+        "0": 5,
+        "4": 10
+      },
+      "norm_distance_median": 4,
+      "precision_law_mean": 0.4769,
+      "precision_art_mean": 0.0899,
+      "error_rate": 0.0
+    },
+    "EXP4_micro-graphRAG_flash_D": {
+      "experiment": "EXP4",
+      "system": "micro-graphRAG",
+      "model": "flash",
+      "level": "D",
+      "n": 15,
+      "recall_mean": 0.1667,
+      "recall_perfect": 0,
+      "hit_at_1": 0.0,
+      "hit_at_1_count": 0,
+      "candidate_match_rate": 0.3333,
+      "norm_distance_dist": {
+        "4": 15
+      },
+      "norm_distance_median": 4,
+      "precision_law_mean": 0.3333,
+      "precision_art_mean": 0.3333,
+      "error_rate": 0.0
+    },
+    "EXP4_micro-graphRAG_lite_D": {
+      "experiment": "EXP4",
+      "system": "micro-graphRAG",
+      "model": "lite",
+      "level": "D",
+      "n": 15,
+      "recall_mean": 0.1667,
+      "recall_perfect": 0,
+      "hit_at_1": 0.0,
+      "hit_at_1_count": 0,
+      "candidate_match_rate": 0.3333,
+      "norm_distance_dist": {
+        "4": 15
+      },
+      "norm_distance_median": 4,
+      "precision_law_mean": 0.3333,
+      "precision_art_mean": 0.3333,
+      "error_rate": 0.0
+    },
+    "EXP4_micro-vRAG_flash_D": {
+      "experiment": "EXP4",
+      "system": "micro-vRAG",
+      "model": "flash",
+      "level": "D",
+      "n": 15,
+      "recall_mean": 0.1389,
+      "recall_perfect": 0,
+      "hit_at_1": 0.0,
+      "hit_at_1_count": 0,
+      "candidate_match_rate": 0.6667,
+      "norm_distance_dist": {
+        "4": 15
+      },
+      "norm_distance_median": 4,
+      "precision_law_mean": 1.0,
+      "precision_art_mean": 0.0667,
+      "error_rate": 0.0
+    },
+    "EXP4_micro-vRAG_lite_D": {
+      "experiment": "EXP4",
+      "system": "micro-vRAG",
+      "model": "lite",
+      "level": "D",
+      "n": 15,
+      "recall_mean": 0.1389,
+      "recall_perfect": 0,
+      "hit_at_1": 0.0,
+      "hit_at_1_count": 0,
+      "candidate_match_rate": 0.6667,
+      "norm_distance_dist": {
+        "4": 15
+      },
+      "norm_distance_median": 4,
+      "precision_law_mean": 1.0,
+      "precision_art_mean": 0.0667,
+      "error_rate": 0.0
+    }
+  },
+  "d2a_robustness_level": {
+    "EXP1_micro-graphRAG_flash": {
+      "experiment": "EXP1",
+      "system": "micro-graphRAG",
+      "model": "flash",
+      "recall_by_level": {
+        "A": 0.935,
+        "B": 0.975,
+        "C": 0.9
+      },
+      "delta_recall_A_C": 3.7
+    },
+    "EXP1_micro-graphRAG_lite": {
+      "experiment": "EXP1",
+      "system": "micro-graphRAG",
+      "model": "lite",
+      "recall_by_level": {
+        "A": 0.9,
+        "B": 0.875,
+        "C": 0.825
+      },
+      "delta_recall_A_C": 8.3
+    },
+    "EXP1_micro-vRAG_flash": {
+      "experiment": "EXP1",
+      "system": "micro-vRAG",
+      "model": "flash",
+      "recall_by_level": {
+        "A": 0.925,
+        "B": 0.995,
+        "C": 1.0
+      },
+      "delta_recall_A_C": -8.1
+    },
+    "EXP1_micro-vRAG_lite": {
+      "experiment": "EXP1",
+      "system": "micro-vRAG",
+      "model": "lite",
+      "recall_by_level": {
+        "A": 0.925,
+        "B": 1.0,
+        "C": 1.0
+      },
+      "delta_recall_A_C": -8.1
+    },
+    "EXP2_macro-graphRAG_flash": {
+      "experiment": "EXP2",
+      "system": "macro-graphRAG",
+      "model": "flash",
+      "recall_by_level": {
+        "A": 0.715,
+        "B": 0.705,
+        "C": 0.665
+      },
+      "delta_recall_A_C": 7.0
+    },
+    "EXP2_macro-graphRAG_lite": {
+      "experiment": "EXP2",
+      "system": "macro-graphRAG",
+      "model": "lite",
+      "recall_by_level": {
+        "A": 0.82,
+        "B": 0.745,
+        "C": 0.695
+      },
+      "delta_recall_A_C": 15.2
+    },
+    "EXP2_macro-vRAG_flash": {
+      "experiment": "EXP2",
+      "system": "macro-vRAG",
+      "model": "flash",
+      "recall_by_level": {
+        "A": 0.875,
+        "B": 0.825,
+        "C": 0.8
+      },
+      "delta_recall_A_C": 8.6
+    },
+    "EXP2_macro-vRAG_lite": {
+      "experiment": "EXP2",
+      "system": "macro-vRAG",
+      "model": "lite",
+      "recall_by_level": {
+        "A": 0.875,
+        "B": 0.825,
+        "C": 0.8
+      },
+      "delta_recall_A_C": 8.6
+    },
+    "EXP3_macro-graphRAG_flash": {
+      "experiment": "EXP3",
+      "system": "macro-graphRAG",
+      "model": "flash",
+      "recall_by_level": {
+        "D": 0.7611
+      },
+      "delta_recall_A_C": null
+    },
+    "EXP3_macro-graphRAG_lite": {
+      "experiment": "EXP3",
+      "system": "macro-graphRAG",
+      "model": "lite",
+      "recall_by_level": {
+        "D": 0.4278
+      },
+      "delta_recall_A_C": null
+    },
+    "EXP3_macro-vRAG_flash": {
+      "experiment": "EXP3",
+      "system": "macro-vRAG",
+      "model": "flash",
+      "recall_by_level": {
+        "D": 0.7222
+      },
+      "delta_recall_A_C": null
+    },
+    "EXP3_macro-vRAG_lite": {
+      "experiment": "EXP3",
+      "system": "macro-vRAG",
+      "model": "lite",
+      "recall_by_level": {
+        "D": 0.7222
+      },
+      "delta_recall_A_C": null
+    },
+    "EXP4_micro-graphRAG_flash": {
+      "experiment": "EXP4",
+      "system": "micro-graphRAG",
+      "model": "flash",
+      "recall_by_level": {
+        "D": 0.1667
+      },
+      "delta_recall_A_C": null
+    },
+    "EXP4_micro-graphRAG_lite": {
+      "experiment": "EXP4",
+      "system": "micro-graphRAG",
+      "model": "lite",
+      "recall_by_level": {
+        "D": 0.1667
+      },
+      "delta_recall_A_C": null
+    },
+    "EXP4_micro-vRAG_flash": {
+      "experiment": "EXP4",
+      "system": "micro-vRAG",
+      "model": "flash",
+      "recall_by_level": {
+        "D": 0.1389
+      },
+      "delta_recall_A_C": null
+    },
+    "EXP4_micro-vRAG_lite": {
+      "experiment": "EXP4",
+      "system": "micro-vRAG",
+      "model": "lite",
+      "recall_by_level": {
+        "D": 0.1389
+      },
+      "delta_recall_A_C": null
+    }
+  },
+  "d2b_robustness_formulation": {
+    "EXP1_micro-graphRAG_flash": {
+      "experiment": "EXP1",
+      "system": "micro-graphRAG",
+      "model": "flash",
+      "n_variants": 4,
+      "recall_by_variant": {
+        "questions_1.json": 0.96,
+        "questions_2.json": 0.96,
+        "questions_3.json": 0.9267,
+        "questions_4.json": 0.9
+      },
+      "delta_recall_q1_q4": 6.2
+    },
+    "EXP1_micro-graphRAG_lite": {
+      "experiment": "EXP1",
+      "system": "micro-graphRAG",
+      "model": "lite",
+      "n_variants": 4,
+      "recall_by_variant": {
+        "questions_1.json": 0.9333,
+        "questions_2.json": 0.9,
+        "questions_3.json": 0.8333,
+        "questions_4.json": 0.8
+      },
+      "delta_recall_q1_q4": 14.3
+    },
+    "EXP1_micro-vRAG_flash": {
+      "experiment": "EXP1",
+      "system": "micro-vRAG",
+      "model": "flash",
+      "n_variants": 4,
+      "recall_by_variant": {
+        "questions_1.json": 1.0,
+        "questions_2.json": 0.9933,
+        "questions_3.json": 0.9333,
+        "questions_4.json": 0.9667
+      },
+      "delta_recall_q1_q4": 3.3
+    },
+    "EXP1_micro-vRAG_lite": {
+      "experiment": "EXP1",
+      "system": "micro-vRAG",
+      "model": "lite",
+      "n_variants": 4,
+      "recall_by_variant": {
+        "questions_1.json": 1.0,
+        "questions_2.json": 1.0,
+        "questions_3.json": 0.9333,
+        "questions_4.json": 0.9667
+      },
+      "delta_recall_q1_q4": 3.3
+    },
+    "EXP2_macro-graphRAG_flash": {
+      "experiment": "EXP2",
+      "system": "macro-graphRAG",
+      "model": "flash",
+      "n_variants": 4,
+      "recall_by_variant": {
+        "questions_1.json": 0.86,
+        "questions_2.json": 0.6533,
+        "questions_3.json": 0.5933,
+        "questions_4.json": 0.6733
+      },
+      "delta_recall_q1_q4": 21.7
+    },
+    "EXP2_macro-graphRAG_lite": {
+      "experiment": "EXP2",
+      "system": "macro-graphRAG",
+      "model": "lite",
+      "n_variants": 4,
+      "recall_by_variant": {
+        "questions_1.json": 0.86,
+        "questions_2.json": 0.8,
+        "questions_3.json": 0.68,
+        "questions_4.json": 0.6733
+      },
+      "delta_recall_q1_q4": 21.7
+    },
+    "EXP2_macro-vRAG_flash": {
+      "experiment": "EXP2",
+      "system": "macro-vRAG",
+      "model": "flash",
+      "n_variants": 4,
+      "recall_by_variant": {
+        "questions_1.json": 0.8333,
+        "questions_2.json": 0.7667,
+        "questions_3.json": 0.8667,
+        "questions_4.json": 0.8667
+      },
+      "delta_recall_q1_q4": -4.0
+    },
+    "EXP2_macro-vRAG_lite": {
+      "experiment": "EXP2",
+      "system": "macro-vRAG",
+      "model": "lite",
+      "n_variants": 4,
+      "recall_by_variant": {
+        "questions_1.json": 0.8333,
+        "questions_2.json": 0.7667,
+        "questions_3.json": 0.8667,
+        "questions_4.json": 0.8667
+      },
+      "delta_recall_q1_q4": -4.0
+    }
+  },
+  "d3_efficiency": {
+    "EXP1_micro-graphRAG_flash": {
+      "experiment": "EXP1",
+      "system": "micro-graphRAG",
+      "model": "flash",
+      "n_total": 600,
+      "n_ok": 598,
+      "error_rate": 0.0033,
+      "tokens_mean": 34174.0,
+      "tokens_std": 77369.0,
+      "tokens_median": 14967.0,
+      "latency_mean_s": 10.4,
+      "latency_std_s": 9.88,
+      "latency_median_s": 8.12,
+      "tool_calls_mean": 4.8,
+      "loops_mean": 0.0
+    },
+    "EXP1_micro-graphRAG_lite": {
+      "experiment": "EXP1",
+      "system": "micro-graphRAG",
+      "model": "lite",
+      "n_total": 600,
+      "n_ok": 600,
+      "error_rate": 0.0,
+      "tokens_mean": 195910.0,
+      "tokens_std": 273256.0,
+      "tokens_median": 21255.0,
+      "latency_mean_s": 9.98,
+      "latency_std_s": 7.14,
+      "latency_median_s": 7.43,
+      "tool_calls_mean": 6.2,
+      "loops_mean": 0.0
+    },
+    "EXP1_micro-vRAG_flash": {
+      "experiment": "EXP1",
+      "system": "micro-vRAG",
+      "model": "flash",
+      "n_total": 600,
+      "n_ok": 599,
+      "error_rate": 0.0017,
+      "tokens_mean": 18626.0,
+      "tokens_std": 3403.0,
+      "tokens_median": 18646.0,
+      "latency_mean_s": 7.7,
+      "latency_std_s": 2.84,
+      "latency_median_s": 7.42,
+      "tool_calls_mean": 0.0,
+      "loops_mean": 0.0
+    },
+    "EXP1_micro-vRAG_lite": {
+      "experiment": "EXP1",
+      "system": "micro-vRAG",
+      "model": "lite",
+      "n_total": 600,
+      "n_ok": 600,
+      "error_rate": 0.0,
+      "tokens_mean": 17857.0,
+      "tokens_std": 3304.0,
+      "tokens_median": 17868.0,
+      "latency_mean_s": 2.89,
+      "latency_std_s": 1.58,
+      "latency_median_s": 2.46,
+      "tool_calls_mean": 0.0,
+      "loops_mean": 0.0
+    },
+    "EXP2_macro-graphRAG_flash": {
+      "experiment": "EXP2",
+      "system": "macro-graphRAG",
+      "model": "flash",
+      "n_total": 600,
+      "n_ok": 438,
+      "error_rate": 0.27,
+      "tokens_mean": 178195.0,
+      "tokens_std": 65879.0,
+      "tokens_median": 164900.0,
+      "latency_mean_s": 215.91,
+      "latency_std_s": 53.57,
+      "latency_median_s": 210.1,
+      "tool_calls_mean": 43.2,
+      "loops_mean": 1.05
+    },
+    "EXP2_macro-graphRAG_lite": {
+      "experiment": "EXP2",
+      "system": "macro-graphRAG",
+      "model": "lite",
+      "n_total": 600,
+      "n_ok": 550,
+      "error_rate": 0.0833,
+      "tokens_mean": 125733.0,
+      "tokens_std": 75068.0,
+      "tokens_median": 92321.0,
+      "latency_mean_s": 165.38,
+      "latency_std_s": 92.51,
+      "latency_median_s": 123.75,
+      "tool_calls_mean": 33.2,
+      "loops_mean": 1.78
+    },
+    "EXP2_macro-vRAG_flash": {
+      "experiment": "EXP2",
+      "system": "macro-vRAG",
+      "model": "flash",
+      "n_total": 600,
+      "n_ok": 600,
+      "error_rate": 0.0,
+      "tokens_mean": 33442.0,
+      "tokens_std": 10159.0,
+      "tokens_median": 32966.0,
+      "latency_mean_s": 11.05,
+      "latency_std_s": 5.34,
+      "latency_median_s": 10.72,
+      "tool_calls_mean": 0.0,
+      "loops_mean": 0.0
+    },
+    "EXP2_macro-vRAG_lite": {
+      "experiment": "EXP2",
+      "system": "macro-vRAG",
+      "model": "lite",
+      "n_total": 600,
+      "n_ok": 600,
+      "error_rate": 0.0,
+      "tokens_mean": 32211.0,
+      "tokens_std": 10180.0,
+      "tokens_median": 32108.0,
+      "latency_mean_s": 3.51,
+      "latency_std_s": 1.44,
+      "latency_median_s": 3.26,
+      "tool_calls_mean": 0.0,
+      "loops_mean": 0.0
+    },
+    "EXP3_macro-graphRAG_flash": {
+      "experiment": "EXP3",
+      "system": "macro-graphRAG",
+      "model": "flash",
+      "n_total": 15,
+      "n_ok": 13,
+      "error_rate": 0.1333,
+      "tokens_mean": 148060.0,
+      "tokens_std": 41393.0,
+      "tokens_median": 155850.0,
+      "latency_mean_s": 201.14,
+      "latency_std_s": 40.78,
+      "latency_median_s": 197.5,
+      "tool_calls_mean": 44.2,
+      "loops_mean": 1.0
+    },
+    "EXP3_macro-graphRAG_lite": {
+      "experiment": "EXP3",
+      "system": "macro-graphRAG",
+      "model": "lite",
+      "n_total": 15,
+      "n_ok": 14,
+      "error_rate": 0.0667,
+      "tokens_mean": 104431.0,
+      "tokens_std": 63971.0,
+      "tokens_median": 76344.0,
+      "latency_mean_s": 165.38,
+      "latency_std_s": 90.49,
+      "latency_median_s": 124.0,
+      "tool_calls_mean": 35.5,
+      "loops_mean": 1.57
+    },
+    "EXP3_macro-vRAG_flash": {
+      "experiment": "EXP3",
+      "system": "macro-vRAG",
+      "model": "flash",
+      "n_total": 15,
+      "n_ok": 15,
+      "error_rate": 0.0,
+      "tokens_mean": 37685.0,
+      "tokens_std": 3978.0,
+      "tokens_median": 35941.0,
+      "latency_mean_s": 15.2,
+      "latency_std_s": 2.85,
+      "latency_median_s": 13.97,
+      "tool_calls_mean": 0.0,
+      "loops_mean": 0.0
+    },
+    "EXP3_macro-vRAG_lite": {
+      "experiment": "EXP3",
+      "system": "macro-vRAG",
+      "model": "lite",
+      "n_total": 15,
+      "n_ok": 15,
+      "error_rate": 0.0,
+      "tokens_mean": 36249.0,
+      "tokens_std": 3789.0,
+      "tokens_median": 34534.0,
+      "latency_mean_s": 4.29,
+      "latency_std_s": 0.68,
+      "latency_median_s": 4.08,
+      "tool_calls_mean": 0.0,
+      "loops_mean": 0.0
+    },
+    "EXP4_micro-graphRAG_flash": {
+      "experiment": "EXP4",
+      "system": "micro-graphRAG",
+      "model": "flash",
+      "n_total": 15,
+      "n_ok": 15,
+      "error_rate": 0.0,
+      "tokens_mean": 297357.0,
+      "tokens_std": 316135.0,
+      "tokens_median": 136836.0,
+      "latency_mean_s": 43.7,
+      "latency_std_s": 65.08,
+      "latency_median_s": 31.89,
+      "tool_calls_mean": 12.3,
+      "loops_mean": 0.0
+    },
+    "EXP4_micro-graphRAG_lite": {
+      "experiment": "EXP4",
+      "system": "micro-graphRAG",
+      "model": "lite",
+      "n_total": 15,
+      "n_ok": 15,
+      "error_rate": 0.0,
+      "tokens_mean": 273584.0,
+      "tokens_std": 361321.0,
+      "tokens_median": 42701.0,
+      "latency_mean_s": 14.98,
+      "latency_std_s": 7.71,
+      "latency_median_s": 16.59,
+      "tool_calls_mean": 11.3,
+      "loops_mean": 0.0
+    },
+    "EXP4_micro-vRAG_flash": {
+      "experiment": "EXP4",
+      "system": "micro-vRAG",
+      "model": "flash",
+      "n_total": 15,
+      "n_ok": 15,
+      "error_rate": 0.0,
+      "tokens_mean": 20345.0,
+      "tokens_std": 3069.0,
+      "tokens_median": 18728.0,
+      "latency_mean_s": 12.79,
+      "latency_std_s": 5.12,
+      "latency_median_s": 13.54,
+      "tool_calls_mean": 0.0,
+      "loops_mean": 0.0
+    },
+    "EXP4_micro-vRAG_lite": {
+      "experiment": "EXP4",
+      "system": "micro-vRAG",
+      "model": "lite",
+      "n_total": 15,
+      "n_ok": 15,
+      "error_rate": 0.0,
+      "tokens_mean": 18995.0,
+      "tokens_std": 3274.0,
+      "tokens_median": 16877.0,
+      "latency_mean_s": 3.45,
+      "latency_std_s": 1.13,
+      "latency_median_s": 3.17,
+      "tool_calls_mean": 0.0,
+      "loops_mean": 0.0
+    }
+  },
+  "d4_reproducibility": {
+    "EXP1_micro-graphRAG_flash": {
+      "experiment": "EXP1",
+      "system": "micro-graphRAG",
+      "model": "flash",
+      "n_runs": 5,
+      "recall_mean": 0.9367,
+      "recall_std": 0.0046,
+      "recall_per_run": {
+        "micro-graphRAG_enG_flash_r1": 0.9333333333333333,
+        "micro-graphRAG_enG_flash_r2": 0.9333333333333333,
+        "micro-graphRAG_enG_flash_r3": 0.9416666666666667,
+        "micro-graphRAG_enG_flash_r4": 0.9333333333333333,
+        "micro-graphRAG_enG_flash_r5": 0.9416666666666667
+      },
+      "fragile_rate": 0.0667,
+      "fragile_questions": [
+        "Q-10-A",
+        "Q-27-C"
+      ]
+    },
+    "EXP1_micro-graphRAG_lite": {
+      "experiment": "EXP1",
+      "system": "micro-graphRAG",
+      "model": "lite",
+      "n_runs": 5,
+      "recall_mean": 0.8667,
+      "recall_std": 0.0,
+      "recall_per_run": {
+        "micro-graphRAG_enG_lite_r1": 0.8666666666666667,
+        "micro-graphRAG_enG_lite_r2": 0.8666666666666667,
+        "micro-graphRAG_enG_lite_r3": 0.8666666666666667,
+        "micro-graphRAG_enG_lite_r4": 0.8666666666666667,
+        "micro-graphRAG_enG_lite_r5": 0.8666666666666667
+      },
+      "fragile_rate": 0.0,
+      "fragile_questions": []
+    },
+    "EXP1_micro-vRAG_flash": {
+      "experiment": "EXP1",
+      "system": "micro-vRAG",
+      "model": "flash",
+      "n_runs": 5,
+      "recall_mean": 0.9733,
+      "recall_std": 0.0037,
+      "recall_per_run": {
+        "micro-vRAG_enG_flash_r1": 0.975,
+        "micro-vRAG_enG_flash_r2": 0.975,
+        "micro-vRAG_enG_flash_r3": 0.975,
+        "micro-vRAG_enG_flash_r4": 0.975,
+        "micro-vRAG_enG_flash_r5": 0.9666666666666667
+      },
+      "fragile_rate": 0.0,
+      "fragile_questions": []
+    },
+    "EXP1_micro-vRAG_lite": {
+      "experiment": "EXP1",
+      "system": "micro-vRAG",
+      "model": "lite",
+      "n_runs": 5,
+      "recall_mean": 0.975,
+      "recall_std": 0.0,
+      "recall_per_run": {
+        "micro-vRAG_enG_lite_r1": 0.975,
+        "micro-vRAG_enG_lite_r2": 0.975,
+        "micro-vRAG_enG_lite_r3": 0.975,
+        "micro-vRAG_enG_lite_r4": 0.975,
+        "micro-vRAG_enG_lite_r5": 0.975
+      },
+      "fragile_rate": 0.0,
+      "fragile_questions": []
+    },
+    "EXP2_macro-graphRAG_flash": {
+      "experiment": "EXP2",
+      "system": "macro-graphRAG",
+      "model": "flash",
+      "n_runs": 5,
+      "recall_mean": 0.695,
+      "recall_std": 0.079,
+      "recall_per_run": {
+        "macro-graphRAG_enG_flash_r1": 0.8166666666666667,
+        "macro-graphRAG_enG_flash_r2": 0.6416666666666667,
+        "macro-graphRAG_enG_flash_r3": 0.6333333333333333,
+        "macro-graphRAG_enG_flash_r4": 0.65,
+        "macro-graphRAG_enG_flash_r5": 0.7333333333333333
+      },
+      "fragile_rate": 0.3333,
+      "fragile_questions": [
+        "Q-03-A",
+        "Q-05-A",
+        "Q-06-A",
+        "Q-10-A",
+        "Q-13-B",
+        "Q-14-B",
+        "Q-22-C",
+        "Q-25-C",
+        "Q-27-C",
+        "Q-29-C"
+      ]
+    },
+    "EXP2_macro-graphRAG_lite": {
+      "experiment": "EXP2",
+      "system": "macro-graphRAG",
+      "model": "lite",
+      "n_runs": 5,
+      "recall_mean": 0.7533,
+      "recall_std": 0.0326,
+      "recall_per_run": {
+        "macro-graphRAG_enG_lite_r1": 0.8,
+        "macro-graphRAG_enG_lite_r2": 0.7583333333333333,
+        "macro-graphRAG_enG_lite_r3": 0.75,
+        "macro-graphRAG_enG_lite_r4": 0.7083333333333334,
+        "macro-graphRAG_enG_lite_r5": 0.75
+      },
+      "fragile_rate": 0.3667,
+      "fragile_questions": [
+        "Q-04-A",
+        "Q-05-A",
+        "Q-06-A",
+        "Q-13-B",
+        "Q-18-B",
+        "Q-23-C",
+        "Q-24-C",
+        "Q-26-C",
+        "Q-27-C",
+        "Q-28-C",
+        "Q-30-C"
+      ]
+    },
+    "EXP2_macro-vRAG_flash": {
+      "experiment": "EXP2",
+      "system": "macro-vRAG",
+      "model": "flash",
+      "n_runs": 5,
+      "recall_mean": 0.8333,
+      "recall_std": 0.0,
+      "recall_per_run": {
+        "macro-vRAG_enG_flash_r1": 0.8333333333333334,
+        "macro-vRAG_enG_flash_r2": 0.8333333333333334,
+        "macro-vRAG_enG_flash_r3": 0.8333333333333334,
+        "macro-vRAG_enG_flash_r4": 0.8333333333333334,
+        "macro-vRAG_enG_flash_r5": 0.8333333333333334
+      },
+      "fragile_rate": 0.0,
+      "fragile_questions": []
+    },
+    "EXP2_macro-vRAG_lite": {
+      "experiment": "EXP2",
+      "system": "macro-vRAG",
+      "model": "lite",
+      "n_runs": 5,
+      "recall_mean": 0.8333,
+      "recall_std": 0.0,
+      "recall_per_run": {
+        "macro-vRAG_enG_lite_r1": 0.8333333333333334,
+        "macro-vRAG_enG_lite_r2": 0.8333333333333334,
+        "macro-vRAG_enG_lite_r3": 0.8333333333333334,
+        "macro-vRAG_enG_lite_r4": 0.8333333333333334,
+        "macro-vRAG_enG_lite_r5": 0.8333333333333334
+      },
+      "fragile_rate": 0.0,
+      "fragile_questions": []
+    },
+    "EXP3_macro-graphRAG_flash": {
+      "experiment": "EXP3",
+      "system": "macro-graphRAG",
+      "model": "flash",
+      "n_runs": 5,
+      "recall_mean": 0.7611,
+      "recall_std": 0.1752,
+      "recall_per_run": {
+        "macro-graphRAG_cross_law_flash_r1": 0.8889,
+        "macro-graphRAG_cross_law_flash_r2": 0.5555666666666667,
+        "macro-graphRAG_cross_law_flash_r3": 0.8889,
+        "macro-graphRAG_cross_law_flash_r4": 0.8889,
+        "macro-graphRAG_cross_law_flash_r5": 0.5833333333333334
+      },
+      "fragile_rate": 0.6667,
+      "fragile_questions": [
+        "D2",
+        "D3"
+      ]
+    },
+    "EXP3_macro-graphRAG_lite": {
+      "experiment": "EXP3",
+      "system": "macro-graphRAG",
+      "model": "lite",
+      "n_runs": 5,
+      "recall_mean": 0.4278,
+      "recall_std": 0.1817,
+      "recall_per_run": {
+        "macro-graphRAG_cross_law_lite_r1": 0.5833333333333334,
+        "macro-graphRAG_cross_law_lite_r2": 0.4166666666666667,
+        "macro-graphRAG_cross_law_lite_r3": 0.5833333333333334,
+        "macro-graphRAG_cross_law_lite_r4": 0.4166666666666667,
+        "macro-graphRAG_cross_law_lite_r5": 0.1389
+      },
+      "fragile_rate": 0.6667,
+      "fragile_questions": [
+        "D1",
+        "D3"
+      ]
+    },
+    "EXP3_macro-vRAG_flash": {
+      "experiment": "EXP3",
+      "system": "macro-vRAG",
+      "model": "flash",
+      "n_runs": 5,
+      "recall_mean": 0.7222,
+      "recall_std": 0.0,
+      "recall_per_run": {
+        "macro-vRAG_cross_law_flash_r1": 0.7222333333333334,
+        "macro-vRAG_cross_law_flash_r2": 0.7222333333333334,
+        "macro-vRAG_cross_law_flash_r3": 0.7222333333333334,
+        "macro-vRAG_cross_law_flash_r4": 0.7222333333333334,
+        "macro-vRAG_cross_law_flash_r5": 0.7222333333333334
+      },
+      "fragile_rate": 0.0,
+      "fragile_questions": []
+    },
+    "EXP3_macro-vRAG_lite": {
+      "experiment": "EXP3",
+      "system": "macro-vRAG",
+      "model": "lite",
+      "n_runs": 5,
+      "recall_mean": 0.7222,
+      "recall_std": 0.0,
+      "recall_per_run": {
+        "macro-vRAG_cross_law_lite_r1": 0.7222333333333334,
+        "macro-vRAG_cross_law_lite_r2": 0.7222333333333334,
+        "macro-vRAG_cross_law_lite_r3": 0.7222333333333334,
+        "macro-vRAG_cross_law_lite_r4": 0.7222333333333334,
+        "macro-vRAG_cross_law_lite_r5": 0.7222333333333334
+      },
+      "fragile_rate": 0.0,
+      "fragile_questions": []
+    },
+    "EXP4_micro-graphRAG_flash": {
+      "experiment": "EXP4",
+      "system": "micro-graphRAG",
+      "model": "flash",
+      "n_runs": 5,
+      "recall_mean": 0.1667,
+      "recall_std": 0.0,
+      "recall_per_run": {
+        "micro-graphRAG_cross_law_flash_r1": 0.16666666666666666,
+        "micro-graphRAG_cross_law_flash_r2": 0.16666666666666666,
+        "micro-graphRAG_cross_law_flash_r3": 0.16666666666666666,
+        "micro-graphRAG_cross_law_flash_r4": 0.16666666666666666,
+        "micro-graphRAG_cross_law_flash_r5": 0.16666666666666666
+      },
+      "fragile_rate": 0.0,
+      "fragile_questions": []
+    },
+    "EXP4_micro-graphRAG_lite": {
+      "experiment": "EXP4",
+      "system": "micro-graphRAG",
+      "model": "lite",
+      "n_runs": 5,
+      "recall_mean": 0.1667,
+      "recall_std": 0.0,
+      "recall_per_run": {
+        "micro-graphRAG_cross_law_lite_r1": 0.16666666666666666,
+        "micro-graphRAG_cross_law_lite_r2": 0.16666666666666666,
+        "micro-graphRAG_cross_law_lite_r3": 0.16666666666666666,
+        "micro-graphRAG_cross_law_lite_r4": 0.16666666666666666,
+        "micro-graphRAG_cross_law_lite_r5": 0.16666666666666666
+      },
+      "fragile_rate": 0.0,
+      "fragile_questions": []
+    },
+    "EXP4_micro-vRAG_flash": {
+      "experiment": "EXP4",
+      "system": "micro-vRAG",
+      "model": "flash",
+      "n_runs": 5,
+      "recall_mean": 0.1389,
+      "recall_std": 0.0,
+      "recall_per_run": {
+        "micro-vRAG_cross_law_flash_r1": 0.1389,
+        "micro-vRAG_cross_law_flash_r2": 0.1389,
+        "micro-vRAG_cross_law_flash_r3": 0.1389,
+        "micro-vRAG_cross_law_flash_r4": 0.1389,
+        "micro-vRAG_cross_law_flash_r5": 0.1389
+      },
+      "fragile_rate": 0.0,
+      "fragile_questions": []
+    },
+    "EXP4_micro-vRAG_lite": {
+      "experiment": "EXP4",
+      "system": "micro-vRAG",
+      "model": "lite",
+      "n_runs": 5,
+      "recall_mean": 0.1389,
+      "recall_std": 0.0,
+      "recall_per_run": {
+        "micro-vRAG_cross_law_lite_r1": 0.1389,
+        "micro-vRAG_cross_law_lite_r2": 0.1389,
+        "micro-vRAG_cross_law_lite_r3": 0.1389,
+        "micro-vRAG_cross_law_lite_r4": 0.1389,
+        "micro-vRAG_cross_law_lite_r5": 0.1389
+      },
+      "fragile_rate": 0.0,
+      "fragile_questions": []
+    }
+  },
+  "comparison": [
+    {
+      "experiment": "EXP1",
+      "system": "micro-graphRAG",
+      "model": "flash",
+      "n": 600,
+      "recall_mean": 0.9367,
+      "recall_perfect": 562,
+      "hit_at_1": 0.9367,
+      "precision_law": 0.9732,
+      "precision_art": 0.9398,
+      "tokens_mean": 34174.0,
+      "latency_mean_s": 10.4,
+      "error_rate": 0.0033
+    },
+    {
+      "experiment": "EXP1",
+      "system": "micro-graphRAG",
+      "model": "lite",
+      "n": 600,
+      "recall_mean": 0.8667,
+      "recall_perfect": 520,
+      "hit_at_1": 0.8667,
+      "precision_law": 0.8917,
+      "precision_art": 0.8667,
+      "tokens_mean": 195910.0,
+      "latency_mean_s": 9.98,
+      "error_rate": 0.0
+    },
+    {
+      "experiment": "EXP1",
+      "system": "micro-vRAG",
+      "model": "flash",
+      "n": 600,
+      "recall_mean": 0.9733,
+      "recall_perfect": 584,
+      "hit_at_1": 0.9733,
+      "precision_law": 1.0,
+      "precision_art": 0.0975,
+      "tokens_mean": 18626.0,
+      "latency_mean_s": 7.7,
+      "error_rate": 0.0017
+    },
+    {
+      "experiment": "EXP1",
+      "system": "micro-vRAG",
+      "model": "lite",
+      "n": 600,
+      "recall_mean": 0.975,
+      "recall_perfect": 585,
+      "hit_at_1": 0.975,
+      "precision_law": 1.0,
+      "precision_art": 0.0975,
+      "tokens_mean": 17857.0,
+      "latency_mean_s": 2.89,
+      "error_rate": 0.0
+    },
+    {
+      "experiment": "EXP2",
+      "system": "macro-graphRAG",
+      "model": "flash",
+      "n": 600,
+      "recall_mean": 0.695,
+      "recall_perfect": 417,
+      "hit_at_1": 0.695,
+      "precision_law": 0.2505,
+      "precision_art": 0.0544,
+      "tokens_mean": 178195.0,
+      "latency_mean_s": 215.91,
+      "error_rate": 0.27
+    },
+    {
+      "experiment": "EXP2",
+      "system": "macro-graphRAG",
+      "model": "lite",
+      "n": 600,
+      "recall_mean": 0.7533,
+      "recall_perfect": 452,
+      "hit_at_1": 0.7533,
+      "precision_law": 0.4572,
+      "precision_art": 0.1644,
+      "tokens_mean": 125733.0,
+      "latency_mean_s": 165.38,
+      "error_rate": 0.0833
+    },
+    {
+      "experiment": "EXP2",
+      "system": "macro-vRAG",
+      "model": "flash",
+      "n": 600,
+      "recall_mean": 0.8333,
+      "recall_perfect": 500,
+      "hit_at_1": 0.8333,
+      "precision_law": 0.1684,
+      "precision_art": 0.0145,
+      "tokens_mean": 33442.0,
+      "latency_mean_s": 11.05,
+      "error_rate": 0.0
+    },
+    {
+      "experiment": "EXP2",
+      "system": "macro-vRAG",
+      "model": "lite",
+      "n": 600,
+      "recall_mean": 0.8333,
+      "recall_perfect": 500,
+      "hit_at_1": 0.8333,
+      "precision_law": 0.1684,
+      "precision_art": 0.0145,
+      "tokens_mean": 32211.0,
+      "latency_mean_s": 3.51,
+      "error_rate": 0.0
+    },
+    {
+      "experiment": "EXP3",
+      "system": "macro-graphRAG",
+      "model": "flash",
+      "n": 15,
+      "recall_mean": 0.7611,
+      "recall_perfect": 8,
+      "hit_at_1": 0.5333,
+      "precision_law": 0.4245,
+      "precision_art": 0.1089,
+      "tokens_mean": 148060.0,
+      "latency_mean_s": 201.14,
+      "error_rate": 0.1333
+    },
+    {
+      "experiment": "EXP3",
+      "system": "macro-graphRAG",
+      "model": "lite",
+      "n": 15,
+      "recall_mean": 0.4278,
+      "recall_perfect": 4,
+      "hit_at_1": 0.2667,
+      "precision_law": 0.6232,
+      "precision_art": 0.2482,
+      "tokens_mean": 104431.0,
+      "latency_mean_s": 165.38,
+      "error_rate": 0.0667
+    },
+    {
+      "experiment": "EXP3",
+      "system": "macro-vRAG",
+      "model": "flash",
+      "n": 15,
+      "recall_mean": 0.7222,
+      "recall_perfect": 5,
+      "hit_at_1": 0.3333,
+      "precision_law": 0.4769,
+      "precision_art": 0.0899,
+      "tokens_mean": 37685.0,
+      "latency_mean_s": 15.2,
+      "error_rate": 0.0
+    },
+    {
+      "experiment": "EXP3",
+      "system": "macro-vRAG",
+      "model": "lite",
+      "n": 15,
+      "recall_mean": 0.7222,
+      "recall_perfect": 5,
+      "hit_at_1": 0.3333,
+      "precision_law": 0.4769,
+      "precision_art": 0.0899,
+      "tokens_mean": 36249.0,
+      "latency_mean_s": 4.29,
+      "error_rate": 0.0
+    },
+    {
+      "experiment": "EXP4",
+      "system": "micro-graphRAG",
+      "model": "flash",
+      "n": 15,
+      "recall_mean": 0.1667,
+      "recall_perfect": 0,
+      "hit_at_1": 0.0,
+      "precision_law": 0.3333,
+      "precision_art": 0.3333,
+      "tokens_mean": 297357.0,
+      "latency_mean_s": 43.7,
+      "error_rate": 0.0
+    },
+    {
+      "experiment": "EXP4",
+      "system": "micro-graphRAG",
+      "model": "lite",
+      "n": 15,
+      "recall_mean": 0.1667,
+      "recall_perfect": 0,
+      "hit_at_1": 0.0,
+      "precision_law": 0.3333,
+      "precision_art": 0.3333,
+      "tokens_mean": 273584.0,
+      "latency_mean_s": 14.98,
+      "error_rate": 0.0
+    },
+    {
+      "experiment": "EXP4",
+      "system": "micro-vRAG",
+      "model": "flash",
+      "n": 15,
+      "recall_mean": 0.1389,
+      "recall_perfect": 0,
+      "hit_at_1": 0.0,
+      "precision_law": 1.0,
+      "precision_art": 0.0667,
+      "tokens_mean": 20345.0,
+      "latency_mean_s": 12.79,
+      "error_rate": 0.0
+    },
+    {
+      "experiment": "EXP4",
+      "system": "micro-vRAG",
+      "model": "lite",
+      "n": 15,
+      "recall_mean": 0.1389,
+      "recall_perfect": 0,
+      "hit_at_1": 0.0,
+      "precision_law": 1.0,
+      "precision_art": 0.0667,
+      "tokens_mean": 18995.0,
+      "latency_mean_s": 3.45,
+      "error_rate": 0.0
+    }
+  ]
+}

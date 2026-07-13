@@ -1,0 +1,225 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r1",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-29-C",
+  "level": "C",
+  "question": "Analysieren Sie die Regelungen zur Marktprämie für Grosswasserkraftanlagen: Wer ist Anspruchsberechtigter der Marktprämie, wenn das Risiko nicht gedeckter Gestehungskosten vertraglich von den Betreibern auf die Eigner und von diesen weiter auf Elektrizitätsversorgungsunternehmen übertragen wurde?",
+  "timestamp": "2026-04-08T10:27:40.214125+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.0909,
+  "precision_art": 0.0909,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_30\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 68934,
+  "input_tokens": 64544,
+  "output_tokens": 4390,
+  "total_duration_s": 87.5,
+  "total_tool_calls": 15,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_30"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.03",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "Verordnung vom 1. November 2017 über die Förderung der Produktion von Elektrizität aus erneuerbaren Energien (Energieförderungsverordnung, EnFV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1993/2463_2463_2463",
+      "heading": "Verordnung vom 7. Juli 1993 über das energietechnische Prüfverfahren für Wassererwärmer, Warmwasser- und Wärmespeicher",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2016/440",
+      "heading": "Verordnung des UVEK vom 1. Juli 2016 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2003/148",
+      "heading": "Verordnung vom 15. April 2003 über das energietechnische Prüfverfahren für Wassererwärmer, Warmwasser- und Wärmespeicher",
+      "in_force": ""
+    },
+    {
+      "sr": "0.730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734",
+      "heading": "Vertrag vom 17. Dezember 1994 über die Energiecharta (mit Anlagen, Beschlüssen und Schlussakte)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1992/397_397_397",
+      "heading": "Verordnung vom 22. Januar 1992 über eine sparsame und rationelle Energienutzung (Energienutzungsverordnung, ENV)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.010.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/764",
+      "heading": "Verordnung des UVEK vom 1. November 2017 über den Herkunftsnachweis und die Stromkennzeichnung (HKSV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2019/655",
+      "heading": "Verordnung des UVEK vom 7. November 2019 über Angaben zur Energieeffizienz neuer Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2011/472",
+      "heading": "Verordnung des UVEK vom 5. Juli 2011 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 30 Abs. 2 des Energiegesetzes (EnG, SR 730.0) ist der Betreiber einer Grosswasserkraftanlage anspruchsberechtigt. Tragen die Eigner das Risiko nicht gedeckter Gestehungskosten, so sind diese anspruchsberechtigt, sofern der Betreiber dies bestätigt. Tragen Elektrizitätsversorgungsunternehmen (EVU) das Risiko, weil sie vertraglich zum Bezug der Elektrizität zu Gestehungskosten oder ähnlichen Konditionen verpflichtet sind, so sind diese EVU anspruchsberechtigt, sofern die Eigner diese Risikotragung bestätigen.\", \"untersatz\": \"Im vorliegenden Fall wurde das Risiko nicht gedeckter Gestehungskosten vertraglich von den Betreibern auf die Eigner und von diesen weiter auf Elektrizitätsversorgungsunternehmen (EVU) übertragen. Da das EVU vertraglich zum Bezug der Elektrizität zu Gestehungskosten verpflichtet ist und somit das wirtschaftliche Risiko trägt, erfüllt es das Tatbestandsmerkmal der Risikotragung gemäss Art. 30 Abs. 2 EnG. Voraussetzung für die Anspruchsberechtigung des EVU ist die förmliche Bestätigung dieser Risikotragung durch die Eigner gegenüber der zuständigen Behörde.\", \"rechtsfolge\": \"Sind die Voraussetzungen der vertraglichen Risikotragung durch das EVU erfüllt und liegt die Bestätigung der Eigner vor, ist das Elektrizitätsversorgungsunternehmen (EVU) anstelle der Eigner oder Betreiber anspruchsberechtigt für die Marktprämie.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_30\", \"text\": \"Art. 30 Abs. 2 EnG: Regelung der Anspruchsberechtigung bei vertraglicher Risikotragung.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 30 Abs. 1 EnG\", \"beschreibung\": \"Anspruchsberechtigung ist auf Grosswasserkraftanlagen mit einer Leistung von über 10 MW beschränkt und auf maximal 1,0 Rappen/kWh begrenzt; Auszahlung unter dem Vorbehalt verfügbarer Mittel.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 30 Abs. 3 EnG\", \"beschreibung\": \"Antragstellung muss nach dem Portfolio-Prinzip für die gesamte berechtigte Elektrizitätsmenge erfolgen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.37
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 2.77
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.6
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "730.0"
+      },
+      "cached": false,
+      "result_chars": 2219,
+      "duration_s": 1.02
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 1.69
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_30"
+      },
+      "cached": false,
+      "result_chars": 145,
+      "duration_s": 0.27
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.86
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 398,
+      "output_tokens": 241,
+      "total_tokens": 639
+    },
+    "norm_finder": {
+      "input_tokens": 11721,
+      "output_tokens": 583,
+      "total_tokens": 12304
+    },
+    "rule_extractor": {
+      "input_tokens": 20791,
+      "output_tokens": 1087,
+      "total_tokens": 21878
+    },
+    "context_agent": {
+      "input_tokens": 18690,
+      "output_tokens": 682,
+      "total_tokens": 19372
+    },
+    "scope_agent": {
+      "input_tokens": 8812,
+      "output_tokens": 1072,
+      "total_tokens": 9884
+    },
+    "synthesizer": {
+      "input_tokens": 2970,
+      "output_tokens": 632,
+      "total_tokens": 3602
+    },
+    "evaluator": {
+      "input_tokens": 1162,
+      "output_tokens": 93,
+      "total_tokens": 1255
+    }
+  }
+}

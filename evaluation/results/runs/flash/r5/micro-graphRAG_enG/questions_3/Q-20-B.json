@@ -1,0 +1,83 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r5",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-20-B",
+  "level": "B",
+  "question": "Wann müssen Kantone bei Gebäudeabständen eine Ausnahme machen für Wärmedämmung oder Solaranlagen?",
+  "timestamp": "2026-04-08T10:37:31.625604+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_45\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 14309,
+  "input_tokens": 14047,
+  "output_tokens": 262,
+  "total_duration_s": 8.507,
+  "total_tool_calls": 7,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_45"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_45"
+    }
+  ],
+  "answer": "Artikel: Art. 45\neId: art_45\nBegründung: Gemäss Art. 45 Abs. 4 EnG wird bei beheizten Gebäuden, die bestimmte Energiestandards (wie Minergie oder MuKEn) erfüllen, eine durch Wärmedämmung oder Solaranlagen verursachte Überschreitung von maximal 20 cm bei der Berechnung von Gebäude-, Grenz-, Gewässer-, Strassen- oder Parkplatzabständen sowie bei Baulinien nicht mitgezählt.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Gebäudeabstände",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Abstände",
+      "hits": 4
+    },
+    {
+      "tool": "search_text",
+      "query": "Wärmedämmung",
+      "hits": 4
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_45",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_45",
+      "articles": [
+        "art_45",
+        "art_45_a",
+        "art_45_b"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_45_a",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_45_b",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

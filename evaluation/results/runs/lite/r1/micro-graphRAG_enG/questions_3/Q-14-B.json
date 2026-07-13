@@ -1,0 +1,78 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-14-B",
+  "level": "B",
+  "question": "Wofür wird das Geld aus dem Stromzuschlag eigentlich verwendet?",
+  "timestamp": "2026-04-08T07:50:02.938007+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_35\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 246189,
+  "input_tokens": 245951,
+  "output_tokens": 238,
+  "total_duration_s": 12.312,
+  "total_tool_calls": 7,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "answer": "Artikel: Art. 35\neId: art_35\nBegründung: Artikel 35 des Energiegesetzes (EnG) regelt die Erhebung und Verwendung des Netzzuschlags. Absatz 2 listet detailliert auf, welche Förderinstrumente und Kosten (wie Einspeiseprämien, Investitionsbeiträge, Marktprämien für Grosswasserkraftanlagen, Vollzugskosten etc.) mit diesem Zuschlag finanziert werden.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Stromzuschlag Verwendung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Netzzuschlag Verwendung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Zuschlag Strom",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Förderung erneuerbare Energien Finanzierung",
+      "hits": 0
+    },
+    {
+      "tool": "get_document_structure",
+      "total_nodes": 780
+    },
+    {
+      "tool": "search_text",
+      "query": "Netzzuschlag",
+      "hits": 58
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_35",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

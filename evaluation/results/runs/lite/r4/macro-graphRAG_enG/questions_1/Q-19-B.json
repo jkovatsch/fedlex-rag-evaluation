@@ -1,0 +1,203 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-19-B",
+  "level": "B",
+  "question": "Wie lautet die Formel für die Einspeiseprämie bei der Direktvermarktung von Elektrizität aus erneuerbaren Energien gemäß Art. 21 Abs. 4 und welche Konsequenz ergibt sich, wenn der Referenz-Marktpreis den Vergütungssatz übersteigt (Art. 21 Abs. 5)?",
+  "timestamp": "2026-04-08T21:09:45.878286+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.25,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_21\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 56073,
+  "input_tokens": 51854,
+  "output_tokens": 4219,
+  "total_duration_s": 115.9,
+  "total_tool_calls": 26,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_21"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Art. 21 Abs. 4 und 5 des Energiegesetzes vom 30. September 2016 (EnG) regeln die Berechnung der Einspeiseprämie bei der Direktvermarktung und die Konsequenzen bei Marktschwankungen: Gemäss Abs. 4 entspricht die Einspeiseprämie der Differenz zwischen dem Vergütungssatz und dem Referenz-Marktpreis. Gemäss Abs. 5 fliesst der Betrag, um den der Referenz-Marktpreis den Vergütungssatz übersteigt, in den Netzzuschlagsfonds.\", \"untersatz\": \"Bei der Direktvermarktung von Elektrizität aus erneuerbaren Energien wird zur Bestimmung der Prämienzahlung geprüft, ob der Vergütungssatz höher ist als der Referenz-Marktpreis (Anwendung von Abs. 4). Übersteigt der Referenz-Marktpreis hingegen den Vergütungssatz, greift die Regelung, dass kein Auszahlungsanspruch des Anlagenbetreibers für diesen Differenzbetrag besteht, sondern dieser gemäss Abs. 5 dem Netzzuschlagsfonds zuzuführen ist.\", \"rechtsfolge\": \"Die Einspeiseprämie ergibt sich aus der Formel: Einspeiseprämie = Vergütungssatz - Referenz-Marktpreis. Übersteigt der Referenz-Marktpreis den Vergütungssatz, erhält der Betreiber keine Einspeiseprämie, und der Mehrbetrag fliesst direkt in den Netzzuschlagsfonds.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_21\", \"text\": \"Art. 21 EnG zur Direktvermarktung und Berechnung der Einspeiseprämie.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 21 Abs. 6 EnG\", \"beschreibung\": \"Der Bundesrat regelt die Einzelheiten der Direktvermarktung sowie die Anforderungen an die Anlagen.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 37 EnG\", \"beschreibung\": \"Zweckbindung des Netzzuschlagsfonds, in welchen überschüssige Erlöse gemäss Art. 21 Abs. 5 abzuführen sind.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.52
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.33
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.57
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_21"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 14.46
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.21
+    },
+    {
+      "tool": "explore_triples",
+      "arguments": {
+        "uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_21"
+      },
+      "cached": false,
+      "result_chars": 94,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 403,
+      "output_tokens": 225,
+      "total_tokens": 628
+    },
+    "norm_finder": {
+      "input_tokens": 3129,
+      "output_tokens": 207,
+      "total_tokens": 3336
+    },
+    "rule_extractor": {
+      "input_tokens": 15036,
+      "output_tokens": 977,
+      "total_tokens": 16013
+    },
+    "context_agent": {
+      "input_tokens": 7002,
+      "output_tokens": 644,
+      "total_tokens": 7646
+    },
+    "scope_agent": {
+      "input_tokens": 23027,
+      "output_tokens": 1472,
+      "total_tokens": 24499
+    },
+    "synthesizer": {
+      "input_tokens": 2121,
+      "output_tokens": 601,
+      "total_tokens": 2722
+    },
+    "evaluator": {
+      "input_tokens": 1136,
+      "output_tokens": 93,
+      "total_tokens": 1229
+    }
+  }
+}

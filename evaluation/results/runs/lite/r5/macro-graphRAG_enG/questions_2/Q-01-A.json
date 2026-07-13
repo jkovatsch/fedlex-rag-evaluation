@@ -1,0 +1,158 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-01-A",
+  "level": "A",
+  "question": "Was ist der Zweck des Energiegesetzes?",
+  "timestamp": "2026-04-09T02:59:21.479720+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.25,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_1\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 55514,
+  "input_tokens": 51672,
+  "output_tokens": 3842,
+  "total_duration_s": 73.7,
+  "total_tool_calls": 12,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_1"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_1",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_2",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_3",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_44",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Art. 1 Abs. 1 und 2 des Energiegesetzes vom 30. September 2016 (EnG; SR 730.0) definiert den Zweck des Gesetzes: Es soll zur Sicherstellung einer ausreichenden, breit gefächerten, sicheren, wirtschaftlichen und umweltverträglichen Energieversorgung beitragen, insbesondere durch eine wirtschaftliche und umweltverträgliche Bereitstellung, die Förderung einer effizienten Energienutzung und den Übergang zu erneuerbaren Energien.\", \"untersatz\": \"Die Subsumtion erfolgt anhand der Zweckbestimmung des Energiegesetzes, welches den gesetzgeberischen Auftrag für die Energiepolitik festlegt. Das Gesetz dient der strategischen Steuerung und Zielsetzung, wobei die in den Art. 2 und 3 EnG festgelegten Ziele als Richtwerte für die Umsetzung des in Art. 1 EnG definierten Zwecks fungieren. Dabei ist die Anwendung des Gesetzes durch in Art. 44 EnG formulierte Schranken, wie etwa die Berücksichtigung der Wirtschaftlichkeit und den Vorrang spezialgesetzlicher Regelungen (z. B. Bauproduktegesetz), begrenzt.\", \"rechtsfolge\": \"Die Rechtsfolge des Energiegesetzes besteht in der Schaffung des rechtlichen Rahmens für die Energieversorgung der Schweiz, der durch die Förderung effizienter Energienutzung und den Ausbau erneuerbarer Energien zur Erreichung der in Art. 1 genannten Ziele beiträgt.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_1\", \"text\": \"Zweck des Energiegesetzes\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_2\", \"text\": \"Richtwerte für Energieeffizienz\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_3\", \"text\": \"Richtwerte für erneuerbare Energien\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_44\", \"text\": \"Anforderungen an Anlagen, Fahrzeuge und Geräte\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 44 Abs. 4 EnG\", \"beschreibung\": \"Verpflichtung zur Berücksichtigung der Wirtschaftlichkeit und des Standes der Technik.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 44 Abs. 6 EnG\", \"beschreibung\": \"Subsidiarität gegenüber spezialgesetzlichen Regelungen (z. B. Bauproduktegesetz).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 2 und 3 EnG\", \"beschreibung\": \"Die Zielvorgaben sind als unverbindliche Richtwerte definiert.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.55
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.62
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.58
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_1"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.36
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 17.13
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 336,
+      "output_tokens": 145,
+      "total_tokens": 481
+    },
+    "norm_finder": {
+      "input_tokens": 6228,
+      "output_tokens": 359,
+      "total_tokens": 6587
+    },
+    "rule_extractor": {
+      "input_tokens": 3484,
+      "output_tokens": 543,
+      "total_tokens": 4027
+    },
+    "context_agent": {
+      "input_tokens": 18661,
+      "output_tokens": 459,
+      "total_tokens": 19120
+    },
+    "scope_agent": {
+      "input_tokens": 19618,
+      "output_tokens": 1472,
+      "total_tokens": 21090
+    },
+    "synthesizer": {
+      "input_tokens": 2106,
+      "output_tokens": 771,
+      "total_tokens": 2877
+    },
+    "evaluator": {
+      "input_tokens": 1239,
+      "output_tokens": 93,
+      "total_tokens": 1332
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-05-A",
+  "level": "A",
+  "question": "darf ich meinen eignen solarstrom selber verbrauchen?",
+  "timestamp": "2026-04-08T01:56:25.600422+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_16\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 16921,
+  "input_tokens": 15981,
+  "output_tokens": 316,
+  "total_duration_s": 7.754,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_16"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "distance": 0.2388
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.2618
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.327
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "distance": 0.3276
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_20",
+      "distance": 0.3344
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.3415
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_25",
+      "distance": 0.3436
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45_b",
+      "distance": 0.3459
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_18_a",
+      "distance": 0.3475
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_8",
+      "distance": 0.352
+    }
+  ],
+  "answer": "Ja, Sie dürfen Ihren selbst produzierten Solarstrom selber verbrauchen. Dies ist im Energiegesetz (EnG) wie folgt geregelt:\n\n*   **Recht auf Eigenverbrauch:** Gemäss **Art. 16 Abs. 1 EnG** dürfen Betreiber von Anlagen die selbst produzierte Energie am Ort der Produktion ganz oder teilweise selber verbrauchen.\n*   **Veräusserung am Ort der Produktion:** Es gilt ebenfalls als Eigenverbrauch, wenn Sie die selbst produzierte Energie zum Verbrauch am Ort der Produktion ganz oder teilweise veräussern (**Art. 16 Abs. 1 EnG**).\n*   **Kombination mit Förderungen:** Dieses Recht gilt auch dann, wenn Sie am Einspeisevergütungssystem teilnehmen oder einen Investitionsbeitrag (z. B. Einmalvergütung) in Anspruch nehmen (**Art. 16 Abs. 2 EnG**).\n*   **Zusammenschluss zum Eigenverbrauch (ZEV):** Wenn sich am Ort der Produktion mehrere Grundeigentümer befinden, können diese sich zu einem gemeinsamen Eigenverbrauch zusammenschliessen (**Art. 17 Abs. 1 EnG**). Dies ist auch für Endverbraucher möglich, die in einem Miet- oder Pachtverhältnis stehen (**Art. 17 Abs. 2 EnG**).\n\nZusammenfassend erlaubt das Gesetz den Eigenverbrauch explizit am Ort der Produktion, sowohl für Einzelpersonen als auch in Zusammenschlüssen.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

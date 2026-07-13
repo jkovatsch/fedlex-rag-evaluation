@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r5",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-17-B",
+  "level": "B",
+  "question": "Welche Anlagekategorien sind vom Einspeisevergütungssystem ausgeschlossen (mindestens drei Beispiele)?",
+  "timestamp": "2026-04-08T13:42:26.338188+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_19\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 17819,
+  "input_tokens": 17591,
+  "output_tokens": 228,
+  "total_duration_s": 2.431,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_19"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "distance": 0.2373
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.2455
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_a",
+      "distance": 0.2736
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.2782
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5",
+      "distance": 0.2797
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.2893
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.2983
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_26",
+      "distance": 0.3046
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_39",
+      "distance": 0.308
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_14",
+      "distance": 0.3102
+    }
+  ],
+  "answer": "Gemäss Artikel 19 Absatz 4 des Energiegesetzes (EnG, SR 730.0) sind die Betreiber folgender Anlagen vom Einspeisevergütungssystem ausgeschlossen:\n\n*   **Wasserkraftanlagen** mit einer Leistung von weniger als 1 MW oder von mehr als 10 MW (Art. 19 Abs. 4 Bst. a);\n*   **Photovoltaikanlagen** mit einer Leistung von weniger als 30 kW (Art. 19 Abs. 4 Bst. b);\n*   **Verbrennungsanlagen für Siedlungsabfälle** (Kehrichtverbrennungsanlagen) (Art. 19 Abs. 4 Bst. c);\n*   **Schlammverbrennungs-, Klärgas- und Deponiegasanlagen** (Art. 19 Abs. 4 Bst. d);\n*   **Anlagen, die teilweise fossile Brenn- oder Treibstoffe nutzen** (Art. 19 Abs. 4 Bst. e).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

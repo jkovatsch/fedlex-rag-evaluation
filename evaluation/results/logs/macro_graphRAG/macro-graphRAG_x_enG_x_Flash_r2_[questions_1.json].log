@@ -1,0 +1,54 @@
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP2
+  System:     macro-graphRAG
+  Modell:     gemini-3-flash-preview (flash)
+  Datensatz:  enG (30 Fragen)
+  Run-ID:     macro-graphRAG_enG_flash_r2
+════════════════════════════════════════════════════════════
+
+  [1/30] Q-01-A: ⏭ übersprungen (existiert bereits)
+  [2/30] Q-02-A: ⏭ übersprungen (existiert bereits)
+  [3/30] Q-03-A: ⏭ übersprungen (existiert bereits)
+  [4/30] Q-04-A: ⏭ übersprungen (existiert bereits)
+  [5/30] Q-05-A: ⏭ übersprungen (existiert bereits)
+  [6/30] Q-06-A: ⏭ übersprungen (existiert bereits)
+  [7/30] Q-07-A: ⏭ übersprungen (existiert bereits)
+  [8/30] Q-08-A: ⏭ übersprungen (existiert bereits)
+  [9/30] Q-09-A: ⏭ übersprungen (existiert bereits)
+  [10/30] Q-10-A: Für welche Anlagenkategorien gilt die Pflicht zur Abnahme un... ./macro-graphRAG-fedlex/src/agents/planner.py:76: UserWarning: Interactions usage is experimental and may change in future versions.
+  interaction = client.interactions.create(
+✅ 235.3s 194,776tok  recall=1.00 (1/1 Normen)
+  [11/30] Q-11-B: ⏭ übersprungen (existiert bereits)
+  [12/30] Q-12-B: ⏭ übersprungen (existiert bereits)
+  [13/30] Q-13-B: Welche Kriterien (mindestens drei) berücksichtigt der Bundes... ✅ 190.7s 158,855tok  recall=1.00 (1/1 Normen)
+  [14/30] Q-14-B: ⏭ übersprungen (existiert bereits)
+  [15/30] Q-15-B: ⏭ übersprungen (existiert bereits)
+  [16/30] Q-16-B: ⏭ übersprungen (existiert bereits)
+  [17/30] Q-17-B: Welche Anlagekategorien sind gemäß Art. 19 Abs. 4 vom Einspe... ✅ 199.6s 155,511tok  recall=1.00 (1/1 Normen)
+  [18/30] Q-18-B: ⏭ übersprungen (existiert bereits)
+  [19/30] Q-19-B: ⏭ übersprungen (existiert bereits)
+  [20/30] Q-20-B: Unter welchen Voraussetzungen müssen die Kantone gemäß EnGAr... ✅ 305.0s 240,143tok  recall=1.00 (1/1 Normen)
+  [21/30] Q-21-C: Vergleichen Sie die Verbrauchsziele für den durchschnittlich... ✅ 207.4s 169,275tok  recall=1.00 (1/1 Normen)
+  [22/30] Q-22-C: ⏭ übersprungen (existiert bereits)
+  [23/30] Q-23-C: ⏭ übersprungen (existiert bereits)
+  [24/30] Q-24-C: Welche finanzielle Konsequenz ergibt sich für einen Anlagenb... 💥 ERROR: scope_agent: Gemini-API hat nach 120s nicht geantwortet
+  [25/30] Q-25-C: Erläutern Sie den Unterschied zwischen der Abnahme- und Verg... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [26/30] Q-26-C: ⏭ übersprungen (existiert bereits)
+  [27/30] Q-27-C: ⏭ übersprungen (existiert bereits)
+  [28/30] Q-28-C: ⏭ übersprungen (existiert bereits)
+  [29/30] Q-29-C: ⏭ übersprungen (existiert bereits)
+  [30/30] Q-30-C: ⏭ übersprungen (existiert bereits)
+
+────────────────────────────────────────────────────────────
+  Übersprungen: 23/30 (bereits vorhanden)
+  Normen:     28/30 gefunden (93%)
+  Ø Recall:   0.93
+  Vollst.:    28/30 Fragen alle Normen (93%)
+  Errors:     2/30
+  Ø Tokens:   181,120
+  Ø Latenz:   240.4s
+  Ergebnisse: ./evaluation/results/runs/flash/r2/macro-graphRAG_enG/questions_1
+  CSV:        ./evaluation/results/runs/all_results.csv
+────────────────────────────────────────────────────────────
+

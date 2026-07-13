@@ -1,0 +1,410 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r2",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-18-B",
+  "level": "B",
+  "question": "wo darf man keine energie anlagen in naturschutzgebiten bauen?",
+  "timestamp": "2026-04-08T15:02:11.018971+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.3077,
+  "precision_art": 0.0769,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 186915,
+  "input_tokens": 173262,
+  "output_tokens": 13653,
+  "total_duration_s": 298.6,
+  "total_tool_calls": 69,
+  "loops": 2,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "451",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679",
+      "heading": "Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz (NHG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "451.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1991/249_249_249",
+      "heading": "Verordnung vom 16. Januar 1991 über den Natur- und Heimatschutz (NHV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "814.076",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086",
+      "heading": "Verordnung vom 27. Juni 1990 über die Bezeichnung der im Bereich des Umweltschutzes sowie des Natur- und Heimatschutzes beschwerdeberechtigten Organisationen (VBO)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1966/1646_1703_1688",
+      "heading": "Vollziehungsverordnung vom 27. Dezember 1966 zum Bundesgesetz über den Natur- und Heimatschutz",
+      "in_force": ""
+    },
+    {
+      "sr": "451",
+      "eid": "art_12",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "451",
+      "eid": "art_18",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "451",
+      "eid": "art_12_d",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_24",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_13",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 12 Abs. 2 des Energiegesetzes vom 30. September 2016 (EnG, SR 730.0) ist die Errichtung von neuen Anlagen zur Nutzung erneuerbarer Energien in Biotopen von nationaler Bedeutung gemäss Art. 18a des Natur- und Heimatschutzgesetzes (NHG, SR 451) sowie in Wasser- und Zugvogelreservaten von nationaler Bedeutung gemäss Jagdgesetz ausgeschlossen.\", \"untersatz\": \"Die Rechtsfrage betrifft das Verbot der Errichtung von Energieanlagen in Naturschutzgebieten. Die Subsumtion ergibt, dass eine Anlage zur Nutzung erneuerbarer Energien in Gebieten, die als Biotope von nationaler Bedeutung (NHG) oder als Wasser- und Zugvogelreservate eingestuft sind, per Gesetz vom Anwendungsbereich der Errichtung ausgeschlossen ist. In anderen Schutzgebieten, wie etwa BLN-Landschaften, findet gemäss Art. 12 Abs. 3 EnG eine Interessenabwägung statt, da dort kein absolutes Bauverbot für solche Anlagen besteht.\", \"rechtsfolge\": \"Die Errichtung von neuen Anlagen zur Nutzung erneuerbarer Energien ist in den spezifisch genannten nationalen Schutzgebieten (Biotope, Wasser- und Zugvogelreservate) rechtlich unzulässig und untersagt.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_12\", \"text\": \"Bestimmungen zum Ausschluss von Anlagen in Schutzgebieten.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679\", \"eid\": \"art_18\", \"text\": \"Schutz von Biotopen und Lebensräumen.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 12 Abs. 3 EnG\", \"beschreibung\": \"Für andere als die in Abs. 2 genannten Schutzgebiete (z.B. BLN-Landschaften) erfolgt eine Interessenabwägung zwischen dem nationalen Interesse an der Anlage und dem Schutzanliegen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.05
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Bundesgesetz über den Natur- und Heimatschutz NHG SR 451"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.78
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.52
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Natur- und Heimatschutz"
+      },
+      "cached": false,
+      "result_chars": 883,
+      "duration_s": 2.12
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.6
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
+      },
+      "cached": false,
+      "result_chars": 822,
+      "duration_s": 0.79
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/art_18"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.01
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
+      },
+      "cached": false,
+      "result_chars": 4972,
+      "duration_s": 0.22
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2007/393/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.62
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/1966/1637_1695_1695/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.81
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.73
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Natur- und Heimatschutzgesetz NHG"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.05
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 1.05
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1695_1695/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.91
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1695_1695/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.29
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1695_1695/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.35
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 17.91
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1695_1695/de"
+      },
+      "cached": false,
+      "error": "HTTPSConnectionPool(host='fedlex.data.admin.ch', port=443): Read timed out. (read timeout=30)",
+      "duration_s": 30.27
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.75
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1695_1695"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.3
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1695_1695"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.94
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 20563,
+      "duration_s": 0.37
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1695_1695"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.18
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 1018,
+      "output_tokens": 521,
+      "total_tokens": 1539
+    },
+    "norm_finder": {
+      "input_tokens": 13365,
+      "output_tokens": 1320,
+      "total_tokens": 14685
+    },
+    "rule_extractor": {
+      "input_tokens": 62101,
+      "output_tokens": 4734,
+      "total_tokens": 66835
+    },
+    "context_agent": {
+      "input_tokens": 37599,
+      "output_tokens": 1632,
+      "total_tokens": 39231
+    },
+    "scope_agent": {
+      "input_tokens": 51608,
+      "output_tokens": 3703,
+      "total_tokens": 55311
+    },
+    "synthesizer": {
+      "input_tokens": 5382,
+      "output_tokens": 1241,
+      "total_tokens": 6623
+    },
+    "evaluator": {
+      "input_tokens": 2189,
+      "output_tokens": 502,
+      "total_tokens": 2691
+    }
+  }
+}

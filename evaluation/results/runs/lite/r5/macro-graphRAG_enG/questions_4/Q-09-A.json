@@ -1,0 +1,328 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-09-A",
+  "level": "A",
+  "question": "welche firmen kriegen den netz zuschlag zurük?",
+  "timestamp": "2026-04-09T04:50:43.102807+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.4444,
+  "precision_art": 0.1111,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_39\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 205983,
+  "input_tokens": 193977,
+  "output_tokens": 12006,
+  "total_duration_s": 218.1,
+  "total_tool_calls": 52,
+  "loops": 2,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_39"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_28",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_39",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_40",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_28",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_39",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_41",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 39 Abs. 1 EnG (SR 730.0) wird Endverbrauchern, die aufgrund ihrer Stromintensität einen Nachteil im internationalen Wettbewerb haben, der Netzzuschlag auf Gesuch hin zurückerstattet, sofern sie eine Zielvereinbarung abschliessen und einhalten (Art. 40 EnG). Gemäss Art. 39 Abs. 1 EnV (SR 730.01) muss für die Rückerstattung eine Zielvereinbarung mit dem Bund bestehen.\", \"untersatz\": \"Die Rückerstattung setzt voraus, dass das Unternehmen eine hohe Stromintensität aufweist (mindestens 10% für volle Rückerstattung, 5-10% für Teilrückerstattung gemäss Art. 39 EnG), ein formelles Gesuch stellt (Art. 40 Bst. c EnG), den Mindestbetrag von 20'000 Franken erreicht (Art. 40 Bst. d EnG) und eine Zielvereinbarung zur Energieeffizienz mit einem beauftragten Dritten erarbeitet sowie dem BFE einreicht (Art. 39 EnV). Öffentlich-rechtliche Institutionen sind grundsätzlich ausgeschlossen, sofern sie keine Grossforschungsanlagen betreiben (Art. 39 Abs. 3 EnG).\", \"rechtsfolge\": \"Bei kumulativer Erfüllung aller Tatbestandsmerkmale erfolgt die Rückerstattung des anteilsmässigen Netzzuschlags aus dem Netzzuschlagsfonds für das jeweilige Geschäftsjahr.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_39\", \"text\": \"Anspruchsberechtigung für Rückerstattung des Netzzuschlags bei Stromintensität.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_40\", \"text\": \"Voraussetzungen für die Rückerstattung (Zielvereinbarung, Gesuch, Mindestbetrag).\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/763\", \"eid\": \"art_39\", \"text\": \"Verfahren zur Zielvereinbarung bei Rückerstattung.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 39 Abs. 3 EnG\", \"beschreibung\": \"Ausschluss für Endverbraucher, die überwiegend öffentlich-rechtliche Aufgaben wahrnehmen, ausser bei anerkannten Grossforschungsanlagen.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 40 Bst. d EnG\", \"beschreibung\": \"Mindestbetrag von 20 000 Franken pro Geschäftsjahr erforderlich.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.36
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.36
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.5
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.28
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_39"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_40"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_41"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.13
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.4
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2006/822/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/763/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.59
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/763/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/763/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.3
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/763/de"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/763/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 1000,
+      "output_tokens": 505,
+      "total_tokens": 1505
+    },
+    "norm_finder": {
+      "input_tokens": 9632,
+      "output_tokens": 1115,
+      "total_tokens": 10747
+    },
+    "rule_extractor": {
+      "input_tokens": 68843,
+      "output_tokens": 4058,
+      "total_tokens": 72901
+    },
+    "context_agent": {
+      "input_tokens": 62065,
+      "output_tokens": 1491,
+      "total_tokens": 63556
+    },
+    "scope_agent": {
+      "input_tokens": 44430,
+      "output_tokens": 2990,
+      "total_tokens": 47420
+    },
+    "synthesizer": {
+      "input_tokens": 5700,
+      "output_tokens": 1361,
+      "total_tokens": 7061
+    },
+    "evaluator": {
+      "input_tokens": 2307,
+      "output_tokens": 486,
+      "total_tokens": 2793
+    }
+  }
+}

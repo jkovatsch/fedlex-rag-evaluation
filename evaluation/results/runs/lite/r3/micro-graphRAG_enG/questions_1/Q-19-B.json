@@ -1,0 +1,49 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r3",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-19-B",
+  "level": "B",
+  "question": "Wie lautet die Formel für die Einspeiseprämie bei der Direktvermarktung von Elektrizität aus erneuerbaren Energien gemäß Art. 21 Abs. 4 und welche Konsequenz ergibt sich, wenn der Referenz-Marktpreis den Vergütungssatz übersteigt (Art. 21 Abs. 5)?",
+  "timestamp": "2026-04-08T13:43:32.679779+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_21\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 2584,
+  "input_tokens": 2456,
+  "output_tokens": 128,
+  "total_duration_s": 2.795,
+  "total_tool_calls": 1,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_21"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_21"
+    }
+  ],
+  "answer": "Artikel: Art. 21\neId: art_21\nBegründung: Art. 21 Abs. 4 definiert die Einspeiseprämie als Differenz zwischen dem Vergütungssatz und dem Referenz-Marktpreis. Art. 21 Abs. 5 regelt, dass der übersteigende Teil dem Netzzuschlagsfonds zusteht, falls der Referenz-Marktpreis den Vergütungssatz übersteigt.",
+  "tool_log": [
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_21",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

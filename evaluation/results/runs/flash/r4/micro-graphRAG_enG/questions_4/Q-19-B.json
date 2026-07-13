@@ -1,0 +1,66 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-19-B",
+  "level": "B",
+  "question": "wie rechnet man den zuschuss aus wenn ökostrom direkt verkauft wird?",
+  "timestamp": "2026-04-08T10:18:05.123999+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_21\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 11787,
+  "input_tokens": 11581,
+  "output_tokens": 206,
+  "total_duration_s": 9.076,
+  "total_tool_calls": 4,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_21"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_21"
+    }
+  ],
+  "answer": "Artikel: Art. 21\neId: art_21\nBegründung: Art. 21 Abs. 4 EnG legt fest, dass sich die Einspeiseprämie (der Zuschuss bei der Direktvermarktung) aus der Differenz zwischen dem festgelegten Vergütungssatz und dem Referenz-Marktpreis ergibt. Gemäss Abs. 3 setzt sich die gesamte Einspeisevergütung für den Betreiber aus dem am Markt erzielten Erlös und dieser Einspeiseprämie zusammen.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Direktvermarktung",
+      "hits": 10
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_21",
+      "articles": [
+        "art_21"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_21",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_22",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

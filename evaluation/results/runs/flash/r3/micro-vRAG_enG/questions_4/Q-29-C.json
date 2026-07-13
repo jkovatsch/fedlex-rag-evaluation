@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r3",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-29-C",
+  "level": "C",
+  "question": "wer kriegt die marktpremie für grosse wasserkraftwerke wenn das risiko weiter gegeben wurde?",
+  "timestamp": "2026-04-08T08:22:45.479798+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_30\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 17677,
+  "input_tokens": 16965,
+  "output_tokens": 302,
+  "total_duration_s": 5.687,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_30"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "distance": 0.2504
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.2874
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.3171
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_26",
+      "distance": 0.3329
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_a",
+      "distance": 0.3351
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.3417
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.3465
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_34",
+      "distance": 0.348
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_b",
+      "distance": 0.3523
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_31",
+      "distance": 0.3549
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG, SR 730.0) wird die Marktprämie für Elektrizität aus Grosswasserkraftanlagen (Leistung > 10 MW) derjenigen Partei ausgerichtet, die das Risiko der nicht gedeckten Gestehungskosten tatsächlich trägt.\n\nGemäss **Art. 30 Abs. 2 EnG** gelten folgende Regelungen für die Weitergabe des Anspruchs:\n\n1.  **Eigner:** Wenn nicht die Betreiber selbst, sondern deren **Eigner** das Risiko der nicht gedeckten Gestehungskosten tragen müssen, steht die Marktprämie den Eignern zu. Voraussetzung ist, dass die Betreiber diese Risikotragung bestätigen.\n2.  **Elektrizitätsversorgungsunternehmen:** Wenn wiederum nicht die Eigner, sondern **Elektrizitätsversorgungsunternehmen** das Risiko tragen (weil sie vertraglich verpflichtet sind, die Elektrizität zu Gestehungskosten oder ähnlichen Konditionen zu beziehen), steht die Marktprämie diesen Unternehmen zu. Voraussetzung ist hierbei, dass die Eigner diese Risikotragung bestätigen.\n\nZusammenfassend folgt der Anspruch auf die Marktprämie dem wirtschaftlichen Risiko der ungedeckten Kosten, sofern die jeweils vorgelagerte Instanz die Risikotragung bestätigt (**Art. 30 Abs. 2 EnG**).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,183 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-27-C",
+  "level": "C",
+  "question": "Erklären Sie die Regelung zur Abgrenzung von Projekten bei der Förderung erneuerbarer Energien. Welche Konsequenz droht einem Investor, der mit dem Bau beginnt, bevor die zuständige Behörde die Zusicherung erteilt hat, und welcher Vorgang ist zur Vermeidung dieses Risikos vorgesehen?",
+  "timestamp": "2026-04-08T21:30:13.457777+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6,
+  "precision_art": 0.2,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_28\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 55174,
+  "input_tokens": 50669,
+  "output_tokens": 4505,
+  "total_duration_s": 86.2,
+  "total_tool_calls": 16,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_28"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_28",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 28 Abs. 1 EnG darf mit dem Bau, der Erweiterung oder der Erneuerung einer Anlage erst begonnen werden, wenn das Bundesamt für Energie (BFE) eine Zusicherung abgegeben hat. Eine Ausnahme bildet die Bewilligung eines früheren Baubeginns durch das BFE (Art. 28 Abs. 1 S. 2 EnG). Die Abgrenzung zwischen verschiedenen Förderinstrumenten, insbesondere zwischen der Marktprämie und dem Investitionsbeitrag, wird durch den Bundesrat gemäss Art. 30 Abs. 4 Bst. e EnG geregelt.\", \"untersatz\": \"Ein Investor, der mit dem Bau beginnt, ohne die Zusicherung des BFE eingeholt oder eine explizite Bewilligung für einen früheren Baubeginn erhalten zu haben, erfüllt die Voraussetzungen für den Anspruch auf einen Investitionsbeitrag nicht. Die Regelung zur Abgrenzung stellt sicher, dass Doppelförderungen vermieden werden, indem der Bundesrat festlegt, welche Projekte unter welche Förderkategorie fallen.\", \"rechtsfolge\": \"Beginnt ein Investor vor der Erteilung der Zusicherung oder vor einer behördlichen Bewilligung mit den Arbeiten, so wird der Investitionsbeitrag gemäss Art. 28 Abs. 2 EnG nicht gewährt.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_28\", \"text\": \"Regelung zum Baubeginn und Rechtsfolgen bei Verstössen.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_30\", \"text\": \"Regelung zur Marktprämie und Abgrenzung von Förderinstrumenten.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 28 Abs. 1 Satz 2 EnG\", \"beschreibung\": \"Ausnahmemöglichkeit durch Bewilligung eines früheren Baubeginns durch das BFE.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 30 Abs. 4 Bst. e EnG\", \"beschreibung\": \"Abgrenzungsvorgaben zur Vermeidung von Doppelförderung.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.56
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.13
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 1.47
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.39
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_28"
+      },
+      "cached": false,
+      "result_chars": 145,
+      "duration_s": 0.22
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_30"
+      },
+      "cached": false,
+      "result_chars": 145,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.01
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 391,
+      "output_tokens": 190,
+      "total_tokens": 581
+    },
+    "norm_finder": {
+      "input_tokens": 9569,
+      "output_tokens": 589,
+      "total_tokens": 10158
+    },
+    "rule_extractor": {
+      "input_tokens": 12912,
+      "output_tokens": 1588,
+      "total_tokens": 14500
+    },
+    "context_agent": {
+      "input_tokens": 18997,
+      "output_tokens": 515,
+      "total_tokens": 19512
+    },
+    "scope_agent": {
+      "input_tokens": 5198,
+      "output_tokens": 944,
+      "total_tokens": 6142
+    },
+    "synthesizer": {
+      "input_tokens": 2493,
+      "output_tokens": 586,
+      "total_tokens": 3079
+    },
+    "evaluator": {
+      "input_tokens": 1109,
+      "output_tokens": 93,
+      "total_tokens": 1202
+    }
+  }
+}

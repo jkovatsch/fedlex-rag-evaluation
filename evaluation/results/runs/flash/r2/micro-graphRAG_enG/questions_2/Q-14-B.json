@@ -1,0 +1,65 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r2",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-14-B",
+  "level": "B",
+  "question": "Welche fünf Verwendungszwecke (neben Vollzugskosten) des Netzzuschlags sind im 5., 5a. und 6. Kapitel des Energiegesetzes verankert?",
+  "timestamp": "2026-04-08T07:58:20.977775+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_35\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 329499,
+  "input_tokens": 329066,
+  "output_tokens": 433,
+  "total_duration_s": 40.151,
+  "total_tool_calls": 4,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "answer": "Gemäss **Art. 35 Abs. 2** des Energiegesetzes (EnG) werden mit dem Netzzuschlag neben den Vollzugskosten (Bst. i und j) folgende fünf Hauptverwendungszwecke finanziert, die in den Kapiteln 5, 5a und 6 verankert sind:\n\n1.  **Investitionsbeiträge** nach dem 5. Kapitel (Bst. d);\n2.  Die **gleitende Marktprämie** nach dem 5a. Kapitel (Bst. d<sup>ter</sup>);\n3.  Die **Marktprämie** für Elektrizität aus Grosswasserkraftanlagen nach dem 6. Kapitel (Art. 30, Bst. e);\n4.  Die **Verluste aus Geothermie-Garantien** nach dem 6. Kapitel (Art. 33, Bst. g);\n5.  Die **Entschädigung** nach dem 6. Kapitel (Art. 34, Bst. h).\n\n(Hinweis: Art. 35 Abs. 2 nennt zudem die Kosten der wettbewerblichen Ausschreibungen [Bst. f] sowie die Betriebskostenbeiträge [Bst. h<sup>bis</sup>], die ebenfalls in Kapitel 6 verankert sind.)\n\nArtikel: Art. 35\neId: art_35\nBegründung: Dieser Artikel regelt die Erhebung und Verwendung des Netzzuschlags und listet in Absatz 2 explizit die Finanzierung der Instrumente aus dem 5., 5a. und 6. Kapitel auf.",
+  "tool_log": [
+    {
+      "tool": "get_document_structure",
+      "total_nodes": 780
+    },
+    {
+      "tool": "search_text",
+      "query": "Netzzuschlag",
+      "hits": 58
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_35",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_35",
+      "articles": [
+        "art_35"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

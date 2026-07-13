@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r4",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-08-A",
+  "level": "A",
+  "question": "Welche Strafe droht wenn jemand beim Einspeisevergütungssystem falsche Angaben macht?",
+  "timestamp": "2026-04-08T13:37:19.201681+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_70\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 19812,
+  "input_tokens": 19689,
+  "output_tokens": 123,
+  "total_duration_s": 2.28,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_70"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_13",
+      "distance": 0.2584
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_70",
+      "distance": 0.2623
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.3235
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.3375
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "distance": 0.3396
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_12",
+      "distance": 0.3466
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.3481
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.3545
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_71",
+      "distance": 0.3566
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_1",
+      "distance": 0.3574
+    }
+  ],
+  "answer": "Wer im Rahmen des Einspeisevergütungssystems (Art. 19) vorsätzlich unrichtige oder unvollständige Angaben macht, wird gemäss **Art. 70 Abs. 1 Bst. b** des Energiegesetzes (EnG) mit einer **Busse bis zu 100 000 Franken** bestraft.\n\nWird die Tat fahrlässig begangen, so beträgt die Strafe gemäss **Art. 70 Abs. 2 EnG** eine Busse bis zu 20 000 Franken.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

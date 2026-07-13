@@ -1,0 +1,49 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-15-B",
+  "level": "B",
+  "question": "Welche beiden Hauptpflichten hat ein Lieferant, der Endverbraucherinnen und Endverbraucher beliefert, hinsichtlich Herkunftsnachweis/Kennzeichnung und Buchhaltung (Art. 9 Abs. 3)?",
+  "timestamp": "2026-04-08T07:35:44.945377+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_9\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 2566,
+  "input_tokens": 2440,
+  "output_tokens": 126,
+  "total_duration_s": 2.041,
+  "total_tool_calls": 1,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_9"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_9"
+    }
+  ],
+  "answer": "Artikel: Art. 9\neId: art_9\nBegründung: Gemäss Art. 9 Abs. 3 des Energiegesetzes müssen Lieferanten, die Endverbraucherinnen und Endverbraucher beliefern, zwei Hauptpflichten erfüllen:\na) eine Elektrizitätsbuchhaltung führen; und\nb) die Endverbraucherinnen und Endverbraucher über die Menge, die eingesetzten Energieträger und den Produktionsort der gelieferten Elektrizität informieren (Kennzeichnung).",
+  "tool_log": [
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_9",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

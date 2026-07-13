@@ -1,0 +1,49 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r3",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-07-A",
+  "level": "A",
+  "question": "Bis zu welchem Jahr wird die Marktprämie für Elektrizität aus Grosswasserkraftanlagen gemäß Art. 38 Abs. 2 letztmals ausgerichtet?",
+  "timestamp": "2026-04-08T13:42:59.942189+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_38\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 3017,
+  "input_tokens": 2935,
+  "output_tokens": 82,
+  "total_duration_s": 1.997,
+  "total_tool_calls": 1,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_38"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_38"
+    }
+  ],
+  "answer": "Artikel: Art. 38\neId: art_38\nBegründung: Gemäß Art. 38 Abs. 2 des Energiegesetzes wird die Marktprämie nach Artikel 30 letztmals für das Jahr 2030 ausgerichtet.",
+  "tool_log": [
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_38",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

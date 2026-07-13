@@ -1,0 +1,208 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r3",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-27-C",
+  "level": "C",
+  "question": "Erklären Sie die Regelung zur Abgrenzung von Projekten bei der Förderung erneuerbarer Energien. Welche Konsequenz droht einem Investor, der mit dem Bau beginnt, bevor die zuständige Behörde die Zusicherung erteilt hat, und welcher Vorgang ist zur Vermeidung dieses Risikos vorgesehen?",
+  "timestamp": "2026-04-08T16:41:56.977651+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6667,
+  "precision_art": 0.1667,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_28\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 68849,
+  "input_tokens": 64132,
+  "output_tokens": 4717,
+  "total_duration_s": 90.5,
+  "total_tool_calls": 17,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_28"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_27",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_28",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 28 Abs. 1 EnG dürfen Bau-, Erweiterungs- oder Erneuerungsarbeiten erst begonnen werden, wenn das Bundesamt für Energie (BFE) eine Zusicherung erteilt hat. Gemäss Art. 28 Abs. 2 EnG besteht für Anlagen, mit deren Bau vor der Zusicherung begonnen wurde, kein Anspruch auf einen Investitionsbeitrag, sofern keine Ausnahmebewilligung vorliegt.\", \"untersatz\": \"Ein Investor, der den Bau beginnt, bevor das BFE die Zusicherung erteilt hat, verstösst gegen das in Art. 28 Abs. 1 EnG statuierte Verbot des vorzeitigen Baubeginns. Da das Gesetz die Förderung an das Verfahren der ex-ante-Kontrolle koppelt, führt eine Missachtung dieser prozeduralen Vorgabe unmittelbar zum Wegfall der Anspruchsvoraussetzungen für den Investitionsbeitrag gemäss den Art. 26 und 27 EnG.\", \"rechtsfolge\": \"Die Konsequenz für den Investor ist der vollständige Verlust des Anspruchs auf den Investitionsbeitrag. Um dieses Risiko zu vermeiden, muss der Investor zwingend das Zusicherungsverfahren abwarten oder vor Baubeginn eine explizite Ausnahmebewilligung für einen vorzeitigen Baubeginn beim BFE einholen (Art. 28 Abs. 1 EnG).\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_28\", \"text\": \"Regelung zum Baubeginn und Rechtsfolgen bei Nichteinhaltung.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_27\", \"text\": \"Anspruchsgrundlage für Investitionsbeiträge.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_30\", \"text\": \"Abgrenzung von Förderinstrumenten.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 28 Abs. 1 Satz 2 EnG\", \"beschreibung\": \"Möglichkeit einer Ausnahmebewilligung durch das BFE für einen früheren Baubeginn.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 28 Abs. 3 EnG\", \"beschreibung\": \"Ermächtigung des Bundesrates, die Regelung auf Einmalvergütungen für Photovoltaikanlagen auszudehnen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.74
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.18
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 1.4
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.4
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.72
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.72
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.75
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_28"
+      },
+      "cached": false,
+      "result_chars": 145,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_30"
+      },
+      "cached": false,
+      "result_chars": 145,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.38
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 391,
+      "output_tokens": 241,
+      "total_tokens": 632
+    },
+    "norm_finder": {
+      "input_tokens": 11032,
+      "output_tokens": 628,
+      "total_tokens": 11660
+    },
+    "rule_extractor": {
+      "input_tokens": 7981,
+      "output_tokens": 1178,
+      "total_tokens": 9159
+    },
+    "context_agent": {
+      "input_tokens": 31554,
+      "output_tokens": 856,
+      "total_tokens": 32410
+    },
+    "scope_agent": {
+      "input_tokens": 9300,
+      "output_tokens": 1052,
+      "total_tokens": 10352
+    },
+    "synthesizer": {
+      "input_tokens": 2682,
+      "output_tokens": 669,
+      "total_tokens": 3351
+    },
+    "evaluator": {
+      "input_tokens": 1192,
+      "output_tokens": 93,
+      "total_tokens": 1285
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-29-C",
+  "level": "C",
+  "question": "Wer bekommt die Marktprämie für grosse Wasserkraftwerke wenn das finanzielle Risiko vertraglich vom Betreiber an den Eigentümer und weiter an den Stromversorger weitergegeben wurde?",
+  "timestamp": "2026-04-08T07:52:59.961608+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_30\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 17273,
+  "input_tokens": 17048,
+  "output_tokens": 225,
+  "total_duration_s": 6.68,
+  "total_tool_calls": 4,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_30"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_30"
+    }
+  ],
+  "answer": "Artikel: Art. 30\neId: art_30\nBegründung: Gemäss Art. 30 Abs. 2 EnG steht die Marktprämie primär den Betreibern zu. Tragen jedoch die Eigner das Risiko der nicht gedeckten Gestehungskosten, steht ihnen die Prämie zu. Wenn wiederum Elektrizitätsversorgungsunternehmen das Risiko tragen, weil sie vertraglich zum Bezug der Elektrizität zu Gestehungskosten oder ähnlichen Konditionen verpflichtet sind, steht die Marktprämie diesen Unternehmen zu, sofern die Eigner die Risikotragung bestätigen.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Marktprämie Wasserkraftwerke",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Marktprämie Wasserkraft",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Marktprämie",
+      "hits": 52
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_30",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

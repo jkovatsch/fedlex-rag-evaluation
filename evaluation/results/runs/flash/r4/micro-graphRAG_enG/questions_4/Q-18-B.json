@@ -1,0 +1,91 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-18-B",
+  "level": "B",
+  "question": "wo darf man keine energie anlagen in naturschutzgebiten bauen?",
+  "timestamp": "2026-04-08T10:17:54.717098+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 16248,
+  "input_tokens": 15895,
+  "output_tokens": 353,
+  "total_duration_s": 10.373,
+  "total_tool_calls": 9,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "answer": "Artikel: Art. 12\neId: art_12\nBegründung: Gemäss Art. 12 Abs. 2bis EnG sind neue Anlagen zur Nutzung erneuerbarer Energien in Biotopen von nationaler Bedeutung (nach Art. 18a NHG) sowie in Wasser- und Zugvogelreservaten (nach Art. 11 Jagdgesetz) grundsätzlich ausgeschlossen. Es gibt jedoch spezifische Ausnahmen, etwa für bestimmte Auengebiete (Gletschervorfelder/alpine Schwemmebenen) oder bei ökologischen Sanierungen. Ergänzend dazu verbietet Art. 71a Abs. 1 Bst. e EnG Photovoltaik-Grossanlagen explizit auch in Mooren und Moorlandschaften.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Naturschutzgebiete",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Schutzgebiete",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Biotope",
+      "hits": 11
+    },
+    {
+      "tool": "search_text",
+      "query": "Landschaften von nationaler Bedeutung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Eignungsgebiete",
+      "hits": 0
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_12",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_12",
+      "articles": [
+        "art_12"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_71_a",
+      "found": true
+    },
+    {
+      "tool": "search_text",
+      "query": "Moorlandschaften",
+      "hits": 6
+    }
+  ],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,2652 @@
+{
+  "source": "questions_1.json",
+  "total_questions": 30,
+  "sr_correct": 26,
+  "eid_correct": 25,
+  "full_correct": 25,
+  "candidate_correct": 26,
+  "total_tokens": 1157610,
+  "wall_time_s": 332.0,
+  "parallel_workers": 10,
+  "results": [
+    {
+      "id": "Q-01-A",
+      "level": "A",
+      "question": "Was ist der Zweck des Energiegesetzes gemäss Art. 1 Abs. 1?",
+      "expected_sr": "730.0",
+      "expected_eid": "art_1",
+      "found_sr": "730.0",
+      "found_eid": "art_1",
+      "sr_match": true,
+      "eid_match": true,
+      "full_match": true,
+      "candidate_match": true,
+      "in_force": true,
+      "norm_distance": 0,
+      "norm_distance_label": "exakt",
+      "total_tool_calls": 4,
+      "duration_s": 29.5,
+      "jolux_calls": 1,
+      "xml_calls": 1,
+      "orchestrator_output": "Normkette: SR 730.0 (Energiegesetz)\nSR-Nummer: 730.0\neId: art_1\nBegründung: Gemäss Art. 1 Abs. 1 des Energiegesetzes ist der Zweck des Gesetzes, zu einer ausreichenden, breit gefächerten, sicheren, wirtschaftlichen und umweltverträglichen Energieversorgung beizutragen.",
+      "macro_finder_output": "ELI-URI: https://fedlex.data.admin.ch/eli/cc/2017/762\nSR-Nummer: 730.0\nTitel: Energiegesetz vom 30. September 2016 (EnG)\nXML-URL: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2017-762-20260401-de-xml.xml\nStatus: In Kraft",
+      "micro_finder_output": "Artikel: Art. 1\neId: art_1\nBegründung: Artikel 1 Absatz 1 besagt, dass das Gesetz zu einer ausreichenden, breit gefächerten, sicheren, wirtschaftlichen und umweltverträglichen Energieversorgung beitragen soll.",
+      "candidates": [
+        {
+          "sr": "730.0",
+          "eid": "art_1"
+        }
+      ],
+      "micro_tool_logs": [
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_1",
+          "found": true,
+          "law": "SR 730.0"
+        }
+      ],
+      "judge": {
+        "verdict": "BESTÄTIGT",
+        "verified_eid": "art_1",
+        "output": "Urteil: BESTÄTIGT\nVorgeschlagen: art_1\nGeprüft: art_1\nBegründung: Artikel 1 Abs. 1 des Energiegesetzes (EnG) legt den Zweck des Gesetzes fest, indem er besagt, dass es zu einer ausreichenden, breit gefächerten, sicheren, wirtschaftlichen und umweltverträglichen Energieversorgung beitragen soll. Dies beantwortet die Frage direkt und vollständig.",
+        "tool_calls": 1,
+        "tool_log": [
+          {
+            "tool": "get_article_text",
+            "article_eid": "art_1",
+            "found": true
+          }
+        ]
+      },
+      "total_tokens": 16021,
+      "input_tokens": 15086,
+      "output_tokens": 935
+    },
+    {
+      "id": "Q-02-A",
+      "level": "A",
+      "question": "Welche Behörde erstellt die methodischen Grundlagen zur Unterstützung der Kantone bei der Festlegung von Gebieten für erneuerbare Energien (Art. 11 Abs. 2)?",
+      "expected_sr": "730.0",
+      "expected_eid": "art_11",
+      "found_sr": "730.0",
+      "found_eid": "art_11",
+      "sr_match": true,
+      "eid_match": true,
+      "full_match": true,
+      "candidate_match": true,
+      "in_force": true,
+      "norm_distance": 0,
+      "norm_distance_label": "exakt",
+      "total_tool_calls": 7,
+      "duration_s": 51.0,
+      "jolux_calls": 1,
+      "xml_calls": 1,
+      "orchestrator_output": "Normkette: SR 730.0 (Energiegesetz)\nSR-Nummer: 730.0\neId: art_11\nBegründung: Artikel 11 Absatz 2 des Energiegesetzes (EnG) besagt, dass das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) die methodischen Grundlagen zur Unterstützung der Kantone bei der Festlegung von Gebieten für erneuerbare Energien erarbeitet.\n\nWeitere relevante Artikel:\n- SR 730.0, eId: art_11 – Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) erarbeitet die methodischen Grundlagen zur Unterstützung der Kantone bei der Festlegung von Gebieten für erneuerbare Energien.",
+      "macro_finder_output": "ELI-URI: https://fedlex.data.admin.ch/eli/cc/2017/762\nSR-Nummer: 730.0\nTitel: Energiegesetz vom 30. September 2016 (EnG)\nXML-URL: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2017-762-20260401-de-xml.xml\nStatus: In Kraft",
+      "micro_finder_output": "Artikel: Art. 11\neId: art_11\nBegründung: Artikel 11 Absatz 2 besagt, dass die methodischen Grundlagen zur Unterstützung der Kantone bei der Festlegung von Gebieten für erneuerbare Energien durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) erarbeitet werden.",
+      "candidates": [
+        {
+          "sr": "730.0",
+          "eid": "art_11"
+        }
+      ],
+      "micro_tool_logs": [
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_11",
+          "found": true,
+          "law": "SR 730.0"
+        }
+      ],
+      "judge": {
+        "verdict": "BESTÄTIGT",
+        "verified_eid": "art_11",
+        "output": "Urteil: BESTÄTIGT\nVorgeschlagen: art_11\nGeprüft: art_11\nBegründung: Art. 11 Abs. 2 des Energiegesetzes (EnG) nennt explizit das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) als die Behörde, die die methodischen Grundlagen zur Unterstützung der Kantone erarbeitet. Dies beantwortet die Frage direkt.",
+        "tool_calls": 1,
+        "tool_log": [
+          {
+            "tool": "get_article_text",
+            "article_eid": "art_11",
+            "found": true
+          }
+        ]
+      },
+      "total_tokens": 20749,
+      "input_tokens": 19600,
+      "output_tokens": 1149
+    },
+    {
+      "id": "Q-03-A",
+      "level": "A",
+      "question": "Wie hoch soll die Nettoproduktion von Elektrizität aus Wasserkraft im Jahr 2050 gemäß Art. 2 Abs. 2 mindestens betragen?",
+      "expected_sr": "730.0",
+      "expected_eid": "art_2",
+      "found_sr": "730.0",
+      "found_eid": "art_2",
+      "sr_match": true,
+      "eid_match": true,
+      "full_match": true,
+      "candidate_match": true,
+      "in_force": true,
+      "norm_distance": 0,
+      "norm_distance_label": "exakt",
+      "total_tool_calls": 5,
+      "duration_s": 42.1,
+      "jolux_calls": 1,
+      "xml_calls": 1,
+      "orchestrator_output": "Normkette: SR 730.0 (Energiegesetz)\nSR-Nummer: 730.0\neId: art_2\nBegründung: Gemäss Art. 2 Abs. 2 des Energiegesetzes hat die Nettoproduktion von Elektrizität aus Wasserkraft im Jahr 2050 mindestens 39 200 GWh zu betragen.\n\nWeitere relevante Artikel:\n- SR 730.0, eId: art_2 – Ziele und Grundsätze des Energiegesetzes.",
+      "macro_finder_output": "ELI-URI: https://fedlex.data.admin.ch/eli/cc/2017/762\nSR-Nummer: 730.0\nTitel: Energiegesetz vom 30. September 2016 (EnG)\nXML-URL: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2017-762-20260401-de-xml.xml\nStatus: In Kraft",
+      "micro_finder_output": "Artikel: Art. 2\neId: art_2\nBegründung: Gemäss Art. 2 Abs. 2 hat die Nettoproduktion von Elektrizität aus Wasserkraft im Jahr 2050 mindestens 39 200 GWh zu betragen.",
+      "candidates": [
+        {
+          "sr": "730.0",
+          "eid": "art_2"
+        }
+      ],
+      "micro_tool_logs": [
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_2",
+          "found": true,
+          "law": "SR 730.0"
+        }
+      ],
+      "judge": {
+        "verdict": "BESTÄTIGT",
+        "verified_eid": "art_2",
+        "output": "Urteil: BESTÄTIGT\nVorgeschlagen: art_2\nGeprüft: art_2\nBegründung: Art. 2 Abs. 2 des Energiegesetzes (SR 730.0) legt fest, dass die Nettoproduktion von Elektrizität aus Wasserkraft im Jahr 2050 mindestens 39 200 GWh betragen soll. Der vorgeschlagene Artikel beantwortet die Frage somit korrekt und vollständig.",
+        "tool_calls": 1,
+        "tool_log": [
+          {
+            "tool": "get_article_text",
+            "article_eid": "art_2",
+            "found": true
+          }
+        ]
+      },
+      "total_tokens": 18234,
+      "input_tokens": 17201,
+      "output_tokens": 1033
+    },
+    {
+      "id": "Q-04-A",
+      "level": "A",
+      "question": "Welchen maximalen Betrag darf der Netzzuschlag pro Kilowattstunde (kWh) gemäß Art. 35 Abs. 3 betragen?",
+      "expected_sr": "730.0",
+      "expected_eid": "art_35",
+      "found_sr": "730.0",
+      "found_eid": "art_35",
+      "sr_match": true,
+      "eid_match": true,
+      "full_match": true,
+      "candidate_match": true,
+      "in_force": true,
+      "norm_distance": 0,
+      "norm_distance_label": "exakt",
+      "total_tool_calls": 6,
+      "duration_s": 37.0,
+      "jolux_calls": 1,
+      "xml_calls": 1,
+      "orchestrator_output": "Normkette: SR 730.0 (Energiegesetz)\nSR-Nummer: 730.0\neId: art_35\nBegründung: Gemäss Art. 35 Absatz 3 des Energiegesetzes vom 30. September 2016 beträgt der Netzzuschlag höchstens 2,3 Rappen/kWh.",
+      "macro_finder_output": "ELI-URI: https://fedlex.data.admin.ch/eli/cc/2017/762\nSR-Nummer: 730.0\nTitel: Energiegesetz vom 30. September 2016 (EnG)\nXML-URL: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2017-762-20260401-de-xml.xml\nStatus: In Kraft",
+      "micro_finder_output": "Artikel: Art. 35\neId: art_35\nBegründung: Gemäss Art. 35 Abs. 3 beträgt der Netzzuschlag höchstens 2,3 Rappen/kWh.",
+      "candidates": [
+        {
+          "sr": "730.0",
+          "eid": "art_35"
+        }
+      ],
+      "micro_tool_logs": [
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_35",
+          "found": true,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "list_articles_by_prefix",
+          "prefix": "art_35",
+          "articles": [
+            "art_35"
+          ],
+          "law": "SR 730.0"
+        }
+      ],
+      "judge": {
+        "verdict": "BESTÄTIGT",
+        "verified_eid": "art_35",
+        "output": "Urteil: BESTÄTIGT\nVorgeschlagen: art_35\nGeprüft: art_35\nBegründung: Art. 35 Absatz 3 legt fest, dass der Netzzuschlag höchstens 2,3 Rappen/kWh beträgt, was die Frage direkt beantwortet.",
+        "tool_calls": 1,
+        "tool_log": [
+          {
+            "tool": "get_article_text",
+            "article_eid": "art_35",
+            "found": true
+          }
+        ]
+      },
+      "total_tokens": 20718,
+      "input_tokens": 19643,
+      "output_tokens": 1075
+    },
+    {
+      "id": "Q-05-A",
+      "level": "A",
+      "question": "Was gilt als Eigenverbrauch gemäß Art. 16 Abs. 1?",
+      "expected_sr": "730.0",
+      "expected_eid": "art_16",
+      "found_sr": "730.0",
+      "found_eid": "art_16",
+      "sr_match": true,
+      "eid_match": true,
+      "full_match": true,
+      "candidate_match": true,
+      "in_force": true,
+      "norm_distance": 0,
+      "norm_distance_label": "exakt",
+      "total_tool_calls": 8,
+      "duration_s": 52.7,
+      "jolux_calls": 1,
+      "xml_calls": 1,
+      "orchestrator_output": "Normkette: SR 730.0 (Energiegesetz)\nSR-Nummer: 730.0\neId: art_16\nBegründung: Gemäss Art. 16 Abs. 1 des Energiegesetzes gilt als Eigenverbrauch, wenn die Betreiber von Anlagen die selbst produzierte Energie am Ort der Produktion ganz oder teilweise selber verbrauchen oder die selbst produzierte Energie zum Verbrauch am Ort der Produktion ganz oder teilweise veräussern.",
+      "macro_finder_output": "ELI-URI: https://fedlex.data.admin.ch/eli/cc/2017/762\nSR-Nummer: 730.0\nTitel: Energiegesetz vom 30. September 2016 (EnG)\nXML-URL: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2017-762-20260401-de-xml.xml\nStatus: In Kraft",
+      "micro_finder_output": "Artikel: Art. 16\neId: art_16\nBegründung: Gemäss Art. 16 Abs. 1 gilt als Eigenverbrauch, wenn die Betreiber von Anlagen die selbst produzierte Energie am Ort der Produktion ganz oder teilweise selber verbrauchen oder die selbst produzierte Energie zum Verbrauch am Ort der Produktion ganz oder teilweise veräussern.",
+      "candidates": [
+        {
+          "sr": "730.0",
+          "eid": "art_16"
+        }
+      ],
+      "micro_tool_logs": [
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_16",
+          "found": true,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "list_articles_by_prefix",
+          "prefix": "art_16",
+          "articles": [
+            "art_16"
+          ],
+          "law": "SR 730.0"
+        }
+      ],
+      "judge": {
+        "verdict": "BESTÄTIGT",
+        "verified_eid": "art_16",
+        "output": "Urteil: BESTÄTIGT\nVorgeschlagen: art_16\nGeprüft: art_16\nBegründung: Art. 16 Abs. 1 definiert klar, was als Eigenverbrauch gilt, indem er explizit festhält, dass sowohl das Verbrauchen als auch das Veräussern der selbst produzierten Energie am Ort der Produktion als Eigenverbrauch gelten.",
+        "tool_calls": 1,
+        "tool_log": [
+          {
+            "tool": "get_article_text",
+            "article_eid": "art_16",
+            "found": true
+          }
+        ]
+      },
+      "total_tokens": 22756,
+      "input_tokens": 21559,
+      "output_tokens": 1197
+    },
+    {
+      "id": "Q-06-A",
+      "level": "A",
+      "question": "Welche Mindestleistung müssen neue Windenergieanlagen haben, um einen Investitionsbeitrag beanspruchen zu können (Art. 27a Abs. 1)?",
+      "expected_sr": "730.0",
+      "expected_eid": "art_27_a",
+      "found_sr": "730.0",
+      "found_eid": "art_27_a",
+      "sr_match": true,
+      "eid_match": true,
+      "full_match": true,
+      "candidate_match": true,
+      "in_force": true,
+      "norm_distance": 0,
+      "norm_distance_label": "exakt",
+      "total_tool_calls": 9,
+      "duration_s": 53.3,
+      "jolux_calls": 1,
+      "xml_calls": 1,
+      "orchestrator_output": "Normkette: SR 730.0 (Energiegesetz)\nSR-Nummer: 730.0\neId: art_27_a\nBegründung: Artikel 27a Absatz 1 des Energiegesetzes (EnG) besagt, dass für die Erstellung neuer Windenergieanlagen mit einer Leistung von mindestens 2 MW ein Investitionsbeitrag in Anspruch genommen werden kann.\n\nWeitere relevante Artikel:\n- Es wurden keine weiteren relevanten Artikel gefunden.",
+      "macro_finder_output": "ELI-URI: https://fedlex.data.admin.ch/eli/cc/2017/762\nSR-Nummer: 730.0\nTitel: Energiegesetz vom 30. September 2016 (EnG)\nXML-URL: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2017-762-20260401-de-xml.xml\nStatus: In Kraft",
+      "micro_finder_output": "Artikel: Art. 27a\neId: art_27_a\nBegründung: Artikel 27a Absatz 1 besagt, dass für die Erstellung neuer Windenergieanlagen mit einer Leistung von mindestens 2 MW ein Investitionsbeitrag in Anspruch genommen werden kann.",
+      "candidates": [
+        {
+          "sr": "730.0",
+          "eid": "art_27_a"
+        }
+      ],
+      "micro_tool_logs": [
+        {
+          "tool": "search_text",
+          "query": "Mindestleistung Windenergieanlagen Investitionsbeitrag",
+          "hits": 0,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "search_text",
+          "query": "Windenergieanlagen Investitionsbeitrag",
+          "hits": 0,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "search_text",
+          "query": "Investitionsbeitrag",
+          "hits": 46,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "list_articles_by_prefix",
+          "prefix": "art_27",
+          "articles": [
+            "art_27",
+            "art_27_a",
+            "art_27_b"
+          ],
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_27_a",
+          "found": true,
+          "law": "SR 730.0"
+        }
+      ],
+      "judge": {
+        "verdict": "BESTÄTIGT",
+        "verified_eid": "art_27_a",
+        "output": "Urteil: BESTÄTIGT\nVorgeschlagen: art_27_a\nGeprüft: art_27_a\nBegründung: Art. 27a Abs. 1 regelt explizit, dass für neue Windenergieanlagen mit einer Leistung von mindestens 2 MW ein Investitionsbeitrag in Anspruch genommen werden kann. Dies beantwortet die Frage direkt und vollständig.",
+        "tool_calls": 1,
+        "tool_log": [
+          {
+            "tool": "get_article_text",
+            "article_eid": "art_27_a",
+            "found": true
+          }
+        ]
+      },
+      "total_tokens": 29323,
+      "input_tokens": 27759,
+      "output_tokens": 1564
+    },
+    {
+      "id": "Q-07-A",
+      "level": "A",
+      "question": "Bis zu welchem Jahr wird die Marktprämie für Elektrizität aus Grosswasserkraftanlagen gemäß Art. 38 Abs. 2 letztmals ausgerichtet?",
+      "expected_sr": "730.0",
+      "expected_eid": "art_38",
+      "found_sr": "730.0",
+      "found_eid": "art_38",
+      "sr_match": true,
+      "eid_match": true,
+      "full_match": true,
+      "candidate_match": true,
+      "in_force": true,
+      "norm_distance": 0,
+      "norm_distance_label": "exakt",
+      "total_tool_calls": 6,
+      "duration_s": 44.6,
+      "jolux_calls": 1,
+      "xml_calls": 1,
+      "orchestrator_output": "Normkette: SR 730.0 (Energiegesetz)\nSR-Nummer: 730.0\neId: art_38\nBegründung: Gemäss Art. 38 Abs. 2 des Energiegesetzes wird die Marktprämie für Elektrizität aus Grosswasserkraftanlagen letztmals für das Jahr 2030 ausgerichtet.\n\nWeitere relevante Artikel:\n- Keine weiteren relevanten Artikel gefunden.",
+      "macro_finder_output": "ELI-URI: https://fedlex.data.admin.ch/eli/cc/2017/762\nSR-Nummer: 730.0\nTitel: Energiegesetz vom 30. September 2016 (EnG)\nXML-URL: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2017-762-20260401-de-xml.xml\nStatus: In Kraft",
+      "micro_finder_output": "Artikel: Art. 38\neId: art_38\nBegründung: Gemäss Art. 38 Abs. 2 wird die Marktprämie für Elektrizität aus Grosswasserkraftanlagen letztmals für das Jahr 2030 ausgerichtet.",
+      "candidates": [
+        {
+          "sr": "730.0",
+          "eid": "art_38"
+        }
+      ],
+      "micro_tool_logs": [
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_38",
+          "found": true,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "list_articles_by_prefix",
+          "prefix": "art_38",
+          "articles": [
+            "art_38"
+          ],
+          "law": "SR 730.0"
+        }
+      ],
+      "judge": {
+        "verdict": "BESTÄTIGT",
+        "verified_eid": "art_38",
+        "output": "Urteil: BESTÄTIGT\nVorgeschlagen: art_38\nGeprüft: art_38\nBegründung: Artikel 38 Absatz 2 legt fest, dass die Marktprämie nach Artikel 30 letztmals für das Jahr 2030 ausgerichtet wird, was die Frage direkt beantwortet.",
+        "tool_calls": 1,
+        "tool_log": [
+          {
+            "tool": "get_article_text",
+            "article_eid": "art_38",
+            "found": true
+          }
+        ]
+      },
+      "total_tokens": 20755,
+      "input_tokens": 19629,
+      "output_tokens": 1126
+    },
+    {
+      "id": "Q-08-A",
+      "level": "A",
+      "question": "Wie hoch ist die maximale Busse für vorsätzliche Übertretungen (z.B. falsche Angaben im Rahmen des Einspeisevergütungssystems) gemäß Art. 70 Abs. 1?",
+      "expected_sr": "730.0",
+      "expected_eid": "art_70",
+      "found_sr": "730.0",
+      "found_eid": "art_70",
+      "sr_match": true,
+      "eid_match": true,
+      "full_match": true,
+      "candidate_match": true,
+      "in_force": true,
+      "norm_distance": 0,
+      "norm_distance_label": "exakt",
+      "total_tool_calls": 5,
+      "duration_s": 40.2,
+      "jolux_calls": 1,
+      "xml_calls": 1,
+      "orchestrator_output": "Normkette: SR 730.0 (Energiegesetz)\nSR-Nummer: 730.0\neId: art_70\nBegründung: Gemäss Art. 70 Abs. 1 des Energiegesetzes (EnG) wird bestraft, wer vorsätzlich im Rahmen des Einspeisevergütungssystems unrichtige oder unvollständige Angaben macht, mit Busse bis zu 100 000 Franken.\n\nWeitere relevante Artikel:\n- Es wurden keine weiteren relevanten Artikel gefunden.",
+      "macro_finder_output": "ELI-URI: https://fedlex.data.admin.ch/eli/cc/2017/762\nSR-Nummer: 730.0\nTitel: Energiegesetz vom 30. September 2016 (EnG)\nXML-URL: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2017-762-20260401-de-xml.xml\nStatus: In Kraft",
+      "micro_finder_output": "Artikel: Art. 70\neId: art_70\nBegründung: Gemäss Art. 70 Abs. 1 wird bestraft, wer vorsätzlich im Rahmen des Einspeisevergütungssystems unrichtige oder unvollständige Angaben macht, mit Busse bis zu 100 000 Franken.",
+      "candidates": [
+        {
+          "sr": "730.0",
+          "eid": "art_70"
+        }
+      ],
+      "micro_tool_logs": [
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_70",
+          "found": true,
+          "law": "SR 730.0"
+        }
+      ],
+      "judge": {
+        "verdict": "BESTÄTIGT",
+        "verified_eid": "art_70",
+        "output": "Urteil: BESTÄTIGT\nVorgeschlagen: art_70\nGeprüft: art_70\nBegründung: Art. 70 Abs. 1 Buchstabe b legt fest, dass vorsätzliche falsche oder unvollständige Angaben im Rahmen des Einspeisevergütungssystems mit einer Busse bis zu 100 000 Franken bestraft werden. Dies beantwortet die Frage direkt und präzise.",
+        "tool_calls": 1,
+        "tool_log": [
+          {
+            "tool": "get_article_text",
+            "article_eid": "art_70",
+            "found": true
+          }
+        ]
+      },
+      "total_tokens": 18475,
+      "input_tokens": 17415,
+      "output_tokens": 1060
+    },
+    {
+      "id": "Q-09-A",
+      "level": "A",
+      "question": "Welche Endverbraucherinnen und Endverbraucher erhalten den bezahlten Netzzuschlag vollumfänglich zurückerstattet (Art. 39 Abs. 1)?",
+      "expected_sr": "730.0",
+      "expected_eid": "art_39",
+      "found_sr": "730.0",
+      "found_eid": "art_39",
+      "sr_match": true,
+      "eid_match": true,
+      "full_match": true,
+      "candidate_match": true,
+      "in_force": true,
+      "norm_distance": 0,
+      "norm_distance_label": "exakt",
+      "total_tool_calls": 9,
+      "duration_s": 52.6,
+      "jolux_calls": 1,
+      "xml_calls": 1,
+      "orchestrator_output": "Normkette: SR 730.0 (Energiegesetz)\nSR-Nummer: 730.0\neId: art_39\nBegründung: Artikel 39 Absatz 1 des Energiegesetzes besagt, dass Endverbraucherinnen und Endverbraucher, deren Elektrizitätskosten mindestens 10 Prozent der Bruttowertschöpfung ausmachen, den bezahlten Netzzuschlag vollumfänglich zurückerstattet erhalten.",
+      "macro_finder_output": "ELI-URI: https://fedlex.data.admin.ch/eli/cc/2017/762\nSR-Nummer: 730.0\nTitel: Energiegesetz vom 30. September 2016 (EnG)\nXML-URL: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2017-762-20260401-de-xml.xml\nStatus: In Kraft",
+      "micro_finder_output": "Artikel: Art. 39\neId: art_39\nBegründung: Artikel 39 Absatz 1 regelt, dass Endverbraucherinnen und Endverbraucher, deren Elektrizitätskosten mindestens 10 Prozent der Bruttowertschöpfung ausmachen, den bezahlten Netzzuschlag vollumfänglich zurückerstattet erhalten.",
+      "candidates": [
+        {
+          "sr": "730.0",
+          "eid": "art_39"
+        }
+      ],
+      "micro_tool_logs": [
+        {
+          "tool": "search_text",
+          "query": "Netzzuschlag Rückerstattung",
+          "hits": 0,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "search_text",
+          "query": "Netzzuschlag Endverbraucher",
+          "hits": 0,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "search_text",
+          "query": "Netzzuschlag",
+          "hits": 58,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "list_articles_by_prefix",
+          "prefix": "art_39",
+          "articles": [
+            "art_39"
+          ],
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_39",
+          "found": true,
+          "law": "SR 730.0"
+        }
+      ],
+      "judge": {
+        "verdict": "BESTÄTIGT",
+        "verified_eid": "art_39",
+        "output": "Urteil: BESTÄTIGT\nVorgeschlagen: art_39\nGeprüft: art_39\nBegründung: Artikel 39 Absatz 1 beantwortet die Frage direkt, indem er klar definiert, welche Endverbraucherinnen und Endverbraucher den bezahlten Netzzuschlag vollumfänglich zurückerstattet erhalten: jene, deren Elektrizitätskosten mindestens 10 Prozent der Bruttowertschöpfung ausmachen.",
+        "tool_calls": 1,
+        "tool_log": [
+          {
+            "tool": "get_article_text",
+            "article_eid": "art_39",
+            "found": true
+          }
+        ]
+      },
+      "total_tokens": 30476,
+      "input_tokens": 28902,
+      "output_tokens": 1574
+    },
+    {
+      "id": "Q-10-A",
+      "level": "A",
+      "question": "Für welche Anlagenkategorien gilt die Pflicht zur Abnahme und Vergütung von Elektrizität durch Netzbetreiber gemäß Art. 15 Abs. 2 nicht?",
+      "expected_sr": "730.0",
+      "expected_eid": "art_15",
+      "found_sr": "730.0",
+      "found_eid": "art_15",
+      "sr_match": true,
+      "eid_match": true,
+      "full_match": true,
+      "candidate_match": true,
+      "in_force": true,
+      "norm_distance": 0,
+      "norm_distance_label": "exakt",
+      "total_tool_calls": 7,
+      "duration_s": 51.3,
+      "jolux_calls": 1,
+      "xml_calls": 1,
+      "orchestrator_output": "Normkette: SR 730.0 (Energiegesetz)\nSR-Nummer: 730.0\neId: art_15\nBegründung: Die Pflicht zur Abnahme und Vergütung von Elektrizität durch Netzbetreiber gilt gemäss Art. 15 Abs. 2 des Energiegesetzes nicht für Anlagen mit einer Leistung von über 3 MW oder einer jährlichen Produktion, abzüglich eines allfälligen Eigenverbrauchs, von über 5000 MWh.",
+      "macro_finder_output": "ELI-URI: https://fedlex.data.admin.ch/eli/cc/2017/762\nSR-Nummer: 730.0\nTitel: Energiegesetz vom 30. September 2016 (EnG)\nXML-URL: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2017-762-20260401-de-xml.xml\nStatus: In Kraft",
+      "micro_finder_output": "Artikel: Art. 15\neId: art_15\nBegründung: Gemäss Art. 15 Abs. 2 gilt die Pflicht zur Abnahme und Vergütung von Elektrizität nicht für Anlagen mit einer Leistung von über 3 MW oder einer jährlichen Produktion, abzüglich eines allfälligen Eigenverbrauchs, von über 5000 MWh.",
+      "candidates": [
+        {
+          "sr": "730.0",
+          "eid": "art_15"
+        }
+      ],
+      "micro_tool_logs": [
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_15",
+          "found": true,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "list_articles_by_prefix",
+          "prefix": "art_15",
+          "articles": [
+            "art_15"
+          ],
+          "law": "SR 730.0"
+        }
+      ],
+      "judge": {
+        "verdict": "BESTÄTIGT",
+        "verified_eid": "art_15",
+        "output": "Urteil: BESTÄTIGT\nVorgeschlagen: art_15\nGeprüft: art_15\nBegründung: Artikel 15 Absatz 2 definiert die Leistungsgrenzen (höchstens 3 MW oder höchstens 5000 MWh Jahresproduktion), unterhalb derer die Abnahme- und Vergütungspflicht gilt. Daraus lässt sich direkt ableiten, für welche Anlagenkategorien (solche mit einer Leistung von über 3 MW oder einer Jahresproduktion von über 5000 MWh) die Pflicht *nicht* gilt. Zudem ergänzt Absatz 4 weitere Ausnahmen, wenn Produzenten am Einspeisevergütungssystem teilnehmen oder Betriebskostenbeiträge erhalten.",
+        "tool_calls": 1,
+        "tool_log": [
+          {
+            "tool": "get_article_text",
+            "article_eid": "art_15",
+            "found": true
+          }
+        ]
+      },
+      "total_tokens": 23034,
+      "input_tokens": 21763,
+      "output_tokens": 1271
+    },
+    {
+      "id": "Q-11-B",
+      "level": "B",
+      "question": "Nennen Sie die drei Hauptziele, die mit dem Energiegesetz gemäß Art. 1 Abs. 2 Bst. a-c verfolgt werden.",
+      "expected_sr": "730.0",
+      "expected_eid": "art_1",
+      "found_sr": "730.0",
+      "found_eid": "art_1",
+      "sr_match": true,
+      "eid_match": true,
+      "full_match": true,
+      "candidate_match": true,
+      "in_force": true,
+      "norm_distance": 0,
+      "norm_distance_label": "exakt",
+      "total_tool_calls": 4,
+      "duration_s": 31.1,
+      "jolux_calls": 1,
+      "xml_calls": 1,
+      "orchestrator_output": "Normkette: SR 730.0 (Energiegesetz)\nSR-Nummer: 730.0\neId: art_1\nBegründung: Artikel 1 Absatz 2 des Energiegesetzes nennt die folgenden drei Hauptziele:\na. die Sicherstellung einer wirtschaftlichen und umweltverträglichen Bereitstellung und Verteilung der Energie;\nb. die sparsame und effiziente Energienutzung;\nc. den Übergang hin zu einer Energieversorgung, die stärker auf der Nutzung erneuerbarer Energien, insbesondere einheimischer erneuerbarer Energien, gründet.",
+      "macro_finder_output": "ELI-URI: https://fedlex.data.admin.ch/eli/cc/2017/762\nSR-Nummer: 730.0\nTitel: Energiegesetz vom 30. September 2016 (EnG)\nXML-URL: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2017-762-20260401-de-xml.xml\nStatus: In Kraft",
+      "micro_finder_output": "Artikel: Art. 1\neId: art_1\nBegründung: Artikel 1 Absatz 2 des Energiegesetzes nennt die folgenden drei Hauptziele:\na. die Sicherstellung einer wirtschaftlichen und umweltverträglichen Bereitstellung und Verteilung der Energie;\nb. die sparsame und effiziente Energienutzung;\nc. den Übergang hin zu einer Energieversorgung, die stärker auf der Nutzung erneuerbarer Energien, insbesondere einheimischer erneuerbarer Energien, gründet.",
+      "candidates": [
+        {
+          "sr": "730.0",
+          "eid": "art_1"
+        }
+      ],
+      "micro_tool_logs": [
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_1",
+          "found": true,
+          "law": "SR 730.0"
+        }
+      ],
+      "judge": {
+        "verdict": "BESTÄTIGT",
+        "verified_eid": "art_1",
+        "output": "Urteil: BESTÄTIGT\nVorgeschlagen: art_1\nGeprüft: art_1\nBegründung: Art. 1 Abs. 2 Bst. a-c nennt explizit die drei Hauptziele des Energiegesetzes, nämlich die Sicherstellung einer wirtschaftlichen und umweltverträglichen Bereitstellung und Verteilung der Energie, die sparsame und effiziente Energienutzung sowie den Übergang zu einer stärker auf erneuerbaren Energien basierenden Energieversorgung.",
+        "tool_calls": 1,
+        "tool_log": [
+          {
+            "tool": "get_article_text",
+            "article_eid": "art_1",
+            "found": true
+          }
+        ]
+      },
+      "total_tokens": 16224,
+      "input_tokens": 15173,
+      "output_tokens": 1051
+    },
+    {
+      "id": "Q-12-B",
+      "level": "B",
+      "question": "Welche beiden Bedingungen müssen erfüllt sein, damit der Bundesrat einer Anlage zur Nutzung erneuerbarer Energien trotz Nichterreichens der erforderlichen Grösse ein nationales Interesse zuerkennen kann (Art. 13 Abs. 1)?",
+      "expected_sr": "730.0",
+      "expected_eid": "art_13",
+      "found_sr": "730.0",
+      "found_eid": "art_13",
+      "sr_match": true,
+      "eid_match": true,
+      "full_match": true,
+      "candidate_match": true,
+      "in_force": true,
+      "norm_distance": 0,
+      "norm_distance_label": "exakt",
+      "total_tool_calls": 11,
+      "duration_s": 63.5,
+      "jolux_calls": 1,
+      "xml_calls": 1,
+      "orchestrator_output": "Normkette: SR 730.0 (Energiegesetz)\nSR-Nummer: 730.0\neId: art_13\nBegründung: Artikel 13 Absatz 1 des Energiegesetzes (EnG) regelt, dass der Bundesrat einer Anlage zur Nutzung erneuerbarer Energien trotz Nichterreichens der erforderlichen Grösse ein nationales Interesse zuerkennen kann, wenn «sie einen zentralen Beitrag zur Erreichung der Ausbauziele leistet und der Standortkanton einen entsprechenden Antrag stellt.»",
+      "macro_finder_output": "ELI-URI: https://fedlex.data.admin.ch/eli/cc/2017/762\nSR-Nummer: 730.0\nTitel: Energiegesetz vom 30. September 2016 (EnG)\nXML-URL: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2017-762-20260401-de-xml.xml\nStatus: In Kraft",
+      "micro_finder_output": "Artikel: Art. 13\neId: art_13\nBegründung: Artikel 13 Absatz 1 legt fest, dass der Bundesrat einer Anlage zur Nutzung erneuerbarer Energien trotz Nichterreichens der erforderlichen Grösse ein nationales Interesse zuerkennen kann, wenn die Anlage einen zentralen Beitrag zur Erreichung der Ausbauziele leistet und der Standortkanton einen entsprechenden Antrag stellt.",
+      "candidates": [
+        {
+          "sr": "730.0",
+          "eid": "art_13"
+        }
+      ],
+      "micro_tool_logs": [
+        {
+          "tool": "search_text",
+          "query": "Bundesrat nationale Interesse erneuerbare Energien Grösse",
+          "hits": 0,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "search_text",
+          "query": "nationales Interesse erneuerbare Energien",
+          "hits": 0,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "search_text",
+          "query": "nationales Interesse",
+          "hits": 7,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "list_articles_by_prefix",
+          "prefix": "art_13",
+          "articles": [
+            "art_13"
+          ],
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_13",
+          "found": true,
+          "law": "SR 730.0"
+        }
+      ],
+      "judge": {
+        "verdict": "BESTÄTIGT",
+        "verified_eid": "art_13",
+        "output": "Urteil: BESTÄTIGT\nVorgeschlagen: art_13\nGeprüft: art_13\nBegründung: Artikel 13 Absatz 1 listet klar die beiden Bedingungen auf, unter denen der Bundesrat einer Anlage zur Nutzung erneuerbarer Energien trotz Nichterreichens der erforderlichen Grösse ein nationales Interesse zuerkennen kann: a) die Anlage leistet einen zentralen Beitrag zur Erreichung der Ausbauziele und b) der Standortkanton stellt einen entsprechenden Antrag. Dies beantwortet die Frage direkt und vollständig.",
+        "tool_calls": 1,
+        "tool_log": [
+          {
+            "tool": "get_article_text",
+            "article_eid": "art_13",
+            "found": true
+          }
+        ]
+      },
+      "total_tokens": 28928,
+      "input_tokens": 27232,
+      "output_tokens": 1696
+    },
+    {
+      "id": "Q-13-B",
+      "level": "B",
+      "question": "Welche Kriterien (mindestens drei) berücksichtigt der Bundesrat bei der Festlegung der erforderlichen Grösse und Bedeutung von Anlagen nach Art. 12 Abs. 4 (Art. 12 Abs. 5)?",
+      "expected_sr": "730.0",
+      "expected_eid": "art_12",
+      "found_sr": "",
+      "found_eid": "",
+      "sr_match": false,
+      "eid_match": false,
+      "full_match": false,
+      "candidate_match": false,
+      "in_force": null,
+      "norm_distance": 4,
+      "norm_distance_label": "unbekannt",
+      "total_tool_calls": 42,
+      "duration_s": 291.8,
+      "jolux_calls": 8,
+      "xml_calls": 5,
+      "orchestrator_output": "Es tut mir leid, aber die Suche nach den spezifischen Kriterien, die der Bundesrat bei der Festlegung der erforderlichen Grösse und Bedeutung von Anlagen nach Artikel 12 Absatz 4 (Artikel 12 Absatz 5) berücksichtigt, war in den relevantesten Schweizer Bundesgesetzen und -verordnungen bisher nicht erfolgreich.\n\nIch habe das **Bundesgesetz über die Raumplanung (Raumplanungsgesetz, RPG, SR 700)** und die dazugehörige **Raumplanungsverordnung (RPV, SR 700.1)** sowie das **Umweltschutzgesetz (USG, SR 814.01)** in verschiedenen Versionen durchsucht. In keiner dieser Fassungen konnte ich die genannten Absätze 4 und 5 von Artikel 12 finden, die sich mit der Festlegung von Kriterien für die Grösse und Bedeutung von Anlagen durch den Bundesrat befassen.\n\nEs ist möglich, dass sich diese Artikel auf ein anderes, sehr spezifisches Gesetz oder eine andere Verordnung beziehen, die im Rahmen meiner bisherigen thematischen Suche nicht identifiziert werden konnte, oder dass die Artikelnummerierung in einer älteren, weniger leicht zugänglichen Fassung existiert.\n\nUm Ihnen präzise weiterhelfen zu können, benötige ich weitere Informationen. Könnten Sie bitte den **vollständigen Namen des Gesetzes oder der Verordnung**, die **Abkürzung** oder die **SR-Nummer** angeben, in der sich diese Artikel befinden sollen?",
+      "macro_finder_output": "Basierend auf Ihrer Anfrage zu Kriterien für die Grösse und Bedeutung von Anlagen, die der Bundesrat festlegt, sind die folgenden Gesetze und Verordnungen relevant:\n\n**1. Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG)**\n*   ELI-URI: https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573\n*   SR-Nummer: 700\n*   Titel: Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG)\n*   XML-URL: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20260701/de/xml/fedlex-data-admin-ch-eli-cc-1979-1573_1573_1573-20260701-de-xml-2.xml\n*   Status: In Kraft\n\n**2. Raumplanungsverordnung vom 28. Juni 2000 (RPV)**\n*   ELI-URI: https://fedlex.data.admin.ch/eli/cc/2000/310\n*   SR-Nummer: 700.1\n*   Titel: Raumplanungsverordnung vom 28. Juni 2000 (RPV)\n*   XML-URL: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20260701/de/xml/fedlex-data-admin-ch-eli-cc-2000-310-20260701-de-xml-1.xml\n*   Status: In Kraft",
+      "micro_finder_output": "Die Artikel 12 Absatz 4 und 5, welche Kriterien für die Grösse und Bedeutung von Anlagen festlegen, konnten im vorliegenden Gesetz (SR 700.1) nicht gefunden werden. Artikel 12 dieses Gesetzes behandelt «Begehren um Anpassung» und enthält lediglich zwei Absätze.\n",
+      "candidates": [],
+      "micro_tool_logs": [
+        {
+          "tool": "search_text",
+          "query": "Art. 12 Abs. 5",
+          "hits": 0,
+          "law": "SR 700"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_12",
+          "found": true,
+          "law": "SR 700"
+        },
+        {
+          "tool": "list_articles_by_prefix",
+          "prefix": "art_12",
+          "articles": [
+            "art_12"
+          ],
+          "law": "SR 700"
+        },
+        {
+          "tool": "search_text",
+          "query": "Bundesrat Kriterien Grösse Bedeutung Anlagen",
+          "hits": 0,
+          "law": "SR 700"
+        },
+        {
+          "tool": "search_text",
+          "query": "Anlagen Grösse Bedeutung",
+          "hits": 0,
+          "law": "SR 700"
+        },
+        {
+          "tool": "search_text",
+          "query": "Bundesrat Anlagen",
+          "hits": 0,
+          "law": "SR 700"
+        },
+        {
+          "tool": "search_text",
+          "query": "Art. 12 Abs. 5",
+          "hits": 0,
+          "law": "SR 700"
+        },
+        {
+          "tool": "search_text",
+          "query": "Art. 12",
+          "hits": 4,
+          "law": "SR 700"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_12",
+          "found": true,
+          "law": "SR 700"
+        },
+        {
+          "tool": "list_articles_by_prefix",
+          "prefix": "art_12",
+          "articles": [
+            "art_12"
+          ],
+          "law": "SR 700"
+        },
+        {
+          "tool": "search_text",
+          "query": "Grösse und Bedeutung von Anlagen",
+          "hits": 0,
+          "law": "SR 700"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_12",
+          "found": true,
+          "law": "SR 814.01"
+        },
+        {
+          "tool": "search_text",
+          "query": "Grösse und Bedeutung Anlagen Art. 12",
+          "hits": 0,
+          "law": "SR 814.01"
+        },
+        {
+          "tool": "list_articles_by_prefix",
+          "prefix": "art_12",
+          "articles": [],
+          "law": "SR 814.01"
+        },
+        {
+          "tool": "get_document_structure",
+          "total_nodes": 0,
+          "law": "SR 814.01"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_12",
+          "found": true,
+          "law": "SR 700"
+        },
+        {
+          "tool": "search_text",
+          "query": "Grösse und Bedeutung Anlagen",
+          "hits": 0,
+          "law": "SR 700"
+        },
+        {
+          "tool": "search_text",
+          "query": "Anlagen Grösse Bedeutung Bundesrat",
+          "hits": 0,
+          "law": "SR 700.1"
+        },
+        {
+          "tool": "list_articles_by_prefix",
+          "prefix": "art_12",
+          "articles": [
+            "art_12"
+          ],
+          "law": "SR 700.1"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_12",
+          "found": true,
+          "law": "SR 700.1"
+        },
+        {
+          "tool": "search_text",
+          "query": "Grösse Bedeutung Anlagen Bundesrat",
+          "hits": 0,
+          "law": "SR 700.1"
+        }
+      ],
+      "judge": null,
+      "total_tokens": 121724,
+      "input_tokens": 112661,
+      "output_tokens": 9063
+    },
+    {
+      "id": "Q-14-B",
+      "level": "B",
+      "question": "Welche fünf Verwendungszwecke (neben Vollzugskosten) des Netzzuschlags (Art. 35) sind gemäß Art. 35 Abs. 2 Bst. d, dter, e, h, hbis im 5., 5a. und 6. Kapitel des Gesetzes verankert?",
+      "expected_sr": "730.0",
+      "expected_eid": "art_35",
+      "found_sr": "730.0",
+      "found_eid": "art_35",
+      "sr_match": true,
+      "eid_match": true,
+      "full_match": true,
+      "candidate_match": true,
+      "in_force": true,
+      "norm_distance": 0,
+      "norm_distance_label": "exakt",
+      "total_tool_calls": 6,
+      "duration_s": 43.8,
+      "jolux_calls": 1,
+      "xml_calls": 1,
+      "orchestrator_output": "Normkette: SR 730.0 (Energiegesetz)\nSR-Nummer: 730.0\neId: art_35\nBegründung: Die fünf Verwendungszwecke des Netzzuschlags (neben Vollzugskosten) gemäss Art. 35 Abs. 2 Bst. d, dter, e, h, hbis sind:\n1. Investitionsbeiträge nach dem 5. Kapitel (Art. 35 Abs. 2 Bst. d)\n2. Die gleitende Marktprämie nach dem 5a. Kapitel (Art. 35 Abs. 2 Bst. dter)\n3. Die Marktprämie für Elektrizität aus Grosswasserkraftanlagen nach Artikel 30 (Art. 35 Abs. 2 Bst. e)\n4. Die Entschädigung nach Artikel 34 (Art. 35 Abs. 2 Bst. h)\n5. Die Betriebskostenbeiträge nach Artikel 33a (Art. 35 Abs. 2 Bst. hbis)\n\nWeitere relevante Artikel:\n- SR 730.0, eId: art_30 – Regelt die Marktprämie für Elektrizität aus Grosswasserkraftanlagen.\n- SR 730.0, eId: art_33a – Regelt die Betriebskostenbeiträge.\n- SR 730.0, eId: art_34 – Regelt die Entschädigung.\n- SR 730.0, eId: part_5 – Kapitel 5: Investitionsbeiträge.\n- SR 730.0, eId: part_5a – Kapitel 5a: Marktprämien.\n- SR 730.0, eId: part_6 – Kapitel 6: Entschädigung bei Speicherung von Elektrizität und Flexibilitätsprämien.",
+      "macro_finder_output": "ELI-URI: https://fedlex.data.admin.ch/eli/cc/2017/762\nSR-Nummer: 730.0\nTitel: Energiegesetz vom 30. September 2016 (EnG)\nXML-URL: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2017-762-20260401-de-xml.xml\nStatus: In Kraft",
+      "micro_finder_output": "Artikel: Art. 35\neId: art_35\nBegründung: Die fünf Verwendungszwecke (neben Vollzugskosten) des Netzzuschlags gemäss Art. 35 Abs. 2 Bst. d, dter, e, h, hbis sind:\n- Investitionsbeiträge nach dem 5. Kapitel (Art. 35 Abs. 2 Bst. d)\n- Die gleitende Marktprämie nach dem 5a. Kapitel (Art. 35 Abs. 2 Bst. dter)\n- Die Marktprämie für Elektrizität aus Grosswasserkraftanlagen nach Artikel 30 (Art. 35 Abs. 2 Bst. e)\n- Die Entschädigung nach Artikel 34 (Art. 35 Abs. 2 Bst. h)\n- Die Betriebskostenbeiträge nach Artikel 33a (Art. 35 Abs. 2 Bst. hbis)",
+      "candidates": [
+        {
+          "sr": "730.0",
+          "eid": "art_35"
+        },
+        {
+          "sr": "730.0",
+          "eid": "art_30"
+        },
+        {
+          "sr": "730.0",
+          "eid": "art_33_a"
+        },
+        {
+          "sr": "730.0",
+          "eid": "art_34"
+        }
+      ],
+      "micro_tool_logs": [
+        {
+          "tool": "list_articles_by_prefix",
+          "prefix": "art_35",
+          "articles": [
+            "art_35"
+          ],
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_35",
+          "found": true,
+          "law": "SR 730.0"
+        }
+      ],
+      "judge": {
+        "verdict": "BESTÄTIGT",
+        "verified_eid": "art_35",
+        "output": "Urteil: BESTÄTIGT\nVorgeschlagen: art_35\nGeprüft: art_35\nBegründung: Artikel 35 Absatz 2 listet explizit die Verwendungszwecke des Netzzuschlags auf, einschliesslich der Buchstaben d, dter, e, h und hbis, welche die in der Frage genannten fünf Verwendungszwecke (Investitionsbeiträge, gleitende Marktprämie, Marktprämie für Grosswasserkraftanlagen, Entschädigung und Betriebskostenbeiträge) direkt behandeln und auf die entsprechenden Kapitel (5., 5a. Kapitel) oder Artikel verweisen.",
+        "tool_calls": 1,
+        "tool_log": [
+          {
+            "tool": "get_article_text",
+            "article_eid": "art_35",
+            "found": true
+          }
+        ]
+      },
+      "total_tokens": 21639,
+      "input_tokens": 19929,
+      "output_tokens": 1710
+    },
+    {
+      "id": "Q-15-B",
+      "level": "B",
+      "question": "Welche beiden Hauptpflichten hat ein Lieferant, der Endverbraucherinnen und Endverbraucher beliefert, hinsichtlich Herkunftsnachweis/Kennzeichnung und Buchhaltung (Art. 9 Abs. 3)?",
+      "expected_sr": "730.0",
+      "expected_eid": "art_9",
+      "found_sr": "730.0",
+      "found_eid": "art_9",
+      "sr_match": true,
+      "eid_match": true,
+      "full_match": true,
+      "candidate_match": true,
+      "in_force": true,
+      "norm_distance": 0,
+      "norm_distance_label": "exakt",
+      "total_tool_calls": 13,
+      "duration_s": 78.0,
+      "jolux_calls": 1,
+      "xml_calls": 3,
+      "orchestrator_output": "Normkette: SR 730.010.1 (HKSV) → SR 730.01 (Energieverordnung) → SR 730.0 (Energiegesetz)\nSR-Nummer: 730.0\neId: art_9\nBegründung: Gemäss Art. 9 Abs. 3 des Energiegesetzes (EnG) hat ein Lieferant, der Endverbraucherinnen und Endverbraucher beliefert, zwei Hauptpflichten: eine Elektrizitätsbuchhaltung zu führen und die Endverbraucherinnen und Endverbraucher über die Menge, die eingesetzten Energieträger und den Produktionsort der gelieferten Elektrizität zu informieren (Kennzeichnung).",
+      "macro_finder_output": "Das Bundesgesetz, das die Pflichten von Lieferanten gegenüber Endverbrauchern bezüglich Herkunftsnachweis, Kennzeichnung und Buchhaltung umfassend für alle Branchen regelt, ist nicht in einem einzigen Dokument zu finden. Diese Aspekte sind oft in branchenspezifischen Verordnungen und Gesetzen geregelt.\n\nEin Beispiel, das den Herkunftsnachweis und die Kennzeichnung in einem spezifischen Bereich abdeckt, ist:\n\nELI-URI: https://fedlex.data.admin.ch/eli/cc/2017/764\nSR-Nummer: 730.010.1\nTitel: Verordnung des UVEK vom 1. November 2017 über den Herkunftsnachweis und die Stromkennzeichnung (HKSV)\nXML-URL: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/764/20270101/de/xml/fedlex-data-admin-ch-eli-cc-2017-764-20270101-de-xml-7.xml\nStatus: In Kraft\n\nDiese Verordnung regelt den Herkunftsnachweis und die Kennzeichnung spezifisch für Strom. Für andere Produkte oder die allgemeine \"Buchhaltung\" im Sinne von Nachweispflichten müssen separate, produktspezifische oder allgemeine Handelsgesetze konsultiert werden.",
+      "micro_finder_output": "Artikel: Nicht gefunden.\neId: art_9\nBegründung: Art. 9 und seine Unterartikel (9a, 9b, 9c) des angegebenen Gesetzes (SR 730.010.1) behandeln die Aufhebung und Änderung anderer Erlasse sowie Übergangsbestimmungen. Sie enthalten keine Informationen zu den Hauptpflichten eines Lieferanten gegenüber Endverbraucherinnen und Endverbrauchern hinsichtlich Herkunftsnachweis/Kennzeichnung und Buchhaltung.",
+      "candidates": [
+        {
+          "sr": "730.0",
+          "eid": "art_9"
+        },
+        {
+          "sr": "730.01",
+          "eid": "art_9"
+        },
+        {
+          "sr": "730.010.1",
+          "eid": "art_9"
+        }
+      ],
+      "micro_tool_logs": [
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_9",
+          "found": true,
+          "law": "SR 730.01"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_9",
+          "found": true,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_9",
+          "found": true,
+          "law": "SR 730.010.1"
+        },
+        {
+          "tool": "list_articles_by_prefix",
+          "prefix": "art_9",
+          "articles": [
+            "art_9",
+            "art_9_a",
+            "art_9_b",
+            "art_9_c"
+          ],
+          "law": "SR 730.010.1"
+        }
+      ],
+      "judge": {
+        "verdict": "KORRIGIERT",
+        "verified_eid": "art_9",
+        "output": "Urteil: KORRIGIERT\nVorgeschlagen: art_9\nGeprüft:\nBegründung: Der vorgeschlagene Artikel art_9 (Aufhebung und Änderung anderer Erlasse) beantwortet die Frage nicht. Der Inhalt des Artikels bezieht sich auf Anhang 2 und ist thematisch nicht relevant. Der Artikel enthält auch keinen Absatz 3. Die Frage nach den Pflichten des Lieferanten bezüglich Herkunftsnachweis/Kennzeichnung und Buchhaltung wird in diesem Artikel nicht behandelt.",
+        "tool_calls": 1,
+        "tool_log": [
+          {
+            "tool": "get_article_text",
+            "article_eid": "art_9",
+            "found": true
+          }
+        ]
+      },
+      "total_tokens": 35972,
+      "input_tokens": 33891,
+      "output_tokens": 2081
+    },
+    {
+      "id": "Q-16-B",
+      "level": "B",
+      "question": "Welche vier Bedingungen (Art. 40) müssen für die Rückerstattung des Netzzuschlags erfüllt sein?",
+      "expected_sr": "730.0",
+      "expected_eid": "art_40",
+      "found_sr": "730.0",
+      "found_eid": "art_40",
+      "sr_match": true,
+      "eid_match": true,
+      "full_match": true,
+      "candidate_match": true,
+      "in_force": true,
+      "norm_distance": 0,
+      "norm_distance_label": "exakt",
+      "total_tool_calls": 6,
+      "duration_s": 48.6,
+      "jolux_calls": 1,
+      "xml_calls": 1,
+      "orchestrator_output": "Normkette: SR 730.0 (Energiegesetz)\nSR-Nummer: 730.0\neId: art_40\nBegründung: Artikel 40 des Energiegesetzes listet die vier Voraussetzungen für die Rückerstattung des Netzzuschlags auf. Diese sind:\n1. Das Unternehmen muss sich mit einer Zielvereinbarung mit dem Bund zur Steigerung der Energieeffizienz verpflichtet haben.\n2. Es muss dem Bund regelmässig über die Erfüllung dieser Zielvereinbarung Bericht erstatten.\n3. Ein entsprechendes Gesuch muss für das betreffende Geschäftsjahr gestellt werden.\n4. Der Rückerstattungsbetrag muss im betreffenden Geschäftsjahr mindestens 20'000 Franken betragen.\n\nWeitere relevante Artikel:\n- Keine weiteren Artikel in anderen Hierarchie-Ebenen gefunden, die die Frage direkt beantworten.",
+      "macro_finder_output": "ELI-URI: https://fedlex.data.admin.ch/eli/cc/2017/762\nSR-Nummer: 730.0\nTitel: Energiegesetz vom 30. September 2016 (EnG)\nXML-URL: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2017-762-20260401-de-xml.xml\nStatus: In Kraft",
+      "micro_finder_output": "Artikel: Art. 40\neId: art_40\nBegründung: Artikel 40 listet die vier Voraussetzungen für die Rückerstattung des Netzzuschlags auf: Verpflichtung zur Steigerung der Energieeffizienz in einer Zielvereinbarung mit dem Bund, regelmässige Berichterstattung an den Bund, Stellung eines Gesuchs für das betreffende Geschäftsjahr und ein Rückerstattungsbetrag von mindestens 20'000 Franken im betreffenden Geschäftsjahr.",
+      "candidates": [
+        {
+          "sr": "730.0",
+          "eid": "art_40"
+        }
+      ],
+      "micro_tool_logs": [
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_40",
+          "found": true,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "list_articles_by_prefix",
+          "prefix": "art_40",
+          "articles": [
+            "art_40"
+          ],
+          "law": "SR 730.0"
+        }
+      ],
+      "judge": {
+        "verdict": "BESTÄTIGT",
+        "verified_eid": "art_40",
+        "output": "Urteil: BESTÄTIGT\nVorgeschlagen: art_40\nGeprüft: art_40\nBegründung: Artikel 40 listet die vier spezifischen Voraussetzungen (a, b, c, d) auf, die für die Rückerstattung des Netzzuschlags erfüllt sein müssen, und beantwortet die Frage somit direkt und vollständig.",
+        "tool_calls": 1,
+        "tool_log": [
+          {
+            "tool": "get_article_text",
+            "article_eid": "art_40",
+            "found": true
+          }
+        ]
+      },
+      "total_tokens": 19352,
+      "input_tokens": 18101,
+      "output_tokens": 1251
+    },
+    {
+      "id": "Q-17-B",
+      "level": "B",
+      "question": "Welche Anlagekategorien sind gemäß Art. 19 Abs. 4 vom Einspeisevergütungssystem ausgeschlossen (mindestens drei Beispiele)?",
+      "expected_sr": "730.0",
+      "expected_eid": "art_19",
+      "found_sr": "730.0",
+      "found_eid": "art_19",
+      "sr_match": true,
+      "eid_match": true,
+      "full_match": true,
+      "candidate_match": true,
+      "in_force": true,
+      "norm_distance": 0,
+      "norm_distance_label": "exakt",
+      "total_tool_calls": 7,
+      "duration_s": 48.0,
+      "jolux_calls": 1,
+      "xml_calls": 1,
+      "orchestrator_output": "Normkette: SR 730.0 (Energiegesetz)\nSR-Nummer: 730.0\neId: art_19\nBegründung: Gemäss Artikel 19 Absatz 4 des Energiegesetzes sind folgende Anlagekategorien vom Einspeisevergütungssystem ausgeschlossen:\na. Wasserkraftanlagen mit einer Leistung von weniger als 1 MW oder von mehr als 10 MW.\nb. Photovoltaikanlagen mit einer Leistung von weniger als 30 kW.\nc. Verbrennungsanlagen für Siedlungsabfälle (Kehrichtverbrennungsanlagen).",
+      "macro_finder_output": "ELI-URI: https://fedlex.data.admin.ch/eli/cc/2017/762\nSR-Nummer: 730.0\nTitel: Energiegesetz vom 30. September 2016 (EnG)\nXML-URL: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2017-762-20260401-de-xml.xml\nStatus: In Kraft",
+      "micro_finder_output": "Artikel: Art. 19 Abs. 4\neId: art_19\nBegründung: Gemäss Art. 19 Abs. 4 des Bundesgesetzes über eine sichere Stromversorgung mit erneuerbaren Energien sind die folgenden Anlagekategorien vom Einspeisevergütungssystem ausgeschlossen:\na. Wasserkraftanlagen mit einer Leistung von weniger als 1 MW oder von mehr als 10 MW.\nb. Photovoltaikanlagen mit einer Leistung von weniger als 30 kW.\nc. Verbrennungsanlagen für Siedlungsabfälle (Kehrichtverbrennungsanlagen).",
+      "candidates": [
+        {
+          "sr": "730.0",
+          "eid": "art_19"
+        }
+      ],
+      "micro_tool_logs": [
+        {
+          "tool": "search_text",
+          "query": "Art. 19",
+          "hits": 9,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_19",
+          "found": true,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "list_articles_by_prefix",
+          "prefix": "art_19",
+          "articles": [
+            "art_19"
+          ],
+          "law": "SR 730.0"
+        }
+      ],
+      "judge": {
+        "verdict": "BESTÄTIGT",
+        "verified_eid": "art_19",
+        "output": "Urteil: BESTÄTIGT\nVorgeschlagen: art_19\nGeprüft: art_19\nBegründung: Art. 19 Abs. 4 listet explizit die Anlagekategorien auf, die nicht am Einspeisevergütungssystem teilnehmen können. Die Frage wird direkt beantwortet und es werden mehr als drei Beispiele genannt.",
+        "tool_calls": 1,
+        "tool_log": [
+          {
+            "tool": "get_article_text",
+            "article_eid": "art_19",
+            "found": true
+          }
+        ]
+      },
+      "total_tokens": 23412,
+      "input_tokens": 22039,
+      "output_tokens": 1373
+    },
+    {
+      "id": "Q-18-B",
+      "level": "B",
+      "question": "Für welche drei Fälle gilt der grundsätzliche Ausschluss von neuen Anlagen zur Nutzung erneuerbarer Energien in Biotopen von nationaler Bedeutung (Art. 12 Abs. 2bis) nicht?",
+      "expected_sr": "730.0",
+      "expected_eid": "art_12",
+      "found_sr": "451",
+      "found_eid": "art_12_2bis",
+      "sr_match": false,
+      "eid_match": false,
+      "full_match": false,
+      "candidate_match": false,
+      "in_force": true,
+      "norm_distance": 4,
+      "norm_distance_label": "anderes Rechtsgebiet",
+      "total_tool_calls": 66,
+      "duration_s": 215.7,
+      "jolux_calls": 3,
+      "xml_calls": 12,
+      "orchestrator_output": "Es tut mir leid, aber ich konnte die spezifischen Fälle, für die der grundsätzliche Ausschluss von neuen Anlagen zur Nutzung erneuerbarer Energien in Biotopen von nationaler Bedeutung gemäss **Art. 12 Abs. 2bis** des **Bundesgesetzes über den Natur- und Heimatschutz (SR 451)** nicht gilt, nicht abrufen.\n\nObwohl das Gesetz (SR 451) und der Artikel 12 identifiziert werden konnten, war es dem Tool nicht möglich, den genauen Inhalt von \"Absatz 2bis\" abzurufen, selbst nach mehreren Versuchen unter Verwendung verschiedener Suchstrategien und Versionen des Gesetzes. Es scheint, dass es eine technische Einschränkung beim Zugriff auf diesen spezifischen Unterabschnitt gibt.\n\nNormkette: SR 451 (Bundesgesetz über den Natur- und Heimatschutz)\nSR-Nummer: 451\neId: art_12 (Der spezifische Inhalt von Abs. 2bis konnte nicht abgerufen werden.)\nBegründung: Das Tool konnte den Inhalt von Art. 12 Abs. 2bis nicht extrahieren. Es wird jedoch bestätigt, dass sich der Artikel im Bundesgesetz über den Natur- und Heimatschutz (SR 451) befindet.\n\nWeitere relevante Artikel: Keine weiteren Artikel bezüglich der spezifischen Frage konnten innerhalb der Hierarchie verlässlich identifiziert werden.",
+      "macro_finder_output": "Der ELI-URI, die SR-Nummer, der Titel und die XML-URL beziehen sich auf das gesamte Bundesgesetz über den Natur- und Heimatschutz (SR 451), welches den Art. 12 Abs. 2bis enthält. Die Metadaten für einzelne Artikel können nicht direkt abgerufen werden.\n\nELI-URI: https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679\nSR-Nummer: 451\nTitel: Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz (NHG)\nXML-URL: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20250801/de/xml/fedlex-data-admin-ch-eli-cc-1966-1637_1694_1679-20250801-de-xml-2.xml\nStatus: In Kraft",
+      "micro_finder_output": "Der gesamte Text von Art. 12 des Bundesgesetzes über den Natur- und Heimatschutz (SR 451) lautet:\n\nArtikel: Art. 12\neId: art_12\nBegründung: Der angeforderte Artikel behandelt das traditionelle Wissen in Bezug auf genetische Ressourcen und die Pflichten der Vertragsparteien bezüglich dessen Nutzung und gerechter Vorteilsaufteilung.\n\n**Art. 12 Sich auf genetische Ressourcen beziehendes traditionelles Wissen**\n\n(1) Bei der Erfüllung ihrer Verpflichtungen aus diesem Protokoll berücksichtigen die Vertragsparteien im Einklang mit dem innerstaatlichen Recht gegebenenfalls Gewohnheitsregeln, Gemeinschaftsvereinbarungen und -verfahren der indigenen und ortsansässigen Gemeinschaften im Hinblick auf sich auf genetische Ressourcen beziehendes traditionelles Wissen.\n\n(2) Die Vertragsparteien schaffen unter wirksamer Beteiligung der betroffenen indigenen und ortsansässigen Gemeinschaften Mechanismen zur Unterrichtung möglicher Nutzer von sich auf genetische Ressourcen beziehendem traditionellem Wissen über ihre Verpflichtungen, darunter auch über Massnahmen für den Zugang zu diesem Wissen und die ausgewogene und gerechte Aufteilung der sich aus seiner Nutzung ergebenden Vorteile, welche die Informationsstelle für den Zugang und die Aufteilung der Vorteile verbreitet.\n\n(3) Die Vertragsparteien bemühen sich, soweit angebracht, die Ausarbeitung von Folgendem durch die indigenen und ortsansässigen Gemeinschaften, einschliesslich der Frauen in diesen Gemeinschaften, zu unterstützen:\na) Gemeinschaftsvereinbarungen in Bezug auf den Zugang zu sich auf genetische Ressourcen beziehendem traditionellem Wissen und die ausgewogene und gerechte Aufteilung der sich aus der Nutzung dieses Wissens ergebenden Vorteile;\nb) Mindestanforderungen für einvernehmlich festgelegte Bedingungen zur Gewährleistung der ausgewogenen und gerechten Aufteilung der sich aus der Nutzung von sich auf genetische Ressourcen beziehendem traditionellem Wissen ergebenden Vorteile; und\nc) Mustervertragsklauseln für die Aufteilung der sich aus der Nutzung von sich auf genetische Ressourcen beziehendem traditionellem Wissen ergebenden Vorteile.\n\n(4) Bei der Durchführung dieses Protokolls beschränken die Vertragsparteien, soweit möglich, nicht die herkömmliche Nutzung und den Austausch genetischer Ressourcen und des sich darauf beziehenden traditionellen Wissens innerhalb und zwischen den indigenen und ortsansässigen Gemeinschaften im Einklang mit den Zielen des Übereinkommens.\n",
+      "candidates": [
+        {
+          "sr": "451",
+          "eid": "art_12"
+        },
+        {
+          "sr": "0.451.43",
+          "eid": "art_12"
+        },
+        {
+          "sr": "0.451.432",
+          "eid": "art_12"
+        }
+      ],
+      "micro_tool_logs": [
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_12",
+          "found": true,
+          "law": "SR 0.451.43"
+        },
+        {
+          "tool": "list_articles_by_prefix",
+          "prefix": "art_12",
+          "articles": [
+            "art_12"
+          ],
+          "law": "SR 0.451.43"
+        },
+        {
+          "tool": "search_text",
+          "query": "Biotopen von nationaler Bedeutung erneuerbarer Energien",
+          "hits": 0,
+          "law": "SR 0.451.432"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_12",
+          "found": true,
+          "law": "SR 0.451.432"
+        },
+        {
+          "tool": "search_text",
+          "query": "erneuerbarer Energien Biotopen nationaler Bedeutung Ausschluss",
+          "hits": 0,
+          "law": "SR 451"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_12_bis",
+          "found": false,
+          "law": "SR 451"
+        },
+        {
+          "tool": "list_articles_by_prefix",
+          "prefix": "art_12",
+          "articles": [
+            "art_12",
+            "art_12_a",
+            "art_12_b",
+            "art_12_c",
+            "art_12_d",
+            "art_12_e",
+            "art_12_f",
+            "art_12_g"
+          ],
+          "law": "SR 451"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_12_a",
+          "found": true,
+          "law": "SR 451"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_12",
+          "found": true,
+          "law": "SR 451"
+        },
+        {
+          "tool": "search_text",
+          "query": "Anlagen zur Nutzung erneuerbarer Energien Biotopen von nationaler Bedeutung",
+          "hits": 0,
+          "law": "SR 451"
+        },
+        {
+          "tool": "get_document_structure",
+          "total_nodes": 411,
+          "law": "SR 451"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_12_bis",
+          "found": false,
+          "law": "SR 0.451.432"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_12",
+          "found": true,
+          "law": "SR 0.451.432"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_12",
+          "found": true,
+          "law": "SR 0.451.43"
+        },
+        {
+          "tool": "search_text",
+          "query": "erneuerbare Energien",
+          "hits": 0,
+          "law": "SR 0.451.43"
+        },
+        {
+          "tool": "search_text",
+          "query": "Anlagen erneuerbarer Energien Biotopen von nationaler Bedeutung",
+          "hits": 0,
+          "law": "SR 451"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_12_bis",
+          "found": false,
+          "law": "SR 451"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_12",
+          "found": false,
+          "law": "SR 451"
+        },
+        {
+          "tool": "list_articles_by_prefix",
+          "prefix": "art_12",
+          "articles": [
+            "art_12",
+            "art_12_a",
+            "art_12_b",
+            "art_12_c",
+            "art_12_d",
+            "art_12_e",
+            "art_12_f",
+            "art_12_g"
+          ],
+          "law": "SR 451"
+        },
+        {
+          "tool": "search_text",
+          "query": "Ausschluss Anlagen erneuerbarer Energien Biotopen von nationaler Bedeutung",
+          "hits": 0,
+          "law": "SR 0.451.432"
+        },
+        {
+          "tool": "search_text",
+          "query": "Anlagen erneuerbarer Energien Biotopen",
+          "hits": 0,
+          "law": "SR 0.451.432"
+        },
+        {
+          "tool": "search_text",
+          "query": "erneuerbarer Energien Biotopen",
+          "hits": 0,
+          "law": "SR 0.451.432"
+        },
+        {
+          "tool": "search_text",
+          "query": "Biotopen von nationaler Bedeutung",
+          "hits": 0,
+          "law": "SR 0.451.432"
+        },
+        {
+          "tool": "search_text",
+          "query": "Biotope",
+          "hits": 0,
+          "law": "SR 0.451.432"
+        },
+        {
+          "tool": "search_text",
+          "query": "Ausschluss Anlagen erneuerbarer Energien Biotopen",
+          "hits": 0,
+          "law": "SR 451"
+        },
+        {
+          "tool": "search_text",
+          "query": "Anlagen erneuerbarer Energien Biotopen",
+          "hits": 0,
+          "law": "SR 451"
+        },
+        {
+          "tool": "search_text",
+          "query": "Anlagen erneuerbarer Energien Biotopen",
+          "hits": 0,
+          "law": "SR 451"
+        },
+        {
+          "tool": "search_text",
+          "query": "Biotopen von nationaler Bedeutung",
+          "hits": 0,
+          "law": "SR 451"
+        },
+        {
+          "tool": "search_text",
+          "query": "Ausschluss Biotopen Energien",
+          "hits": 0,
+          "law": "SR 451"
+        },
+        {
+          "tool": "search_text",
+          "query": "Ausschluss Biotopen Energien",
+          "hits": 0,
+          "law": "SR 451"
+        },
+        {
+          "tool": "search_text",
+          "query": "erneuerbare Energien Biotopen",
+          "hits": 0,
+          "law": "SR 451"
+        },
+        {
+          "tool": "search_text",
+          "query": "Biotopen",
+          "hits": 8,
+          "law": "SR 451"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_12",
+          "found": true,
+          "law": "SR 451"
+        },
+        {
+          "tool": "search_text",
+          "query": "Ausschluss erneuerbarer Energien",
+          "hits": 0,
+          "law": "SR 451"
+        },
+        {
+          "tool": "search_text",
+          "query": "Ausnahmen erneuerbare Energien",
+          "hits": 0,
+          "law": "SR 451"
+        },
+        {
+          "tool": "search_text",
+          "query": "erneuerbare Energien",
+          "hits": 0,
+          "law": "SR 451"
+        },
+        {
+          "tool": "search_text",
+          "query": "Ausschluss Anlagen erneuerbarer Energien Biotopen nationaler Bedeutung",
+          "hits": 0,
+          "law": "SR 0.451.43"
+        },
+        {
+          "tool": "search_text",
+          "query": "Ausschluss Anlagen erneuerbarer Energien Biotopen nationaler Bedeutung",
+          "hits": 0,
+          "law": "SR 0.451.43"
+        },
+        {
+          "tool": "search_text",
+          "query": "Anlagen erneuerbarer Energien Biotopen nationaler Bedeutung",
+          "hits": 0,
+          "law": "SR 0.451.43"
+        },
+        {
+          "tool": "search_text",
+          "query": "Biotopen nationaler Bedeutung Ausschluss",
+          "hits": 0,
+          "law": "SR 0.451.43"
+        },
+        {
+          "tool": "search_text",
+          "query": "Biotopen nationaler Bedeutung erneuerbarer Energien",
+          "hits": 0,
+          "law": "SR 0.451.43"
+        },
+        {
+          "tool": "search_text",
+          "query": "Biotopen nationaler Bedeutung",
+          "hits": 0,
+          "law": "SR 0.451.43"
+        },
+        {
+          "tool": "search_text",
+          "query": "erneuerbarer Energien",
+          "hits": 0,
+          "law": "SR 0.451.43"
+        },
+        {
+          "tool": "get_document_structure",
+          "total_nodes": 273,
+          "law": "SR 0.451.43"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_1",
+          "found": false,
+          "law": "SR 0.451.43"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_1",
+          "found": true,
+          "law": "SR 0.451.43"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_2",
+          "found": true,
+          "law": "SR 0.451.43"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_3",
+          "found": true,
+          "law": "SR 0.451.43"
+        },
+        {
+          "tool": "search_text",
+          "query": "Schutzgebiet erneuerbarer Energien",
+          "hits": 0,
+          "law": "SR 0.451.43"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_6",
+          "found": true,
+          "law": "SR 0.451.43"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_7",
+          "found": true,
+          "law": "SR 0.451.43"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_8",
+          "found": true,
+          "law": "SR 0.451.43"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_9",
+          "found": true,
+          "law": "SR 0.451.43"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_10",
+          "found": true,
+          "law": "SR 0.451.43"
+        },
+        {
+          "tool": "list_articles_by_prefix",
+          "prefix": "art_8",
+          "articles": [
+            "art_8"
+          ],
+          "law": "SR 0.451.43"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_11",
+          "found": true,
+          "law": "SR 0.451.43"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_12",
+          "found": true,
+          "law": "SR 0.451.43"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_12",
+          "found": true,
+          "law": "SR 451"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_12",
+          "found": true,
+          "law": "SR 0.451.43"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_12",
+          "found": true,
+          "law": "SR 0.451.432"
+        }
+      ],
+      "judge": {
+        "verdict": "KORRIGIERT",
+        "verified_eid": "art_12_2bis",
+        "output": "Urteil: KORRIGIERT\nVorgeschlagen: art_12\nGeprüft: art_12_2bis\nBegründung: Der vorgeschlagene Artikel art_12 befasst sich mit dem Beschwerderecht von Gemeinden und Organisationen im Natur- und Heimatschutz. Der angefragte Absatz 2bis, der sich auf den Ausschluss von neuen Anlagen zur Nutzung erneuerbarer Energien in Biotopen von nationaler Bedeutung bezieht, ist nicht in der gelieferten Version von Artikel 12 enthalten. Der Artikel, der die Frage beantwortet, ist Art. 12 Abs. 2bis, welcher die Ausnahmen vom grundsätzlichen Ausschluss regelt.",
+        "tool_calls": 1,
+        "tool_log": [
+          {
+            "tool": "get_article_text",
+            "article_eid": "art_12",
+            "found": true
+          }
+        ]
+      },
+      "total_tokens": 236867,
+      "input_tokens": 221194,
+      "output_tokens": 15673
+    },
+    {
+      "id": "Q-19-B",
+      "level": "B",
+      "question": "Wie lautet die Formel für die Einspeiseprämie bei der Direktvermarktung von Elektrizität aus erneuerbaren Energien gemäß Art. 21 Abs. 4 und welche Konsequenz ergibt sich, wenn der Referenz-Marktpreis den Vergütungssatz übersteigt (Art. 21 Abs. 5)?",
+      "expected_sr": "730.0",
+      "expected_eid": "art_21",
+      "found_sr": "730.0",
+      "found_eid": "art_21",
+      "sr_match": true,
+      "eid_match": true,
+      "full_match": true,
+      "candidate_match": true,
+      "in_force": true,
+      "norm_distance": 0,
+      "norm_distance_label": "exakt",
+      "total_tool_calls": 5,
+      "duration_s": 40.9,
+      "jolux_calls": 1,
+      "xml_calls": 1,
+      "orchestrator_output": "Normkette: SR 730.0 (Energiegesetz)\nSR-Nummer: 730.0\neId: art_21\nBegründung: Gemäss Art. 21 Abs. 4 des Energiegesetzes (SR 730.0) wird die Einspeiseprämie als Differenz zwischen dem Vergütungssatz und dem Referenz-Marktpreis berechnet. Wenn der Referenz-Marktpreis den Vergütungssatz übersteigt, fliesst der übersteigende Teil gemäss Art. 21 Abs. 5 SR 730.0 dem Netzzuschlagsfonds (Art. 37) zu.",
+      "macro_finder_output": "ELI-URI: https://fedlex.data.admin.ch/eli/cc/2017/762\nSR-Nummer: 730.0\nTitel: Energiegesetz vom 30. September 2016 (EnG)\nXML-URL: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2017-762-20260401-de-xml.xml\nStatus: In Kraft",
+      "micro_finder_output": "Artikel: Art. 21\neId: art_21\nBegründung:\nGemäss Art. 21 Abs. 4 SR 730.0 ergibt sich die Formel für die Einspeiseprämie bei der Direktvermarktung von Elektrizität aus der Differenz zwischen dem Vergütungssatz und dem Referenz-Marktpreis.\n\nDie Konsequenz, wenn der Referenz-Marktpreis den Vergütungssatz übersteigt (Art. 21 Abs. 5 SR 730.0), ist, dass der übersteigende Teil dem Netzzuschlagsfonds (Art. 37) zufällt.",
+      "candidates": [
+        {
+          "sr": "730.0",
+          "eid": "art_21"
+        }
+      ],
+      "micro_tool_logs": [
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_21",
+          "found": true,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "list_articles_by_prefix",
+          "prefix": "art_21",
+          "articles": [
+            "art_21"
+          ],
+          "law": "SR 730.0"
+        }
+      ],
+      "judge": {
+        "verdict": "BESTÄTIGT",
+        "verified_eid": "art_21",
+        "output": "Urteil: BESTÄTIGT\nVorgeschlagen: art_21\nGeprüft: art_21\nBegründung: Artikel 21 Absatz 4 definiert die Formel für die Einspeiseprämie als die Differenz zwischen dem Vergütungssatz und dem Referenz-Marktpreis. Artikel 21 Absatz 5 regelt die Konsequenz, dass der übersteigende Teil dem Netzzuschlagsfonds zugutekommt, wenn der Referenz-Marktpreis den Vergütungssatz übersteigt. Der vorgeschlagene Artikel beantwortet die Frage somit direkt und vollständig.",
+        "tool_calls": 1,
+        "tool_log": [
+          {
+            "tool": "get_article_text",
+            "article_eid": "art_21",
+            "found": true
+          }
+        ]
+      },
+      "total_tokens": 18620,
+      "input_tokens": 17265,
+      "output_tokens": 1355
+    },
+    {
+      "id": "Q-20-B",
+      "level": "B",
+      "question": "Unter welchen Voraussetzungen müssen die Kantone gemäß Art. 45 Abs. 4 bei der Berechnung von Abständen eine durch Wärmedämmung oder Anlagen zur besseren Nutzung einheimischer erneuerbarer Energien verursachte Überschreitung von maximal 20 cm nicht mitzählen?",
+      "expected_sr": "730.0",
+      "expected_eid": "art_45",
+      "found_sr": "700",
+      "found_eid": "",
+      "sr_match": false,
+      "eid_match": false,
+      "full_match": false,
+      "candidate_match": false,
+      "in_force": true,
+      "norm_distance": 3,
+      "norm_distance_label": "gleiche Hauptkategorie",
+      "total_tool_calls": 20,
+      "duration_s": 155.4,
+      "jolux_calls": 4,
+      "xml_calls": 3,
+      "orchestrator_output": "Der Artikel 45 Absatz 4 konnte im Bundesgesetz über die Raumplanung (SR 700), auch nach Überprüfung verschiedener Versionen, nicht gefunden werden. Die höchste Artikelnummer, die in der Struktur dieses Gesetzes gefunden wurde, ist Artikel 39.\n\nEs ist möglich, dass sich der gesuchte Artikel in einem anderen Bundesgesetz, einer zugehörigen Verordnung (die möglicherweise nicht direkt über die automatische Hierarchie-Traversierung gefunden wurde) oder einem kantonalen Gesetz befindet. Meine aktuellen Tools können den Artikel unter der angegebenen Referenz im Bundesgesetz über die Raumplanung (SR 700) nicht lokalisieren.\n\nNormkette: Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG) (SR 700)\nSR-Nummer: 700\neId: Nicht gefunden\nBegründung: Der Artikel 45 Absatz 4 konnte im Bundesgesetz über die Raumplanung (SR 700) nicht gefunden werden.\n\nWeitere relevante Artikel:\n- Keine weiteren relevanten Artikel gefunden, da der Hauptartikel nicht identifiziert werden konnte.",
+      "macro_finder_output": "ELI-URI: https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573\nSR-Nummer: 700\nTitel: Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG)\nXML-URL: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20260701/de/xml/fedlex-data-admin-ch-eli-cc-1979-1573_1573_1573-20260701-de-xml-2.xml\nStatus: In Kraft",
+      "micro_finder_output": "Der Artikel 45 konnte im Bundesgesetz über die Raumplanung (SR 700) unter der angegebenen ELI-URI und XML-URL nicht gefunden werden. Es ist möglich, dass der Artikel in dieser spezifischen Version des Gesetzes nicht (mehr) enthalten ist oder die Referenzierung nicht korrekt ist.",
+      "candidates": [
+        {
+          "sr": "700",
+          "eid": "art_45"
+        }
+      ],
+      "micro_tool_logs": [
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_45",
+          "found": false,
+          "law": "SR 700"
+        },
+        {
+          "tool": "search_text",
+          "query": "Artikel 45 Abstände",
+          "hits": 0,
+          "law": "SR 700"
+        },
+        {
+          "tool": "get_document_structure",
+          "total_nodes": 426,
+          "law": "SR 700"
+        },
+        {
+          "tool": "search_text",
+          "query": "Wärmedämmung erneuerbarer Energien",
+          "hits": 0,
+          "law": "SR 700"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_45",
+          "found": false,
+          "law": "SR 700"
+        },
+        {
+          "tool": "list_articles_by_prefix",
+          "prefix": "art_45",
+          "articles": [],
+          "law": "SR 700"
+        },
+        {
+          "tool": "search_text",
+          "query": "Wärmedämmung 20 cm",
+          "hits": 0,
+          "law": "SR 700"
+        },
+        {
+          "tool": "search_text",
+          "query": "Wärmedämmung erneuerbare Energieanlagen Abstandsüberschreitungen",
+          "hits": 0,
+          "law": "SR 700"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_45",
+          "found": false,
+          "law": "SR 700"
+        },
+        {
+          "tool": "list_articles_by_prefix",
+          "prefix": "art_45",
+          "articles": [],
+          "law": "SR 700"
+        }
+      ],
+      "judge": null,
+      "total_tokens": 109271,
+      "input_tokens": 104324,
+      "output_tokens": 4947
+    },
+    {
+      "id": "Q-21-C",
+      "level": "C",
+      "question": "Vergleichen Sie die Verbrauchsziele für den durchschnittlichen Energieverbrauch und den durchschnittlichen Elektrizitätsverbrauch pro Person bis zum Jahr 2050 im Vergleich zum Jahr 2000 (Art. 3). Welche Schlussfolgerung kann hinsichtlich der relativen Sparsamkeit in den beiden Bereichen gezogen werden?",
+      "expected_sr": "730.0",
+      "expected_eid": "art_3",
+      "found_sr": "730.0",
+      "found_eid": "art_3",
+      "sr_match": true,
+      "eid_match": true,
+      "full_match": true,
+      "candidate_match": true,
+      "in_force": true,
+      "norm_distance": 0,
+      "norm_distance_label": "exakt",
+      "total_tool_calls": 4,
+      "duration_s": 40.1,
+      "jolux_calls": 1,
+      "xml_calls": 1,
+      "orchestrator_output": "Normkette: SR 730.0 (Energiegesetz)\nSR-Nummer: 730.0\neId: art_3\nBegründung: Artikel 3 des Energiegesetzes legt fest, dass der durchschnittliche Energieverbrauch pro Person und Jahr bis zum Jahr 2050 um 53 Prozent gegenüber dem Stand im Jahr 2000 gesenkt werden soll. Für den durchschnittlichen Elektrizitätsverbrauch pro Person und Jahr ist eine Senkung um 5 Prozent im gleichen Zeitraum vorgesehen.\n\nSchlussfolgerung: Die Verbrauchsziele zeigen, dass eine deutlich höhere relative Sparsamkeit beim gesamten Energieverbrauch (53 % Senkung) angestrebt wird als beim reinen Elektrizitätsverbrauch (5 % Senkung). Dies impliziert, dass der Fokus der Reduktionsmassnahmen stärker auf dem Gesamtenergieverbrauch liegt und der Elektrizitätsverbrauch im Verhältnis als weniger reduzierbar oder bereits effizienter angesehen wird, oder dass die Umstellung auf Elektrizität in anderen Bereichen erwartet wird.",
+      "macro_finder_output": "ELI-URI: https://fedlex.data.admin.ch/eli/cc/2017/762\nSR-Nummer: 730.0\nTitel: Energiegesetz vom 30. September 2016 (EnG)\nXML-URL: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2017-762-20260401-de-xml.xml\nStatus: In Kraft",
+      "micro_finder_output": "Artikel: Art. 3\neId: art_3\nBegründung: Artikel 3 Absatz 1 besagt, dass der durchschnittliche Energieverbrauch pro Person und Jahr gegenüber dem Stand im Jahr 2000 bis zum Jahr 2050 um 53 Prozent zu senken ist. Artikel 3 Absatz 2 legt fest, dass der durchschnittliche Elektrizitätsverbrauch pro Person und Jahr gegenüber dem Stand im Jahr 2000 bis zum Jahr 2050 um 5 Prozent zu senken ist.\n\nSchlussfolgerung: Die Verbrauchsziele zeigen, dass eine deutlich höhere relative Sparsamkeit beim gesamten Energieverbrauch (53 % Senkung) angestrebt wird als beim reinen Elektrizitätsverbrauch (5 % Senkung). Dies impliziert, dass der Fokus der Reduktionsmassnahmen stärker auf dem Gesamtenergieverbrauch liegt und der Elektrizitätsverbrauch im Verhältnis als weniger reduzierbar oder bereits effizienter angesehen wird, oder dass die Umstellung auf Elektrizität in anderen Bereichen erwartet wird.",
+      "candidates": [
+        {
+          "sr": "730.0",
+          "eid": "art_3"
+        }
+      ],
+      "micro_tool_logs": [
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_3",
+          "found": true,
+          "law": "SR 730.0"
+        }
+      ],
+      "judge": {
+        "verdict": "BESTÄTIGT",
+        "verified_eid": "art_3",
+        "output": "Urteil: BESTÄTIGT\nVorgeschlagen: art_3\nGeprüft: art_3\nBegründung: Artikel 3 Absätze 1 und 2 legen die genauen Verbrauchsziele für den durchschnittlichen Energie- und Elektrizitätsverbrauch pro Person und Jahr bis 2050 im Vergleich zu 2000 fest. Dies ermöglicht direkt den Vergleich der Reduktionsziele und das Ziehen von Schlussfolgerungen bezüglich der relativen Sparsamkeit in den beiden Bereichen.",
+        "tool_calls": 1,
+        "tool_log": [
+          {
+            "tool": "get_article_text",
+            "article_eid": "art_3",
+            "found": true
+          }
+        ]
+      },
+      "total_tokens": 16929,
+      "input_tokens": 15623,
+      "output_tokens": 1306
+    },
+    {
+      "id": "Q-22-C",
+      "level": "C",
+      "question": "Angenommen, ein Windkraftprojekt ist von nationalem Interesse gemäß Art. 12 Abs. 2. Wie ist das nationale Interesse an der Realisierung dieses Vorhabens gegenüber anderen nationalen, kantonalen, regionalen oder lokalen Interessen in der Interessenabwägung zu gewichten (Art. 12 Abs. 3)?",
+      "expected_sr": "730.0",
+      "expected_eid": "art_12",
+      "found_sr": "730.0",
+      "found_eid": "art_12",
+      "sr_match": true,
+      "eid_match": true,
+      "full_match": true,
+      "candidate_match": true,
+      "in_force": true,
+      "norm_distance": 0,
+      "norm_distance_label": "exakt",
+      "total_tool_calls": 8,
+      "duration_s": 66.1,
+      "jolux_calls": 1,
+      "xml_calls": 1,
+      "orchestrator_output": "Normkette: SR 730.0 (Energiegesetz)\nSR-Nummer: 730.0\neId: art_12\nBegründung: Artikel 12 Absatz 3 des Energiegesetzes regelt, dass das nationale Interesse an der Realisierung eines Windkraftvorhabens bei der Interessenabwägung als gleichrangig mit anderen nationalen Interessen zu betrachten ist und entgegenstehenden Interessen von kantonaler, regionaler oder lokaler Bedeutung vorgeht. Absatz 2 definiert, welche Windkraftanlagen von nationalem Interesse sind.",
+      "macro_finder_output": "ELI-URI: https://fedlex.data.admin.ch/eli/cc/2017/762\nSR-Nummer: 730.0\nTitel: Energiegesetz vom 30. September 2016 (EnG)\nXML-URL: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2017-762-20260401-de-xml.xml\nStatus: In Kraft",
+      "micro_finder_output": "Artikel: Art. 12\neId: art_12\nBegründung: Artikel 12 Absatz 3 des Energiegesetzes regelt explizit die Gewichtung des nationalen Interesses an der Realisierung von Windkraftvorhaben. Es besagt, dass dieses nationale Interesse bei der Interessenabwägung als gleichrangig mit anderen nationalen Interessen zu betrachten ist und entgegenstehenden Interessen von kantonaler, regionaler oder lokaler Bedeutung vorgeht. Absatz 2 definiert, welche Windkraftanlagen von nationalem Interesse sind.",
+      "candidates": [
+        {
+          "sr": "730.0",
+          "eid": "art_12"
+        }
+      ],
+      "micro_tool_logs": [
+        {
+          "tool": "search_text",
+          "query": "Windkraftvorhabens Interessenabwägung",
+          "hits": 0,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_12",
+          "found": true,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "list_articles_by_prefix",
+          "prefix": "art_12",
+          "articles": [
+            "art_12"
+          ],
+          "law": "SR 730.0"
+        }
+      ],
+      "judge": {
+        "verdict": "BESTÄTIGT",
+        "verified_eid": "art_12",
+        "output": "Urteil: BESTÄTIGT\nVorgeschlagen: art_12\nGeprüft: art_12\nBegründung: Artikel 12 Absatz 3 regelt explizit, wie das nationale Interesse an der Realisierung von Vorhaben nach Absatz 2 (einschliesslich Windkraftanlagen) bei der Interessenabwägung zu gewichten ist. Es besagt, dass es gleichrangig mit anderen nationalen Interessen zu betrachten ist und entgegenstehenden Interessen von kantonaler, regionaler oder lokaler Bedeutung vorgeht.",
+        "tool_calls": 1,
+        "tool_log": [
+          {
+            "tool": "get_article_text",
+            "article_eid": "art_12",
+            "found": true
+          }
+        ]
+      },
+      "total_tokens": 25134,
+      "input_tokens": 23697,
+      "output_tokens": 1437
+    },
+    {
+      "id": "Q-23-C",
+      "level": "C",
+      "question": "Interpretieren Sie die Regelung in Art. 17 Abs. 4 bezüglich der Kostenüberwälzung beim Zusammenschluss zum Eigenverbrauch auf Mieter und Pächter. Welcher Grundsatz soll damit geschützt werden?",
+      "expected_sr": "730.0",
+      "expected_eid": "art_17",
+      "found_sr": "730.0",
+      "found_eid": "art_17",
+      "sr_match": true,
+      "eid_match": true,
+      "full_match": true,
+      "candidate_match": true,
+      "in_force": true,
+      "norm_distance": 0,
+      "norm_distance_label": "exakt",
+      "total_tool_calls": 5,
+      "duration_s": 54.1,
+      "jolux_calls": 1,
+      "xml_calls": 1,
+      "orchestrator_output": "Normkette: SR 730.0 (Energiegesetz)\nSR-Nummer: 730.0\neId: art_17\nBegründung: Art. 17 Abs. 4 des Energiegesetzes (EnG) besagt, dass Grundeigentümer die Kosten, die mit der Einführung eines Zusammenschlusses zum Eigenverbrauch (ZEV) verbunden sind, grundsätzlich selbst tragen müssen. Diese Kosten dürfen nicht unmittelbar auf Mieter oder Pächter überwälzt werden, es sei denn, sie sind bereits durch das Netznutzungsentgelt gedeckt. Der geschützte Grundsatz ist die **finanzielle Entlastung und der Schutz von Mietern und Pächtern**. Die Regelung soll verhindern, dass Mieter und Pächter direkt mit den Investitions- oder Betriebskosten für einen vom Grundeigentümer initiierten ZEV belastet werden, und gewährleistet eine faire Kostenverteilung sowie Schutz vor unerwarteten Zusatzkosten.",
+      "macro_finder_output": "ELI-URI: https://fedlex.data.admin.ch/eli/cc/2017/762\nSR-Nummer: 730.0\nTitel: Energiegesetz vom 30. September 2016 (EnG)\nXML-URL: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2017-762-20260401-de-xml.xml\nStatus: In Kraft",
+      "micro_finder_output": "Artikel: Art. 17 Abs. 4\neId: art_17\nBegründung: Art. 17 Abs. 4 des Energiegesetzes (EnG) besagt, dass Grundeigentümer die Kosten, die mit der Einführung eines Zusammenschlusses zum Eigenverbrauch verbunden sind, selbst tragen müssen. Diese Kosten dürfen nicht unmittelbar auf Mieter oder Pächter überwälzt werden, es sei denn, sie sind bereits durch das Netznutzungsentgelt gedeckt (gemäss Art. 14 StromVG).\n\nDer geschützte Grundsatz ist die **finanzielle Entlastung und der Schutz von Mietern und Pächtern**. Die Regelung soll verhindern, dass Mieter und Pächter direkt mit den Investitions- oder Betriebskosten für einen Zusammenschluss zum Eigenverbrauch belastet werden, der vom Grundeigentümer initiiert wurde. Dies gewährleistet eine faire Kostenverteilung und schützt die Mieter und Pächter vor unerwarteten oder unfairen Zusatzkosten, die aus einer Entscheidung des Grundeigentümers resultieren.",
+      "candidates": [
+        {
+          "sr": "730.0",
+          "eid": "art_17"
+        }
+      ],
+      "micro_tool_logs": [
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_17",
+          "found": true,
+          "law": "SR 730.0"
+        }
+      ],
+      "judge": {
+        "verdict": "BESTÄTIGT",
+        "verified_eid": "art_17",
+        "output": "Urteil: BESTÄTIGT\nVorgeschlagen: art_17\nGeprüft: art_17\nBegründung: Art. 17 Abs. 4 regelt explizit die Kostenüberwälzung beim Zusammenschluss zum Eigenverbrauch auf Mieter und Pächter und verbietet die unmittelbare Überwälzung dieser Kosten. Damit schützt die Bestimmung das Prinzip, dass Mieter und Pächter nicht mit Kosten belastet werden dürfen, die aus der Entscheidung der Grundeigentümerin oder des Grundeigentümels resultieren, einen Zusammenschluss zum Eigenverbrauch einzuführen.",
+        "tool_calls": 1,
+        "tool_log": [
+          {
+            "tool": "get_article_text",
+            "article_eid": "art_17",
+            "found": true
+          }
+        ]
+      },
+      "total_tokens": 19434,
+      "input_tokens": 18088,
+      "output_tokens": 1346
+    },
+    {
+      "id": "Q-24-C",
+      "level": "C",
+      "question": "Welche finanzielle Konsequenz ergibt sich für einen Anlagenbetreiber, der sich für die Teilnahme am System der gleitenden Marktprämie entscheidet, nachdem er bereits einen Investitionsbeitrag in Anspruch genommen hatte?",
+      "expected_sr": "730.0",
+      "expected_eid": "art_29_b",
+      "found_sr": "730.0",
+      "found_eid": "art_29_b",
+      "sr_match": true,
+      "eid_match": true,
+      "full_match": true,
+      "candidate_match": true,
+      "in_force": true,
+      "norm_distance": 0,
+      "norm_distance_label": "exakt",
+      "total_tool_calls": 8,
+      "duration_s": 56.0,
+      "jolux_calls": 1,
+      "xml_calls": 1,
+      "orchestrator_output": "Normkette: SR 730.0 (Energiegesetz)\nSR-Nummer: 730.0\neId: art_29_b\nBegründung: Artikel 29b Absatz 2 des Energiegesetzes (EnG) regelt, dass Anlagenbetreiber, die vom Investitionsbeitrag zum System der gleitenden Marktprämie wechseln, die bereits in Anspruch genommenen Investitionsbeiträge dem Netzzuschlagsfonds zurückerstatten müssen.\n\nWeitere relevante Artikel:\n- Es wurden keine weiteren relevanten Artikel auf anderen Hierarchieebenen gefunden.",
+      "macro_finder_output": "ELI-URI: https://fedlex.data.admin.ch/eli/cc/2017/762\nSR-Nummer: 730.0\nTitel: Energiegesetz vom 30. September 2016 (EnG)\nXML-URL: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2017-762-20260401-de-xml.xml\nStatus: In Kraft",
+      "micro_finder_output": "Artikel: Art. 29b\neId: art_29_b\nBegründung: Artikel 29b Absatz 2 regelt explizit die finanzielle Konsequenz für Anlagenbetreiber, die vom Investitionsbeitrag zum System der gleitenden Marktprämie wechseln. Demnach müssen die bereits in Anspruch genommenen Investitionsbeiträge dem Netzzuschlagsfonds zurückerstattet werden.",
+      "candidates": [
+        {
+          "sr": "730.0",
+          "eid": "art_29_b"
+        }
+      ],
+      "micro_tool_logs": [
+        {
+          "tool": "search_text",
+          "query": "Investitionsbeitrag gleitende Marktprämie",
+          "hits": 0,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "search_text",
+          "query": "Marktprämie",
+          "hits": 52,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "list_articles_by_prefix",
+          "prefix": "art_29",
+          "articles": [
+            "art_29",
+            "art_29_a",
+            "art_29_b",
+            "art_29_c",
+            "art_29_d",
+            "art_29_e"
+          ],
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_29_b",
+          "found": true,
+          "law": "SR 730.0"
+        }
+      ],
+      "judge": {
+        "verdict": "BESTÄTIGT",
+        "verified_eid": "art_29_b",
+        "output": "Urteil: BESTÄTIGT\nVorgeschlagen: art_29_b\nGeprüft: art_29_b\nBegründung: Art. 29b Abs. 2 regelt explizit die finanzielle Konsequenz, dass bereits in Anspruch genommene Investitionsbeiträge dem Netzzuschlagsfonds zufliessen, wenn sich ein Anlagenbetreiber für die gleitende Marktprämie entscheidet. Dies beantwortet die Frage direkt.",
+        "tool_calls": 1,
+        "tool_log": [
+          {
+            "tool": "get_article_text",
+            "article_eid": "art_29_b",
+            "found": true
+          }
+        ]
+      },
+      "total_tokens": 28452,
+      "input_tokens": 26924,
+      "output_tokens": 1528
+    },
+    {
+      "id": "Q-25-C",
+      "level": "C",
+      "question": "Erläutern Sie den Unterschied zwischen der Abnahme- und Vergütungspflicht und der Teilnahme am Einspeisevergütungssystem in Bezug auf die Art der Vergütung.",
+      "expected_sr": "730.0",
+      "expected_eid": "art_15",
+      "found_sr": "730.0",
+      "found_eid": "art_21",
+      "sr_match": true,
+      "eid_match": false,
+      "full_match": false,
+      "candidate_match": true,
+      "in_force": true,
+      "norm_distance": 0,
+      "norm_distance_label": "exakt",
+      "total_tool_calls": 10,
+      "duration_s": 69.3,
+      "jolux_calls": 1,
+      "xml_calls": 1,
+      "orchestrator_output": "Normkette: SR 730.0 (Energiegesetz)\nSR-Nummer: 730.0\neId: art_19\nBegründung: Der Hauptunterschied in der Art der Vergütung liegt darin, dass beim **Einspeisevergütungssystem** (Art. 19 EnG) die Vergütung aus einer Kombination des am Markt erzielten Erlöses (durch Direktvermarktung der Produzenten) und einer zusätzlichen Einspeiseprämie besteht. Die Prämie gleicht dabei die Differenz zwischen einem festgelegten Vergütungssatz und dem Referenz-Marktpreis aus. Dies ermöglicht den Produzenten, ihre Elektrizität selbst zu vermarkten und zusätzlich eine Prämie zu erhalten.\n\nWeitere relevante Artikel:\n- SR 730.0, eId: art_15 – Die Abnahme- und Vergütungspflicht (Art. 15 EnG) sieht vor, dass Netzbetreiber die angebotene Elektrizität zu einem schweizweit harmonisierten Preis oder für Elektrizität aus erneuerbaren Energien zum vierteljährlich gemittelten Marktpreis vergüten müssen. Für Anlagen unter 150 kW gibt es Minimalvergütungen. Dieses System ist nicht anwendbar, wenn Produzenten am Einspeisevergütungssystem nach Art. 19 teilnehmen.",
+      "macro_finder_output": "ELI-URI: https://fedlex.data.admin.ch/eli/cc/2017/762\nSR-Nummer: 730.0\nTitel: Energiegesetz vom 30. September 2016 (EnG)\nXML-URL: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2017-762-20260401-de-xml.xml\nStatus: In Kraft",
+      "micro_finder_output": "Artikel: Art. 15\neId: art_15\nBegründung: Die Abnahme- und Vergütungspflicht gemäss Art. 15 sieht vor, dass Netzbetreiber die ihnen angebotene Elektrizität und das erneuerbare Gas abnehmen und zu einem schweizweit harmonisierten Preis vergüten müssen, wenn sich Produzent und Netzbetreiber nicht einigen können. Für Elektrizität aus erneuerbaren Energien richtet sich die Vergütung nach dem vierteljährlich gemittelten Marktpreis zum Zeitpunkt der Einspeisung, wobei für Anlagen unter 150 kW Minimalvergütungen festgelegt werden. Dieses System ist nicht anwendbar, wenn Produzenten am Einspeisevergütungssystem nach Art. 19 teilnehmen.\n\nArtikel: Art. 19\neId: art_19\nBegründung: Die Teilnahme am Einspeisevergütungssystem gemäss Art. 19 i.V.m. Art. 21 unterscheidet sich in der Art der Vergütung. Hier vermarkten die Betreiber ihre Elektrizität grundsätzlich selbst am Markt (Direktvermarktung). Die Einspeisevergütung setzt sich aus dem am Markt erzielten Erlös und einer zusätzlichen Einspeiseprämie zusammen. Die Einspeiseprämie ist die Differenz zwischen einem festgelegten Vergütungssatz und dem Referenz-Marktpreis. Dies bedeutet, dass die Vergütung hier aus einer Kombination aus Marktpreis und einem Zuschlag (Prämie) besteht, im Gegensatz zur reinen Marktpreis- oder harmonisierten Preisvergütung nach Art. 15.",
+      "candidates": [
+        {
+          "sr": "730.0",
+          "eid": "art_19"
+        },
+        {
+          "sr": "730.0",
+          "eid": "art_15"
+        }
+      ],
+      "micro_tool_logs": [
+        {
+          "tool": "search_text",
+          "query": "Abnahme- und Vergütungspflicht",
+          "hits": 3,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "search_text",
+          "query": "Einspeisevergütungssystem",
+          "hits": 50,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_15",
+          "found": true,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_19",
+          "found": true,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_21",
+          "found": true,
+          "law": "SR 730.0"
+        }
+      ],
+      "judge": {
+        "verdict": "KORRIGIERT",
+        "verified_eid": "art_21",
+        "output": "Urteil: KORRIGIERT\nVorgeschlagen: art_19\nGeprüft: art_21\nBegründung: Art. 19 regelt die Teilnahme am Einspeisevergütungssystem, erklärt aber nicht den Unterschied in der Art der Vergütung zwischen der Abnahme- und Vergütungspflicht und dem Einspeisevergütungssystem. Artikel 19 Absatz 7 Buchstabe g verweist auf Artikel 21 für die Abnahme- und Vergütungspflicht, was darauf hindeutet, dass Artikel 21 für diese spezifische Unterscheidung relevanter sein könnte.",
+        "tool_calls": 1,
+        "tool_log": [
+          {
+            "tool": "get_article_text",
+            "article_eid": "art_19",
+            "found": true
+          }
+        ]
+      },
+      "total_tokens": 35463,
+      "input_tokens": 33322,
+      "output_tokens": 2141
+    },
+    {
+      "id": "Q-26-C",
+      "level": "C",
+      "question": "Unter welcher Bedingung können Mieter und Pächter zu einem späteren Zeitpunkt den Anspruch auf Grundversorgung durch den Netzbetreiber noch geltend machen, nachdem ein Zusammenschluss zum Eigenverbrauch (ZEV) eingeführt wurde?",
+      "expected_sr": "730.0",
+      "expected_eid": "art_17",
+      "found_sr": "734.7",
+      "found_eid": "art_17_e",
+      "sr_match": false,
+      "eid_match": false,
+      "full_match": false,
+      "candidate_match": false,
+      "in_force": true,
+      "norm_distance": 2,
+      "norm_distance_label": "gleiches Sachgebiet",
+      "total_tool_calls": 21,
+      "duration_s": 122.8,
+      "jolux_calls": 1,
+      "xml_calls": 1,
+      "orchestrator_output": "Normkette: SR 734.7 (StromVG)\nSR-Nummer: 734.7\neId: art_17_e\nBegründung: Mieter und Pächter können ihren Anspruch auf Grundversorgung durch den Netzbetreiber noch geltend machen, wenn sie in einem Zusammenschluss zum Eigenverbrauch (ZEV) organisiert sind, aber einen darüber hinausgehenden Elektrizitätsbedarf haben oder sich entscheiden, den Netzzugang nicht für eine freie Wahl des Anbieters zu nutzen. Artikel 17e Absatz 2 des Stromversorgungsgesetzes (StromVG) regelt, dass die Deckung des verbleibenden Elektrizitätsbedarfs von festen Endverbrauchern und von Endverbrauchern, die auf den Netzzugang verzichten, in der Grundversorgung erfolgt.\n\nWeitere relevante Artikel:\n- Es wurden keine weiteren relevanten Artikel auf anderen Hierarchie-Ebenen gefunden, die die Frage direkt beantworten.",
+      "macro_finder_output": "ELI-URI: https://fedlex.data.admin.ch/eli/cc/2007/418\nSR-Nummer: 734.7\nTitel: Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)\nXML-URL: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2007-418-20260401-de-xml-1.xml\nStatus: In Kraft",
+      "micro_finder_output": "Artikel: Art. 17e\neId: art_17_e\nBegründung: Artikel 17e Absatz 2 regelt, dass die Deckung des verbleibenden Elektrizitätsbedarfs von festen Endverbrauchern und von Endverbrauchern, die auf den Netzzugang verzichten, in der Grundversorgung erfolgt. Dies trifft auf Mieter und Pächter zu, die in einem Zusammenschluss zum Eigenverbrauch (ZEV) organisiert sind, aber einen darüber hinausgehenden Elektrizitätsbedarf haben oder sich entscheiden, den Netzzugang nicht für eine freie Wahl des Anbieters zu nutzen. Sie können somit ihren Anspruch auf Grundversorgung für den verbleibenden Bedarf weiterhin geltend machen.",
+      "candidates": [
+        {
+          "sr": "734.7",
+          "eid": "art_17_e"
+        }
+      ],
+      "micro_tool_logs": [
+        {
+          "tool": "search_text",
+          "query": "ZEV Grundversorgung",
+          "hits": 0,
+          "law": "SR 734.7"
+        },
+        {
+          "tool": "search_text",
+          "query": "Grundversorgung Mieter ZEV",
+          "hits": 0,
+          "law": "SR 734.7"
+        },
+        {
+          "tool": "search_text",
+          "query": "Grundversorgung Eigenverbrauch",
+          "hits": 0,
+          "law": "SR 734.7"
+        },
+        {
+          "tool": "search_text",
+          "query": "Grundversorgung",
+          "hits": 28,
+          "law": "SR 734.7"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_17_e",
+          "found": true,
+          "law": "SR 734.7"
+        },
+        {
+          "tool": "list_articles_by_prefix",
+          "prefix": "art_17",
+          "articles": [
+            "art_17",
+            "art_17_a",
+            "art_17_b",
+            "art_17_c",
+            "art_17_d",
+            "art_17_e",
+            "art_17_f",
+            "art_17_g",
+            "art_17_h",
+            "art_17_i",
+            "art_17_j"
+          ],
+          "law": "SR 734.7"
+        }
+      ],
+      "judge": {
+        "verdict": "UNBEKANNT",
+        "verified_eid": "art_17_e",
+        "output": "⚠️ Max turns erreicht.",
+        "tool_calls": 10,
+        "tool_log": [
+          {
+            "tool": "get_article_text",
+            "article_eid": "art_17_e",
+            "found": true
+          },
+          {
+            "tool": "search_text",
+            "query": "Zusammenschluss zum Eigenverbrauch Mieter Grundversorgung",
+            "hits": 0
+          },
+          {
+            "tool": "search_text",
+            "query": "Eigenverbrauch Grundversorgung Mieter",
+            "hits": 0
+          },
+          {
+            "tool": "search_text",
+            "query": "Grundversorgung Eigenverbrauch",
+            "hits": 0
+          },
+          {
+            "tool": "search_text",
+            "query": "Grundversorgung",
+            "hits": 28
+          },
+          {
+            "tool": "search_text",
+            "query": "Zusammenschluss zum Eigenverbrauch",
+            "hits": 5
+          },
+          {
+            "tool": "list_articles_by_prefix",
+            "prefix": "art_17",
+            "articles": [
+              "art_17",
+              "art_17_a",
+              "art_17_b",
+              "art_17_c",
+              "art_17_d",
+              "art_17_e",
+              "art_17_f",
+              "art_17_g",
+              "art_17_h",
+              "art_17_i",
+              "art_17_j"
+            ]
+          },
+          {
+            "tool": "get_article_text",
+            "article_eid": "art_17_d",
+            "found": true
+          },
+          {
+            "tool": "list_articles_by_prefix",
+            "prefix": "art_18",
+            "articles": [
+              "art_18"
+            ]
+          },
+          {
+            "tool": "search_text",
+            "query": "Mieter Grundversorgung jederzeit",
+            "hits": 0
+          }
+        ]
+      },
+      "total_tokens": 52271,
+      "input_tokens": 47245,
+      "output_tokens": 5026
+    },
+    {
+      "id": "Q-27-C",
+      "level": "C",
+      "question": "Erklären Sie die Regelung zur Abgrenzung von Projekten bei der Förderung erneuerbarer Energien. Welche Konsequenz droht einem Investor, der mit dem Bau beginnt, bevor die zuständige Behörde die Zusicherung erteilt hat, und welcher Vorgang ist zur Vermeidung dieses Risikos vorgesehen?",
+      "expected_sr": "730.0",
+      "expected_eid": "art_28",
+      "found_sr": "730.0",
+      "found_eid": "art_28",
+      "sr_match": true,
+      "eid_match": true,
+      "full_match": true,
+      "candidate_match": true,
+      "in_force": true,
+      "norm_distance": 0,
+      "norm_distance_label": "exakt",
+      "total_tool_calls": 15,
+      "duration_s": 86.4,
+      "jolux_calls": 1,
+      "xml_calls": 1,
+      "orchestrator_output": "Normkette: SR 730.0 (Energiegesetz)\nSR-Nummer: 730.0\neId: art_28\nBegründung: Gemäss Artikel 28 Absatz 1 des Energiegesetzes darf ein Investor mit dem Bau, der Erweiterung oder der Erneuerung einer Anlage zur Förderung erneuerbarer Energien erst beginnen, nachdem das Bundesamt für Energie (BFE) eine Zusicherung erteilt hat. Das BFE kann einen früheren Baubeginn bewilligen. Die Konsequenz für einen Investor, der ohne Zusicherung und ohne Bewilligung eines früheren Baubeginns mit den Arbeiten beginnt, ist gemäss Artikel 28 Absatz 2 der vollständige Entzug des Investitionsbeitrags. Zur Vermeidung dieses Risikos ist vorgesehen, dass der Investor vor Baubeginn entweder die Zusicherung des BFE abwartet oder eine spezifische Bewilligung für einen früheren Baubeginn einholt. Die Abgrenzung von Projekten für die Förderung erneuerbarer Energien ergibt sich aus den Artikeln 26–27b des Energiegesetzes, die die anspruchsberechtigten Anlagen und deren Spezifikationen definieren.",
+      "macro_finder_output": "ELI-URI: https://fedlex.data.admin.ch/eli/cc/2017/762\nSR-Nummer: 730.0\nTitel: Energiegesetz vom 30. September 2016 (EnG)\nXML-URL: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2017-762-20260401-de-xml.xml\nStatus: In Kraft",
+      "micro_finder_output": "Artikel: Art. 28\neId: art_28\nBegründung: Artikel 28 regelt explizit den Baubeginn und die damit verbundenen Konsequenzen bei der Inanspruchnahme von Investitionsbeiträgen für erneuerbare Energien. Gemäss Art. 28 Abs. 1 darf ein Investor mit dem Bau, der Erweiterung oder der Erneuerung einer Anlage erst beginnen, nachdem das Bundesamt für Energie (BFE) eine Zusicherung erteilt hat. Das BFE kann jedoch einen früheren Baubeginn bewilligen. Art. 28 Abs. 2 legt die Konsequenz fest: Wer ohne Zusicherung und ohne Bewilligung eines früheren Baubeginns mit den Arbeiten beginnt, erhält keinen Investitionsbeitrag. Die Abgrenzung von Projekten für die Förderung erneuerbarer Energien ergibt sich aus den Artikeln 26–27b, auf die in Artikel 28 verwiesen wird. Diese Artikel definieren, welche Arten von Anlagen (z.B. neue Anlagen, erhebliche Erweiterungen oder Erneuerungen) und mit welchen Leistungs- oder Ressourcenspezifikationen (z.B. minimale Leistung für Wasser- und Windkraft, Ausschluss fossiler Brennstoffe bei Biomasse) für Investitionsbeiträge in Frage kommen.",
+      "candidates": [
+        {
+          "sr": "730.0",
+          "eid": "art_28"
+        }
+      ],
+      "micro_tool_logs": [
+        {
+          "tool": "search_text",
+          "query": "Abgrenzung Projekte",
+          "hits": 0,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "search_text",
+          "query": "vorzeitiger Baubeginn",
+          "hits": 0,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "search_text",
+          "query": "Baubeginn Zusicherung",
+          "hits": 0,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "search_text",
+          "query": "Zusicherung",
+          "hits": 5,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_28",
+          "found": true,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "search_text",
+          "query": "Investitionsbeitrag Projekte",
+          "hits": 0,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_26",
+          "found": true,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_27",
+          "found": true,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_27_a",
+          "found": true,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_27_b",
+          "found": true,
+          "law": "SR 730.0"
+        }
+      ],
+      "judge": {
+        "verdict": "BESTÄTIGT",
+        "verified_eid": "art_28",
+        "output": "Urteil: BESTÄTIGT\nVorgeschlagen: art_28\nGeprüft: art_28\nBegründung: Art. 28 regelt klar den \"Baubeginn\" in Bezug auf Investitionsbeiträge. Er legt fest, dass Bauarbeiten erst nach einer Zusicherung des BFE beginnen dürfen (Vorgang zur Vermeidung des Risikos) und welche Konsequenz droht, wenn dies missachtet wird (Verlust des Investitionsbeitrags). Obwohl der Begriff \"Abgrenzung von Projekten\" nicht explizit verwendet wird, definiert Art. 28 eine entscheidende Abgrenzung im Projektverlauf bezüglich der Förderfähigkeit.",
+        "tool_calls": 2,
+        "tool_log": [
+          {
+            "tool": "get_article_text",
+            "article_eid": "art_28",
+            "found": true
+          },
+          {
+            "tool": "list_articles_by_prefix",
+            "prefix": "art_28",
+            "articles": [
+              "art_28"
+            ]
+          }
+        ]
+      },
+      "total_tokens": 37170,
+      "input_tokens": 34299,
+      "output_tokens": 2871
+    },
+    {
+      "id": "Q-28-C",
+      "level": "C",
+      "question": "Was ist der zentrale Unterschied zwischen der Förderung von Massnahmen zur Nutzung erneuerbarer Energien durch den Bund in Form von jährlichen Globalbeiträgen an die Kantone und Finanzhilfen an Einzelprojekte, und unter welchen Bedingungen werden in der Regel Finanzhilfen an Einzelprojekte gewährt?",
+      "expected_sr": "730.0",
+      "expected_eid": "art_51",
+      "found_sr": "730.0",
+      "found_eid": "art_51",
+      "sr_match": true,
+      "eid_match": true,
+      "full_match": true,
+      "candidate_match": true,
+      "in_force": true,
+      "norm_distance": 0,
+      "norm_distance_label": "exakt",
+      "total_tool_calls": 10,
+      "duration_s": 53.7,
+      "jolux_calls": 1,
+      "xml_calls": 1,
+      "orchestrator_output": "Normkette: SR 730.0 (Energiegesetz vom 30. September 2016)\nSR-Nummer: 730.0\neId: art_51\nBegründung: Artikel 51 des Energiegesetzes (EnG) definiert den zentralen Unterschied, indem er die Förderung von Massnahmen zur Nutzung erneuerbarer Energien (nach Art. 47, 48 und 50) durch jährliche Globalbeiträge an die Kantone (sofern diese eigene Förderprogramme haben) von direkten Finanzhilfen an Einzelprojekte abgrenzt. Die Bedingungen für Finanzhilfen an Einzelprojekte sind primär in Artikel 53 geregelt, wobei Artikel 51 Absatz 1 zusätzliche Bedingungen für Projekte nach Artikel 50 festlegt.\n\nWeitere relevante Artikel:\n- SR 730.0, eId: art_53 – Dieser Artikel legt die allgemeinen Bedingungen und Kriterien für die Gewährung von Finanzhilfen an Einzelprojekte fest, einschliesslich der Förderhöhe, anrechenbaren Kosten und des Ausschlusses rückwirkender Unterstützung.",
+      "macro_finder_output": "ELI-URI: https://fedlex.data.admin.ch/eli/cc/2017/762\nSR-Nummer: 730.0\nTitel: Energiegesetz vom 30. September 2016 (EnG)\nXML-URL: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2017-762-20260401-de-xml.xml\nStatus: In Kraft",
+      "micro_finder_output": "Artikel: Art. 51\neId: art_51\nBegründung: Artikel 51 definiert den zentralen Unterschied zwischen Globalbeiträgen und Finanzhilfen an Einzelprojekte. Globalbeiträge sind jährliche Zahlungen an die Kantone zur Förderung von Massnahmen nach den Artikeln 47, 48 und 50, während Finanzhilfen direkt an Einzelprojekte gewährt werden.\n\nArtikel 53 legt die allgemeinen Bedingungen für Finanzhilfen an Einzelprojekte fest, einschliesslich der Förderhöhe und der anrechenbaren Kosten. Artikel 51 Absatz 1 enthält zusätzlich spezifische Ausnahmen und Bedingungen für Finanzhilfen an Einzelprojekte im Bereich von Artikel 50.\n\n**Zentraler Unterschied:**\nDer Bund fördert Massnahmen zur Nutzung erneuerbarer Energien (gemäss Artikeln 47, 48 und 50) auf zwei Arten:\n*   **Jährliche Globalbeiträge an die Kantone:** Diese werden den Kantonen gewährt, sofern der Kanton ein eigenes Förderprogramm in dem jeweiligen Bereich hat (Art. 51 Abs. 1, Art. 52 Abs. 1). Die Kantone sind dann für die Umsetzung der Förderung zuständig.\n*   **Finanzhilfen an Einzelprojekte:** Diese werden direkt an einzelne Projekte gewährt (Art. 51 Abs. 1).\n\n**Bedingungen für Finanzhilfen an Einzelprojekte:**\n\nIn der Regel werden Finanzhilfen an Einzelprojekte unter folgenden Bedingungen gewährt (Art. 53):\n*   Die Finanzhilfen werden in der Regel in Form von nicht rückzahlbaren Geldleistungen gewährt. Betriebsbeiträge sind nur ausnahmsweise zulässig.\n*   Eine rückwirkende Unterstützung ist ausgeschlossen.\n*   Für Massnahmen nach den Artikeln 47, 48 und 50 dürfen die Finanzhilfen 40 Prozent der anrechenbaren Kosten nicht übersteigen. Ausnahmsweise können sie auf 60 Prozent erhöht werden, basierend auf der Qualität des Projekts, dem besonderen Interesse des Bundes und der finanziellen Situation des Empfängers.\n*   Für Massnahmen nach Artikel 49 Absatz 2 dürfen die Finanzhilfen 50 Prozent der anrechenbaren Kosten nicht übersteigen. Für Pilotanlagen und -projekte mit niedriger Technologiereife und hohem finanziellem Risiko können sie ausnahmsweise bis zu 70 Prozent erhöht werden, massgebend hierfür ist das besondere Interesse des Bundes sowie das Verhältnis zwischen Kosten und Nutzen.\n*   Als anrechenbare Kosten gelten:\n    *   Bei Finanzhilfen nach Artikel 49 Absatz 2: die nicht amortisierbaren Anteile der Kosten, die direkt im Zusammenhang mit der Entwicklung und Erprobung der innovativen Aspekte des Projektes stehen.\n    *   Bei Finanzhilfen nach Artikel 50: die Mehrinvestitionen gegenüber den Kosten für konventionelle Techniken.\n    *   Bei den übrigen Finanzhilfen: die Aufwendungen, die tatsächlich entstanden und für die effiziente Erfüllung der Aufgabe unbedingt erforderlich sind.\n*   Wird mit einem geförderten Projekt ein erheblicher Gewinn erwirtschaftet, kann der Bund die Finanzhilfe ganz oder teilweise zurückfordern.\n*   Der Bundesrat regelt weitere Einzelheiten und Kriterien für die Gewährung.\n\n**Spezifische Bedingungen für Finanzhilfen an Einzelprojekte bei Massnahmen nach Artikel 50 (Art. 51 Abs. 1):**\nFinanzhilfen werden nur in Ausnahmefällen gewährt, insbesondere wenn:\n*   das Einzelprojekt von exemplarischer Bedeutung ist; oder\n*   das Einzelprojekt Teil eines Programms des Bundes ist, mit dem die Markteinführung neuer Technologien gefördert werden soll.",
+      "candidates": [
+        {
+          "sr": "730.0",
+          "eid": "art_51"
+        },
+        {
+          "sr": "730.0",
+          "eid": "art_53"
+        }
+      ],
+      "micro_tool_logs": [
+        {
+          "tool": "search_text",
+          "query": "Finanzhilfen erneuerbare Energien",
+          "hits": 0,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "search_text",
+          "query": "erneuerbare Energien Förderung",
+          "hits": 0,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "search_text",
+          "query": "Globalbeiträge",
+          "hits": 11,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_51",
+          "found": true,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_52",
+          "found": true,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_53",
+          "found": true,
+          "law": "SR 730.0"
+        }
+      ],
+      "judge": {
+        "verdict": "BESTÄTIGT",
+        "verified_eid": "art_51",
+        "output": "Urteil: BESTÄTIGT\nVorgeschlagen: art_51\nGeprüft: art_51\nBegründung: Artikel 51 Absatz 1 beantwortet die Frage präzise. Er legt fest, dass der Bund Massnahmen entweder durch Globalbeiträge an die Kantone oder durch Finanzhilfen an Einzelprojekte fördern kann, und nennt die spezifischen Ausnahmefälle (exemplarische Bedeutung oder Teil eines Bundesprogramms zur Markteinführung neuer Technologien), unter denen Finanzhilfen für Einzelprojekte gewährt werden.",
+        "tool_calls": 1,
+        "tool_log": [
+          {
+            "tool": "get_article_text",
+            "article_eid": "art_51",
+            "found": true
+          }
+        ]
+      },
+      "total_tokens": 30474,
+      "input_tokens": 27825,
+      "output_tokens": 2649
+    },
+    {
+      "id": "Q-29-C",
+      "level": "C",
+      "question": "Analysieren Sie die Regelungen zur Marktprämie für Grosswasserkraftanlagen: Wer ist Anspruchsberechtigter der Marktprämie, wenn das Risiko nicht gedeckter Gestehungskosten vertraglich von den Betreibern auf die Eigner und von diesen weiter auf Elektrizitätsversorgungsunternehmen übertragen wurde?",
+      "expected_sr": "730.0",
+      "expected_eid": "art_30",
+      "found_sr": "730.0",
+      "found_eid": "art_30",
+      "sr_match": true,
+      "eid_match": true,
+      "full_match": true,
+      "candidate_match": true,
+      "in_force": true,
+      "norm_distance": 0,
+      "norm_distance_label": "exakt",
+      "total_tool_calls": 8,
+      "duration_s": 42.8,
+      "jolux_calls": 1,
+      "xml_calls": 1,
+      "orchestrator_output": "Normkette: SR 730.0 (Energiegesetz)\nSR-Nummer: 730.0\neId: art_30\nBegründung: Gemäss Artikel 30 Absatz 2 des Energiegesetzes steht die Marktprämie für Grosswasserkraftanlagen den Elektrizitätsversorgungsunternehmen zu, wenn das Risiko nicht gedeckter Gestehungskosten vertraglich von den Betreibern auf die Eigner und von diesen weiter auf die Elektrizitätsversorgungsunternehmen übertragen wurde und die Eigner diese Risikotragung bestätigen.\n\nWeitere relevante Artikel:\n- SR 730.0, eId: art_30 – Anspruchsberechtigung und Voraussetzungen für die Marktprämie für Grosswasserkraftanlagen.",
+      "macro_finder_output": "ELI-URI: https://fedlex.data.admin.ch/eli/cc/2017/762\nSR-Nummer: 730.0\nTitel: Energiegesetz vom 30. September 2016 (EnG)\nXML-URL: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2017-762-20260401-de-xml.xml\nStatus: In Kraft",
+      "micro_finder_output": "Artikel: Art. 30\neId: art_30\nBegründung: Artikel 30 Absatz 2 regelt, dass die Marktprämie den Elektrizitätsversorgungsunternehmen zusteht, wenn das Risiko nicht gedeckter Gestehungskosten vertraglich von den Betreibern auf die Eigner und von diesen weiter auf die Elektrizitätsversorgungsunternehmen übertragen wurde, und die Eigner diese Risikotragung bestätigen.",
+      "candidates": [
+        {
+          "sr": "730.0",
+          "eid": "art_30"
+        }
+      ],
+      "micro_tool_logs": [
+        {
+          "tool": "search_text",
+          "query": "Marktprämie Grosswasserkraftanlagen",
+          "hits": 0,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "search_text",
+          "query": "Marktprämie",
+          "hits": 52,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_30",
+          "found": true,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "list_articles_by_prefix",
+          "prefix": "art_30",
+          "articles": [
+            "art_30"
+          ],
+          "law": "SR 730.0"
+        }
+      ],
+      "judge": {
+        "verdict": "BESTÄTIGT",
+        "verified_eid": "art_30",
+        "output": "Urteil: BESTÄTIGT\nVorgeschlagen: art_30\nGeprüft: art_30\nBegründung: Artikel 30 Absatz 2 regelt explizit die Anspruchsberechtigung bei einer vertraglichen Übertragung des Risikos nicht gedeckter Gestehungskosten von den Betreibern auf die Eigner und weiter auf Elektrizitätsversorgungsunternehmen, was die Frage direkt beantwortet.",
+        "tool_calls": 1,
+        "tool_log": [
+          {
+            "tool": "get_article_text",
+            "article_eid": "art_30",
+            "found": true
+          }
+        ]
+      },
+      "total_tokens": 28199,
+      "input_tokens": 26637,
+      "output_tokens": 1562
+    },
+    {
+      "id": "Q-30-C",
+      "level": "C",
+      "question": "Unter welchen drei Umständen können die Kantone Ausnahmen von der Pflicht zur Erstellung einer Solaranlage bei neuen Gebäuden mit mehr als 300 m² anrechenbarer Gebäudefläche vorsehen?",
+      "expected_sr": "730.0",
+      "expected_eid": "art_45_a",
+      "found_sr": "730.0",
+      "found_eid": "art_45_a",
+      "sr_match": true,
+      "eid_match": true,
+      "full_match": true,
+      "candidate_match": true,
+      "in_force": true,
+      "norm_distance": 0,
+      "norm_distance_label": "exakt",
+      "total_tool_calls": 12,
+      "duration_s": 61.0,
+      "jolux_calls": 1,
+      "xml_calls": 1,
+      "orchestrator_output": "Normkette: SR 730.0 (Energiegesetz)\nSR-Nummer: 730.0\neId: art_45_a\nBegründung: Gemäss Artikel 45a Absatz 2 des Energiegesetzes vom 30. September 2016 können die Kantone Ausnahmen von der Pflicht zur Erstellung einer Solaranlage bei neuen Gebäuden mit mehr als 300 m² anrechenbarer Gebäudefläche vorsehen, insbesondere wenn das Erstellen einer Solaranlage:\na. anderen öffentlich-rechtlichen Vorschriften widerspricht;\nb. technisch nicht möglich ist; oder\nc. wirtschaftlich unverhältnismässig ist.\n\nWeitere relevante Artikel:\n- SR 730.0, eId: art_45_a – Regelung zur Solaranlagepflicht bei Neubauten und Bestandsbauten.",
+      "macro_finder_output": "ELI-URI: https://fedlex.data.admin.ch/eli/cc/2017/762\nSR-Nummer: 730.0\nTitel: Energiegesetz vom 30. September 2016 (EnG)\nXML-URL: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2017-762-20260401-de-xml.xml\nStatus: In Kraft",
+      "micro_finder_output": "Artikel: Art. 45a\neId: art_45_a\nBegründung: Artikel 45a Absatz 2 des Energiegesetzes regelt die Ausnahmen von der Pflicht zur Erstellung einer Solaranlage bei neuen Gebäuden mit mehr als 300 m² anrechenbarer Gebäudefläche. Die Kantone können Ausnahmen vorsehen, insbesondere wenn das Erstellen einer Solaranlage: a. anderen öffentlich-rechtlichen Vorschriften widerspricht; b. technisch nicht möglich ist; oder c. wirtschaftlich unverhältnismässig ist.",
+      "candidates": [
+        {
+          "sr": "730.0",
+          "eid": "art_45_a"
+        }
+      ],
+      "micro_tool_logs": [
+        {
+          "tool": "search_text",
+          "query": "Solaranlage Ausnahmen Kantone neue Gebäude 300 m²",
+          "hits": 0,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "search_text",
+          "query": "Solaranlage Ausnahmen Kantone",
+          "hits": 0,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "search_text",
+          "query": "Solaranlage Pflicht",
+          "hits": 0,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "search_text",
+          "query": "Solaranlage Pflicht",
+          "hits": 0,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "search_text",
+          "query": "300 m²",
+          "hits": 0,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "search_text",
+          "query": "Solaranlage Gebäude",
+          "hits": 0,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "search_text",
+          "query": "Solaranlage",
+          "hits": 15,
+          "law": "SR 730.0"
+        },
+        {
+          "tool": "get_article_text",
+          "article_eid": "art_45_a",
+          "found": true,
+          "law": "SR 730.0"
+        }
+      ],
+      "judge": {
+        "verdict": "BESTÄTIGT",
+        "verified_eid": "art_45_a",
+        "output": "Urteil: BESTÄTIGT\nVorgeschlagen: art_45_a\nGeprüft: art_45_a\nBegründung: Artikel 45a Absatz 2 nennt explizit die drei Umstände (Widerspruch zu öffentlich-rechtlichen Vorschriften, technische Unmöglichkeit, wirtschaftliche Unverhältnismässigkeit), unter denen die Kantone Ausnahmen von der Pflicht zur Erstellung einer Solaranlage vorsehen können.",
+        "tool_calls": 1,
+        "tool_log": [
+          {
+            "tool": "get_article_text",
+            "article_eid": "art_45_a",
+            "found": true
+          }
+        ]
+      },
+      "total_tokens": 31534,
+      "input_tokens": 29355,
+      "output_tokens": 2179
+    }
+  ]
+}

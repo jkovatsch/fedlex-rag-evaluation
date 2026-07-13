@@ -1,0 +1,320 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r3",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-26-C",
+  "level": "C",
+  "question": "Können Mieter die bei einem Solarstrom-Zusammenschluss mitmachen später wieder zum normalen Stromanbieter zurückwechseln?",
+  "timestamp": "2026-04-08T19:00:13.144128+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.25,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_17\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 143425,
+  "input_tokens": 134512,
+  "output_tokens": 8913,
+  "total_duration_s": 167.3,
+  "total_tool_calls": 40,
+  "loops": 2,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 17 Abs. 3 des Energiegesetzes vom 30. September 2016 (EnG) haben Mieterinnen und Mieter bei der Einführung eines Zusammenschlusses zum Eigenverbrauch (ZEV) die Wahl, sich für die Grundversorgung zu entscheiden. Haben sie sich für den ZEV entschieden oder bei der Einführung keine Wahl getroffen, können sie den Anspruch auf die Grundversorgung zu einem späteren Zeitpunkt nur noch geltend machen, wenn die Grundeigentümerin oder der Grundeigentümer ihre Pflichten gemäss Art. 17 Abs. 2 EnG nicht erfüllt.\", \"untersatz\": \"Die Rechtsfrage betrifft Mieter, die bereits Teil eines bestehenden ZEV sind und zu einem späteren Zeitpunkt wieder in die Grundversorgung wechseln möchten. Eine solche Rückkehr ist nur möglich, wenn ein Ausnahmetatbestand vorliegt, namentlich die Nichterfüllung der Pflichten des Grundeigentümers (insbesondere Versorgung und Abrechnung). Liegt keine Pflichtverletzung vor, ist der Mieter an die ursprüngliche Entscheidung für den ZEV gebunden.\", \"rechtsfolge\": \"Ein freier Wechsel zurück zum normalen Stromanbieter (Grundversorgung) ist nach der anfänglichen Teilnahme am ZEV ausgeschlossen, sofern der Grundeigentümer seinen gesetzlichen Pflichten vollumfänglich nachkommt. Ein Anspruch auf Rückwechsel entsteht erst bei nachweislicher Pflichtverletzung durch den Grundeigentümer.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_17\", \"text\": \"Art. 17 EnG regelt den Zusammenschluss zum Eigenverbrauch sowie die Wahlrechte und Pflichten der Beteiligten.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 17 Abs. 3 EnG\", \"beschreibung\": \"Bindung an den ZEV nach erfolgter Entscheidung oder unterlassener Wahl bei Einführung; Rückkehrrecht nur bei Pflichtverletzung des Grundeigentümers.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 17 Abs. 3 Satz 3 EnG\", \"beschreibung\": \"Vorbehalt des Anspruchs auf Netzzugang gemäss Stromversorgungsgesetz.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2006/922/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.63
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2006/922/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.33
+    },
+    {
+      "tool": "explore_triples",
+      "arguments": {
+        "uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 723,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "explore_triples",
+      "arguments": {
+        "uri": "https://fedlex.data.admin.ch/eli/cc/2006/922/de"
+      },
+      "cached": false,
+      "result_chars": 90,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 2.53
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.37
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_17"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.18
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_18"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 17.58
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2006/922/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 395,
+      "duration_s": 1.5
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.57
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 1.95
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_17"
+      },
+      "cached": true,
+      "result_chars": 262,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 899,
+      "output_tokens": 475,
+      "total_tokens": 1374
+    },
+    "norm_finder": {
+      "input_tokens": 18187,
+      "output_tokens": 1440,
+      "total_tokens": 19627
+    },
+    "rule_extractor": {
+      "input_tokens": 27000,
+      "output_tokens": 2208,
+      "total_tokens": 29208
+    },
+    "context_agent": {
+      "input_tokens": 63123,
+      "output_tokens": 1539,
+      "total_tokens": 64662
+    },
+    "scope_agent": {
+      "input_tokens": 18485,
+      "output_tokens": 1831,
+      "total_tokens": 20316
+    },
+    "synthesizer": {
+      "input_tokens": 4855,
+      "output_tokens": 1061,
+      "total_tokens": 5916
+    },
+    "evaluator": {
+      "input_tokens": 1963,
+      "output_tokens": 359,
+      "total_tokens": 2322
+    }
+  }
+}

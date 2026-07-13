@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r2",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-30-C",
+  "level": "C",
+  "question": "wann muss man bei einem neubau keine solaranlage aufs dach machen obwol man eigentlich müsste?",
+  "timestamp": "2026-04-08T08:06:50.566045+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_45_a\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 19485,
+  "input_tokens": 18329,
+  "output_tokens": 530,
+  "total_duration_s": 9.164,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_45_a"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_45_a",
+      "distance": 0.222
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45_b",
+      "distance": 0.281
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_28",
+      "distance": 0.3232
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_2",
+      "distance": 0.3364
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_8",
+      "distance": 0.343
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "distance": 0.3434
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_25",
+      "distance": 0.3452
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_71_a",
+      "distance": 0.3452
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_25_a",
+      "distance": 0.3478
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.3506
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) gibt es mehrere Situationen, in denen beim Bau eines neuen Gebäudes keine Solaranlage erstellt werden muss, obwohl die grundsätzliche Pflicht dazu besteht:\n\n**1. Unterschreitung der Flächengrenze**\nDie Pflicht gilt grundsätzlich erst bei neuen Gebäuden mit einer anrechenbaren Gebäudefläche von **mehr als 300 m2**. Wenn die Fläche 300 m2 oder weniger beträgt, besteht gemäss Bundesrecht keine Pflicht, sofern der jeweilige Kanton diese Grenze nicht nach unten korrigiert hat (**Art. 45a Abs. 1 EnG**).\n\n**2. Kantonale Befreiung (MuKEn-Standard)**\nKantone sind von der Umsetzung der Solarpflicht komplett befreit, wenn sie bereits bis zum 1. Januar 2023 Anforderungen zur Eigenstromerzeugung bei Neubauten gemäss den Mustervorschriften der Kantone im Energiebereich (**MuKEn 2014 Teil E**) oder weitergehende Regelungen eingeführt haben (**Art. 45a Abs. 4 EnG**).\n\n**3. Spezifische Ausnahmegründe (kantonal geregelt)**\nDie Kantone regeln Ausnahmen von der Pflicht. Eine Solaranlage muss insbesondere dann nicht erstellt werden, wenn (**Art. 45a Abs. 2 EnG**):\n*   das Erstellen der Anlage anderen **öffentlich-rechtlichen Vorschriften widerspricht** (z. B. Denkmal- oder Heimatschutz, vgl. auch Art. 45 Abs. 2 EnG);\n*   die Erstellung **technisch nicht möglich** ist;\n*   die Erstellung **wirtschaftlich unverhältnismässig** ist.\n\n**4. Infrastrukturen des Bundes**\nFür Infrastrukturen der Bundesverwaltung und bundesnaher Betriebe gelten ähnliche Ausnahmeregelungen, die durch den Bundesrat festgelegt werden. Auch hier kann auf eine Solaranlage verzichtet werden, wenn sie öffentlich-rechtlichen Vorschriften widerspricht, technisch unmöglich oder wirtschaftlich unverhältnismässig ist (**Art. 45b Abs. 2 EnG**).\n\nZusammenfassend lässt sich sagen: Ob eine Ausnahme vorliegt, hängt massgeblich von der Gebäudegrösse, den spezifischen kantonalen Gesetzen (insbesondere deren Umsetzung des MuKEn-Standards) sowie technischen und wirtschaftlichen Vorbehalten im Einzelfall ab.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

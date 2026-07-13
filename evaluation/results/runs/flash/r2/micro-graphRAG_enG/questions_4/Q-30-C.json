@@ -1,0 +1,68 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r2",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-30-C",
+  "level": "C",
+  "question": "wann muss man bei einem neubau keine solaranlage aufs dach machen obwol man eigentlich müsste?",
+  "timestamp": "2026-04-08T08:13:37.168175+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_45_a\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 10215,
+  "input_tokens": 9991,
+  "output_tokens": 224,
+  "total_duration_s": 7.744,
+  "total_tool_calls": 4,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_45_a"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_45_a"
+    }
+  ],
+  "answer": "Artikel: Art. 45a\neId: art_45_a\nBegründung: Art. 45a Abs. 2 EnG legt fest, dass die Kantone Ausnahmen von der Solarpflicht bei Neubauten regeln. Dies gilt insbesondere dann, wenn die Installation einer Solaranlage anderen öffentlich-rechtlichen Vorschriften widerspricht (z. B. Denkmalschutz), technisch nicht möglich ist oder wirtschaftlich unverhältnismässig wäre. Zudem gilt die Bundespflicht gemäss Abs. 1 erst für Gebäude mit einer anrechenbaren Gebäudefläche von mehr als 300 m².",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Neubau Solaranlage",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Neubauten",
+      "hits": 9
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_45_a",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_45",
+      "articles": [
+        "art_45",
+        "art_45_a",
+        "art_45_b"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

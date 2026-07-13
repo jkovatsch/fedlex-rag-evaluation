@@ -1,0 +1,71 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r3",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-16-B",
+  "level": "B",
+  "question": "Welche vier Bedingungen müssen für die Rückerstattung des Netzzuschlags erfüllt sein?",
+  "timestamp": "2026-04-08T09:39:50.983746+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_40\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 21876,
+  "input_tokens": 21654,
+  "output_tokens": 222,
+  "total_duration_s": 9.352,
+  "total_tool_calls": 5,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_40"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_40"
+    }
+  ],
+  "answer": "Artikel: Art. 40\neId: art_40\nBegründung: Dieser Artikel legt explizit die vier Voraussetzungen (Bedingungen) fest, unter denen der Netzzuschlag zurückerstattet wird: a) Abschluss einer Zielvereinbarung zur Steigerung der Energieeffizienz, b) regelmässige Berichterstattung, c) Einreichung eines Gesuchs und d) ein Rückerstattungsbetrag von mindestens 20'000 Franken im betreffenden Geschäftsjahr.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Rückerstattung Netzzuschlag",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Rückerstattung",
+      "hits": 32
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_40",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_40",
+      "articles": [
+        "art_40"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_39",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

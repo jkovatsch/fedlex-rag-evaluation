@@ -1,0 +1,174 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r1",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-05-A",
+  "level": "A",
+  "question": "Was gilt im Rahmen des Energiegesetzes als Eigenverbrauch?",
+  "timestamp": "2026-04-08T09:36:43.474088+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6,
+  "precision_art": 0.2,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_16\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 61752,
+  "input_tokens": 57104,
+  "output_tokens": 4648,
+  "total_duration_s": 76.1,
+  "total_tool_calls": 14,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_16"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 16 Abs. 1 des Energiegesetzes vom 30. September 2016 (EnG) können Anlagenbetreiberinnen und -betreiber die von ihnen produzierte Energie am Ort der Produktion selbst verbrauchen oder an Dritte veräussern; dies gilt als Eigenverbrauch. Zudem ermöglicht Art. 17 EnG den Zusammenschluss zum Eigenverbrauch (ZEV), bei dem sich mehrere Endverbraucherinnen und Endverbraucher am Ort der Produktion zusammenschliessen können.\", \"untersatz\": \"Die Subsumtion setzt voraus, dass Energie produziert wird und die Nutzung räumlich am «Ort der Produktion» stattfindet. Im Falle des individuellen Eigenverbrauchs (Art. 16 EnG) nutzt der Anlagenbetreiber die Energie selbst oder veräussert sie direkt. Im Falle eines ZEV (Art. 17 EnG) müssen mehrere Endverbraucher beteiligt sein, eine Vereinbarung bestehen und die gesamte Produktionsleistung im Verhältnis zur Anschlussleistung am Messpunkt als erheblich eingestuft werden.\", \"rechtsfolge\": \"Die rechtliche Konsequenz ist, dass der Anlagenbetreiber die produzierte Energie als Eigenverbrauch deklarieren darf. Bei einem ZEV übernimmt der Grundeigentümer die Verantwortung für die Versorgung der Beteiligten, wobei die ZEV-Beteiligten hinsichtlich ihrer Energieversorgung teilweise aus dem üblichen Modell der Grundversorgung ausscheren können.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_16\", \"text\": \"Definition und Umfang des Eigenverbrauchs am Ort der Produktion.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_17\", \"text\": \"Regelungen zum Zusammenschluss zum Eigenverbrauch (ZEV).\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 16 Abs. 1 EnG\", \"beschreibung\": \"Eingrenzung auf den 'Ort der Produktion', welcher durch den Bundesrat definiert wird.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 17 Abs. 3 EnG\", \"beschreibung\": \"Wahlrecht der Mieter und Pächter: Sie können sich gegen einen ZEV und für die Grundversorgung entscheiden.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 17 Abs. 4 EnG\", \"beschreibung\": \"Verbot der Überwälzung von Einführungskosten für ZEV auf Mieter oder Pächter.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.02
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.44
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.63
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_16"
+      },
+      "cached": false,
+      "result_chars": 407,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_17"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.13
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 17.52
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.33
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 339,
+      "output_tokens": 144,
+      "total_tokens": 483
+    },
+    "norm_finder": {
+      "input_tokens": 6429,
+      "output_tokens": 461,
+      "total_tokens": 6890
+    },
+    "rule_extractor": {
+      "input_tokens": 8146,
+      "output_tokens": 1069,
+      "total_tokens": 9215
+    },
+    "context_agent": {
+      "input_tokens": 31622,
+      "output_tokens": 808,
+      "total_tokens": 32430
+    },
+    "scope_agent": {
+      "input_tokens": 6638,
+      "output_tokens": 1401,
+      "total_tokens": 8039
+    },
+    "synthesizer": {
+      "input_tokens": 2787,
+      "output_tokens": 672,
+      "total_tokens": 3459
+    },
+    "evaluator": {
+      "input_tokens": 1143,
+      "output_tokens": 93,
+      "total_tokens": 1236
+    }
+  }
+}

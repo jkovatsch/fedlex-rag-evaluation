@@ -1,0 +1,185 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r1",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-10-A",
+  "level": "A",
+  "question": "Für welche Anlagenkategorien gilt die Pflicht zur Abnahme und Vergütung von Elektrizität durch Netzbetreiber gemäß Art. 15 Abs. 2 nicht?",
+  "timestamp": "2026-04-08T07:58:42.499066+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.25,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 58055,
+  "input_tokens": 54525,
+  "output_tokens": 3530,
+  "total_duration_s": 73.4,
+  "total_tool_calls": 11,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 15 Abs. 2 des Energiegesetzes vom 30. September 2016 (EnG) gilt die Abnahme- und Vergütungspflicht für Netzbetreiber nicht für Anlagen mit einer Leistung von mehr als 3 MW oder einer jährlichen Produktion (abzüglich Eigenverbrauch) von mehr als 5000 MWh. Zudem schliesst Art. 15 Abs. 4 Satz 2 EnG Anlagen aus, deren Produzenten am Einspeisevergütungssystem gemäss Art. 19 EnG teilnehmen.\", \"untersatz\": \"Die Prüfung betrifft die Abgrenzung der Abnahme- und Vergütungspflicht für Netzbetreiber. Netzbetreiber sind nach Art. 15 EnG nur zur Abnahme von Elektrizität aus bestimmten Anlagen verpflichtet, sofern diese die gesetzlichen Schwellenwerte nicht überschreiten. Anlagen, welche entweder die Leistungsgrenze von 3 MW oder die Produktionsgrenze von 5000 MWh pro Jahr übersteigen, fallen nicht unter die gesetzliche Abnahmepflicht. Ebenso sind Anlagen ausgeschlossen, die bereits durch das Einspeisevergütungssystem gefördert werden.\", \"rechtsfolge\": \"Für Anlagen, die eine Leistung von mehr als 3 MW aufweisen, eine jährliche Produktion von mehr als 5000 MWh (abzüglich Eigenverbrauch) erzielen oder am Einspeisevergütungssystem teilnehmen, besteht keine gesetzliche Pflicht zur Abnahme und Vergütung durch den Netzbetreiber gemäss Art. 15 EnG.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_15\", \"text\": \"Art. 15 EnG definiert die Abnahmepflicht und die Ausnahmen für Anlagen basierend auf Leistung, Produktion und Systemteilnahme.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 15 Abs. 2 EnG\", \"beschreibung\": \"Ausnahme von der Abnahmepflicht bei Überschreitung der Leistung von 3 MW oder der Produktion von 5000 MWh jährlich.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 15 Abs. 4 EnG\", \"beschreibung\": \"Ausnahme von der Abnahmepflicht bei Teilnahme am Einspeisevergütungssystem.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.53
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 395,
+      "duration_s": 1.49
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.3
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.53
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.79
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.35
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_15"
+      },
+      "cached": false,
+      "result_chars": 551,
+      "duration_s": 0.18
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.84
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 363,
+      "output_tokens": 171,
+      "total_tokens": 534
+    },
+    "norm_finder": {
+      "input_tokens": 10960,
+      "output_tokens": 615,
+      "total_tokens": 11575
+    },
+    "rule_extractor": {
+      "input_tokens": 3902,
+      "output_tokens": 610,
+      "total_tokens": 4512
+    },
+    "context_agent": {
+      "input_tokens": 31457,
+      "output_tokens": 782,
+      "total_tokens": 32239
+    },
+    "scope_agent": {
+      "input_tokens": 4431,
+      "output_tokens": 654,
+      "total_tokens": 5085
+    },
+    "synthesizer": {
+      "input_tokens": 2312,
+      "output_tokens": 605,
+      "total_tokens": 2917
+    },
+    "evaluator": {
+      "input_tokens": 1100,
+      "output_tokens": 93,
+      "total_tokens": 1193
+    }
+  }
+}

@@ -1,0 +1,319 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r1",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-21-C",
+  "level": "C",
+  "question": "muss die schweiz mer strom oder mer gesamtenergie einsparen bis 2050?",
+  "timestamp": "2026-04-08T10:27:22.874970+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.4444,
+  "precision_art": 0.1111,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_3\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 197123,
+  "input_tokens": 185876,
+  "output_tokens": 11247,
+  "total_duration_s": 193.6,
+  "total_tool_calls": 45,
+  "loops": 2,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_3"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_3",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_4",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_1",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "944.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1992/910_910_910",
+      "heading": "Bundesgesetz vom 5. Oktober 1990 über die Information der Konsumentinnen und Konsumenten (Konsumenteninformationsgesetz, KIG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2024/772",
+      "heading": "Verordnung vom 27. November 2024 zum Bundesgesetz über die Ziele im Klimaschutz, die Innovation und die Stärkung der Energiesicherheit (Klimaschutz-Verordnung, KlV)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2023/655",
+      "heading": "Bundesgesetz vom 30. September 2022 über die Ziele im Klimaschutz, die Innovation und die Stärkung der Energiesicherheit (KlG)",
+      "in_force": ""
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 3 des Energiegesetzes (EnG, SR 730.0) strebt der Bund eine Senkung des durchschnittlichen Energieverbrauchs pro Person (Gesamtenergie) sowie des durchschnittlichen Elektrizitätsverbrauchs pro Person an, wobei die Richtwerte auf den Stand des Jahres 2000 bezogen sind. Das Klimaschutzgesetz (KlG, SR 641.711) setzt zudem das Ziel des Netto-Null-Ausstosses von Treibhausgasen bis 2050, was eine Transformation des Energiesystems erfordert.\", \"untersatz\": \"Die Subsumtion zeigt, dass die schweizerische Gesetzgebung zwei unterschiedliche Anforderungen stellt: Erstens die signifikante Reduktion des Gesamtenergieverbrauchs durch den Ersatz fossiler Energieträger. Zweitens liegt beim Strom der Fokus auf der Effizienz (Art. 4 EnG), da aufgrund der klimapolitisch notwendigen Dekarbonisierung (Elektrifizierung von Wärme und Verkehr) der absolute Strombedarf eher zunimmt als abnimmt. Eine isolierte, absolute Stromeinsparpflicht stünde im Widerspruch zu diesen systemischen Anforderungen.\", \"rechtsfolge\": \"Die Schweiz ist nicht dazu verpflichtet, 'mehr Strom' als Gesamtenergie einzusparen. Vielmehr ist eine drastische Reduktion der Gesamtenergie (insbesondere fossiler Quellen) zur Erreichung der Klimaziele erforderlich, während der Strombedarf durch die Elektrifizierung effizient gestaltet werden muss, bei gleichzeitig steigender Nachfrage.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_1\", \"text\": \"Zweck des Energiegesetzes ist eine ausreichende, breit gefächerte, sichere, wirtschaftliche und umweltverträgliche Energieversorgung.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_3\", \"text\": \"Verbrauchsrichtwerte für den Energie- und Elektrizitätsverbrauch pro Person.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2023/655\", \"eid\": \"art_1\", \"text\": \"Ziel des Klimaschutzgesetzes ist die Reduktion von Treibhausgasemissionen und das Erreichen des Netto-Null-Ziels bis 2050.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 5 EnG (SR 730.0)\", \"beschreibung\": \"Alle Massnahmen müssen technisch und betrieblich möglich sowie wirtschaftlich tragbar sein (Verhältnismässigkeit).\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.7
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 2.33
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.72
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_3"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.16
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2023/430/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.84
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2023/430/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "KIG"
+      },
+      "cached": false,
+      "result_chars": 245,
+      "duration_s": 1.4
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Bundesgesetz über die Ziele im Klimaschutz, die Innovation und die Stärkung der Energiesicherheit"
+      },
+      "cached": false,
+      "result_chars": 271,
+      "duration_s": 1.4
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "KlG"
+      },
+      "cached": false,
+      "result_chars": 233,
+      "duration_s": 2.26
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2023/655"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.77
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2023/430"
+      },
+      "cached": false,
+      "result_chars": 9918,
+      "duration_s": 0.58
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2023/430"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 14.92
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2023/430/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 918,
+      "output_tokens": 515,
+      "total_tokens": 1433
+    },
+    "norm_finder": {
+      "input_tokens": 13098,
+      "output_tokens": 1067,
+      "total_tokens": 14165
+    },
+    "rule_extractor": {
+      "input_tokens": 40014,
+      "output_tokens": 3232,
+      "total_tokens": 43246
+    },
+    "context_agent": {
+      "input_tokens": 81387,
+      "output_tokens": 1670,
+      "total_tokens": 83057
+    },
+    "scope_agent": {
+      "input_tokens": 42082,
+      "output_tokens": 3098,
+      "total_tokens": 45180
+    },
+    "synthesizer": {
+      "input_tokens": 6139,
+      "output_tokens": 1278,
+      "total_tokens": 7417
+    },
+    "evaluator": {
+      "input_tokens": 2238,
+      "output_tokens": 387,
+      "total_tokens": 2625
+    }
+  }
+}

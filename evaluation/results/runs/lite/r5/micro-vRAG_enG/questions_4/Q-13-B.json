@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r5",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-13-B",
+  "level": "B",
+  "question": "wie entscheidet man ob eine anlage groos genug ist für bevorzugte behandlung?",
+  "timestamp": "2026-04-08T13:45:14.798304+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 17198,
+  "input_tokens": 16710,
+  "output_tokens": 488,
+  "total_duration_s": 3.925,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_5",
+      "distance": 0.3582
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.3672
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "distance": 0.3675
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.372
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29",
+      "distance": 0.3739
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.3742
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_26",
+      "distance": 0.3743
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.3745
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_25",
+      "distance": 0.3748
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_27",
+      "distance": 0.3786
+    }
+  ],
+  "answer": "Gemäss dem Energiegesetz (EnG) wird die Frage, ob eine Anlage gross genug ist, um als von «nationalem Interesse» zu gelten, wie folgt geregelt:\n\n*   **Festlegung durch den Bundesrat:** Der Bundesrat legt für Wasser-, Solar- und Windkraftanlagen die erforderliche Grösse und Bedeutung fest, ab welcher diese als von nationalem Interesse gelten (Art. 12 Abs. 4).\n*   **Kriterien für die Festlegung:** Bei dieser Festlegung berücksichtigt der Bundesrat Kriterien wie die Leistung der Anlage, die Produktion (insbesondere die Produktion im Winter) sowie die Fähigkeit der Anlage, zeitlich flexibel und marktorientiert zu produzieren (Art. 12 Abs. 5).\n*   **Zusätzliche Befugnis:** Der Bundesrat kann bei Bedarf auch für andere Technologien und für Pumpspeicherkraftwerke die erforderliche Grösse und Bedeutung festlegen (Art. 12 Abs. 4).\n\nFür spezifische Anlagentypen finden sich im Gesetz zudem bereits konkrete Schwellenwerte, die für verschiedene Förderungen oder Statusbestimmungen relevant sind:\n\n*   **Photovoltaik-Grossanlagen:** Für eine Übergangsbestimmung (Art. 71a) müssen Anlagen eine jährliche Mindestproduktion von **10 GWh** aufweisen und im Winterhalbjahr (1. Oktober bis 31. März) mindestens **500 kWh pro 1 kW** installierter Leistung produzieren.\n*   **Wasserkraftanlagen:** Für Investitionsbeiträge (Art. 26) gilt für neue Anlagen eine Untergrenze von **1 MW**. Für erhebliche Erweiterungen oder Erneuerungen gilt eine Untergrenze von **300 kW** (nach der Erweiterung/Erneuerung).\n*   **Windenergieanlagen:** Für Investitionsbeiträge (Art. 27a) gilt eine Untergrenze von **2 MW**.\n\nOb eine Anlage im Einzelfall als «gross genug» für eine bevorzugte Behandlung (z. B. im Rahmen des nationalen Interesses) eingestuft wird, hängt somit primär von den durch den Bundesrat festgelegten Schwellenwerten ab, die sich an den genannten Kriterien (Leistung, Produktion, Flexibilität) orientieren.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,192 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-04-A",
+  "level": "A",
+  "question": "Welchen maximalen Betrag darf der Netzzuschlag pro Kilowattstunde (kWh) gemäß Art. 35 Abs. 3 betragen?",
+  "timestamp": "2026-04-08T20:36:04.488597+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6,
+  "precision_art": 0.2,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_35\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 83299,
+  "input_tokens": 78806,
+  "output_tokens": 4493,
+  "total_duration_s": 106.2,
+  "total_tool_calls": 20,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_36",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 35 Abs. 3 des Energiegesetzes (EnG) vom 30. September 2016 (SR 730.0) beträgt der Netzzuschlag höchstens 2,3 Rappen pro Kilowattstunde.\", \"untersatz\": \"Die Bestimmung legt eine gesetzliche Obergrenze für den Netzzuschlag fest, der auf dem Netznutzungsentgelt erhoben wird. Diese Grenze dient als verbindlicher Maximalwert, an den die vollziehenden Behörden und der Bundesrat bei der Festlegung des tatsächlichen Zuschlags gebunden sind.\", \"rechtsfolge\": \"Der Netzzuschlag ist auf maximal 2,3 Rappen pro Kilowattstunde begrenzt.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_35\", \"text\": \"Der Netzzuschlag beträgt höchstens 2,3 Rappen pro Kilowattstunde.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_36\", \"text\": \"Spezifische Unter-Obergrenzen für bestimmte Mittelverwendungen.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 35 Abs. 3 EnG\", \"beschreibung\": \"Der Bundesrat legt den Netzzuschlag jährlich fest, darf dabei aber den Maximalbetrag von 2,3 Rappen/kWh nicht überschreiten.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 36 EnG\", \"beschreibung\": \"Interne Höchstanteile für bestimmte Verwendungszwecke schränken die Flexibilität bei der Mittelverwendung innerhalb des Gesamtzuschlags ein.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.56
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.37
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de/art_35"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 1.88
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.37
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.58
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_35"
+      },
+      "cached": false,
+      "result_chars": 893,
+      "duration_s": 0.48
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.71
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 19.98
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 361,
+      "output_tokens": 161,
+      "total_tokens": 522
+    },
+    "norm_finder": {
+      "input_tokens": 10944,
+      "output_tokens": 583,
+      "total_tokens": 11527
+    },
+    "rule_extractor": {
+      "input_tokens": 3901,
+      "output_tokens": 413,
+      "total_tokens": 4314
+    },
+    "context_agent": {
+      "input_tokens": 31320,
+      "output_tokens": 588,
+      "total_tokens": 31908
+    },
+    "scope_agent": {
+      "input_tokens": 29148,
+      "output_tokens": 2162,
+      "total_tokens": 31310
+    },
+    "synthesizer": {
+      "input_tokens": 2146,
+      "output_tokens": 493,
+      "total_tokens": 2639
+    },
+    "evaluator": {
+      "input_tokens": 986,
+      "output_tokens": 93,
+      "total_tokens": 1079
+    }
+  }
+}

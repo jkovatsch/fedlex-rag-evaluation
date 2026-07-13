@@ -1,0 +1,458 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r3",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-26-C",
+  "level": "C",
+  "question": "können mieter die bei einem solar zusammenschluss mitmachen wider zurück zum normalen stromanbieter?",
+  "timestamp": "2026-04-08T17:43:46.001704+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.04,
+  "precision_art": 0.04,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_17\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 132616,
+  "input_tokens": 112982,
+  "output_tokens": 9565,
+  "total_duration_s": 209.8,
+  "total_tool_calls": 45,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.03",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "Verordnung vom 1. November 2017 über die Förderung der Produktion von Elektrizität aus erneuerbaren Energien (Energieförderungsverordnung, EnFV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1993/2463_2463_2463",
+      "heading": "Verordnung vom 7. Juli 1993 über das energietechnische Prüfverfahren für Wassererwärmer, Warmwasser- und Wärmespeicher",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2016/440",
+      "heading": "Verordnung des UVEK vom 1. Juli 2016 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2003/148",
+      "heading": "Verordnung vom 15. April 2003 über das energietechnische Prüfverfahren für Wassererwärmer, Warmwasser- und Wärmespeicher",
+      "in_force": ""
+    },
+    {
+      "sr": "0.730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734",
+      "heading": "Vertrag vom 17. Dezember 1994 über die Energiecharta (mit Anlagen, Beschlüssen und Schlussakte)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1992/397_397_397",
+      "heading": "Verordnung vom 22. Januar 1992 über eine sparsame und rationelle Energienutzung (Energienutzungsverordnung, ENV)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.010.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/764",
+      "heading": "Verordnung des UVEK vom 1. November 2017 über den Herkunftsnachweis und die Stromkennzeichnung (HKSV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2019/655",
+      "heading": "Verordnung des UVEK vom 7. November 2019 über Angaben zur Energieeffizienz neuer Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2011/472",
+      "heading": "Verordnung des UVEK vom 5. Juli 2011 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.014.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2016/168",
+      "heading": "Verordnung des UVEK vom 11. März 2016 über die Berechnung der anrechenbaren Kosten von betrieblichen Sanierungsmassnahmen bei Wasserkraftwerken (VKSWk)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "Energieverordnung vom 1. November 2017 (EnV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1994/2133_2133_2133",
+      "heading": "Verordnung vom 29. August 1994 über das energietechnische Prüfverfahren für Drucker",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1994/2140_2140_2140",
+      "heading": "Verordnung vom 29. August 1994 über das energietechnische Prüfverfahren für Heim-Videorecorder",
+      "in_force": ""
+    },
+    {
+      "sr": "734.7",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "Stromversorgungsverordnung vom 14. März 2008 (StromVV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_14",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_15",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_16",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_18",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_13",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_13_9_10_11_12_13_14_15_16_17_18_19_20_21_22_23_24_25_26_27_28_29_30_31_32_33_34_35_36_37_38_39_40_41_42_43_44_45_46_47_48_49_50_51_52_53_54_55_56_57_58_59_60_61_62_63_64_65_66_67_68_69_70_71_72_73_74_75_76_77_78_79_80_81_82_83_84_85_86_87_88_89_90_91_92_93_94_95_96_97_98_99_100",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_6",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Die Beteiligung von Mieterinnen und Mietern an einem Zusammenschluss zum Eigenverbrauch (ZEV) ist in Art. 17 des Energiegesetzes (EnG) sowie in Art. 16 der Energieverordnung (EnV) geregelt. Gemäss Art. 17 Abs. 3 EnG haben Mieter zum Zeitpunkt der Einführung des Zusammenschlusses die Wahl, ob sie daran teilnehmen oder weiterhin durch den lokalen Netzbetreiber (Grundversorgung) beliefert werden wollen (Opt-out). Einmal beigetretene Mieter können ihre Teilnahme gemäss Art. 16 Abs. 5 EnV nur beenden, wenn der Vermieter die angemessene Versorgung mit Elektrizität nicht gewährleistet oder die Preisvorschriften nach Art. 16 Abs. 1–3 EnV nicht einhält. Zudem sieht Art. 13 StromVG vor, dass Endverbraucher mit einem Jahresverbrauch von mindestens 100 MWh (Grossverbraucher) ein Netzzugangsrecht besitzen und somit den Anbieter frei wählen können.\", \"untersatz\": \"Im vorliegenden Fall möchte ein Mieter, der bereits am ZEV teilnimmt, zum Standard-Stromanbieter zurückkehren. Da der Mieter bereits Teil des Zusammenschlusses ist, ist das initiale Wahlrecht bei Einführung verwirkt. Eine Rückkehr zur Grundversorgung setzt somit entweder eine Pflichtverletzung des Vermieters (mangelhafte Versorgung oder überhöhte Preise) oder die Eigenschaft als Grossverbraucher (> 100'000 kWh/Jahr) voraus. Die Beendigung muss unter Einhaltung einer Frist von drei Monaten schriftlich und begründet erfolgen (Art. 16 Abs. 6 EnV). Der Netzbetreiber ist im Falle einer rechtmässigen Kündigung verpflichtet, den Mieter innerhalb von drei Monaten wieder in die Grundversorgung aufzunehmen (Art. 18 Abs. 2 EnV).\", \"rechtsfolge\": \"Mieter können nicht voraussetzungslos oder aus blossem Belieben zum normalen Stromanbieter zurückkehren. Eine Rückkehr ist nur bei der Einführung des ZEV (Opt-out), bei nachgewiesener Pflichtverletzung durch den Vermieter (Preis/Leistung) oder bei Erfüllung der Kriterien für Grossverbraucher rechtlich möglich.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_17\", \"text\": \"Art. 17 EnG regelt das Wahlrecht der Mieter bei Einführung des ZEV sowie die Bedingungen für den Netzzugang.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/763\", \"eid\": \"art_16\", \"text\": \"Art. 16 EnV präzisiert die Austrittsgründe (Pflichtverletzung) und die dreimonatige Kündigungsfrist für Mieter.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/763\", \"eid\": \"art_18\", \"text\": \"Art. 18 EnV regelt die Pflicht des Netzbetreibers zur Wiederaufnahme in die Grundversorgung binnen 3 Monaten.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2007/418\", \"eid\": \"art_6\", \"text\": \"Art. 6 StromVG definiert die Grundversorgung und die Abgrenzung zu Endverbrauchern mit Netzzugang.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 16 Abs. 6 EnV\", \"beschreibung\": \"Kündigung muss schriftlich, begründet und mit einer Frist von 3 Monaten erfolgen.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 6 Abs. 2 StromVG\", \"beschreibung\": \"Nur Endverbraucher mit einem Verbrauch unter 100'000 kWh/Jahr gelten als feste Endverbraucher ohne freien Netzzugang.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 16 Abs. 3 EnV\", \"beschreibung\": \"Kostendeckel: Die Kosten für Mieter im ZEV dürfen die Kosten des externen Standardprodukts nicht übersteigen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.45
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung EnV"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.43
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "730.0"
+      },
+      "cached": false,
+      "result_chars": 2219,
+      "duration_s": 0.91
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "730.01"
+      },
+      "cached": false,
+      "result_chars": 2230,
+      "duration_s": 0.98
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz 30. September 2016"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.24
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Zusammenschluss zum Eigenverbrauch"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.4
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.5
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 0.96
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsgesetz"
+      },
+      "cached": false,
+      "result_chars": 201,
+      "duration_s": 1.64
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 803,
+      "duration_s": 0.59
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsverordnung"
+      },
+      "cached": false,
+      "result_chars": 167,
+      "duration_s": 1.45
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2008/226"
+      },
+      "cached": false,
+      "result_chars": 761,
+      "duration_s": 0.55
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": true,
+      "result_chars": 751,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/764"
+      },
+      "cached": false,
+      "result_chars": 810,
+      "duration_s": 1.03
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": true,
+      "result_chars": 803,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.58
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_17"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.21
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763/art_16"
+      },
+      "cached": false,
+      "result_chars": 447,
+      "duration_s": 0.41
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763/art_18"
+      },
+      "cached": false,
+      "result_chars": 298,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_17"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 22.59
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 2.92
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 347,
+      "output_tokens": 238,
+      "total_tokens": 1064
+    },
+    "norm_finder": {
+      "input_tokens": 26778,
+      "output_tokens": 1395,
+      "total_tokens": 29368
+    },
+    "rule_extractor": {
+      "input_tokens": 19306,
+      "output_tokens": 2455,
+      "total_tokens": 25082
+    },
+    "context_agent": {
+      "input_tokens": 44747,
+      "output_tokens": 1233,
+      "total_tokens": 47408
+    },
+    "scope_agent": {
+      "input_tokens": 15363,
+      "output_tokens": 3082,
+      "total_tokens": 20034
+    },
+    "synthesizer": {
+      "input_tokens": 4893,
+      "output_tokens": 1069,
+      "total_tokens": 6929
+    },
+    "evaluator": {
+      "input_tokens": 1548,
+      "output_tokens": 93,
+      "total_tokens": 2731
+    }
+  }
+}

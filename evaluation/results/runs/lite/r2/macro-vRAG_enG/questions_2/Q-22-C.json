@@ -1,0 +1,431 @@
+{
+  "run_id": "macro-vRAG_enG_lite_r2",
+  "experiment": "EXP2",
+  "system": "macro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-22-C",
+  "level": "C",
+  "question": "Angenommen, ein Windkraftprojekt ist von nationalem Interesse. Wie ist dieses Interesse gegenüber anderen nationalen, kantonalen, regionalen oder lokalen Interessen in der Interessenabwägung zu gewichten?",
+  "timestamp": "2026-04-08T13:25:02.601096+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.125,
+  "precision_art": 0.0179,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 29970,
+  "input_tokens": 29677,
+  "output_tokens": 293,
+  "total_duration_s": 3.358,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_1/lvl_1.1_p0",
+      "score": 62.73,
+      "n_hits": 21,
+      "mean_dist": 0.3248
+    },
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_1/lvl_1.1_p1",
+      "score": 62.73,
+      "n_hits": 21,
+      "mean_dist": 0.3248
+    },
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_1/lvl_1.2",
+      "score": 62.73,
+      "n_hits": 21,
+      "mean_dist": 0.3248
+    },
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_1/lvl_1.3",
+      "score": 62.73,
+      "n_hits": 21,
+      "mean_dist": 0.3248
+    },
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_1/lvl_1.4",
+      "score": 62.73,
+      "n_hits": 21,
+      "mean_dist": 0.3248
+    },
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_2_p0",
+      "score": 62.73,
+      "n_hits": 21,
+      "mean_dist": 0.3248
+    },
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_2_p1",
+      "score": 62.73,
+      "n_hits": 21,
+      "mean_dist": 0.3248
+    },
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_3/lvl_3.1_p0",
+      "score": 62.73,
+      "n_hits": 21,
+      "mean_dist": 0.3248
+    },
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_3/lvl_3.1_p1",
+      "score": 62.73,
+      "n_hits": 21,
+      "mean_dist": 0.3248
+    },
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_3/lvl_3.2",
+      "score": 62.73,
+      "n_hits": 21,
+      "mean_dist": 0.3248
+    },
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_4/lvl_4.1",
+      "score": 62.73,
+      "n_hits": 21,
+      "mean_dist": 0.3248
+    },
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_4/lvl_4.2",
+      "score": 62.73,
+      "n_hits": 21,
+      "mean_dist": 0.3248
+    },
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_4/lvl_4.3",
+      "score": 62.73,
+      "n_hits": 21,
+      "mean_dist": 0.3248
+    },
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_4/lvl_4.4",
+      "score": 62.73,
+      "n_hits": 21,
+      "mean_dist": 0.3248
+    },
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_4/lvl_4.5",
+      "score": 62.73,
+      "n_hits": 21,
+      "mean_dist": 0.3248
+    },
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_5/lvl_5.1",
+      "score": 62.73,
+      "n_hits": 21,
+      "mean_dist": 0.3248
+    },
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_5/lvl_5.2",
+      "score": 62.73,
+      "n_hits": 21,
+      "mean_dist": 0.3248
+    },
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_5/lvl_5.3",
+      "score": 62.73,
+      "n_hits": 21,
+      "mean_dist": 0.3248
+    },
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_5/lvl_5.4",
+      "score": 62.73,
+      "n_hits": 21,
+      "mean_dist": 0.3248
+    },
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_5/lvl_5.5",
+      "score": 62.73,
+      "n_hits": 21,
+      "mean_dist": 0.3248
+    },
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_5/lvl_5.7",
+      "score": 62.73,
+      "n_hits": 21,
+      "mean_dist": 0.3248
+    },
+    {
+      "sr": "FF 2023 1602",
+      "eid": "lvl_1/lvl_1.1_p0",
+      "score": 41.96,
+      "n_hits": 14,
+      "mean_dist": 0.3237
+    },
+    {
+      "sr": "FF 2023 1602",
+      "eid": "lvl_1/lvl_1.1_p1",
+      "score": 41.96,
+      "n_hits": 14,
+      "mean_dist": 0.3237
+    },
+    {
+      "sr": "FF 2023 1602",
+      "eid": "lvl_2/lvl_2.1",
+      "score": 41.96,
+      "n_hits": 14,
+      "mean_dist": 0.3237
+    },
+    {
+      "sr": "FF 2023 1602",
+      "eid": "lvl_2/lvl_2.3",
+      "score": 41.96,
+      "n_hits": 14,
+      "mean_dist": 0.3237
+    },
+    {
+      "sr": "FF 2023 1602",
+      "eid": "lvl_4/lvl_4.1_p0",
+      "score": 41.96,
+      "n_hits": 14,
+      "mean_dist": 0.3237
+    },
+    {
+      "sr": "FF 2023 1602",
+      "eid": "lvl_5/lvl_5.1_p0",
+      "score": 41.96,
+      "n_hits": 14,
+      "mean_dist": 0.3237
+    },
+    {
+      "sr": "FF 2023 1602",
+      "eid": "lvl_5/lvl_5.1_p1",
+      "score": 41.96,
+      "n_hits": 14,
+      "mean_dist": 0.3237
+    },
+    {
+      "sr": "FF 2023 1602",
+      "eid": "lvl_5/lvl_5.1_p2",
+      "score": 41.96,
+      "n_hits": 14,
+      "mean_dist": 0.3237
+    },
+    {
+      "sr": "FF 2023 1602",
+      "eid": "lvl_5/lvl_5.1_p3",
+      "score": 41.96,
+      "n_hits": 14,
+      "mean_dist": 0.3237
+    },
+    {
+      "sr": "FF 2023 1602",
+      "eid": "lvl_5/lvl_5.2",
+      "score": 41.96,
+      "n_hits": 14,
+      "mean_dist": 0.3237
+    },
+    {
+      "sr": "FF 2023 1602",
+      "eid": "lvl_6/lvl_6.2",
+      "score": 41.96,
+      "n_hits": 14,
+      "mean_dist": 0.3237
+    },
+    {
+      "sr": "FF 2023 1602",
+      "eid": "lvl_6/lvl_6.3",
+      "score": 41.96,
+      "n_hits": 14,
+      "mean_dist": 0.3237
+    },
+    {
+      "sr": "FF 2023 1602",
+      "eid": "lvl_7/lvl_7.1",
+      "score": 41.96,
+      "n_hits": 14,
+      "mean_dist": 0.3237
+    },
+    {
+      "sr": "FF 2023 1602",
+      "eid": "lvl_7/lvl_7.5",
+      "score": 41.96,
+      "n_hits": 14,
+      "mean_dist": 0.3237
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_3/para_1_dup1",
+      "score": 24.28,
+      "n_hits": 8,
+      "mean_dist": 0.3195
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_3/para_1_dup2",
+      "score": 24.28,
+      "n_hits": 8,
+      "mean_dist": 0.3195
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_3/para_1ter",
+      "score": 24.28,
+      "n_hits": 8,
+      "mean_dist": 0.3195
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_3/para_2_dup1",
+      "score": 24.28,
+      "n_hits": 8,
+      "mean_dist": 0.3195
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_3/para_3",
+      "score": 24.28,
+      "n_hits": 8,
+      "mean_dist": 0.3195
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_3/para_3_dup1",
+      "score": 24.28,
+      "n_hits": 8,
+      "mean_dist": 0.3195
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_5a",
+      "score": 24.28,
+      "n_hits": 8,
+      "mean_dist": 0.3195
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_9a",
+      "score": 24.28,
+      "n_hits": 8,
+      "mean_dist": 0.3195
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_10",
+      "score": 22.76,
+      "n_hits": 7,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "score": 22.76,
+      "n_hits": 7,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_13",
+      "score": 22.76,
+      "n_hits": 7,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_14a",
+      "score": 22.76,
+      "n_hits": 7,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_14b",
+      "score": 22.76,
+      "n_hits": 7,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_14c",
+      "score": 22.76,
+      "n_hits": 7,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_71c",
+      "score": 22.76,
+      "n_hits": 7,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_7b",
+      "score": 18.19,
+      "n_hits": 6,
+      "mean_dist": 0.3198
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_8",
+      "score": 18.19,
+      "n_hits": 6,
+      "mean_dist": 0.3198
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_9",
+      "score": 18.19,
+      "n_hits": 6,
+      "mean_dist": 0.3198
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_9a",
+      "score": 18.19,
+      "n_hits": 6,
+      "mean_dist": 0.3198
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_9i",
+      "score": 18.19,
+      "n_hits": 6,
+      "mean_dist": 0.3198
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_9j",
+      "score": 18.19,
+      "n_hits": 6,
+      "mean_dist": 0.3198
+    }
+  ],
+  "answer": "Gemäss den gelieferten Rechtstexten ist die Gewichtung des nationalen Interesses bei Windkraftprojekten wie folgt geregelt:\n\n*   **Gleichrangigkeit mit anderen nationalen Interessen:** Wenn eine Behörde über die Bewilligung des Baus, der Erweiterung oder Erneuerung einer Anlage von nationalem Interesse zu entscheiden hat, ist das nationale Interesse an der Realisierung dieser Vorhaben bei der Interessenabwägung als **gleichrangig** mit anderen nationalen Interessen zu betrachten (Art. 12 Abs. 3 Energiegesetz [EnG], SR 730.0).\n*   **Vorrang gegenüber kantonalen, regionalen oder lokalen Interessen:** Das nationale Interesse an der Realisierung solcher Anlagen geht entgegenstehenden Interessen von kantonaler, regionaler oder lokaler Bedeutung **vor** (Art. 12 Abs. 3 EnG, SR 730.0; siehe auch Dokument 3, [3]).\n\nZusätzlich ist zu beachten, dass bei Vorhaben, die ein Objekt betreffen, das in einem Inventar nach Artikel 5 des Bundesgesetzes über den Natur- und Heimatschutz (NHG) aufgeführt ist, ein Abweichen von der ungeschmälerten Erhaltung in Erwägung gezogen werden darf (Art. 12 Abs. 3bis EnG, SR 730.0).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

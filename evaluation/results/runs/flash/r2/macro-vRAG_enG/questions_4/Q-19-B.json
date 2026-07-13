@@ -1,0 +1,592 @@
+{
+  "run_id": "macro-vRAG_enG_flash_r2",
+  "experiment": "EXP2",
+  "system": "macro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-19-B",
+  "level": "B",
+  "question": "wie rechnet man den zuschuss aus wenn ökostrom direkt verkauft wird?",
+  "timestamp": "2026-04-08T08:11:24.116552+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.0886,
+  "precision_art": 0.0127,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_21\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 47325,
+  "input_tokens": 45583,
+  "output_tokens": 798,
+  "total_duration_s": 9.668,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_21"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.03",
+      "eid": "annex_1_1/lvl_u1/lvl_2",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_1_2/lvl_u1/lvl_2",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_1_5/lvl_u1/lvl_3",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_2_1/lvl_u1/lvl_2",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_5/lvl_u1/lvl_3",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_6_1/lvl_u1/lvl_3",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_6_1/lvl_u1/lvl_4_p0",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_6_1/lvl_u1/lvl_4_p1",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_6_3/lvl_u1/lvl_3",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_105",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_14",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_15",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_16",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_25",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_25a",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_25b",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_26",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_27",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_a_decies",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_a_novies",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_a_octies",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_a_quinquies",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_c_quater",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30c",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_38",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_38a",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_46_d_bis",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_46a",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_46c",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_46e",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_46j",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_46p",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_46t",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_48",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_63",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_83",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_85",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_87_z_ter",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_87k",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_89",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_91",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_92",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_93",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_95",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_96a",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_96g",
+      "score": 142.3,
+      "n_hits": 46,
+      "mean_dist": 0.3133
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_5/lvl_u1",
+      "score": 33.88,
+      "n_hits": 11,
+      "mean_dist": 0.3146
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_6_1/lvl_u1/lvl_3",
+      "score": 33.88,
+      "n_hits": 11,
+      "mean_dist": 0.3146
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_6_1/lvl_u1/lvl_4_p0",
+      "score": 33.88,
+      "n_hits": 11,
+      "mean_dist": 0.3146
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_6_1/lvl_u1/lvl_4_p1",
+      "score": 33.88,
+      "n_hits": 11,
+      "mean_dist": 0.3146
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_6_3/lvl_u1/lvl_3",
+      "score": 33.88,
+      "n_hits": 11,
+      "mean_dist": 0.3146
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_6_3/lvl_u1/lvl_5",
+      "score": 33.88,
+      "n_hits": 11,
+      "mean_dist": 0.3146
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p11",
+      "score": 33.88,
+      "n_hits": 11,
+      "mean_dist": 0.3146
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p2",
+      "score": 33.88,
+      "n_hits": 11,
+      "mean_dist": 0.3146
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p4",
+      "score": 33.88,
+      "n_hits": 11,
+      "mean_dist": 0.3146
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p5",
+      "score": 33.88,
+      "n_hits": 11,
+      "mean_dist": 0.3146
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p6",
+      "score": 33.88,
+      "n_hits": 11,
+      "mean_dist": 0.3146
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_15b",
+      "score": 24.64,
+      "n_hits": 8,
+      "mean_dist": 0.3147
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_17e",
+      "score": 24.64,
+      "n_hits": 8,
+      "mean_dist": 0.3147
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_29a",
+      "score": 24.64,
+      "n_hits": 8,
+      "mean_dist": 0.3147
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_29c",
+      "score": 24.64,
+      "n_hits": 8,
+      "mean_dist": 0.3147
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_29d",
+      "score": 24.64,
+      "n_hits": 8,
+      "mean_dist": 0.3147
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_29e",
+      "score": 24.64,
+      "n_hits": 8,
+      "mean_dist": 0.3147
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_3/para_1bis_dup1",
+      "score": 24.64,
+      "n_hits": 8,
+      "mean_dist": 0.3147
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_3/para_3_dup2",
+      "score": 24.64,
+      "n_hits": 8,
+      "mean_dist": 0.3147
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "score": 22.48,
+      "n_hits": 7,
+      "mean_dist": 0.3014
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "score": 22.48,
+      "n_hits": 7,
+      "mean_dist": 0.3014
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29d",
+      "score": 22.48,
+      "n_hits": 7,
+      "mean_dist": 0.3014
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "score": 22.48,
+      "n_hits": 7,
+      "mean_dist": 0.3014
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_31",
+      "score": 22.48,
+      "n_hits": 7,
+      "mean_dist": 0.3014
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "score": 22.48,
+      "n_hits": 7,
+      "mean_dist": 0.3014
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "score": 22.48,
+      "n_hits": 7,
+      "mean_dist": 0.3014
+    },
+    {
+      "sr": "730.01",
+      "eid": "annex_6/lvl_u1/lvl_2",
+      "score": 21.69,
+      "n_hits": 7,
+      "mean_dist": 0.3127
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_11",
+      "score": 21.69,
+      "n_hits": 7,
+      "mean_dist": 0.3127
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_12",
+      "score": 21.69,
+      "n_hits": 7,
+      "mean_dist": 0.3127
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_16a",
+      "score": 21.69,
+      "n_hits": 7,
+      "mean_dist": 0.3127
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_16b",
+      "score": 21.69,
+      "n_hits": 7,
+      "mean_dist": 0.3127
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_35",
+      "score": 21.69,
+      "n_hits": 7,
+      "mean_dist": 0.3127
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_47",
+      "score": 21.69,
+      "n_hits": 7,
+      "mean_dist": 0.3127
+    }
+  ],
+  "answer": "Basierend auf den bereitgestellten Rechtstexten berechnet sich die Vergütung (der «Zuschuss») bei der Direktvermarktung von Elektrizität aus erneuerbaren Energien wie folgt:\n\n### 1. Zusammensetzung der Vergütung\nBei der Direktvermarktung verkaufen die Betreiber ihre Elektrizität selbst am Markt. Die gesamte Einspeisevergütung setzt sich gemäss **Art. 21 Abs. 3 EnG (SR 730.0 – Energiegesetz)** aus zwei Teilen zusammen:\n*   Dem vom Betreiber am Markt erzielten **Erlös**.\n*   Der **Einspeiseprämie** für die eingespeiste Elektrizität.\n\n### 2. Berechnung der Einspeiseprämie\nDie Einspeiseprämie wird folgendermassen ermittelt (**Art. 21 Abs. 4 EnG**):\n*   **Einspeiseprämie = Vergütungssatz ./. Referenz-Marktpreis**\n\nDabei gilt:\n*   **Vergütungssatz:** Dieser ist je nach Technologie, Kategorie und Leistungsklasse in den Anhängen 1.1–1.5 der EnFV festgelegt (**Art. 16 Abs. 1 EnFV, SR 730.03**).\n*   **Referenz-Marktpreis:** Dieser entspricht dem Durchschnitt der Preise an der Strombörse für das Marktgebiet Schweiz, gewichtet nach der tatsächlichen viertelstündlichen Einspeisung der jeweiligen Technologie (**Art. 15 Abs. 1 EnFV**).\n\n### 3. Zusätzliche Vergütung: Bewirtschaftungsentgelt\nProduzenten in der Direktvermarktung erhalten zusätzlich ein vierteljährliches Bewirtschaftungsentgelt (**Art. 26 EnFV**). Dieses setzt sich zusammen aus:\n*   Einem **fixen Anteil** für Vermarktungskosten: **0,11 Rp./kWh** für alle Technologien (**Art. 26 Abs. 2 EnFV**).\n*   Einem **variablen Anteil** für Ausgleichsenergiekosten, der technologiespezifisch berechnet wird (z. B. Basisbetrag für Photovoltaik: 0,31 Rp./kWh; für Wasserkraft und Biomasse: 0,12 Rp./kWh; multipliziert mit einem Preisindex für Ausgleichsenergie) (**Art. 26 Abs. 3 und 4 EnFV**).\n\n### 4. Besonderheiten und Abzüge\n*   **Mehrwertsteuer-Reduktion:** Bei Betreibern, die mehrwertsteuerpflichtig sind, reduziert sich die Einspeiseprämie um einen Faktor, der auf dem gesetzlichen Normalsatz basiert (**Art. 16 Abs. 4 EnFV**).\n*   **Überschussregelung:** Übersteigt der Referenz-Marktpreis den festgelegten Vergütungssatz, steht der übersteigende Teil grundsätzlich dem Netzzuschlagsfonds zu (**Art. 21 Abs. 5 EnG**). Im System der **gleitenden Marktprämie** kann der Betreiber jedoch in den Wintermonaten (Dezember bis März) 10 bis 40 Prozent dieses übersteigenden Teils einbehalten (**Art. 29d Abs. 3 EnG**).\n*   **Auszahlung:** Die Einspeiseprämie und das Bewirtschaftungsentgelt werden von der Vollzugsstelle vierteljährlich ausgezahlt (**Art. 25 Abs. 1 und Art. 26 Abs. 1 EnFV**).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

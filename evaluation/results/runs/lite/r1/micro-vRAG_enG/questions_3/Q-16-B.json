@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-16-B",
+  "level": "B",
+  "question": "Unter welchen Voraussetzungen bekommt ein Unternehmen den bezahlten Stromzuschlag zurückerstattet?",
+  "timestamp": "2026-04-08T07:38:20.263972+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_40\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 14482,
+  "input_tokens": 13762,
+  "output_tokens": 720,
+  "total_duration_s": 8.414,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_40"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_2",
+      "distance": 0.2353
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_40",
+      "distance": 0.2517
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_39",
+      "distance": 0.26
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.2665
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_75",
+      "distance": 0.318
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_42",
+      "distance": 0.3187
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.3222
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_1",
+      "distance": 0.3227
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "distance": 0.3237
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_41",
+      "distance": 0.3288
+    }
+  ],
+  "answer": "Gemäss dem Energiegesetz (EnG) haben Endverbraucherinnen und Endverbraucher unter folgenden Voraussetzungen Anspruch auf eine Rückerstattung des bezahlten Netzzuschlags:\n\n### 1. Anspruchsberechtigung (Art. 39)\n*   **Stromintensität:**\n    *   Unternehmen, deren Elektrizitätskosten mindestens **10 Prozent** ihrer Bruttowertschöpfung ausmachen, erhalten den Netzzuschlag **vollumfänglich** zurückerstattet (Art. 39 Abs. 1).\n    *   Unternehmen, deren Elektrizitätskosten mindestens **5 Prozent**, aber weniger als 10 Prozent der Bruttowertschöpfung ausmachen, erhalten eine **teilweise** Rückerstattung, die sich nach dem Verhältnis zwischen Elektrizitätskosten und Bruttowertschöpfung richtet (Art. 39 Abs. 2).\n*   **Ausschluss:** Keinen Anspruch haben Endverbraucher, die überwiegend eine ihnen gesetzlich oder vertraglich übertragene öffentlich-rechtliche Aufgabe wahrnehmen (Art. 39 Abs. 3). Eine Ausnahme gilt für den Betrieb von Grossforschungsanlagen in Forschungseinrichtungen mit nationaler Bedeutung (Art. 39 Abs. 3).\n\n### 2. Formelle und materielle Voraussetzungen (Art. 40)\nDie Rückerstattung erfolgt nur, wenn:\n*   eine **Zielvereinbarung** mit dem Bund zur Steigerung der Energieeffizienz abgeschlossen wurde (Art. 40 lit. a);\n*   dem Bund regelmässig über die Umsetzung der Zielvereinbarung **Bericht erstattet** wird (Art. 40 lit. b);\n*   für das betreffende Geschäftsjahr ein **Gesuch** gestellt wird (Art. 40 lit. c);\n*   der Rückerstattungsbetrag im betreffenden Geschäftsjahr mindestens **20 000 Franken** beträgt (Art. 40 lit. d).\n\n### 3. Anforderungen an die Zielvereinbarung (Art. 41)\n*   Die Zielvereinbarung muss spätestens in dem Geschäftsjahr abgeschlossen worden sein, für das die Rückerstattung beantragt wird (Art. 41 Abs. 1).\n*   Sie muss sich an den Grundsätzen der sparsamen und effizienten Energienutzung sowie am Stand der Technik orientieren und wirtschaftlich tragbare Massnahmen umfassen (Art. 41 Abs. 2).\n*   Die Einhaltung der Zielvereinbarung wird durch das BFE überprüft; die Endverbraucher müssen die erforderlichen Unterlagen zur Verfügung stellen und Zutritt zu den Einrichtungen gewähren (Art. 41 Abs. 4). Bei Nichteinhaltung entfällt der Anspruch (Art. 41 Abs. 3).\n\n### 4. Härtefallregelung (Art. 42)\nDer Bundesrat kann in Härtefällen auch für andere Endverbraucher, die nicht die Kriterien nach Artikel 39 erfüllen, eine teilweise Rückerstattung vorsehen, sofern sie durch den Netzzuschlag in ihrer Wettbewerbsfähigkeit erheblich beeinträchtigt würden (Art. 42).\n\n*Hinweis: Das Verfahren zur Einreichung des Gesuchs und die entsprechenden Fristen werden durch den Bundesrat geregelt (Art. 43).*",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

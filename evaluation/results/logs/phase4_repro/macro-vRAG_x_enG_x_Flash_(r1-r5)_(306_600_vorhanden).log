@@ -1,0 +1,38 @@
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP2
+  System:     macro-vRAG
+  Modell:     gemini-3-flash-preview (flash)
+  Datensatz:  enG (30 Fragen)
+  Run-ID:     macro-vRAG_enG_flash_r1
+════════════════════════════════════════════════════════════
+
+  [1/30] Q-01-A: Was ist der Zweck des Energiegesetzes gemäss Art. 1 Abs. 1?... ✅ 5.0s 35,578tok  recall=1.00 (1/1 Normen)
+  [2/30] Q-02-A: Welche Behörde erstellt die methodischen Grundlagen zur Unte... ✅ 5.5s 26,185tok  recall=1.00 (1/1 Normen)
+  [3/30] Q-03-A: Wie hoch soll die Nettoproduktion von Elektrizität aus Wasse... ✅ 5.8s 18,962tok  recall=1.00 (1/1 Normen)
+  [4/30] Q-04-A: Welchen maximalen Betrag darf der Netzzuschlag pro Kilowatts... ✅ 5.6s 38,185tok  recall=1.00 (1/1 Normen)
+  [5/30] Q-05-A: Was gilt als Eigenverbrauch gemäß EnG Art. 16 Abs. 1?... ✅ 5.7s 37,922tok  recall=1.00 (1/1 Normen)
+  [6/30] Q-06-A: Welche Mindestleistung müssen neue Windenergieanlagen haben,... ✅ 4.8s 42,312tok  recall=1.00 (1/1 Normen)
+  [7/30] Q-07-A: Bis zu welchem Jahr wird die Marktprämie für Elektrizität au... ✅ 4.6s 52,018tok  recall=1.00 (1/1 Normen)
+  [8/30] Q-08-A: Wie hoch ist die maximale Busse für vorsätzliche Übertretung... ❌ 6.1s 4,976tok  recall=0.00 (0/1 Normen)
+  [9/30] Q-09-A: Welche Endverbraucherinnen und Endverbraucher erhalten den b... ✅ 10.1s 35,302tok  recall=1.00 (1/1 Normen)
+  [10/30] Q-10-A: Für welche Anlagenkategorien gilt die Pflicht zur Abnahme un... ✅ 13.1s 30,363tok  recall=1.00 (1/1 Normen)
+  [11/30] Q-11-B: Nennen Sie die drei Hauptziele, die mit dem Energiegesetz ge... ✅ 4.4s 31,272tok  recall=1.00 (1/1 Normen)
+  [12/30] Q-12-B: Welche beiden Bedingungen müssen erfüllt sein, damit der Bun... ✅ 6.0s 35,682tok  recall=1.00 (1/1 Normen)
+  [13/30] Q-13-B: Welche Kriterien (mindestens drei) berücksichtigt der Bundes... Traceback (most recent call last):
+  File "./evaluation/experiment/macro_vRAG/run_exp_enG.py", line 32, in <module>
+    main()
+    ~~~~^^
+  File "./evaluation/experiment/macro_vRAG/run_exp_enG.py", line 28, in main
+    run_experiment(system=SYSTEM, dataset="enG", model_key=args.model,
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                   run_id=run_id, questions_file=qf)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./evaluation/experiment/run.py", line 667, in run_experiment
+    result = future.result(timeout=QUESTION_TIMEOUT_S)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/_base.py", line 451, in result
+    self._condition.wait(timeout)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/threading.py", line 363, in wait
+    gotit = waiter.acquire(True, timeout)
+KeyboardInterrupt

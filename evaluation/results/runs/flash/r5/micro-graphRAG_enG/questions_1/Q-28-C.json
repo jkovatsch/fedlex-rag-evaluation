@@ -1,0 +1,71 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r5",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-28-C",
+  "level": "C",
+  "question": "Was ist der zentrale Unterschied zwischen der Förderung von Massnahmen zur Nutzung erneuerbarer Energien durch den Bund in Form von jährlichen Globalbeiträgen an die Kantone und Finanzhilfen an Einzelprojekte, und unter welchen Bedingungen werden in der Regel Finanzhilfen an Einzelprojekte gewährt?",
+  "timestamp": "2026-04-08T10:28:55.583691+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_51\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 10679,
+  "input_tokens": 10395,
+  "output_tokens": 284,
+  "total_duration_s": 10.927,
+  "total_tool_calls": 5,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_51"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_51"
+    }
+  ],
+  "answer": "Der zentrale Unterschied und die Bedingungen für die Gewährung von Finanzhilfen an Einzelprojekte sind in **Art. 51** des Energiegesetzes (EnG) geregelt.\n\nArtikel: Art. 51\neId: art_51\nBegründung: Dieser Artikel legt fest, dass der Bund Fördermassnahmen (nach Art. 47, 48 und 50) entweder als jährliche Globalbeiträge an die Kantone oder als Finanzhilfen an Einzelprojekte ausrichten kann. Er präzisiert zudem, dass Finanzhilfen für Einzelprojekte zur Nutzung erneuerbarer Energien (Art. 50) nur in Ausnahmefällen gewährt werden, insbesondere wenn das Projekt von exemplarischer Bedeutung ist oder Teil eines Bundesprogramms zur Markteinführung neuer Technologien ist.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Globalbeiträge",
+      "hits": 11
+    },
+    {
+      "tool": "search_text",
+      "query": "Finanzhilfen Einzelprojekte",
+      "hits": 0
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_51",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_51",
+      "articles": [
+        "art_51"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_53",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

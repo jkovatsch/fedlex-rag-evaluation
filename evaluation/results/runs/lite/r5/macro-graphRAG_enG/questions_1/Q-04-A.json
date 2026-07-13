@@ -1,0 +1,163 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-04-A",
+  "level": "A",
+  "question": "Welchen maximalen Betrag darf der Netzzuschlag pro Kilowattstunde (kWh) gemäß Art. 35 Abs. 3 betragen?",
+  "timestamp": "2026-04-09T01:43:27.061969+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6667,
+  "precision_art": 0.1667,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_35\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 66273,
+  "input_tokens": 62136,
+  "output_tokens": 4137,
+  "total_duration_s": 103.0,
+  "total_tool_calls": 16,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_76",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_77",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Der Netzzuschlag zur Finanzierung von Massnahmen im Bereich der erneuerbaren Energien und der Versorgungssicherheit darf einen Betrag von 2,3 Rappen pro Kilowattstunde nicht überschreiten (Art. 35 Abs. 3 Energiegesetz vom 30. September 2016).\", \"untersatz\": \"Die Rechtsfrage zielt auf die gesetzliche Obergrenze des Netzzuschlags pro Kilowattstunde ab. Art. 35 Abs. 3 des Energiegesetzes setzt diesen Schwellenwert explizit auf 2,3 Rappen pro Kilowattstunde fest, wobei der Bundesrat innerhalb dieses Rahmens den tatsächlichen Betrag bedarfsgerecht bestimmt.\", \"rechtsfolge\": \"Der maximal zulässige Netzzuschlag beträgt 2,3 Rappen pro Kilowattstunde.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_35\", \"text\": \"Der Netzzuschlag beträgt höchstens 2,3 Rappen pro Kilowattstunde.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 35 Abs. 3 Energiegesetz (EnG)\", \"beschreibung\": \"Die Obergrenze von 2,3 Rp./kWh bildet eine absolute sachliche Schranke; die Festlegung des tatsächlichen Betrages unterhalb dieser Grenze erfolgt durch den Bundesrat.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "EnG 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.54
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.34
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.55
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_35"
+      },
+      "cached": false,
+      "result_chars": 893,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.91
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 361,
+      "output_tokens": 132,
+      "total_tokens": 493
+    },
+    "norm_finder": {
+      "input_tokens": 6443,
+      "output_tokens": 424,
+      "total_tokens": 6867
+    },
+    "rule_extractor": {
+      "input_tokens": 3889,
+      "output_tokens": 434,
+      "total_tokens": 4323
+    },
+    "context_agent": {
+      "input_tokens": 18662,
+      "output_tokens": 636,
+      "total_tokens": 19298
+    },
+    "scope_agent": {
+      "input_tokens": 29732,
+      "output_tokens": 2025,
+      "total_tokens": 31757
+    },
+    "synthesizer": {
+      "input_tokens": 2163,
+      "output_tokens": 393,
+      "total_tokens": 2556
+    },
+    "evaluator": {
+      "input_tokens": 886,
+      "output_tokens": 93,
+      "total_tokens": 979
+    }
+  }
+}

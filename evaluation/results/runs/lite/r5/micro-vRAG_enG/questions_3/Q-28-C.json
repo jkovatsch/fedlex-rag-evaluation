@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r5",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-28-C",
+  "level": "C",
+  "question": "Was ist der Unterschied zwischen den pauschalen Zuschüssen die der Bund den Kantonen gibt und der direkten Förderung einzelner Energieprojekte?",
+  "timestamp": "2026-04-08T13:44:27.436926+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_51\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 19331,
+  "input_tokens": 18575,
+  "output_tokens": 756,
+  "total_duration_s": 5.223,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_51"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_9/sec_2",
+      "distance": 0.2158
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_51",
+      "distance": 0.2259
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_9",
+      "distance": 0.2329
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_52",
+      "distance": 0.2502
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_49",
+      "distance": 0.2621
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_9/sec_1",
+      "distance": 0.2627
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_50_a",
+      "distance": 0.2721
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_53",
+      "distance": 0.2848
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_50",
+      "distance": 0.2996
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5",
+      "distance": 0.3003
+    }
+  ],
+  "answer": "Der Unterschied zwischen der Förderung durch Globalbeiträge an die Kantone und der direkten Finanzierung von Einzelprojekten durch den Bund ergibt sich aus den Artikeln 51 bis 53 des Energiegesetzes (EnG):\n\n### 1. Globalbeiträge an die Kantone (Art. 51, 52 EnG)\n*   **Empfänger:** Die Mittel werden den Kantonen zugesprochen.\n*   **Voraussetzung:** Ein Kanton muss über ein Förderprogramm im jeweiligen Bereich verfügen (Art. 52 Abs. 1).\n*   **Verwendung:** Die Beiträge dienen der Umsetzung von Massnahmen in den Bereichen Information und Beratung (Art. 47), Aus- und Weiterbildung (Art. 48) sowie Energie- und Abwärmenutzung (Art. 50).\n*   **Bemessung:** Die Höhe richtet sich nach der Wirksamkeit des kantonalen Förderprogramms und der Höhe des vom Kanton bewilligten Kredits (Art. 52 Abs. 4).\n*   **Besonderheit:** Im Bereich Energie- und Abwärmenutzung müssen mindestens 50 Prozent des Globalbeitrags für Massnahmen Privater eingesetzt werden (Art. 52 Abs. 3). Nicht verwendete Mittel sind dem Bund zurückzuerstatten, sofern kein Übertrag bewilligt wurde (Art. 52 Abs. 5).\n\n### 2. Finanzhilfen an Einzelprojekte (Art. 51, 53 EnG)\n*   **Empfänger:** Die Finanzhilfen gehen direkt an die Projektträger (Einzelprojekte).\n*   **Voraussetzung:** Für Massnahmen nach Artikel 50 (Energie- und Abwärmenutzung) gewährt der Bund Finanzhilfen an Einzelprojekte nur in **Ausnahmefällen**, insbesondere wenn das Projekt von exemplarischer Bedeutung ist oder der Markteinführung neuer Technologien dient (Art. 51 Abs. 1).\n*   **Form:** Finanzhilfen werden in der Regel als nicht rückzahlbare Geldleistungen gewährt; Betriebsbeiträge sind nur ausnahmsweise möglich (Art. 53 Abs. 1).\n*   **Höhe:** Die Finanzhilfen sind prozentual begrenzt (in der Regel maximal 40 % der anrechenbaren Kosten, ausnahmsweise bis zu 60 %; bei Pilotprojekten nach Art. 49 Abs. 2 bis zu 50 % bzw. 70 % bei hoher Technologiereife/Risiko, siehe Art. 53 Abs. 2 und 2bis).\n*   **Anrechenbare Kosten:** Diese werden spezifisch definiert (z. B. Mehrinvestitionen gegenüber konventionellen Techniken bei Art. 50 oder nicht amortisierbare Anteile bei Forschungsprojekten nach Art. 49 Abs. 2, siehe Art. 53 Abs. 3).\n*   **Rückforderung:** Bei Projekten, die einen erheblichen Gewinn erwirtschaften, kann der Bund die Finanzhilfe ganz oder teilweise zurückfordern (Art. 53 Abs. 4).\n\n**Zusammenfassend:** Während Globalbeiträge ein Instrument zur Unterstützung kantonaler Förderstrukturen sind, dienen Finanzhilfen an Einzelprojekte der gezielten Förderung spezifischer, oft innovativer oder exemplarischer Vorhaben, wobei der Bund hierbei eine direktere Steuerung und strengere Kriterien (Ausnahmefallprinzip bei Art. 50) anwendet.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

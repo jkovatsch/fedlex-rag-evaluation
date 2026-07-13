@@ -1,0 +1,229 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-27-C",
+  "level": "C",
+  "question": "was passirt wenn man schon baut befor man die fördergelder genehmigt bekommt?",
+  "timestamp": "2026-04-09T01:28:40.580248+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.2222,
+  "precision_art": 0.1111,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_28\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 81303,
+  "input_tokens": 76660,
+  "output_tokens": 4643,
+  "total_duration_s": 99.0,
+  "total_tool_calls": 18,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_28"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "616.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1991/857_857_857",
+      "heading": "Bundesgesetz vom 5. Oktober 1990 über Finanzhilfen und Abgeltungen (Subventionsgesetz, SuG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_28",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "732.11",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2005/68",
+      "heading": "Kernenergieverordnung vom 10. Dezember 2004 (KEV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "Energieverordnung vom 1. November 2017 (EnV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/28",
+      "heading": "Energieverordnung vom 7. Dezember 1998 (EnV)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_57",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 28 Abs. 1 und 2 des Energiegesetzes vom 30. September 2016 (EnG) dürfen für Bau-, Erweiterungs- oder Erneuerungsarbeiten von Wasserkraft- oder Biomasseanlagen Investitionsbeiträge nur zugesichert werden, wenn mit den Arbeiten noch nicht begonnen wurde. Werden die Arbeiten vor der Zusicherung begonnen, ohne dass das Bundesamt für Energie (BFE) den vorzeitigen Baubeginn bewilligt hat, besteht kein Anspruch auf Investitionsbeiträge.\", \"untersatz\": \"Der Bauherr hat mit den Arbeiten begonnen, bevor eine formelle Zusicherung des BFE für Fördergelder vorlag. Da keine Ausnahmegenehmigung des BFE für einen vorzeitigen Baubeginn gemäss Art. 28 Abs. 1 EnG vorliegt, ist der Tatbestand für den Ausschluss von Fördergeldern erfüllt.\", \"rechtsfolge\": \"Die Folge des vorzeitigen Baubeginns ohne behördliche Bewilligung ist der vollständige Verlust des Anspruchs auf den beantragten Investitionsbeitrag für das betreffende Vorhaben.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_28\", \"text\": \"Investitionsbeiträge werden nur zugesichert, wenn mit den Arbeiten noch nicht begonnen wurde. Das BFE kann einen früheren Baubeginn bewilligen.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/763\", \"eid\": \"art_57\", \"text\": \"Für kantonale Förderprogramme im Bereich Energie- und Abwärmenutzung ist die Einreichung des Gesuchs vor Baubeginn zwingende Voraussetzung.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 28 Abs. 1 EnG\", \"beschreibung\": \"Möglichkeit der behördlichen Bewilligung eines vorzeitigen Baubeginns auf Antrag.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 57 Abs. 1 EnV\", \"beschreibung\": \"Voraussetzung der Gesuchseinreichung vor Baubeginn bei kantonalen Förderprogrammen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Subventionsgesetz SR 616.1"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.41
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.43
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Subventionsgesetz"
+      },
+      "cached": false,
+      "result_chars": 211,
+      "duration_s": 1.43
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.74
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1991/857_857_857"
+      },
+      "cached": false,
+      "result_chars": 837,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.62
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_28"
+      },
+      "cached": false,
+      "result_chars": 145,
+      "duration_s": 0.18
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.78
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.58
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung"
+      },
+      "cached": false,
+      "result_chars": 474,
+      "duration_s": 1.45
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 347,
+      "output_tokens": 175,
+      "total_tokens": 522
+    },
+    "norm_finder": {
+      "input_tokens": 6974,
+      "output_tokens": 659,
+      "total_tokens": 7633
+    },
+    "rule_extractor": {
+      "input_tokens": 7354,
+      "output_tokens": 968,
+      "total_tokens": 8322
+    },
+    "context_agent": {
+      "input_tokens": 31433,
+      "output_tokens": 696,
+      "total_tokens": 32129
+    },
+    "scope_agent": {
+      "input_tokens": 26753,
+      "output_tokens": 1461,
+      "total_tokens": 28214
+    },
+    "synthesizer": {
+      "input_tokens": 2729,
+      "output_tokens": 591,
+      "total_tokens": 3320
+    },
+    "evaluator": {
+      "input_tokens": 1070,
+      "output_tokens": 93,
+      "total_tokens": 1163
+    }
+  }
+}

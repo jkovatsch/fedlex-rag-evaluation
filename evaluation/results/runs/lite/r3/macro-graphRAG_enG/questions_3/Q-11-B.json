@@ -1,0 +1,291 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r3",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-11-B",
+  "level": "B",
+  "question": "Was will die Schweiz mit ihrer Energiepolitik grundsätzlich erreichen?",
+  "timestamp": "2026-04-08T18:16:11.790943+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6,
+  "precision_art": 0.2,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_1\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 114018,
+  "input_tokens": 104924,
+  "output_tokens": 9094,
+  "total_duration_s": 169.4,
+  "total_tool_calls": 38,
+  "loops": 2,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_1"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_1",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_3",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 1 Abs. 1 des Energiegesetzes vom 30. September 2016 (EnG, SR 730.0) bezweckt der Bund, die Energieversorgung der Schweiz so auszugestalten, dass sie ausreichend, breit gefächert, sicher, wirtschaftlich und umweltverträglich ist. Art. 3 EnG konkretisiert dies durch die Festlegung von Richtwerten für die Senkung des durchschnittlichen Energie- und Elektrizitätsverbrauchs pro Person bis zum Jahr 2035.\", \"untersatz\": \"Die schweizerische Energiepolitik prüft bei allen energiepolitischen Massnahmen die Vereinbarkeit mit den Zielen der Sicherung der Energieversorgung (Art. 1 Abs. 2 lit. a EnG), der Effizienzsteigerung (Art. 1 Abs. 2 lit. b EnG) und der Transformation zu erneuerbaren Energien (Art. 1 Abs. 2 lit. c EnG). Dabei wird die Einhaltung der Verbrauchsrichtwerte gemäss Art. 3 EnG als Massstab für die staatliche Steuerung verwendet.\", \"rechtsfolge\": \"Die Schweiz verfolgt eine energetische Gesamtstrategie, die den Umbau des Energiesystems auf erneuerbare Energien, eine Steigerung der Energieeffizienz sowie eine sichere und wirtschaftliche Energieversorgung als staatlichen Auftrag definiert, wobei die Ziele in Art. 3 EnG als Richtwerte für die langfristige Energieplanung dienen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_1\", \"text\": \"Zweckbestimmung und Grundausrichtung der Energiepolitik zur Sicherung einer ausreichenden, breit gefächerten, sicheren, wirtschaftlichen und umweltverträglichen Energieversorgung.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_3\", \"text\": \"Festlegung der quantitativen Ziele zur Verbrauchsreduktion von Energie und Elektrizität bis 2035.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 1 Abs. 2 lit. a EnG\", \"beschreibung\": \"Wirtschaftlichkeit: Massnahmen müssen wirtschaftlich vertretbar sein.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 3 EnG\", \"beschreibung\": \"Zielcharakter: Die Verbrauchsreduktionsvorgaben sind Richtwerte und keine starren Individualpflichten.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.42
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.33
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.62
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.4
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_1"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.15
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/1999/404/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.76
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.62
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.27
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.admin.ch/eli/cc/2017/762/art_1/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.admin.ch/eli/cc/2017/762/art_3/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 15.99
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/1999/404/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.22
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://www.fedlex.admin.ch/eli/cc/1999/404/art_89/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 876,
+      "output_tokens": 449,
+      "total_tokens": 1325
+    },
+    "norm_finder": {
+      "input_tokens": 11024,
+      "output_tokens": 949,
+      "total_tokens": 11973
+    },
+    "rule_extractor": {
+      "input_tokens": 30617,
+      "output_tokens": 2153,
+      "total_tokens": 32770
+    },
+    "context_agent": {
+      "input_tokens": 36795,
+      "output_tokens": 1604,
+      "total_tokens": 38399
+    },
+    "scope_agent": {
+      "input_tokens": 18541,
+      "output_tokens": 2469,
+      "total_tokens": 21010
+    },
+    "synthesizer": {
+      "input_tokens": 5025,
+      "output_tokens": 1106,
+      "total_tokens": 6131
+    },
+    "evaluator": {
+      "input_tokens": 2046,
+      "output_tokens": 364,
+      "total_tokens": 2410
+    }
+  }
+}

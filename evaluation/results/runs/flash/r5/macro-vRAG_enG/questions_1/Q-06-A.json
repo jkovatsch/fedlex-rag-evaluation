@@ -1,0 +1,599 @@
+{
+  "run_id": "macro-vRAG_enG_flash_r5",
+  "experiment": "EXP2",
+  "system": "macro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-06-A",
+  "level": "A",
+  "question": "Welche Mindestleistung müssen neue Windenergieanlagen haben, um einen Investitionsbeitrag beanspruchen zu können (Art. 27a Abs. 1)?",
+  "timestamp": "2026-04-08T10:03:05.309670+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.1375,
+  "precision_art": 0.0125,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_27_a\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 42289,
+  "input_tokens": 41869,
+  "output_tokens": 69,
+  "total_duration_s": 5.628,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_27_a"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.03",
+      "eid": "annex_1_3/lvl_u1/lvl_1",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_1_3/lvl_u1/lvl_2",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_1_3/lvl_u1/lvl_3",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_1_3/lvl_u1/lvl_5",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_2_1/lvl_u1/lvl_2",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_2_3/lvl_u1/lvl_4",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_2_3/lvl_u1/lvl_7",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_2_4/lvl_u1/lvl_1",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_2_4/lvl_u1/lvl_2",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_2_4/lvl_u1/lvl_3",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_2_4/lvl_u1/lvl_4",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_2_4/lvl_u1/lvl_5",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_6_2/lvl_u1/lvl_1",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_6_2/lvl_u1/lvl_3",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_3",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_b_bis",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_d_bis",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_d_quinquies",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_e_ter",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30d",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_33",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_35a",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_35b",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_36",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_37",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_38b",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_47",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_48",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_51",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_52",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_63",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_68",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_69",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_7",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_70",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_71",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_83",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_84",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_85",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_87_z_ter",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_87a",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_87d",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_87i",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_87k",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_87o",
+      "score": 146.3,
+      "n_hits": 45,
+      "mean_dist": 0.2976
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_1_3/lvl_u1/lvl_2",
+      "score": 52.35,
+      "n_hits": 16,
+      "mean_dist": 0.2957
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_2_3/lvl_u1/lvl_4",
+      "score": 52.35,
+      "n_hits": 16,
+      "mean_dist": 0.2957
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_2_3/lvl_u1/lvl_7",
+      "score": 52.35,
+      "n_hits": 16,
+      "mean_dist": 0.2957
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_2_4/lvl_u1/lvl_1",
+      "score": 52.35,
+      "n_hits": 16,
+      "mean_dist": 0.2957
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_2_4/lvl_u1/lvl_2",
+      "score": 52.35,
+      "n_hits": 16,
+      "mean_dist": 0.2957
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_2_4/lvl_u1/lvl_4",
+      "score": 52.35,
+      "n_hits": 16,
+      "mean_dist": 0.2957
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_2_4/lvl_u1/lvl_5",
+      "score": 52.35,
+      "n_hits": 16,
+      "mean_dist": 0.2957
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_6_2/lvl_u1/lvl_1",
+      "score": 52.35,
+      "n_hits": 16,
+      "mean_dist": 0.2957
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_6_2/lvl_u1/lvl_3",
+      "score": 52.35,
+      "n_hits": 16,
+      "mean_dist": 0.2957
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p0",
+      "score": 52.35,
+      "n_hits": 16,
+      "mean_dist": 0.2957
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p10",
+      "score": 52.35,
+      "n_hits": 16,
+      "mean_dist": 0.2957
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p2",
+      "score": 52.35,
+      "n_hits": 16,
+      "mean_dist": 0.2957
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p5",
+      "score": 52.35,
+      "n_hits": 16,
+      "mean_dist": 0.2957
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p7",
+      "score": 52.35,
+      "n_hits": 16,
+      "mean_dist": 0.2957
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p8",
+      "score": 52.35,
+      "n_hits": 16,
+      "mean_dist": 0.2957
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p9",
+      "score": 52.35,
+      "n_hits": 16,
+      "mean_dist": 0.2957
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "score": 37.61,
+      "n_hits": 11,
+      "mean_dist": 0.2825
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_24",
+      "score": 37.61,
+      "n_hits": 11,
+      "mean_dist": 0.2825
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_25",
+      "score": 37.61,
+      "n_hits": 11,
+      "mean_dist": 0.2825
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_25a",
+      "score": 37.61,
+      "n_hits": 11,
+      "mean_dist": 0.2825
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_26",
+      "score": 37.61,
+      "n_hits": 11,
+      "mean_dist": 0.2825
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_27",
+      "score": 37.61,
+      "n_hits": 11,
+      "mean_dist": 0.2825
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_27a",
+      "score": 37.61,
+      "n_hits": 11,
+      "mean_dist": 0.2825
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_27b",
+      "score": 37.61,
+      "n_hits": 11,
+      "mean_dist": 0.2825
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_28",
+      "score": 37.61,
+      "n_hits": 11,
+      "mean_dist": 0.2825
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29",
+      "score": 37.61,
+      "n_hits": 11,
+      "mean_dist": 0.2825
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29a",
+      "score": 37.61,
+      "n_hits": 11,
+      "mean_dist": 0.2825
+    },
+    {
+      "sr": "AS 2022 771",
+      "eid": "lvl_I_p0",
+      "score": 13.35,
+      "n_hits": 4,
+      "mean_dist": 0.2897
+    },
+    {
+      "sr": "AS 2022 771",
+      "eid": "lvl_I_p2",
+      "score": 13.35,
+      "n_hits": 4,
+      "mean_dist": 0.2897
+    },
+    {
+      "sr": "AS 2022 771",
+      "eid": "lvl_I_p3",
+      "score": 13.35,
+      "n_hits": 4,
+      "mean_dist": 0.2897
+    },
+    {
+      "sr": "AS 2022 771",
+      "eid": "lvl_I_p4",
+      "score": 13.35,
+      "n_hits": 4,
+      "mean_dist": 0.2897
+    },
+    {
+      "sr": "730.01",
+      "eid": "annex_6a/lvl_u1/lvl_1/lvl_1_2/lvl_1_2_3",
+      "score": 12.92,
+      "n_hits": 4,
+      "mean_dist": 0.2997
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_9",
+      "score": 12.92,
+      "n_hits": 4,
+      "mean_dist": 0.2997
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_9i",
+      "score": 12.92,
+      "n_hits": 4,
+      "mean_dist": 0.2997
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_9k",
+      "score": 12.92,
+      "n_hits": 4,
+      "mean_dist": 0.2997
+    }
+  ],
+  "answer": "Neue Windenergieanlagen müssen eine Leistung von mindestens **2 MW** aufweisen, um einen Investitionsbeitrag beanspruchen zu können.\n\nDies ist festgelegt in:\n- **Art. 27a Abs. 1 EnG (SR 730.0) – Investitionsbeitrag für Windenergieanlagen**",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

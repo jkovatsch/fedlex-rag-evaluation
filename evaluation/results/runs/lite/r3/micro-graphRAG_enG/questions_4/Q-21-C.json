@@ -1,0 +1,68 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r3",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-21-C",
+  "level": "C",
+  "question": "muss die schweiz mer strom oder mer gesamtenergie einsparen bis 2050?",
+  "timestamp": "2026-04-08T14:00:39.552117+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_3\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 156366,
+  "input_tokens": 156180,
+  "output_tokens": 186,
+  "total_duration_s": 8.416,
+  "total_tool_calls": 5,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_3"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_3"
+    }
+  ],
+  "answer": "Artikel: Art. 3\neId: art_3\nBegründung: Der Artikel 3 des Energiegesetzes legt sowohl Ziele für den durchschnittlichen Energieverbrauch pro Person (Gesamtenergie) als auch für den durchschnittlichen Elektrizitätsverbrauch pro Person fest, die bis 2050 gegenüber dem Stand von 2000 gesenkt werden müssen. Es handelt sich also um beide Kategorien.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Energieeffizienz 2050 Ziel",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Energieverbrauch 2050",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Energieeffizienz Ziel",
+      "hits": 0
+    },
+    {
+      "tool": "get_document_structure",
+      "total_nodes": 780
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_3",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

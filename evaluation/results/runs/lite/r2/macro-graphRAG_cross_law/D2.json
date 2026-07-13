@@ -1,0 +1,289 @@
+{
+  "run_id": "macro-graphRAG_cross_law_lite_r2",
+  "experiment": "EXP3",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions.json",
+  "question_id": "D2",
+  "level": "D",
+  "question": "Darf der Netzbetreiber die Kosten für diesen Solarstrom über die Grundversorgungstarife an die Grossbäckerei weiterverrechnen, wenn diese einen jährlichen Stromverbrauch von 150 MWh hat?",
+  "timestamp": "2026-04-08T15:51:45.719620+00:00",
+  "hit": 0,
+  "candidate_match": 1,
+  "norm_distance": 4,
+  "recall": 0.25,
+  "precision_law": 1.0,
+  "precision_art": 0.3333,
+  "matched_norms": "[{\"sr\": \"734.7\", \"eid\": \"art_6\"}]",
+  "expected_norms_count": 4,
+  "total_tokens": 123005,
+  "input_tokens": 113397,
+  "output_tokens": 9608,
+  "total_duration_s": 193.3,
+  "total_tool_calls": 42,
+  "loops": 2,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_6"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_4"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_4"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "734.7",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "Stromversorgungsverordnung vom 14. März 2008 (StromVV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_6",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 6 Abs. 1 des Bundesgesetzes über die Stromversorgung (StromVG) haben Endverbraucher mit einem Jahresverbrauch von weniger als 100 MWh pro Verbrauchsstätte Anspruch auf Belieferung durch den Netzbetreiber in der Grundversorgung zu regulierten Tarifen (Art. 6 Abs. 2 StromVG).\", \"untersatz\": \"Die betroffene Grossbäckerei weist einen jährlichen Stromverbrauch von 150 MWh auf. Da dieser Verbrauch den Schwellenwert von 100 MWh gemäss Art. 6 Abs. 2 StromVG überschreitet, gilt die Grossbäckerei nicht als fester Endverbraucher im Sinne des StromVG.\", \"rechtsfolge\": \"Die Grossbäckerei hat keinen Anspruch auf Belieferung im Rahmen der Grundversorgung. Folglich darf der Netzbetreiber die Kosten für den Strombezug dieser Grossbäckerei nicht über die regulierten Grundversorgungstarife verrechnen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2007/418\", \"eid\": \"art_6\", \"text\": \"Feste Endverbraucher sind Haushalte sowie andere Endverbraucher mit einem Jahresverbrauch von weniger als 100 MWh pro Verbrauchsstätte.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 6 Abs. 2 StromVG\", \"beschreibung\": \"Einschränkung der Grundversorgung auf Verbraucher mit einem Jahresverbrauch von weniger als 100 MWh pro Verbrauchsstätte.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.68
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2008/226/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.82
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsgesetz"
+      },
+      "cached": false,
+      "result_chars": 201,
+      "duration_s": 1.42
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.34
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/de/art_6"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.18
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 17.72
+    },
+    {
+      "tool": "explore_triples",
+      "arguments": {
+        "uri": "https://fedlex.admin.ch/eli/cc/2007/418/de/art_6"
+      },
+      "cached": false,
+      "result_chars": 91,
+      "duration_s": 0.18
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2008/226/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.27
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.39
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsgesetz StromVG SR 734.7"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.57
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsverordnung StromVV SR 734.71"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.37
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsgesetz"
+      },
+      "cached": true,
+      "result_chars": 201,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsverordnung"
+      },
+      "cached": false,
+      "result_chars": 167,
+      "duration_s": 1.39
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 803,
+      "duration_s": 0.76
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2008/226"
+      },
+      "cached": false,
+      "result_chars": 761,
+      "duration_s": 0.59
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/art_6"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.3
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.36
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 981,
+      "output_tokens": 573,
+      "total_tokens": 1554
+    },
+    "norm_finder": {
+      "input_tokens": 10092,
+      "output_tokens": 1306,
+      "total_tokens": 11398
+    },
+    "rule_extractor": {
+      "input_tokens": 39098,
+      "output_tokens": 2698,
+      "total_tokens": 41796
+    },
+    "context_agent": {
+      "input_tokens": 38540,
+      "output_tokens": 1579,
+      "total_tokens": 40119
+    },
+    "scope_agent": {
+      "input_tokens": 17777,
+      "output_tokens": 2221,
+      "total_tokens": 19998
+    },
+    "synthesizer": {
+      "input_tokens": 5157,
+      "output_tokens": 824,
+      "total_tokens": 5981
+    },
+    "evaluator": {
+      "input_tokens": 1752,
+      "output_tokens": 407,
+      "total_tokens": 2159
+    }
+  }
+}

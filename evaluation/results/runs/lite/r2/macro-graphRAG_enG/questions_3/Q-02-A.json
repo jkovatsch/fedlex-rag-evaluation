@@ -1,0 +1,158 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r2",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-02-A",
+  "level": "A",
+  "question": "Wer hilft den Kantonen dabei, geeignete Standorte für erneuerbare Energien zu bestimmen?",
+  "timestamp": "2026-04-08T13:14:53.773056+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.25,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_11\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 87572,
+  "input_tokens": 83605,
+  "output_tokens": 3967,
+  "total_duration_s": 101.0,
+  "total_tool_calls": 15,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_11"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_11",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Der Bund erarbeitet zur Unterstützung der Kantone methodische Grundlagen und stellt die Gesamtsicht, Einheitlichkeit und Koordination sicher (Artikel 11 Absatz 1 Energiegesetz vom 30. September 2016, SR 730.0).\", \"untersatz\": \"Die Kantone sind gemäss Artikel 10 EnG für die Festlegung geeigneter Gebiete für erneuerbare Energien in ihren Richtplänen zuständig. Um diese Planungspflicht zu erfüllen, benötigen die Kantone Unterstützung. Artikel 11 Absatz 1 EnG begründet hierfür die Unterstützungspflicht des Bundes, indem er diesen verpflichtet, methodische Grundlagen bereitzustellen sowie die Gesamtsicht, Einheitlichkeit und Koordination sicherzustellen.\", \"rechtsfolge\": \"Der Bund (konkret das UVEK gemäss Art. 11 Abs. 2 EnG) ist rechtlich verpflichtet, methodische Grundlagen zu erarbeiten und für eine koordinierte, einheitliche Planung der Kantone zur Förderung erneuerbarer Energien zu sorgen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_11\", \"text\": \"Der Bund erarbeitet zur Unterstützung der Kantone methodische Grundlagen und stellt die Gesamtsicht, Einheitlichkeit und Koordination sicher.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Keine expliziten Schranken\", \"beschreibung\": \"Es sind keine gesetzlichen Einschränkungen oder Vorbehalte ersichtlich, welche die Unterstützungspflicht des Bundes nach Art. 11 EnG aufheben oder einschränken.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.44
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.78
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 3.11
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_11"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.28
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 20.75
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.53
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 347,
+      "output_tokens": 154,
+      "total_tokens": 501
+    },
+    "norm_finder": {
+      "input_tokens": 10206,
+      "output_tokens": 545,
+      "total_tokens": 10751
+    },
+    "rule_extractor": {
+      "input_tokens": 29802,
+      "output_tokens": 1320,
+      "total_tokens": 31122
+    },
+    "context_agent": {
+      "input_tokens": 31265,
+      "output_tokens": 471,
+      "total_tokens": 31736
+    },
+    "scope_agent": {
+      "input_tokens": 9075,
+      "output_tokens": 965,
+      "total_tokens": 10040
+    },
+    "synthesizer": {
+      "input_tokens": 2012,
+      "output_tokens": 419,
+      "total_tokens": 2431
+    },
+    "evaluator": {
+      "input_tokens": 898,
+      "output_tokens": 93,
+      "total_tokens": 991
+    }
+  }
+}

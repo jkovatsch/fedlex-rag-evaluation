@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-17-B",
+  "level": "B",
+  "question": "Welche Arten von Kraftwerken bekommen keine Einspeisevergütung vom Bund?",
+  "timestamp": "2026-04-08T01:54:06.426789+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_19\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 19883,
+  "input_tokens": 18146,
+  "output_tokens": 792,
+  "total_duration_s": 11.771,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_19"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.2389
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "distance": 0.2466
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.2833
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.2931
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.2937
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5",
+      "distance": 0.2993
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.3002
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.3021
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "distance": 0.3023
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_a",
+      "distance": 0.3031
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) erhalten folgende Arten von Kraftwerken **keine** Einspeisevergütung:\n\n### 1. Spezifische Ausschlüsse nach Anlagetyp und Leistung (Art. 19 Abs. 4)\nBetreiber der folgenden Anlagen sind explizit von der Teilnahme am Einspeisevergütungssystem ausgeschlossen:\n*   **Wasserkraftanlagen:** Anlagen mit einer Leistung von weniger als 1 MW oder von mehr als 10 MW (Art. 19 Abs. 4 Bst. a).\n*   **Photovoltaikanlagen:** Anlagen mit einer Leistung von weniger als 30 kW (Art. 19 Abs. 4 Bst. b).\n*   **Abfallverbrennungsanlagen:** Verbrennungsanlagen für Siedlungsabfälle (Kehrichtverbrennungsanlagen) (Art. 19 Abs. 4 Bst. c).\n*   **Spezifische Biogasanlagen:** Schlammverbrennungs-, Klärgas- und Deponiegasanlagen (Art. 19 Abs. 4 Bst. d).\n*   **Hybridanlagen:** Anlagen, die teilweise fossile Brenn- oder Treibstoffe nutzen (Art. 19 Abs. 4 Bst. e).\n\n### 2. Ausschluss aufgrund der Energiequelle (Art. 19 Abs. 1)\nNur Anlagen, die Elektrizität aus den folgenden erneuerbaren Energien erzeugen, können teilnehmen: Wasserkraft, Sonnenenergie, Windenergie, Geothermie und Biomasse. Anlagen, die andere Energieträger nutzen (z. B. fossile Energieträger oder Kernenergie), sind somit ausgeschlossen.\n\n### 3. Zeitliche und finanzielle Beschränkungen\n*   **Keine Neuanlagen mehr:** Seit dem 1. Januar des sechsten Jahres nach Inkrafttreten des Gesetzes (d. h. seit dem 1. Januar 2023) werden keine neuen Verpflichtungen im Einspeisevergütungssystem mehr eingegangen (Art. 38 Abs. 1 Bst. a).\n*   **Inbetriebnahme-Datum:** Als Neuanlagen gelten nur solche, die nach dem 1. Januar 2013 in Betrieb genommen wurden (Art. 19 Abs. 3).\n*   **Mangelnde Mittel:** Eine Teilnahme ist nur möglich, sofern die verfügbaren Mittel aus dem Netzzuschlagsfonds reichen (Art. 19 Abs. 2).\n\n### 4. Ausnahmen von den Ausschlüssen (Gegenausnahmen)\nEs gibt Fälle, in denen Anlagen trotz der oben genannten Grenzen dennoch teilnehmen können:\n*   **Wasserkraft unter 1 MW:** Betreiber von Wasserkraftanlagen, die mit Trinkwasserversorgungs- oder Abwasseranlagen verbunden sind, können auch unter 1 MW teilnehmen (Art. 19 Abs. 5).\n*   **Besondere Standorte:** Der Bundesrat kann Ausnahmen für Wasserkraftanlagen unter 1 MW vorsehen, wenn sie in bereits genutzten Gewässerstrecken liegen oder keine neuen Eingriffe in natürliche Gewässer erfordern (Art. 19 Abs. 5 Bst. a und b).\n*   **Übergangsrecht:** Anlagen, denen vor Inkrafttreten des Gesetzes eine Vergütung zugesichert wurde, sind von gewissen neuen Ausschlüssen (z. B. der 1-MW-Untergrenze bei Wasserkraft oder der 30-kW-Grenze bei PV) befreit (Art. 72 Abs. 2).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

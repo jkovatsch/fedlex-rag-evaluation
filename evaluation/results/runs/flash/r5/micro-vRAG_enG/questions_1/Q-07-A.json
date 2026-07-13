@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r5",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-07-A",
+  "level": "A",
+  "question": "Bis zu welchem Jahr wird die Marktprämie für Elektrizität aus Grosswasserkraftanlagen gemäß Art. 38 Abs. 2 letztmals ausgerichtet?",
+  "timestamp": "2026-04-08T09:44:14.887761+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_38\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 17289,
+  "input_tokens": 16938,
+  "output_tokens": 55,
+  "total_duration_s": 3.461,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_38"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_38",
+      "distance": 0.1765
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.2142
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "distance": 0.2256
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.2575
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_1",
+      "distance": 0.2685
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_a",
+      "distance": 0.2719
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.2767
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.2853
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_31",
+      "distance": 0.2856
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_73",
+      "distance": 0.2897
+    }
+  ],
+  "answer": "Gemäss **Art. 38 Abs. 2 EnG** wird die Marktprämie für Elektrizität aus Grosswasserkraftanlagen (nach Art. 30 EnG) letztmals für das Jahr **2030** ausgerichtet.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

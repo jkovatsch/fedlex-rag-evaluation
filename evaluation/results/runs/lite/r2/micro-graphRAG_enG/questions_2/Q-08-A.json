@@ -1,0 +1,75 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r2",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-08-A",
+  "level": "A",
+  "question": "Wie hoch ist die maximale Busse für vorsätzliche Übertretungen (z.B. falsche Angaben im Rahmen des Einspeisevergütungssystems)?",
+  "timestamp": "2026-04-08T13:26:03.915120+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_70\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 308881,
+  "input_tokens": 308662,
+  "output_tokens": 219,
+  "total_duration_s": 12.99,
+  "total_tool_calls": 6,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_70"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_70"
+    }
+  ],
+  "answer": "Artikel: Art. 70\neId: art_70\nBegründung: Artikel 70 des Energiegesetzes (EnG) regelt die Strafbestimmungen für Übertretungen. Gemäss Absatz 1 wird, wer vorsätzlich im Rahmen des Einspeisevergütungssystems unrichtige oder unvollständige Angaben macht, mit einer Busse bis zu 100 000 Franken bestraft.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Busse vorsätzlich Einspeisevergütung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Strafbestimmungen vorsätzlich",
+      "hits": 0
+    },
+    {
+      "tool": "get_document_structure",
+      "total_nodes": 780
+    },
+    {
+      "tool": "search_text",
+      "query": "Strafbestimmungen",
+      "hits": 2
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_70",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_70",
+      "articles": [
+        "art_70"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

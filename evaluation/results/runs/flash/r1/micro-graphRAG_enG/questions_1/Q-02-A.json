@@ -1,0 +1,56 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-02-A",
+  "level": "A",
+  "question": "Welche Behörde erstellt die methodischen Grundlagen zur Unterstützung der Kantone bei der Festlegung von Gebieten für erneuerbare Energien (Art. 11 Abs. 2)?",
+  "timestamp": "2026-04-08T01:50:51.748071+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_11\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 3821,
+  "input_tokens": 3706,
+  "output_tokens": 115,
+  "total_duration_s": 4.714,
+  "total_tool_calls": 2,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_11"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_11"
+    }
+  ],
+  "answer": "Artikel: Art. 11\neId: art_11\nBegründung: Gemäss Art. 11 Abs. 2 EnG werden die methodischen Grundlagen zur Unterstützung der Kantone durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) erarbeitet.",
+  "tool_log": [
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_11",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_11",
+      "articles": [
+        "art_11"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

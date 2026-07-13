@@ -1,0 +1,73 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r4",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-22-C",
+  "level": "C",
+  "question": "ist ein grosses windrad wichtiger als naturschutz?",
+  "timestamp": "2026-04-08T14:21:30.077443+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 158577,
+  "input_tokens": 158367,
+  "output_tokens": 210,
+  "total_duration_s": 10.121,
+  "total_tool_calls": 6,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "answer": "Artikel: Art. 12\neId: art_12\nBegründung: Dieser Artikel regelt das nationale Interesse an der Nutzung erneuerbarer Energien (einschliesslich Windkraftanlagen). Er legt fest, dass bei der Interessenabwägung das nationale Interesse an der Realisierung solcher Anlagen als gleichrangig mit anderen nationalen Interessen zu betrachten ist und gegenüber Interessen von kantonaler, regionaler oder lokaler Bedeutung Vorrang hat.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Windenergie Naturschutz Interessenabwägung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Windenergie Vorrang",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Windenergie nationales Interesse",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Windenergie Anlagen",
+      "hits": 0
+    },
+    {
+      "tool": "get_document_structure",
+      "total_nodes": 780
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_12",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

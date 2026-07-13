@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r3",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-04-A",
+  "level": "A",
+  "question": "wieviel darf der strom zuschlag pro kilowattstude maximal kosten?",
+  "timestamp": "2026-04-08T08:18:51.382512+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_35\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 16145,
+  "input_tokens": 15629,
+  "output_tokens": 168,
+  "total_duration_s": 5.237,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "distance": 0.2693
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.2858
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_1",
+      "distance": 0.2916
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.3097
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_31",
+      "distance": 0.3169
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "distance": 0.3238
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.3316
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_33_a",
+      "distance": 0.3317
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_61",
+      "distance": 0.3333
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_2",
+      "distance": 0.3341
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) gilt für den Netzzuschlag folgende Regelung:\n\nDer Netzzuschlag darf **höchstens 2,3 Rappen pro Kilowattstunde (kWh)** betragen (**Art. 35 Abs. 3 EnG**).\n\nErgänzend dazu halten die Übergangsbestimmungen fest, dass der Netzzuschlag nach Inkrafttreten des Gesetzes auf dieses Maximum von 2,3 Rappen/kWh steigt und so lange auf dieser Höhe bleibt, bis der Mittelbedarf aufgrund des Auslaufens bestimmter Unterstützungsmassnahmen abnimmt (**Art. 72 Abs. 6 EnG**). Danach liegt die bedarfsgerechte Festlegung innerhalb dieses Höchstwertes wieder in der Kompetenz des Bundesrates.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

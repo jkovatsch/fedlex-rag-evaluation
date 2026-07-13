@@ -1,0 +1,58 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r2",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-20-B",
+  "level": "B",
+  "question": "Unter welchen Voraussetzungen müssen die Kantone gemäß EnGArt. 45 Abs. 4 bei der Berechnung von Abständen eine durch Wärmedämmung oder Anlagen zur besseren Nutzung einheimischer erneuerbarer Energien verursachte Überschreitung von maximal 20 cm nicht mitzählen?",
+  "timestamp": "2026-04-08T07:54:39.032726+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_45\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 3356,
+  "input_tokens": 3148,
+  "output_tokens": 208,
+  "total_duration_s": 5.604,
+  "total_tool_calls": 2,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_45"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_45"
+    }
+  ],
+  "answer": "Artikel: Art. 45\neId: art_45\nBegründung: Art. 45 Abs. 4 EnG legt fest, dass Kantone beim Erlass von Vorschriften zur Produktion erneuerbarer Energien und Energieeffizienz (nach Abs. 3 Bst. d) vorsehen müssen, dass eine Überschreitung von maximal 20 cm bei Abständen (z. B. Gebäude-, Grenz-, Gewässerabstände) nicht mitgezählt wird, sofern das Gebäude beheizt ist und mindestens den Minergiestandard, den MuKEn-Standard oder einen vergleichbaren Baustandard erreicht. Die Überschreitung muss zudem durch Wärmedämmung oder Anlagen zur Nutzung einheimischer erneuerbarer Energien verursacht sein.",
+  "tool_log": [
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_45",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_45",
+      "articles": [
+        "art_45",
+        "art_45_a",
+        "art_45_b"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

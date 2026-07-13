@@ -1,0 +1,243 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r3",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-23-C",
+  "level": "C",
+  "question": "Interpretieren Sie die Regelung in Art. 17 Abs. 4 bezüglich der Kostenüberwälzung beim Zusammenschluss zum Eigenverbrauch auf Mieter und Pächter. Welcher Grundsatz soll damit geschützt werden?",
+  "timestamp": "2026-04-08T15:38:26.095105+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.1818,
+  "precision_art": 0.0909,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_17\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 90546,
+  "input_tokens": 74280,
+  "output_tokens": 6940,
+  "total_duration_s": 158.4,
+  "total_tool_calls": 23,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "732.11",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2005/68",
+      "heading": "Kernenergieverordnung vom 10. Dezember 2004 (KEV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "Energieverordnung vom 1. November 2017 (EnV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/28",
+      "heading": "Energieverordnung vom 7. Dezember 1998 (EnV)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_14",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_15",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_16",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 17 Abs. 4 EnG (SR 730.0) müssen Grundeigentümer die Kosten für die Einführung eines Zusammenschlusses zum Eigenverbrauch (ZEV) selber tragen, sofern diese nicht durch das Netznutzungsentgelt gedeckt sind. Ergänzend legt Art. 16 Abs. 3 EnV (SR 730.01) fest, dass Mietern und Pächtern für den internen Strom und die Verwaltung nicht mehr in Rechnung gestellt werden darf, als sie für den Bezug eines externen Standardstromprodukts bezahlen würden.\", \"untersatz\": \"Bei der Gründung eines ZEV entstehen initiale Aufwendungen für die Installation von Messinfrastruktur und Abrechnungssoftware. Da Art. 17 Abs. 4 EnG eine Überwälzung dieser Einführungskosten explizit untersagt, verbleiben diese beim Vermieter. Im laufenden Betrieb wird die Kostenbelastung der Mieter durch Art. 16 EnV so limitiert, dass die Kosten des ZEV stets unter oder gleichauf mit dem lokalen Grundversorgungstarif liegen müssen. Einsparungen durch günstigere Eigenproduktion müssen zudem gemäss Art. 16 Abs. 3 EnV hälftig an die Mieterschaft weitergegeben werden.\", \"rechtsfolge\": \"Die Einführungskosten des ZEV sind nicht umlagefähig. Der geschützte Grundsatz ist das finanzielle Schlechterstellungsverbot (Kostenneutralität), welches sicherstellt, dass Mieter durch die Teilnahme an ökologischen Eigenverbrauchsmodellen keine ökonomischen Nachteile gegenüber der herkömmlichen Grundversorgung erleiden.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_17\", \"text\": \"Die Grundeigentümer tragen die Kosten für die Einführung des Zusammenschlusses zum Eigenverbrauch selber.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/763\", \"eid\": \"art_16\", \"text\": \"Den Mietern und Pächtern darf für den im Zusammenschluss intern produzierten Strom nicht mehr in Rechnung gestellt werden als die Kosten für das externe Standardprodukt.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 15 EnV\", \"beschreibung\": \"Zulässigkeit des ZEV nur, wenn die Produktionsleistung mindestens 10 % der Anschlussleistung beträgt.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 17 Abs. 3 EnG\", \"beschreibung\": \"Recht der Mieter, bei Gründung des ZEV auf die Teilnahme zu verzichten (Opt-out).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 14 EnV\", \"beschreibung\": \"Örtliche Begrenzung: Eigenverbrauch muss am Ort der Produktion ohne Nutzung des öffentlichen Netzes erfolgen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 3.43
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 1.17
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung"
+      },
+      "cached": false,
+      "result_chars": 474,
+      "duration_s": 2.93
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 1.84
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.56
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_17"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": true,
+      "result_chars": 751,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763/art_16"
+      },
+      "cached": false,
+      "result_chars": 447,
+      "duration_s": 0.24
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 22.09
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 377,
+      "output_tokens": 140,
+      "total_tokens": 1024
+    },
+    "norm_finder": {
+      "input_tokens": 9622,
+      "output_tokens": 743,
+      "total_tokens": 10872
+    },
+    "rule_extractor": {
+      "input_tokens": 8250,
+      "output_tokens": 1608,
+      "total_tokens": 11058
+    },
+    "context_agent": {
+      "input_tokens": 33672,
+      "output_tokens": 1094,
+      "total_tokens": 36073
+    },
+    "scope_agent": {
+      "input_tokens": 17048,
+      "output_tokens": 2529,
+      "total_tokens": 21629
+    },
+    "synthesizer": {
+      "input_tokens": 4059,
+      "output_tokens": 743,
+      "total_tokens": 6701
+    },
+    "evaluator": {
+      "input_tokens": 1252,
+      "output_tokens": 83,
+      "total_tokens": 3189
+    }
+  }
+}

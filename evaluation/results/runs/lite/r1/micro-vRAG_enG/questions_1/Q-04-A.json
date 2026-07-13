@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-04-A",
+  "level": "A",
+  "question": "Welchen maximalen Betrag darf der Netzzuschlag pro Kilowattstunde (kWh) gemäß Art. 35 Abs. 3 betragen?",
+  "timestamp": "2026-04-08T07:35:19.125546+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_35\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 10948,
+  "input_tokens": 10914,
+  "output_tokens": 34,
+  "total_duration_s": 1.315,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "distance": 0.1664
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_1",
+      "distance": 0.2231
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.2234
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.2949
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_2",
+      "distance": 0.2958
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_37_a",
+      "distance": 0.3097
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "distance": 0.311
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_31",
+      "distance": 0.3118
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_39",
+      "distance": 0.3142
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_40",
+      "distance": 0.3147
+    }
+  ],
+  "answer": "Gemäss Artikel 35 Absatz 3 des Energiegesetzes (EnG) beträgt der Netzzuschlag höchstens 2,3 Rappen/kWh.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

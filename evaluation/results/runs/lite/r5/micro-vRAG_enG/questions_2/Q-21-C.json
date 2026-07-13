@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r5",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-21-C",
+  "level": "C",
+  "question": "Vergleichen Sie die Verbrauchsziele für den durchschnittlichen Energieverbrauch und den durchschnittlichen Elektrizitätsverbrauch pro Person bis zum Jahr 2050 im Vergleich zum Jahr 2000. Welche Schlussfolgerung kann hinsichtlich der relativen Sparsamkeit in den beiden Bereichen gezogen werden?",
+  "timestamp": "2026-04-08T13:42:38.838586+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_3\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 13569,
+  "input_tokens": 13295,
+  "output_tokens": 274,
+  "total_duration_s": 2.818,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_3"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_3",
+      "distance": 0.1601
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_1",
+      "distance": 0.2953
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_46_a",
+      "distance": 0.3178
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_2",
+      "distance": 0.3449
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_8",
+      "distance": 0.3451
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_5",
+      "distance": 0.3485
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_1",
+      "distance": 0.3568
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_46",
+      "distance": 0.3592
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_46_b",
+      "distance": 0.3624
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_50",
+      "distance": 0.365
+    }
+  ],
+  "answer": "Basierend auf **Art. 3 des Energiegesetzes (EnG)** lassen sich die Verbrauchsziele für das Jahr 2050 im Vergleich zum Stand im Jahr 2000 wie folgt zusammenfassen:\n\n*   **Durchschnittlicher Energieverbrauch pro Person:** Dieser ist bis zum Jahr 2050 um **53 Prozent** zu senken (Art. 3 Abs. 1).\n*   **Durchschnittlicher Elektrizitätsverbrauch pro Person:** Dieser ist bis zum Jahr 2050 um **5 Prozent** zu senken (Art. 3 Abs. 2).\n\n**Schlussfolgerung hinsichtlich der relativen Sparsamkeit:**\n\nAus den gesetzlich festgelegten Zielwerten lässt sich ableiten, dass der Gesetzgeber für den allgemeinen Energieverbrauch eine deutlich höhere Sparsamkeit bzw. Reduktion fordert als für den Elektrizitätsverbrauch. Während der allgemeine Energieverbrauch pro Person mehr als halbiert werden soll (53 %), ist das Ziel für die Senkung des Elektrizitätsverbrauchs mit 5 % vergleichsweise moderat angesetzt. Dies deutet darauf hin, dass die Effizienzsteigerungen und Einsparungen im Bereich des allgemeinen Energieverbrauchs als wesentlich ambitionierter eingestuft werden als im Bereich der Elektrizität.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

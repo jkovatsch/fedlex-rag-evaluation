@@ -1,0 +1,55 @@
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP2
+  System:     macro-graphRAG
+  Modell:     gemini-3-flash-preview (flash)
+  Datensatz:  enG (30 Fragen)
+  Run-ID:     macro-graphRAG_enG_flash_r1
+════════════════════════════════════════════════════════════
+
+  [1/30] Q-01-A: ⏭ übersprungen (existiert bereits)
+  [2/30] Q-02-A: ⏭ übersprungen (existiert bereits)
+  [3/30] Q-03-A: ⏭ übersprungen (existiert bereits)
+  [4/30] Q-04-A: ⏭ übersprungen (existiert bereits)
+  [5/30] Q-05-A: ⏭ übersprungen (existiert bereits)
+  [6/30] Q-06-A: Ab welcher Grösse werden Windräder vom Bund finanziell unter... ./macro-graphRAG-fedlex/src/agents/planner.py:76: UserWarning: Interactions usage is experimental and may change in future versions.
+  interaction = client.interactions.create(
+⏱️ TIMEOUT: TIMEOUT nach 360s
+  [7/30] Q-07-A: Wie lange bekommen grosse Wasserkraftwerke noch eine finanzi... ✅ 245.0s 244,730tok  recall=1.00 (1/1 Normen)
+  [8/30] Q-08-A: ⏭ übersprungen (existiert bereits)
+  [9/30] Q-09-A: Welche Stromkonsumenten bekommen die bezahlten Netzgebühren ... 💥 ERROR: rule_extractor: Gemini-API hat nach 120s nicht geantwortet
+  [10/30] Q-10-A: ⏭ übersprungen (existiert bereits)
+  [11/30] Q-11-B: Was will die Schweiz mit ihrer Energiepolitik grundsätzlich ... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [12/30] Q-12-B: ⏭ übersprungen (existiert bereits)
+  [13/30] Q-13-B: ⏭ übersprungen (existiert bereits)
+  [14/30] Q-14-B: ⏭ übersprungen (existiert bereits)
+  [15/30] Q-15-B: Was muss ein Stromversorger bezüglich Transparenz und Buchfü... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [16/30] Q-16-B: Unter welchen Voraussetzungen bekommt ein Unternehmen den be... ✅ 268.0s 269,659tok  recall=1.00 (1/1 Normen)
+  [17/30] Q-17-B: Welche Arten von Kraftwerken bekommen keine Einspeisevergütu... ✅ 160.9s 107,965tok  recall=1.00 (1/1 Normen)
+  [18/30] Q-18-B: In welchen drei Ausnahmefällen dürfen trotz des grundsätzlic...   ⚠ Quelle entfernt (eId nicht verifiziert): https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679 / art_18
+⏱️ TIMEOUT: TIMEOUT nach 360s
+  [19/30] Q-19-B: Wie wird der Zuschuss berechnet wenn Ökostrom direkt am Mark... ✅ 207.2s 160,811tok  recall=1.00 (1/1 Normen)
+  [20/30] Q-20-B: Wann müssen Kantone bei Gebäudeabständen eine Ausnahme mache... ✅ 225.8s 160,588tok  recall=1.00 (1/1 Normen)
+  [21/30] Q-21-C: Soll die Schweiz bis 2050 mehr beim Stromverbrauch oder mehr... ✅ 244.0s 200,309tok  recall=1.00 (1/1 Normen)
+  [22/30] Q-22-C: Wie wichtig ist ein grosses Windkraftprojekt gegenüber Natur... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [23/30] Q-23-C: Wie werden Mieter geschützt wenn der Vermieter eine Solaranl... ✅ 175.2s 113,446tok  recall=1.00 (1/1 Normen)
+  [24/30] Q-24-C: Was passiert finanziell wenn ein Kraftwerksbetreiber zuerst ... 💥 ERROR: scope_agent: Gemini-API hat nach 120s nicht geantwortet
+  [25/30] Q-25-C: ⏭ übersprungen (existiert bereits)
+  [26/30] Q-26-C: Können Mieter die bei einem Solarstrom-Zusammenschluss mitma... ✅ 200.2s 152,260tok  recall=1.00 (1/1 Normen)
+  [27/30] Q-27-C: Was passiert wenn jemand mit dem Bau einer Energieanlage anf... ✅ 243.0s 208,307tok  recall=1.00 (1/1 Normen)
+  [28/30] Q-28-C: Was ist der Unterschied zwischen den pauschalen Zuschüssen d... ✅ 255.5s 227,289tok  recall=1.00 (1/1 Normen)
+  [29/30] Q-29-C: ⏭ übersprungen (existiert bereits)
+  [30/30] Q-30-C: Wann muss man bei einem Neubau mit grossem Dach keine Solara... ✅ 328.3s 317,679tok  recall=1.00 (1/1 Normen)
+
+────────────────────────────────────────────────────────────
+  Übersprungen: 12/30 (bereits vorhanden)
+  Normen:     23/30 gefunden (77%)
+  Ø Recall:   0.77
+  Vollst.:    23/30 Fragen alle Normen (77%)
+  Errors:     7/30
+  Ø Tokens:   145,476
+  Ø Latenz:   247.3s
+  Ergebnisse: ./evaluation/results/runs/flash/r1/macro-graphRAG_enG/questions_3
+  CSV:        ./evaluation/results/runs/all_results.csv
+────────────────────────────────────────────────────────────
+

@@ -1,0 +1,66 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-27-C",
+  "level": "C",
+  "question": "Was passiert wenn jemand mit dem Bau einer Energieanlage anfängt bevor er die offizielle Genehmigung für die Fördergelder hat?",
+  "timestamp": "2026-04-08T10:14:05.304485+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_28\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 5015,
+  "input_tokens": 4858,
+  "output_tokens": 157,
+  "total_duration_s": 4.967,
+  "total_tool_calls": 4,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_28"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_28"
+    }
+  ],
+  "answer": "Artikel: Art. 28\neId: art_28\nBegründung: Art. 28 Abs. 2 EnG legt fest, dass Personen, die ohne offizielle Zusicherung oder ohne Bewilligung eines vorzeitigen Baubeginns mit den Arbeiten an einer Anlage beginnen, keinen Investitionsbeitrag erhalten.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Baubeginn",
+      "hits": 5
+    },
+    {
+      "tool": "search_text",
+      "query": "Förderung Beginn",
+      "hits": 0
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_28",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_28",
+      "articles": [
+        "art_28"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

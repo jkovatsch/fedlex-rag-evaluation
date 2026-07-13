@@ -1,0 +1,71 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r2",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-29-C",
+  "level": "C",
+  "question": "Analysieren Sie die Regelungen zur Marktprämie für Grosswasserkraftanlagen: Wer ist Anspruchsberechtigter der Marktprämie, wenn das Risiko nicht gedeckter Gestehungskosten vertraglich von den Betreibern auf die Eigner und von diesen weiter auf Elektrizitätsversorgungsunternehmen übertragen wurde?",
+  "timestamp": "2026-04-08T13:24:41.011728+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_30\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 25059,
+  "input_tokens": 24816,
+  "output_tokens": 243,
+  "total_duration_s": 6.453,
+  "total_tool_calls": 5,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_30"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_30"
+    }
+  ],
+  "answer": "Artikel: Art. 30\neId: art_30\nBegründung: Artikel 30 Absatz 2 des Energiegesetzes regelt explizit die Anspruchsberechtigung bei vertraglicher Übertragung des Risikos nicht gedeckter Gestehungskosten. Wenn Elektrizitätsversorgungsunternehmen aufgrund vertraglicher Verpflichtungen (Bezug zu Gestehungskosten oder ähnlichen Konditionen) das Risiko tragen, steht ihnen anstelle der Eigner die Marktprämie zu, sofern die Eigner diese Risikotragung bestätigen.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Marktprämie Grosswasserkraftanlagen Anspruchsberechtigte",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Marktprämie Grosswasserkraftanlagen",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Marktprämie",
+      "hits": 52
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_30",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_30",
+      "articles": [
+        "art_30"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

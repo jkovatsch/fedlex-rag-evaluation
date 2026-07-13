@@ -1,0 +1,63 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-14-B",
+  "level": "B",
+  "question": "Welche fünf Verwendungszwecke (neben Vollzugskosten) des Netzzuschlags sind im 5., 5a. und 6. Kapitel des Energiegesetzes verankert?",
+  "timestamp": "2026-04-08T10:06:21.954251+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_35\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 319025,
+  "input_tokens": 318585,
+  "output_tokens": 440,
+  "total_duration_s": 18.103,
+  "total_tool_calls": 4,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "answer": "Neben den Vollzugskosten werden gemäss **Art. 35 Abs. 2 EnG** mit dem Netzzuschlag insbesondere die folgenden fünf (und weitere) Verwendungszwecke finanziert, die im 5., 5a. und 6. Kapitel verankert sind:\n\n1. **Investitionsbeiträge** nach dem 5. Kapitel (Art. 35 Abs. 2 Bst. d);\n2. Die **gleitende Marktprämie** nach dem 5a. Kapitel (Art. 35 Abs. 2 Bst. d\\textsuperscript{ter});\n3. Die **Marktprämie für Elektrizität aus Grosswasserkraftanlagen** nach Artikel 30 (6. Kapitel; Art. 35 Abs. 2 Bst. e);\n4. Die **Kosten der wettbewerblichen Ausschreibungen** nach Artikel 32 (6. Kapitel; Art. 35 Abs. 2 Bst. f);\n5. Die **Verluste aus Geothermie-Garantien** nach Artikel 33 (6. Kapitel; Art. 35 Abs. 2 Bst. g).\n\n(Weitere im 6. Kapitel verankerte Zwecke sind die Entschädigung nach Art. 34 sowie die Betriebskostenbeiträge nach Art. 33a).\n\nArtikel: Art. 35\neId: art_35\nBegründung: Dieser Artikel regelt die Erhebung und Verwendung des Netzzuschlags und listet in Absatz 2 explizit die Finanzierung der Massnahmen aus dem 5., 5a. und 6. Kapitel auf.",
+  "tool_log": [
+    {
+      "tool": "get_document_structure",
+      "total_nodes": 780
+    },
+    {
+      "tool": "search_text",
+      "query": "Netzzuschlag Verwendung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Netzzuschlag",
+      "hits": 58
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_35",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

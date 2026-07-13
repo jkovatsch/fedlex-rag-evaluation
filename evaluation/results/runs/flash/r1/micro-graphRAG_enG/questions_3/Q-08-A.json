@@ -1,0 +1,74 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-08-A",
+  "level": "A",
+  "question": "Welche Strafe droht wenn jemand beim Einspeisevergütungssystem falsche Angaben macht?",
+  "timestamp": "2026-04-08T03:14:19.066593+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_70\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 4876,
+  "input_tokens": 4652,
+  "output_tokens": 224,
+  "total_duration_s": 7.555,
+  "total_tool_calls": 5,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_70"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_70"
+    }
+  ],
+  "answer": "Artikel: Art. 70\neId: art_70\nBegründung: Art. 70 Abs. 1 Bst. b EnG legt fest, dass wer vorsätzlich im Rahmen des Einspeisevergütungssystems (Art. 19) unrichtige oder unvollständige Angaben macht, mit einer Busse bis zu 100 000 Franken bestraft wird. Bei Fahrlässigkeit beträgt die Busse bis zu 20 000 Franken (Abs. 2).",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Strafbestimmungen",
+      "hits": 2
+    },
+    {
+      "tool": "search_text",
+      "query": "falsche Angaben",
+      "hits": 0
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_70",
+      "found": true
+    },
+    {
+      "tool": "get_section_articles",
+      "section_eid": "chap_13",
+      "articles": [
+        "art_70",
+        "art_71"
+      ]
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_70",
+      "articles": [
+        "art_70"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

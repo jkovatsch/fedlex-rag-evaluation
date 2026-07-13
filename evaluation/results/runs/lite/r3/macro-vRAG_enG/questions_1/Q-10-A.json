@@ -1,0 +1,403 @@
+{
+  "run_id": "macro-vRAG_enG_lite_r3",
+  "experiment": "EXP2",
+  "system": "macro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-10-A",
+  "level": "A",
+  "question": "Für welche Anlagenkategorien gilt die Pflicht zur Abnahme und Vergütung von Elektrizität durch Netzbetreiber gemäß Art. 15 Abs. 2 nicht?",
+  "timestamp": "2026-04-08T13:30:02.564787+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.1923,
+  "precision_art": 0.0192,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 28769,
+  "input_tokens": 28498,
+  "output_tokens": 271,
+  "total_duration_s": 3.89,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "734.71",
+      "eid": "art_11",
+      "score": 44.34,
+      "n_hits": 14,
+      "mean_dist": 0.3057
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_13e",
+      "score": 44.34,
+      "n_hits": 14,
+      "mean_dist": 0.3057
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_13f",
+      "score": 44.34,
+      "n_hits": 14,
+      "mean_dist": 0.3057
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_15",
+      "score": 44.34,
+      "n_hits": 14,
+      "mean_dist": 0.3057
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_18c",
+      "score": 44.34,
+      "n_hits": 14,
+      "mean_dist": 0.3057
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_18d",
+      "score": 44.34,
+      "n_hits": 14,
+      "mean_dist": 0.3057
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_18f",
+      "score": 44.34,
+      "n_hits": 14,
+      "mean_dist": 0.3057
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_18h",
+      "score": 44.34,
+      "n_hits": 14,
+      "mean_dist": 0.3057
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_2",
+      "score": 44.34,
+      "n_hits": 14,
+      "mean_dist": 0.3057
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_25",
+      "score": 44.34,
+      "n_hits": 14,
+      "mean_dist": 0.3057
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_26",
+      "score": 44.34,
+      "n_hits": 14,
+      "mean_dist": 0.3057
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_3",
+      "score": 44.34,
+      "n_hits": 14,
+      "mean_dist": 0.3057
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_31h",
+      "score": 44.34,
+      "n_hits": 14,
+      "mean_dist": 0.3057
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_31o",
+      "score": 44.34,
+      "n_hits": 14,
+      "mean_dist": 0.3057
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "score": 32.55,
+      "n_hits": 10,
+      "mean_dist": 0.2972
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "score": 32.55,
+      "n_hits": 10,
+      "mean_dist": 0.2972
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "score": 32.55,
+      "n_hits": 10,
+      "mean_dist": 0.2972
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "score": 32.55,
+      "n_hits": 10,
+      "mean_dist": 0.2972
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_20",
+      "score": 32.55,
+      "n_hits": 10,
+      "mean_dist": 0.2972
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "score": 32.55,
+      "n_hits": 10,
+      "mean_dist": 0.2972
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29a",
+      "score": 32.55,
+      "n_hits": 10,
+      "mean_dist": 0.2972
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_71a",
+      "score": 32.55,
+      "n_hits": 10,
+      "mean_dist": 0.2972
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "score": 32.55,
+      "n_hits": 10,
+      "mean_dist": 0.2972
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_73",
+      "score": 32.55,
+      "n_hits": 10,
+      "mean_dist": 0.2972
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_105",
+      "score": 31.19,
+      "n_hits": 10,
+      "mean_dist": 0.3106
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_13",
+      "score": 31.19,
+      "n_hits": 10,
+      "mean_dist": 0.3106
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_14",
+      "score": 31.19,
+      "n_hits": 10,
+      "mean_dist": 0.3106
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_15",
+      "score": 31.19,
+      "n_hits": 10,
+      "mean_dist": 0.3106
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_25b",
+      "score": 31.19,
+      "n_hits": 10,
+      "mean_dist": 0.3106
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_27",
+      "score": 31.19,
+      "n_hits": 10,
+      "mean_dist": 0.3106
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_62",
+      "score": 31.19,
+      "n_hits": 10,
+      "mean_dist": 0.3106
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_9",
+      "score": 31.19,
+      "n_hits": 10,
+      "mean_dist": 0.3106
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_91",
+      "score": 31.19,
+      "n_hits": 10,
+      "mean_dist": 0.3106
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_96a",
+      "score": 31.19,
+      "n_hits": 10,
+      "mean_dist": 0.3106
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_14a",
+      "score": 28.83,
+      "n_hits": 9,
+      "mean_dist": 0.3022
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_15a",
+      "score": 28.83,
+      "n_hits": 9,
+      "mean_dist": 0.3022
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_15b",
+      "score": 28.83,
+      "n_hits": 9,
+      "mean_dist": 0.3022
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_17e",
+      "score": 28.83,
+      "n_hits": 9,
+      "mean_dist": 0.3022
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_24_bis",
+      "score": 28.83,
+      "n_hits": 9,
+      "mean_dist": 0.3022
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_29a",
+      "score": 28.83,
+      "n_hits": 9,
+      "mean_dist": 0.3022
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_3/para_1_dup3",
+      "score": 28.83,
+      "n_hits": 9,
+      "mean_dist": 0.3022
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_3/para_2_dup1",
+      "score": 28.83,
+      "n_hits": 9,
+      "mean_dist": 0.3022
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_3/para_4_dup1",
+      "score": 28.83,
+      "n_hits": 9,
+      "mean_dist": 0.3022
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_13",
+      "score": 28.83,
+      "n_hits": 9,
+      "mean_dist": 0.3022
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_14a",
+      "score": 28.83,
+      "n_hits": 9,
+      "mean_dist": 0.3022
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_15",
+      "score": 28.83,
+      "n_hits": 9,
+      "mean_dist": 0.3022
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_15a",
+      "score": 28.83,
+      "n_hits": 9,
+      "mean_dist": 0.3022
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_15b",
+      "score": 28.83,
+      "n_hits": 9,
+      "mean_dist": 0.3022
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_15c",
+      "score": 28.83,
+      "n_hits": 9,
+      "mean_dist": 0.3022
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_17e",
+      "score": 28.83,
+      "n_hits": 9,
+      "mean_dist": 0.3022
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_4",
+      "score": 28.83,
+      "n_hits": 9,
+      "mean_dist": 0.3022
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_6/para_6",
+      "score": 28.83,
+      "n_hits": 9,
+      "mean_dist": 0.3022
+    }
+  ],
+  "answer": "Gemäss **Art. 15 Abs. 2 des Energiegesetzes (EnG, SR 730.0)** gilt die Pflicht zur Abnahme und Vergütung von Elektrizität durch die Netzbetreiber nur für Anlagen, die eine der folgenden Voraussetzungen erfüllen:\n\n*   Eine Leistung von **höchstens 3 MW**; oder\n*   Eine jährliche Produktion (abzüglich eines allfälligen Eigenverbrauchs) von **höchstens 5000 MWh**.\n\nDaraus folgt im Umkehrschluss, dass die Pflicht zur Abnahme und Vergütung für Anlagen **nicht** gilt, die **beide** der folgenden Kriterien überschreiten:\n1.  Eine Leistung von **mehr als 3 MW**; **und**\n2.  Eine jährliche Produktion (abzüglich Eigenverbrauch) von **mehr als 5000 MWh**.\n\nZudem ist zu beachten, dass gemäss **Art. 15 Abs. 4 EnG** die Abnahme- und Vergütungspflicht nicht anwendbar ist, solange die Produzenten am Einspeisevergütungssystem nach Artikel 19 EnG teilnehmen oder Betriebskostenbeiträge nach Artikel 33a EnG erhalten.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

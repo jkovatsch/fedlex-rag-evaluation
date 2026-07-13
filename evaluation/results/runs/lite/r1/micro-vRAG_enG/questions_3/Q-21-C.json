@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-21-C",
+  "level": "C",
+  "question": "Soll die Schweiz bis 2050 mehr beim Stromverbrauch oder mehr beim Gesamtenergieverbrauch einsparen?",
+  "timestamp": "2026-04-08T07:38:39.685204+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_3\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 14562,
+  "input_tokens": 14383,
+  "output_tokens": 179,
+  "total_duration_s": 2.3,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_3"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_3",
+      "distance": 0.2345
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_1",
+      "distance": 0.2425
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_46_a",
+      "distance": 0.262
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_8",
+      "distance": 0.2763
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_50",
+      "distance": 0.2802
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_5",
+      "distance": 0.2877
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_46",
+      "distance": 0.2954
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_2",
+      "distance": 0.2968
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_8",
+      "distance": 0.3088
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_46_b",
+      "distance": 0.311
+    }
+  ],
+  "answer": "Basierend auf den Verbrauchszeilen in **Art. 3** des Energiegesetzes (EnG) soll die Schweiz bis zum Jahr 2050 beim Gesamtenergieverbrauch deutlich mehr einsparen als beim Elektrizitätsverbrauch:\n\n*   **Gesamtenergieverbrauch:** Dieser ist gegenüber dem Stand im Jahr 2000 bis zum Jahr 2050 um **53 Prozent** zu senken (Art. 3 Abs. 1).\n*   **Elektrizitätsverbrauch:** Dieser ist gegenüber dem Stand im Jahr 2000 bis zum Jahr 2050 um **5 Prozent** zu senken (Art. 3 Abs. 2).\n\nSomit ist das Einsparziel für den Gesamtenergieverbrauch (53 %) wesentlich höher angesetzt als das Ziel für den Elektrizitätsverbrauch (5 %).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,66 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r2",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-18-B",
+  "level": "B",
+  "question": "Für welche drei Fälle gilt der grundsätzliche Ausschluss von neuen Anlagen zur Nutzung erneuerbarer Energien in Biotopen von nationaler Bedeutung nicht?",
+  "timestamp": "2026-04-08T07:59:21.068069+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 11416,
+  "input_tokens": 11199,
+  "output_tokens": 217,
+  "total_duration_s": 8.221,
+  "total_tool_calls": 4,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "answer": "Artikel: Art. 12\neId: art_12\nBegründung: Gemäss Art. 12 Abs. 2bis EnG gilt der Ausschluss von neuen Anlagen zur Nutzung erneuerbarer Energien in Biotopen von nationaler Bedeutung nicht für: a. Auengebiete, die Gletschervorfelder oder alpine Schwemmebenen sind und nach dem 1. Januar 2023 ins Inventar aufgenommen wurden; b. Schwall-Ausleitkraftwerke zur ökologischen Sanierung; c. Fälle, in denen lediglich die Restwasserstrecke im Schutzobjekt liegt.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Biotope von nationaler Bedeutung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Biotope",
+      "hits": 11
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_12",
+      "articles": [
+        "art_12"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_12",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

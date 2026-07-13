@@ -1,0 +1,174 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r2",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-12-B",
+  "level": "B",
+  "question": "kann eine kleine energieanlage auch als wichtig gelten obwol sie klein ist?",
+  "timestamp": "2026-04-08T14:45:53.921143+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6,
+  "precision_art": 0.2,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_13\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 54859,
+  "input_tokens": 50556,
+  "output_tokens": 4303,
+  "total_duration_s": 87.1,
+  "total_tool_calls": 13,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_13"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_13",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 13 Abs. 1 des Energiegesetzes (EnG) vom 30. September 2016 kann der Bundesrat Anlagen zur Nutzung erneuerbarer Energien, welche die Voraussetzungen gemäss Art. 12 Abs. 1 EnG für ein nationales Interesse nicht erfüllen, ausnahmsweise ein nationales Interesse zuerkennen, wenn sie einen zentralen Beitrag zur Erreichung der Ausbaurichtwerte leisten und der Standortkanton einen entsprechenden Antrag stellt.\", \"untersatz\": \"Auch eine kleine Energieanlage, die die regulären Grössenkriterien für ein nationales Interesse nach Art. 12 EnG unterschreitet, kann als wichtig eingestuft werden, sofern sie kumulativ folgende Kriterien erfüllt: 1. Sie leistet einen zentralen Beitrag zur Erreichung der gesetzlichen Ausbaurichtwerte (Art. 13 Abs. 1 lit. a EnG). 2. Der Standortkanton hat einen formellen Antrag auf Zuerkennung gestellt (Art. 13 Abs. 1 lit. b EnG). 3. Bei der Prüfung durch den Bundesrat wird unter Berücksichtigung der Alternativstandorte bestätigt, dass die Anlage trotz ihrer geringen Grösse für das nationale Interesse notwendig ist (Art. 13 Abs. 2 EnG).\", \"rechtsfolge\": \"Die kleine Energieanlage erhält ausnahmsweise das nationale Interesse zuerkannt, womit ihre Realisierung bei Interessenabwägungen als gleichrangig gegenüber anderen nationalen Interessen, insbesondere im Bereich des Natur- und Heimatschutzes, gewichtet wird.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_12\", \"text\": \"Festlegung des nationalen Interesses für Anlagen zur Stromerzeugung aus erneuerbaren Energien.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_13\", \"text\": \"Ausnahmeregelung zur Zuerkennung des nationalen Interesses für Anlagen, die die Kriterien gemäss Art. 12 nicht erfüllen.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 12 Abs. 2 EnG\", \"beschreibung\": \"Ausschluss von Anlagen in Schutzgebieten wie Biotopen von nationaler Bedeutung oder Wasser- und Zugvogelreservaten.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 13 Abs. 2 EnG\", \"beschreibung\": \"Prüfungspflicht für Alternativstandorte durch den Bundesrat.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.36
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.62
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.52
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 2.85
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_12"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_13"
+      },
+      "cached": false,
+      "result_chars": 406,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 18.84
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 342,
+      "output_tokens": 160,
+      "total_tokens": 502
+    },
+    "norm_finder": {
+      "input_tokens": 11642,
+      "output_tokens": 723,
+      "total_tokens": 12365
+    },
+    "rule_extractor": {
+      "input_tokens": 9399,
+      "output_tokens": 1154,
+      "total_tokens": 10553
+    },
+    "context_agent": {
+      "input_tokens": 19118,
+      "output_tokens": 629,
+      "total_tokens": 19747
+    },
+    "scope_agent": {
+      "input_tokens": 6559,
+      "output_tokens": 876,
+      "total_tokens": 7435
+    },
+    "synthesizer": {
+      "input_tokens": 2354,
+      "output_tokens": 668,
+      "total_tokens": 3022
+    },
+    "evaluator": {
+      "input_tokens": 1142,
+      "output_tokens": 93,
+      "total_tokens": 1235
+    }
+  }
+}

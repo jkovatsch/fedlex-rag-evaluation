@@ -1,0 +1,314 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-15-B",
+  "level": "B",
+  "question": "Welche beiden Hauptpflichten hat ein Lieferant, der Endverbraucherinnen und Endverbraucher beliefert, hinsichtlich Herkunftsnachweis/Kennzeichnung und Buchhaltung (Art. 9 Abs. 3)?",
+  "timestamp": "2026-04-08T18:56:53.513235+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.25,
+  "precision_art": 0.0625,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_9\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 140891,
+  "input_tokens": 124746,
+  "output_tokens": 7518,
+  "total_duration_s": 166.5,
+  "total_tool_calls": 32,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_9"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "732.11",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2005/68",
+      "heading": "Kernenergieverordnung vom 10. Dezember 2004 (KEV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "Energieverordnung vom 1. November 2017 (EnV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/28",
+      "heading": "Energieverordnung vom 7. Dezember 1998 (EnV)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_9",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_4",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_1",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_2",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_3",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_5",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_6",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_73",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_79",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 9 Abs. 3 des Energiegesetzes (EnG) vom 30. September 2016 ist ein Akteur, der Endverbraucherinnen und Endverbraucher mit Elektrizität beliefert, zu zwei Hauptpflichten verpflichtet: Erstens zur Führung einer Elektrizitätsbuchhaltung (Bst. a) und zweitens zur Kennzeichnung der gelieferten Elektrizität (Bst. b). Art. 9 Abs. 4 EnG präzisiert, dass die Buchhaltung insbesondere Menge, eingesetzte Energieträger sowie den Produktionsort ausweisen muss und diese Angaben in der Regel durch Herkunftsnachweise (HKN) zu belegen sind. Die technischen Einzelheiten zur Kennzeichnungspflicht werden in Art. 4 der Energieverordnung (EnV) geregelt.\", \"untersatz\": \"Ein Lieferant, der Strom an Endverbraucher abgibt, erfüllt das Tatbestandsmerkmal der Belieferung gemäss Art. 9 Abs. 3 EnG. Damit ist er verpflichtet, eine lückenlose Buchführung über die Herkunft des Stroms (Menge, Träger, Ort) sicherzustellen. Für die Subsumtion der Kennzeichnungspflicht bedeutet dies nach Art. 4 Abs. 1 EnV, dass der Lieferant für jede gelieferte Kilowattstunde Herkunftsnachweise verwenden muss, um die Endverbraucher über die Qualität des Stroms zu informieren.\", \"rechtsfolge\": \"Der Lieferant muss zwingend eine Elektrizitätsbuchhaltung führen und die Stromkennzeichnung (Lieferantenmix) jährlich, spätestens bis Ende Juni des Folgejahres, gegenüber den Endverbrauchern offenlegen. Die Nichterfüllung dieser Pflichten stellt eine Verletzung der energierechtlichen Rahmenbedingungen dar.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_9\", \"text\": \"Lieferanten, die Endverbraucher beliefern, müssen eine Elektrizitätsbuchhaltung führen und die Elektrizität kennzeichnen.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/763\", \"eid\": \"art_4\", \"text\": \"Die Kennzeichnung muss jährlich für jede gelieferte Kilowattstunde erfolgen.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/763\", \"eid\": \"art_1\", \"text\": \"Regelt die Anforderungen an Herkunftsnachweise für die Kennzeichnung.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 4 Abs. 4 EnV\", \"beschreibung\": \"Lieferanten, die weniger als 500 MWh pro Jahr an Endverbraucher liefern, sind von der Pflicht zur Veröffentlichung der Kennzeichnung befreit.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 2 Abs. 2 EnV\", \"beschreibung\": \"Anlagen mit einer Leistung von höchstens 30 kVA sind von der Registrierungspflicht für Herkunftsnachweise ausgenommen, was die Belegpflicht für Kleinstmengen beeinflusst.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 9 Abs. 2 EnG\", \"beschreibung\": \"Herkunftsnachweise für Elektrizität aus Anlagen mit Einspeisevergütung (KEV) dürfen nicht frei gehandelt werden.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.43
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.63
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.56
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung EnV 730.01"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.54
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung"
+      },
+      "cached": false,
+      "result_chars": 474,
+      "duration_s": 1.45
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 0.78
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": true,
+      "result_chars": 751,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_9"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.55
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 22.05
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.57
+    },
+    {
+      "tool": "get_consultations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.8
+    },
+    {
+      "tool": "get_drafts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 6072,
+      "duration_s": 0.49
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.34
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 371,
+      "output_tokens": 152,
+      "total_tokens": 1098
+    },
+    "norm_finder": {
+      "input_tokens": 14075,
+      "output_tokens": 931,
+      "total_tokens": 15852
+    },
+    "rule_extractor": {
+      "input_tokens": 7128,
+      "output_tokens": 1035,
+      "total_tokens": 8980
+    },
+    "context_agent": {
+      "input_tokens": 51052,
+      "output_tokens": 1134,
+      "total_tokens": 53294
+    },
+    "scope_agent": {
+      "input_tokens": 47067,
+      "output_tokens": 3307,
+      "total_tokens": 52257
+    },
+    "synthesizer": {
+      "input_tokens": 3684,
+      "output_tokens": 866,
+      "total_tokens": 6170
+    },
+    "evaluator": {
+      "input_tokens": 1369,
+      "output_tokens": 93,
+      "total_tokens": 3240
+    }
+  }
+}

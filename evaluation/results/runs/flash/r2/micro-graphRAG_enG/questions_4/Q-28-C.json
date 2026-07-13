@@ -1,0 +1,76 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r2",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-28-C",
+  "level": "C",
+  "question": "was ist der unterschied zwischen pauschalen zuschüssen an kantone und direkte förderung von einzelnen energieprojekten?",
+  "timestamp": "2026-04-08T08:13:17.335750+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_51\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 20553,
+  "input_tokens": 20267,
+  "output_tokens": 286,
+  "total_duration_s": 11.607,
+  "total_tool_calls": 6,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_51"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_51"
+    }
+  ],
+  "answer": "Artikel: Art. 51\neId: art_51\nBegründung: Dieser Artikel legt die Grundsätze für die Förderung fest und unterscheidet explizit zwischen jährlichen Globalbeiträgen an die Kantone und Finanzhilfen an Einzelprojekte. Er regelt zudem, dass für Massnahmen im Bereich Energie- und Abwärmenutzung (Art. 50) Einzelprojekte nur in Ausnahmefällen (z. B. bei exemplarischer Bedeutung) direkt gefördert werden, während ansonsten die Förderung über die Kantone (Globalbeiträge) erfolgt. Die Details zu den Globalbeiträgen finden sich ergänzend in Art. 52 und zu den Einzelprojekten in Art. 53.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Zuschüsse Kantone",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Globalbeiträge",
+      "hits": 11
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_51",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_52",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_53",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_51",
+      "articles": [
+        "art_51"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

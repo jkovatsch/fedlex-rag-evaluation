@@ -1,0 +1,101 @@
+{
+  "run_id": "micro-vRAG_cross_law_flash_r2",
+  "experiment": "EXP4",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions.json",
+  "question_id": "D2",
+  "level": "D",
+  "question": "Darf der Netzbetreiber die Kosten für diesen Solarstrom über die Grundversorgungstarife an die Grossbäckerei weiterverrechnen, wenn diese einen jährlichen Stromverbrauch von 150 MWh hat?",
+  "timestamp": "2026-04-08T09:31:14.878465+00:00",
+  "hit": 0,
+  "candidate_match": 1,
+  "norm_distance": 4,
+  "recall": 0.25,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 4,
+  "total_tokens": 18619,
+  "input_tokens": 16347,
+  "output_tokens": 440,
+  "total_duration_s": 15.534,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_6"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_4"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_4"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.2699
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "distance": 0.2701
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "distance": 0.2916
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_31",
+      "distance": 0.2953
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.296
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.3051
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_1",
+      "distance": 0.3081
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "distance": 0.3086
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.3106
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_71_a",
+      "distance": 0.3157
+    }
+  ],
+  "answer": "Basierend auf den zur Verfügung gestellten Gesetzestexten des Energiegesetzes (EnG) lässt sich die Frage wie folgt beantworten:\n\nJa, der Netzbetreiber darf die Kosten für diesen Strom unter bestimmten Voraussetzungen an Endverbraucher weiterverrechnen:\n\n1.  **Grundlage der Verrechnung**: Gemäss **Art. 15 Abs. 3 EnG** können Netzbetreiber die Elektrizität, die sie aufgrund ihrer Abnahme- und Vergütungspflicht (nach Art. 15 Abs. 1–1ter EnG) übernommen haben, ihren **festen Endverbrauchern** nach Artikel 6 des Stromversorgungsgesetzes (StromVG) verrechnen.\n2.  **Tarife in der Grundversorgung**: Ergänzend hält **Art. 31 Abs. 3 EnG** fest, dass Berechtigte, die mit der Grundversorgung betraut sind, die Gestehungskosten der entsprechenden Elektrizitätsmengen in die Tarife der Grundversorgung einrechnen dürfen.\n3.  **Voraussetzung der Endverbrauchereigenschaft**: Die Weiterverrechnung ist gemäss **Art. 15 Abs. 3 EnG** explizit an den Status als «fester Endverbraucher nach Artikel 6 StromVG» gebunden. \n\n**Wichtiger Hinweis:**\nOb eine Grossbäckerei mit einem Jahresverbrauch von **150 MWh** rechtlich als «fester Endverbraucher» gilt oder ob sie aufgrund ihrer Verbrauchsmenge Anspruch auf Netzzugang hat und somit nicht mehr zwingend in der Grundversorgung verbleiben muss, ist im **Stromversorgungsgesetz (StromVG)** geregelt. Da der Text des StromVG nicht Teil der bereitgestellten Unterlagen ist, kann basierend *nur* auf den vorliegenden Texten nicht abschliessend beurteilt werden, ob die Bäckerei unter die Definition in Art. 15 Abs. 3 EnG fällt. Steht sie jedoch in der Grundversorgung, ist die Verrechnung zulässig.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

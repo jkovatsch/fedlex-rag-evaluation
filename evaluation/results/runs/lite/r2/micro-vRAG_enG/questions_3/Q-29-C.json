@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r2",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-29-C",
+  "level": "C",
+  "question": "Wer bekommt die Marktprämie für grosse Wasserkraftwerke wenn das finanzielle Risiko vertraglich vom Betreiber an den Eigentümer und weiter an den Stromversorger weitergegeben wurde?",
+  "timestamp": "2026-04-08T13:26:32.180133+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_30\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 13786,
+  "input_tokens": 13577,
+  "output_tokens": 209,
+  "total_duration_s": 2.501,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_30"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "distance": 0.2221
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.2737
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.3112
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.3172
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_d",
+      "distance": 0.3232
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_a",
+      "distance": 0.3263
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_31",
+      "distance": 0.3322
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_b",
+      "distance": 0.336
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.3363
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "distance": 0.3385
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) ist die Regelung für diesen Fall in **Art. 30 Abs. 2** festgelegt:\n\n*   Wenn das Risiko nicht gedeckter Gestehungskosten nicht vom Betreiber, sondern von dessen **Eigner** getragen wird, steht diesem die Marktprämie zu (sofern der Betreiber die Risikotragung bestätigt).\n*   Wenn das Risiko wiederum nicht vom Eigner, sondern von einem **Elektrizitätsversorgungsunternehmen** getragen wird (weil dieses vertraglich zum Bezug der Elektrizität zu Gestehungskosten oder ähnlichen Konditionen verpflichtet ist), steht die Marktprämie diesem Unternehmen zu (sofern der Eigner die Risikotragung bestätigt).\n\nZusammenfassend: In der von Ihnen beschriebenen Konstellation steht die Marktprämie dem **Elektrizitätsversorgungsunternehmen** zu, sofern die entsprechende Risikotragung durch den Eigner bestätigt wird.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

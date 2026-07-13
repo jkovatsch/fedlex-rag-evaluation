@@ -1,0 +1,66 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r5",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-21-C",
+  "level": "C",
+  "question": "muss die schweiz mer strom oder mer gesamtenergie einsparen bis 2050?",
+  "timestamp": "2026-04-08T10:58:34.036817+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_3\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 25315,
+  "input_tokens": 25117,
+  "output_tokens": 198,
+  "total_duration_s": 7.714,
+  "total_tool_calls": 4,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_3"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_3"
+    }
+  ],
+  "answer": "Artikel: Art. 3\neId: art_3\nBegründung: Gemäss Art. 3 EnG muss die Schweiz den durchschnittlichen Energieverbrauch pro Person bis zum Jahr 2050 um 53 % senken (Abs. 1), während der durchschnittliche Elektrizitätsverbrauch pro Person im gleichen Zeitraum nur um 5 % gesenkt werden muss (Abs. 2), jeweils bezogen auf den Stand im Jahr 2000. Das Einsparziel für die Gesamtenergie ist somit wesentlich höher als das für Strom.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "2050",
+      "hits": 8
+    },
+    {
+      "tool": "search_text",
+      "query": "Verbrauch",
+      "hits": 98
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_3",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_3",
+      "articles": [
+        "art_3"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

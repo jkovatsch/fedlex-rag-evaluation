@@ -1,0 +1,103 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r4",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-20-B",
+  "level": "B",
+  "question": "Wann müssen Kantone bei Gebäudeabständen eine Ausnahme machen für Wärmedämmung oder Solaranlagen?",
+  "timestamp": "2026-04-08T14:15:04.220899+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_45\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 466003,
+  "input_tokens": 465607,
+  "output_tokens": 396,
+  "total_duration_s": 18.002,
+  "total_tool_calls": 12,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_45"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_45"
+    }
+  ],
+  "answer": "Artikel: Art. 45\neId: art_45\nBegründung: Artikel 45 Absatz 4 des Energiegesetzes (EnG) legt fest, dass Kantone bei der Berechnung von Gebäudeabständen (sowie Gebäudehöhe, Baulinien etc.) eine Überschreitung von bis zu 20 cm nicht mitzählen dürfen, wenn diese durch eine Wärmedämmung oder durch Anlagen zur besseren Nutzung einheimischer erneuerbarer Energien verursacht wird. Dies gilt für beheizte Gebäude, die mindestens den Minergiestandard, den Standard der Mustervorschriften der Kantone im Energiebereich (MuKEn) oder einen vergleichbaren Baustandard erreichen.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Gebäudeabstände Wärmedämmung Solaranlagen Kantone",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Gebäudeabstände Solaranlagen",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Wärmedämmung Gebäudeabstände",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Ausnahme Gebäudeabstände",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Solaranlagen Kantone Ausnahme",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Gebäudeabstände",
+      "hits": 0
+    },
+    {
+      "tool": "get_document_structure",
+      "total_nodes": 780
+    },
+    {
+      "tool": "search_text",
+      "query": "Ausnahme Gebäudeabstände Wärmedämmung Solaranlagen",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Solaranlagen Ausnahme",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Wärmedämmung Ausnahme",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Abstände",
+      "hits": 4
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_45",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,109 @@
+{
+  "total_graphrag_results": 2500,
+  "total_errors": 217,
+  "error_rate": 0.0868,
+  "by_system_model": {
+    "macro-graphRAG_flash": {
+      "total": 625,
+      "errors": 164,
+      "rate": 0.2624
+    },
+    "macro-graphRAG_lite": {
+      "total": 625,
+      "errors": 51,
+      "rate": 0.0816
+    },
+    "micro-graphRAG_flash": {
+      "total": 625,
+      "errors": 2,
+      "rate": 0.0032
+    },
+    "micro-graphRAG_lite": {
+      "total": 625,
+      "errors": 0,
+      "rate": 0.0
+    }
+  },
+  "level_effect": {
+    "macro-graphRAG_flash": {
+      "levels": {
+        "A": {
+          "total": 200,
+          "errors": 51,
+          "rate": 0.255
+        },
+        "B": {
+          "total": 200,
+          "errors": 55,
+          "rate": 0.275
+        },
+        "C": {
+          "total": 200,
+          "errors": 56,
+          "rate": 0.28
+        },
+        "D": {
+          "total": 15,
+          "errors": 2,
+          "rate": 0.1333
+        }
+      },
+      "delta_A_C": 0.025000000000000022
+    },
+    "macro-graphRAG_lite": {
+      "levels": {
+        "A": {
+          "total": 200,
+          "errors": 9,
+          "rate": 0.045
+        },
+        "B": {
+          "total": 200,
+          "errors": 15,
+          "rate": 0.075
+        },
+        "C": {
+          "total": 200,
+          "errors": 26,
+          "rate": 0.13
+        },
+        "D": {
+          "total": 15,
+          "errors": 1,
+          "rate": 0.0667
+        }
+      },
+      "delta_A_C": 0.085
+    },
+    "micro-graphRAG_flash": {
+      "levels": {
+        "A": {
+          "total": 200,
+          "errors": 2,
+          "rate": 0.01
+        },
+        "B": {
+          "total": 200,
+          "errors": 0,
+          "rate": 0.0
+        },
+        "C": {
+          "total": 200,
+          "errors": 0,
+          "rate": 0.0
+        },
+        "D": {
+          "total": 15,
+          "errors": 0,
+          "rate": 0.0
+        }
+      },
+      "delta_A_C": -0.01
+    }
+  },
+  "pattern_counts": {
+    "sporadisch": 27,
+    "selten": 24,
+    "häufig": 2
+  }
+}

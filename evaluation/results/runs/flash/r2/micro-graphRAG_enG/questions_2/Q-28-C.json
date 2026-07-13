@@ -1,0 +1,71 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r2",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-28-C",
+  "level": "C",
+  "question": "Was ist der zentrale Unterschied zwischen der Förderung von Massnahmen zur Nutzung erneuerbarer Energien durch den Bund in Form von jährlichen Globalbeiträgen an die Kantone und Finanzhilfen an Einzelprojekte, und unter welchen Bedingungen werden in der Regel Finanzhilfen an Einzelprojekte gewährt?",
+  "timestamp": "2026-04-08T08:01:20.757642+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_51\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 10637,
+  "input_tokens": 10388,
+  "output_tokens": 249,
+  "total_duration_s": 10.728,
+  "total_tool_calls": 5,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_51"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_51"
+    }
+  ],
+  "answer": "Artikel: Art. 51\neId: art_51\nBegründung: Dieser Artikel legt in Absatz 1 fest, dass der Bund Fördermassnahmen (nach Art. 47, 48 und 50) entweder über jährliche Globalbeiträge an die Kantone oder über Finanzhilfen an Einzelprojekte fördern kann. Zudem definiert er die Bedingungen für Finanzhilfen an Einzelprojekte (insbesondere für Massnahmen nach Art. 50): Diese werden nur in Ausnahmefällen gewährt, namentlich wenn das Projekt von exemplarischer Bedeutung ist oder Teil eines Bundesprogramms zur Markteinführung neuer Technologien ist.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Globalbeiträge",
+      "hits": 11
+    },
+    {
+      "tool": "search_text",
+      "query": "Finanzhilfen Einzelprojekte",
+      "hits": 0
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_51",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_51",
+      "articles": [
+        "art_51"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_53",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

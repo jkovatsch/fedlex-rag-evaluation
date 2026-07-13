@@ -1,0 +1,217 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-16-B",
+  "level": "B",
+  "question": "wann bekommt eine firma den strom zuschlag zurück erstatet?",
+  "timestamp": "2026-04-09T00:51:14.236056+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.1667,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_40\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 74486,
+  "input_tokens": 69702,
+  "output_tokens": 4784,
+  "total_duration_s": 104.6,
+  "total_tool_calls": 19,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_40"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "734.7",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_39",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_40",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 39 Abs. 1 und 2 des Energiegesetzes vom 30. September 2016 (EnG) haben stromintensive Unternehmen Anspruch auf Rückerstattung des Netzzuschlags, sofern die Elektrizitätskosten mindestens 5 Prozent ihrer Bruttowertschöpfung ausmachen. Art. 40 EnG regelt die weiteren Voraussetzungen: Abschluss einer Zielvereinbarung zur Steigerung der Energieeffizienz, Berichtspflicht, formelle Antragstellung sowie ein Mindestrückerstattungsbetrag von 20'000 Franken.\", \"untersatz\": \"Die Firma muss kumulativ nachweisen: 1. Eine Stromintensität von mindestens 5 Prozent der Bruttowertschöpfung (Art. 39 EnG). 2. Eine abgeschlossene Zielvereinbarung mit dem Bund (Art. 40 lit. a EnG). 3. Die Erfüllung der Berichtspflicht über Effizienzmassnahmen (Art. 40 lit. b EnG). 4. Ein fristgerechtes Gesuch (Art. 40 lit. c EnG). 5. Einen errechneten Rückerstattungsanspruch von mindestens 20'000 Franken (Art. 40 lit. d EnG).\", \"rechtsfolge\": \"Bei einer Stromintensität von mindestens 10 Prozent der Bruttowertschöpfung erfolgt eine vollständige Rückerstattung des Netzzuschlags (Art. 39 Abs. 1 EnG). Bei einer Stromintensität zwischen 5 und 10 Prozent erfolgt eine anteilsmässige Rückerstattung gemäss Art. 39 Abs. 2 EnG.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_39\", \"text\": \"Anspruchsberechtigung für stromintensive Unternehmen und Berechnungsgrundlagen\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_40\", \"text\": \"Voraussetzungen wie Zielvereinbarung, Berichtspflicht, Gesuch und Mindestbetrag\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 39 Abs. 3 EnG\", \"beschreibung\": \"Ausschluss von Unternehmen, die überwiegend öffentlich-rechtliche Aufgaben wahrnehmen (Ausnahme für Grossforschungsanlagen).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 40 lit. d EnG\", \"beschreibung\": \"Mindestbetrag der Rückerstattung muss 20'000 Franken pro Geschäftsjahr erreichen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.87
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": false,
+      "result_chars": 389,
+      "duration_s": 1.77
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsgesetz"
+      },
+      "cached": false,
+      "result_chars": 201,
+      "duration_s": 1.35
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 803,
+      "duration_s": 0.78
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.39
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.74
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.53
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_39"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_40"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.6
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 341,
+      "output_tokens": 212,
+      "total_tokens": 553
+    },
+    "norm_finder": {
+      "input_tokens": 7950,
+      "output_tokens": 466,
+      "total_tokens": 8416
+    },
+    "rule_extractor": {
+      "input_tokens": 16470,
+      "output_tokens": 1496,
+      "total_tokens": 17966
+    },
+    "context_agent": {
+      "input_tokens": 31739,
+      "output_tokens": 827,
+      "total_tokens": 32566
+    },
+    "scope_agent": {
+      "input_tokens": 9397,
+      "output_tokens": 1004,
+      "total_tokens": 10401
+    },
+    "synthesizer": {
+      "input_tokens": 2646,
+      "output_tokens": 686,
+      "total_tokens": 3332
+    },
+    "evaluator": {
+      "input_tokens": 1159,
+      "output_tokens": 93,
+      "total_tokens": 1252
+    }
+  }
+}

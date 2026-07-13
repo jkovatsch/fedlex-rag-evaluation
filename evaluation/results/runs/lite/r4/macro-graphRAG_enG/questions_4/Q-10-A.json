@@ -1,0 +1,181 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-10-A",
+  "level": "A",
+  "question": "wer muss seinen strom nicht an den netzbetreiber verkaufen?",
+  "timestamp": "2026-04-09T00:40:45.145046+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 1,
+  "recall": 0.0,
+  "precision_law": 0.5,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 48951,
+  "input_tokens": 44254,
+  "output_tokens": 4697,
+  "total_duration_s": 87.8,
+  "total_tool_calls": 15,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "734.7",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 16 Abs. 1 des Energiegesetzes (EnG) vom 30. September 2016 dürfen Betreiber von Energieanlagen die selbst produzierte Energie ganz oder teilweise am Ort der Produktion selbst verbrauchen oder sie am Ort der Produktion an Dritte veräussern. Zudem können sich gemäss Art. 17 Abs. 1 EnG Grundeigentümerinnen und Grundeigentümer sowie Mieter oder Pächter zum Eigenverbrauch zusammenschliessen (ZEV).\", \"untersatz\": \"Die Rechtsfrage betrifft die Befugnis, Strom nicht zwingend in das öffentliche Netz einzuspeisen. Die gesetzliche Regelung in Art. 16 EnG erlaubt es Anlagebetreibern explizit, ihre Energie eigenverantwortlich am Produktionsort zu nutzen oder direkt an Dritte zu verkaufen, anstatt sie dem Netzbetreiber zu überlassen. Diese Befugnis bleibt gemäss Art. 16 Abs. 2 EnG auch dann bestehen, wenn für die Anlage staatliche Fördergelder wie Einmalvergütungen oder Investitionsbeiträge in Anspruch genommen wurden.\", \"rechtsfolge\": \"Der Anlagebetreiber ist nicht verpflichtet, die gesamte erzeugte Energie in das öffentliche Netz einzuspeisen. Er hat das rechtliche Privileg, den produzierten Strom für den Eigenverbrauch zu nutzen oder lokal innerhalb eines Zusammenschlusses (ZEV) oder an Dritte zu veräussern.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_16\", \"text\": \"Eigenverbrauch von selbst produzierter Energie am Ort der Produktion.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_17\", \"text\": \"Zusammenschluss zum Eigenverbrauch (ZEV).\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 17 Abs. 3 EnG\", \"beschreibung\": \"Mieter oder Pächter haben bei Einführung eines ZEV das Recht, sich gegen diesen zu entscheiden und die Grundversorgung durch den lokalen Netzbetreiber zu wählen.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 17 Abs. 4 EnG\", \"beschreibung\": \"Kosten, die durch die Einführung eines ZEV entstehen, dürfen nicht auf Mieter oder Pächter überwälzt werden.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsgesetz"
+      },
+      "cached": false,
+      "result_chars": 201,
+      "duration_s": 1.43
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.44
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 803,
+      "duration_s": 0.65
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_16"
+      },
+      "cached": false,
+      "result_chars": 407,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_17"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.23
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.5
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 340,
+      "output_tokens": 184,
+      "total_tokens": 524
+    },
+    "norm_finder": {
+      "input_tokens": 5463,
+      "output_tokens": 618,
+      "total_tokens": 6081
+    },
+    "rule_extractor": {
+      "input_tokens": 8265,
+      "output_tokens": 1003,
+      "total_tokens": 9268
+    },
+    "context_agent": {
+      "input_tokens": 19008,
+      "output_tokens": 728,
+      "total_tokens": 19736
+    },
+    "scope_agent": {
+      "input_tokens": 7440,
+      "output_tokens": 1443,
+      "total_tokens": 8883
+    },
+    "synthesizer": {
+      "input_tokens": 2638,
+      "output_tokens": 628,
+      "total_tokens": 3266
+    },
+    "evaluator": {
+      "input_tokens": 1100,
+      "output_tokens": 93,
+      "total_tokens": 1193
+    }
+  }
+}

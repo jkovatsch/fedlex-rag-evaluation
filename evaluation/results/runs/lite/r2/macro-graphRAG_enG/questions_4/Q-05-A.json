@@ -1,0 +1,153 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r2",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-05-A",
+  "level": "A",
+  "question": "darf ich meinen eignen solarstrom selber verbrauchen?",
+  "timestamp": "2026-04-08T14:36:28.617377+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.5,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_16\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 58140,
+  "input_tokens": 54005,
+  "output_tokens": 4135,
+  "total_duration_s": 72.9,
+  "total_tool_calls": 11,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_16"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 16 Abs. 1 des Energiegesetzes (EnG) vom 30. September 2016 dürfen Betreiber von Anlagen zur Energieproduktion die produzierte Energie am Ort der Produktion ganz oder teilweise selber verbrauchen oder an Dritte veräussern. Ergänzend regelt Art. 17 Abs. 1 EnG die Möglichkeiten eines Zusammenschlusses zum Eigenverbrauch (ZEV) am Ort der Produktion.\", \"untersatz\": \"Die Rechtsfrage, ob eigener Solarstrom selbst verbraucht werden darf, bejaht die Norm unter der Voraussetzung, dass die Person Betreiber der Anlage ist und der Verbrauch am Ort der Produktion erfolgt. Diese Berechtigung besteht gemäss Art. 16 Abs. 2 EnG auch dann, wenn für die Anlage Förderungen wie eine Einmalvergütung oder eine Einspeisevergütung in Anspruch genommen wurden.\", \"rechtsfolge\": \"Die Betreiber von Anlagen zur Energieproduktion sind gesetzlich berechtigt, den selbst produzierten Solarstrom am Ort der Produktion eigenständig zu verbrauchen. Im Falle eines Zusammenschlusses zum Eigenverbrauch sind spezifische Bestimmungen gemäss Art. 17 EnG einzuhalten, insbesondere bezüglich der Versorgungspflichten und der Wahlrechte von Endverbrauchern.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_16\", \"text\": \"Regelt das Recht auf Eigenverbrauch für Anlagenbetreiber.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_17\", \"text\": \"Regelt den Zusammenschluss zum Eigenverbrauch (ZEV).\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 16 Abs. 1 EnG\", \"beschreibung\": \"Der Eigenverbrauch ist räumlich auf den Ort der Produktion beschränkt.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 17 Abs. 3 EnG\", \"beschreibung\": \"Mieter oder Pächter haben das Wahlrecht, sich gegen einen Zusammenschluss zu entscheiden und in der Grundversorgung zu verbleiben.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 17 Abs. 4 EnG\", \"beschreibung\": \"Kosten für den Zusammenschluss zum Eigenverbrauch dürfen nicht auf Mieter oder Pächter überwälzt werden.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.67
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.67
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.53
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.34
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_16"
+      },
+      "cached": false,
+      "result_chars": 407,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_17"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.23
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 340,
+      "output_tokens": 221,
+      "total_tokens": 561
+    },
+    "norm_finder": {
+      "input_tokens": 6292,
+      "output_tokens": 556,
+      "total_tokens": 6848
+    },
+    "rule_extractor": {
+      "input_tokens": 4210,
+      "output_tokens": 895,
+      "total_tokens": 5105
+    },
+    "context_agent": {
+      "input_tokens": 31644,
+      "output_tokens": 693,
+      "total_tokens": 32337
+    },
+    "scope_agent": {
+      "input_tokens": 7980,
+      "output_tokens": 1030,
+      "total_tokens": 9010
+    },
+    "synthesizer": {
+      "input_tokens": 2420,
+      "output_tokens": 647,
+      "total_tokens": 3067
+    },
+    "evaluator": {
+      "input_tokens": 1119,
+      "output_tokens": 93,
+      "total_tokens": 1212
+    }
+  }
+}

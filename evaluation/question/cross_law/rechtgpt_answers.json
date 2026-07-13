@@ -1,0 +1,89 @@
+{
+  "beschreibung": "RechtGPT-Antworten als Benchmark-Referenz. Gleiche Fragen wie questions.json, Antworten manuell von rechtgpt.ch erhoben (7. April 2026). Dient zum qualitativen Vergleich mit vRAG und graphRAG.",
+  "system": "RechtGPT",
+  "url": "https://rechtgpt.ch",
+  "erhoben": "2026-04-07",
+  "antworten": [
+    {
+      "id": "D3",
+      "frage": "Haben Herr Müller und Frau Meier das Recht auf einen solchen Zusammenschluss, haben sie einen gesetzlichen Anspruch auf die intelligenten Messsysteme und in welcher exakten Frist muss der Netzbetreiber diese zwingend installieren?",
+      "fallbeispiel": "Herr Müller und Frau Meier sind direkte Nachbarn und haben auf ihren Dächern Solaranlagen installiert. Sie schliessen sich zusammen, um den produzierten Strom gemeinsam zu verbrauchen. Sie fordern von ihrem lokalen Netzbetreiber die sofortige Installation von intelligenten Messsystemen (Smart Metern), um ihren Verbrauch korrekt messen zu können. Der Netzbetreiber weigert sich und behauptet, er habe für den Einbau solcher Systeme noch jahrelang Zeit.",
+      "zitierte_normen": [
+        {"norm": "StromVG Art. 17d Abs. 1", "thema": "Lokale Elektrizitätsgemeinschaft (LEG)"},
+        {"norm": "StromVG Art. 17d Abs. 2", "thema": "Voraussetzungen LEG (Netzebene, Netzgebiet, örtliche Nähe)"},
+        {"norm": "StromVV Art. 8a^decies Abs. 1", "thema": "Allgemeine Pflicht Smart Meter"},
+        {"norm": "StromVG Art. 17a^bis Abs. 2", "thema": "Bundesrat-Vorgaben zur Einführung"},
+        {"norm": "StromVG Art. 17a^bis Abs. 3", "thema": "Ausstattungspflicht auf Verlangen"},
+        {"norm": "StromVV Art. 8a^decies Abs. 6", "thema": "3-Monats-Frist"},
+        {"norm": "BVGer A-2372/2021 E. 5.1.2–5.1.3", "thema": "Rollout-Pflicht Rechtsprechung"},
+        {"norm": "BVGer A-484/2024 E. 4.2.1–4.2.2", "thema": "Duldungspflicht Endverbraucher"}
+      ],
+      "bewertung": {
+        "rechtsinstitut": "LEG (Art. 17d StromVG) statt ZEV (Art. 17 EnG)",
+        "rechtsinstitut_korrekt": false,
+        "eng_art_17_gefunden": false,
+        "kernaussage_richtig": true,
+        "frist_3_monate_korrekt": true,
+        "anmerkung": "RechtGPT identifiziert korrekt die 3-Monats-Frist (StromVV Art. 8a^decies Abs. 6) und den Anspruch auf Smart Meter (StromVG Art. 17a^bis Abs. 3). Aber: Es leitet den Zusammenschluss über die LEG (StromVG Art. 17d) statt über den ZEV (EnG Art. 17) her. Zum ZEV schreibt es explizit: 'hierzu liegt in den Quellen nichts Konkretes vor'. Das EnG wird gar nicht zitiert — genau dasselbe Problem wie bei vRAG (EnG nicht im Kontext)."
+      },
+      "ground_truth_vergleich": {
+        "EnG Art. 17 (ZEV-Recht)": "NICHT GEFUNDEN — RechtGPT sagt explizit, zum ZEV liege nichts vor",
+        "StromVG Art. 17a^bis Abs. 3 (Smart-Meter-Anspruch)": "GEFUNDEN ✓",
+        "StromVV Art. 8a^decies Abs. 6 (3-Monats-Frist)": "GEFUNDEN ✓"
+      },
+      "antwort_zusammenfassung": "RechtGPT empfiehlt die lokale Elektrizitätsgemeinschaft (LEG) nach StromVG Art. 17d als Zusammenschlussform. Zum ZEV (EnG Art. 17) findet es explizit nichts. Smart-Meter-Anspruch und 3-Monats-Frist werden korrekt aus StromVG Art. 17a^bis Abs. 3 und StromVV Art. 8a^decies Abs. 6 hergeleitet. Zusätzlich zitiert es Bundesverwaltungsgerichts-Urteile zur Rollout-Pflicht.",
+      "antwort_volltext": "1. Dürfen sich Herr Müller und Frau Meier rechtlich zusammenschliessen?\n\nJa, sie dürfen sich zusammenschliessen – allerdings kommt es darauf an, in welcher Rechtsform der Zusammenschluss erfolgen soll:\n\nEin bloss «privater Zusammenschluss» zweier Nachbarn ohne Einbindung ins eigenständige Mess- und Abrechnungssystem des Netzbetreibers ist zivilrechtlich grundsätzlich möglich, beantwortet aber nicht die stromversorgungsrechtlichen Fragen.\nStromversorgungsrechtlich relevant sind insbesondere:\n- der Zusammenschluss zum Eigenverbrauch (ZEV) (hierzu liegt in den Quellen nichts Konkretes vor), und\n- die lokale Elektrizitätsgemeinschaft nach StromVG Art. 17d.\n\nNach StromVG Art. 17d Abs. 1 können sich Endverbraucher, Erzeuger von Elektrizität aus erneuerbaren Energien und Speicherbetreiber zu einer lokalen Elektrizitätsgemeinschaft zusammenschliessen und innerhalb dieser Gemeinschaft die selbst erzeugte Elektrizität absetzen.\n\n2. Gesetzlicher Anspruch auf intelligente Messsysteme (Smart Meter)\n\nNach StromVV Art. 8adecies Abs. 1 sind für Messwesen und Informationsprozesse bei Endverbrauchern, Erzeugungsanlagen und Speichern grundsätzlich intelligente Messsysteme einzusetzen.\n\nNach StromVV Art. 8adecies Abs. 6: «Verlangt ein Zusammenschluss zum Eigenverbrauch, eine lokale Elektrizitätsgemeinschaft oder ein Speicherbetreiber die Ausstattung mit einem intelligenten Messsystem, so muss der Netzbetreiber dieses innerhalb von drei Monaten installieren.»\n\nStromVG Art. 17abis Abs. 3: Netzbetreiber müssen die Teilnehmer eines Zusammenschlusses zum Eigenverbrauch oder einer lokalen Elektrizitätsgemeinschaft auf Verlangen mit einem intelligenten Messsystem ausstatten.\n\n3. Frist: Innerhalb von drei Monaten (StromVV Art. 8adecies Abs. 6).\n\n4. Ergebnis: Zusammenschluss grundsätzlich zulässig (StromVG Art. 17d), Smart-Meter-Anspruch besteht, 3-Monats-Frist gilt. Behauptung des Netzbetreibers ist nicht haltbar."
+    },
+    {
+      "id": "D1",
+      "frage": "Darf Frau Müller bei der Einführung des ZEV die Teilnahme verweigern (gemäss EnG), und welcher Artikel verpflichtet den lokalen Netzbetreiber, sie in diesem Fall weiterhin zu beliefern (gemäss StromVG)?",
+      "fallbeispiel": "Frau Müller ist Mieterin in einem Mehrfamilienhaus. Ihr Vermieter installiert eine Solaranlage, gründet einen Zusammenschluss zum Eigenverbrauch (ZEV) und verlangt, dass alle Mieter künftig den Solarstrom von ihm beziehen. Frau Müller möchte das nicht und will weiterhin in der Grundversorgung ihres lokalen Elektrizitätswerks bleiben.",
+      "zitierte_normen": [
+        {"norm": "EnG Art. 17 Abs. 3", "thema": "Verweigerungsrecht der Mieter bei Einführung ZEV"},
+        {"norm": "StromVG Art. 6 Abs. 1", "thema": "Grundversorgungspflicht des Verteilnetzbetreibers"},
+        {"norm": "EnV Art. 18 Abs. 6", "thema": "Separate Abrechnung für Nicht-Teilnehmer"}
+      ],
+      "bewertung": {
+        "rechtsinstitut": "ZEV (Art. 17 EnG) — korrekt identifiziert",
+        "rechtsinstitut_korrekt": true,
+        "eng_art_17_gefunden": true,
+        "kernaussage_richtig": true,
+        "grundversorgung_korrekt": true,
+        "anmerkung": "RechtGPT findet beide Ground-Truth-Normen korrekt: EnG Art. 17 Abs. 3 (Verweigerungsrecht) und StromVG Art. 6 Abs. 1 (Grundversorgungspflicht). Zusätzlich wird EnV Art. 18 Abs. 6 (separate Abrechnung) als konkretisierende Norm zitiert. Vollständig korrekte Antwort."
+      },
+      "ground_truth_vergleich": {
+        "EnG Art. 17 Abs. 3 (Verweigerungsrecht Mieter)": "GEFUNDEN ✓",
+        "StromVG Art. 6 Abs. 1 (Grundversorgungspflicht)": "GEFUNDEN ✓"
+      },
+      "antwort_zusammenfassung": "RechtGPT identifiziert korrekt den ZEV nach EnG Art. 17 und das Verweigerungsrecht der Mieterin nach Abs. 3. Die Grundversorgungspflicht wird korrekt aus StromVG Art. 6 Abs. 1 hergeleitet. Zusätzlich wird EnV Art. 18 Abs. 6 (separate Abrechnung für Nicht-Teilnehmer) als konkretisierende Norm zitiert.",
+      "antwort_volltext": "Teilnahme am ZEV verweigern?\n\nJa. Nach dem Energiegesetz haben Mieterinnen bei der Einführung eines Zusammenschlusses zum Eigenverbrauch (ZEV) ausdrücklich das Recht, in der Grundversorgung des Netzbetreibers zu bleiben.\n\nArt. 17 Abs. 3 EnG bestimmt, dass Mieterinnen und Mieter «bei der Einführung des gemeinsamen Eigenverbrauchs […] die Möglichkeit [haben], sich für die Grundversorgung durch den Netzbetreiber nach Artikel 6 oder 7 StromVG zu entscheiden» (EnG Art. 17). Frau Müller darf die Teilnahme am ZEV somit zum Zeitpunkt der Einführung verweigern und stattdessen bei der Grundversorgung des lokalen Elektrizitätswerks bleiben.\n\nPflicht des Netzbetreibers zur weiteren Belieferung\n\nDie Pflicht, sie in der Grundversorgung zu beliefern, ergibt sich aus Art. 6 Abs. 1 StromVG. Dieser verpflichtet den Verteilnetzbetreiber, in seinem Netzgebiet den festen Endverbrauchern «jederzeit die gewünschte Menge an Elektrizität […] zu angemessenen Tarifen» zu liefern (StromVG Art. 6).\n\nKonkretisiert wird dies im ZEV-Kontext zusätzlich dadurch, dass:\n\nArt. 17 Abs. 3 EnG das Recht der Mieter/innen auf Grundversorgung nach Art. 6 oder 7 StromVG ausdrücklich bestätigt (EnG Art. 17);\nArt. 18 Abs. 6 EnV vorsieht, dass der Netzbetreiber den Verbrauch von Endverbrauchern, «die nicht an einem Zusammenschluss zum Eigenverbrauch teilnehmen, separat abzurechnen» hat (EnV Art. 18), was voraussetzt, dass er sie weiterhin beliefert.\n\nZusammengefasst:\nVerweigerungsrecht: EnG Art. 17 Abs. 3\nLieferpflicht der Grundversorgung: StromVG Art. 6 Abs. 1"
+    },
+    {
+      "id": "D2",
+      "frage": "Darf der Netzbetreiber die Kosten für diesen Solarstrom über die Grundversorgungstarife an die Grossbäckerei weiterverrechnen, wenn diese einen jährlichen Stromverbrauch von 150 MWh hat?",
+      "fallbeispiel": "Ein lokaler Stromnetzbetreiber nimmt Strom aus einer privaten Solaranlage ab und vergütet diesen. Er möchte die Kosten über die Grundversorgungstarife an eine lokale Grossbäckerei weiterverrechnen, die einen jährlichen Stromverbrauch von 150 MWh hat.",
+      "zitierte_normen": [
+        {"norm": "EnG Art. 15 Abs. 1–3", "thema": "Abnahmepflicht und Weiterverrechnung an feste Endverbraucher"},
+        {"norm": "StromVG Art. 6 Abs. 2", "thema": "Definition fester Endverbraucher (< 100 MWh)"},
+        {"norm": "StromVG Art. 6 Abs. 5bis lit. d Ziff. 3", "thema": "Einrechnung Vergütungen nach Art. 15 EnG in Grundversorgungstarife"},
+        {"norm": "BGE 142 II 451", "thema": "Abschliessende bundesrechtliche Strompreisregulierung"},
+        {"norm": "LU_KG 7H 21 79 E. 5.5.2/5.6.2", "thema": "Einschränkung der Kostenüberwälzung"}
+      ],
+      "bewertung": {
+        "rechtsinstitut": "Weiterverrechnung Solarstrom an Nicht-feste-Endverbraucher",
+        "rechtsinstitut_korrekt": true,
+        "eng_art_15_gefunden": true,
+        "stromvg_art_6_abs_2_gefunden": true,
+        "kernaussage_richtig": true,
+        "ergebnis_korrekt": true,
+        "anmerkung": "RechtGPT findet beide Ground-Truth-Normen korrekt: EnG Art. 15 Abs. 3 (Weiterverrechnung nur an feste Endverbraucher) und StromVG Art. 6 Abs. 2 (feste Endverbraucher = < 100 MWh). Schlussfolgerung ist korrekt: 150 MWh > 100 MWh, daher kein fester Endverbraucher, keine Weiterverrechnung über Grundversorgungstarife. Zusätzlich werden Art. 6 Abs. 5bis StromVG und Rechtsprechung (BGE 142 II 451, LU_KG) zitiert."
+      },
+      "ground_truth_vergleich": {
+        "EnG Art. 15 Abs. 3 (Weiterverrechnung an feste Endverbraucher)": "GEFUNDEN ✓",
+        "StromVG Art. 6 Abs. 2 (Definition fester Endverbraucher < 100 MWh)": "GEFUNDEN ✓"
+      },
+      "antwort_zusammenfassung": "RechtGPT identifiziert korrekt die Abnahmepflicht (EnG Art. 15), die Beschränkung der Weiterverrechnung auf feste Endverbraucher (Abs. 3), und die 100-MWh-Grenze (StromVG Art. 6 Abs. 2). Schlussfolgerung: Die Bäckerei mit 150 MWh ist kein fester Endverbraucher, daher keine Weiterverrechnung über Grundversorgungstarife. Zusätzlich werden StromVG Art. 6 Abs. 5bis und Bundesgerichtsentscheide zur abschliessenden Strompreisregulierung zitiert.",
+      "antwort_volltext": "Einordnung der Bäckerei\n\nDie lokale Grossbäckerei mit 150 MWh Jahresverbrauch ist kein «fester Endverbraucher» im Sinne der Grundversorgung, weil Art. 6 Abs. 2 StromVG feste Endverbraucher nur bis unter 100 MWh pro Verbrauchsstätte definiert. Damit gehört die Bäckerei zwar zur Grundversorgung, aber nicht zur Kategorie der «festen Endverbraucher» nach Art. 6 Abs. 2 StromVG.\n\nKostenweitergabe von eingespeistem Solarstrom\n\nNach Art. 15 Abs. 1 und 2 EnG besteht für den Netzbetreiber eine Pflicht, Strom aus kleinen erneuerbaren Anlagen abzunehmen und zu vergüten. In Abs. 3 wird ausdrücklich geregelt, dass die nach Abs. 1–1ter übernommene und vergütete Elektrizität «für die Belieferung ihren festen Endverbrauchern nach Artikel 6 StromVG verrechnet» werden kann. Damit ist die explizite gesetzliche Weiterverrechnungsmöglichkeit auf «feste Endverbraucher» beschränkt.\n\nArt. 6 StromVG regelt die Grundversorgungstarife. Er bestimmt, dass in die Grundversorgungstarife für feste Endverbraucher u.a. die Kosten von Abnahmen nach Art. 15 EnG eingerechnet werden dürfen (Art. 6 Abs. 5bis lit. d Ziff. 3 StromVG: «bei Abnahmen nach Artikel 15 EnG: die entsprechende Vergütung»). Diese Norm spricht aber ausdrücklich nur von festen Endverbrauchern und den Endverbrauchern, die auf Netzzugang verzichten, und regelt den Aufbau der Grundversorgungstarife für diese Gruppe.\n\nEine ausdrückliche gesetzliche Grundlage, die es erlauben würde, die Vergütungskosten für eingespeisten Solarstrom über die Grundversorgungstarife an nicht-feste Endverbraucher (über 100 MWh, wie die Bäckerei) weiterzugeben, ist in den vorliegenden Bestimmungen nicht ersichtlich. Die Rechtsprechung hebt zudem hervor, dass die Strompreisregulierung bundesrechtlich abschliessend festlegt, welche Kostenbestandteile in den Strompreis eingerechnet werden dürfen (BGE 142 II 451; LU_KG 7H 21 79, E. 5.5.2 und 5.6.2).\n\nDie dort dargestellte Systematik:\n– erlaubt die Einrechnung von Vergütungen nach Art. 15 EnG ausdrücklich im Rahmen der Grundversorgungstarife für feste Endverbraucher (Art. 6 Abs. 5bis StromVG);\n– unterscheidet klar zwischen festen Endverbrauchern und anderen Endverbrauchern;\n– lässt keine zusätzliche, nicht ausdrücklich gesetzlich gestützte Kostenüberwälzung auf andere Kundengruppen zu.\n\nErgebnis für den konkreten Fall\n\nAuf Basis der genannten Normen:\n\nDie Vergütungspflicht des Netzbetreibers gegenüber der privaten Solaranlage ist klar gegeben (Art. 15 EnG).\nDie Möglichkeit, diese Vergütungskosten über Grundversorgungstarife weiterzugeben, ist vom Gesetz ausdrücklich nur für feste Endverbraucher vorgesehen (Art. 6 StromVG i.V.m. Art. 15 EnG).\nDie Grossbäckerei mit 150 MWh ist kein fester Endverbraucher; eine klare gesetzliche Grundlage, um gerade die Vergütungskosten für Solarstrom über die Grundversorgungstarife an sie weiterzuverrechnen, lässt sich aus den vorliegenden Bestimmungen nicht ableiten.\nDamit spricht die vorliegende Rechtslage eher dagegen, dass der Netzbetreiber die spezifischen Kosten des eingespeisten Solarstroms gezielt über die Grundversorgungstarife an diese Grossbäckerei weiterverrechnen darf."
+    }
+  ]
+}

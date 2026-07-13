@@ -1,0 +1,68 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-15-B",
+  "level": "B",
+  "question": "was muss ein stromversorger seinen kunden sagen und aufschreiben?",
+  "timestamp": "2026-04-08T07:56:26.423702+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_9\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 156453,
+  "input_tokens": 156285,
+  "output_tokens": 168,
+  "total_duration_s": 8.471,
+  "total_tool_calls": 5,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_9"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_9"
+    }
+  ],
+  "answer": "Artikel: Art. 9\neId: art_9\nBegründung: Dieser Artikel regelt die Pflichten von Stromversorgern (Lieferanten von Endverbrauchern) bezüglich der Elektrizitätsbuchhaltung und der Kennzeichnung (Information über Menge, Energieträger und Produktionsort der gelieferten Elektrizität).",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Informationspflicht Stromversorger Kunden",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Transparenz Stromversorger Kunden",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Stromkennzeichnung",
+      "hits": 0
+    },
+    {
+      "tool": "get_document_structure",
+      "total_nodes": 780
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_9",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

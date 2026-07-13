@@ -1,0 +1,676 @@
+{
+  "run_id": "macro-vRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-24-C",
+  "level": "C",
+  "question": "Welche finanzielle Konsequenz ergibt sich für einen Anlagenbetreiber, der sich für die Teilnahme am System der gleitenden Marktprämie entscheidet, nachdem er bereits einen Investitionsbeitrag in Anspruch genommen hatte?",
+  "timestamp": "2026-04-08T13:37:50.202408+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.0989,
+  "precision_art": 0.011,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_29_b\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 47616,
+  "input_tokens": 47332,
+  "output_tokens": 284,
+  "total_duration_s": 2.841,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_29_b"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.03",
+      "eid": "annex_2_1/lvl_u1/lvl_2",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_6_1/lvl_u1/lvl_3",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_6_1/lvl_u1/lvl_4_p0",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_6_1/lvl_u1/lvl_4_p1",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_6_1/lvl_u1/lvl_4_p2",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_6_3/lvl_u1/lvl_4",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_6_3/lvl_u1/lvl_5",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_104",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_107",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_108b",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_24",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_25",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_25b",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_28",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_29",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_a_bis",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_a_decies",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_a_novies",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_a_octies",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_a_quater",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_a_sexies",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_a_ter",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_b_octies",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_b_quater",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_b_quinquies",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_b_septies",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_b_sexies",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_b_undecies",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_c_quinquies",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_c_sexies",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_c_ter",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_d_bis",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_d_octies",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_d_quinquies",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_d_sexies",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_e_bis",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_e_novies",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_e_octies",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_e_quater",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_e_quinquies",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_e_undecies",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30a",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_31",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_34",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_34a",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_46p",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_59",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_63",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_79",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_8",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_83",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_87_z_ter",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_87i",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_96",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_96a",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_96g",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_96j",
+      "score": 168.46,
+      "n_hits": 58,
+      "mean_dist": 0.3343
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_6_1/lvl_u1/lvl_3",
+      "score": 50.06,
+      "n_hits": 17,
+      "mean_dist": 0.3296
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_6_1/lvl_u1/lvl_4_p0",
+      "score": 50.06,
+      "n_hits": 17,
+      "mean_dist": 0.3296
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_6_1/lvl_u1/lvl_4_p1",
+      "score": 50.06,
+      "n_hits": 17,
+      "mean_dist": 0.3296
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_6_3/lvl_u1/lvl_4",
+      "score": 50.06,
+      "n_hits": 17,
+      "mean_dist": 0.3296
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_6_3/lvl_u1/lvl_5",
+      "score": 50.06,
+      "n_hits": 17,
+      "mean_dist": 0.3296
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p0",
+      "score": 50.06,
+      "n_hits": 17,
+      "mean_dist": 0.3296
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p1",
+      "score": 50.06,
+      "n_hits": 17,
+      "mean_dist": 0.3296
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p10",
+      "score": 50.06,
+      "n_hits": 17,
+      "mean_dist": 0.3296
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p11",
+      "score": 50.06,
+      "n_hits": 17,
+      "mean_dist": 0.3296
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p2",
+      "score": 50.06,
+      "n_hits": 17,
+      "mean_dist": 0.3296
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p3",
+      "score": 50.06,
+      "n_hits": 17,
+      "mean_dist": 0.3296
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p4",
+      "score": 50.06,
+      "n_hits": 17,
+      "mean_dist": 0.3296
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p5",
+      "score": 50.06,
+      "n_hits": 17,
+      "mean_dist": 0.3296
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p6",
+      "score": 50.06,
+      "n_hits": 17,
+      "mean_dist": 0.3296
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p7",
+      "score": 50.06,
+      "n_hits": 17,
+      "mean_dist": 0.3296
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p8",
+      "score": 50.06,
+      "n_hits": 17,
+      "mean_dist": 0.3296
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p9",
+      "score": 50.06,
+      "n_hits": 17,
+      "mean_dist": 0.3296
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_25",
+      "score": 25.78,
+      "n_hits": 9,
+      "mean_dist": 0.3391
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29",
+      "score": 25.78,
+      "n_hits": 9,
+      "mean_dist": 0.3391
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29a",
+      "score": 25.78,
+      "n_hits": 9,
+      "mean_dist": 0.3391
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29b",
+      "score": 25.78,
+      "n_hits": 9,
+      "mean_dist": 0.3391
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29c",
+      "score": 25.78,
+      "n_hits": 9,
+      "mean_dist": 0.3391
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29d",
+      "score": 25.78,
+      "n_hits": 9,
+      "mean_dist": 0.3391
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "score": 25.78,
+      "n_hits": 9,
+      "mean_dist": 0.3391
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "score": 25.78,
+      "n_hits": 9,
+      "mean_dist": 0.3391
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_75a",
+      "score": 25.78,
+      "n_hits": 9,
+      "mean_dist": 0.3391
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_29a",
+      "score": 12.6,
+      "n_hits": 4,
+      "mean_dist": 0.3076
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_29b",
+      "score": 12.6,
+      "n_hits": 4,
+      "mean_dist": 0.3076
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_29c",
+      "score": 12.6,
+      "n_hits": 4,
+      "mean_dist": 0.3076
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_29d",
+      "score": 12.6,
+      "n_hits": 4,
+      "mean_dist": 0.3076
+    },
+    {
+      "sr": "RU 2025 830",
+      "eid": "annex_6_1/lvl_u1",
+      "score": 8.56,
+      "n_hits": 3,
+      "mean_dist": 0.3403
+    },
+    {
+      "sr": "RU 2025 830",
+      "eid": "lvl_I_p1",
+      "score": 8.56,
+      "n_hits": 3,
+      "mean_dist": 0.3403
+    },
+    {
+      "sr": "RU 2025 830",
+      "eid": "lvl_I_p2",
+      "score": 8.56,
+      "n_hits": 3,
+      "mean_dist": 0.3403
+    }
+  ],
+  "answer": "Wenn sich ein Anlagenbetreiber für die Teilnahme am System der gleitenden Marktprämie entscheidet, obwohl er bereits einen Investitionsbeitrag in Anspruch genommen hat, ergeben sich folgende finanzielle Konsequenzen:\n\n*   **Rückerstattungspflicht:** Die bereits in Anspruch genommenen Investitionsbeiträge stehen dem Netzzuschlagsfonds zu. Dies bedeutet, dass der Betreiber die erhaltenen Mittel zurückerstatten muss.\n\nDiese Regelung findet sich in den folgenden Rechtstexten:\n\n*   **Art. 29b Abs. 2 EnG (SR 730.0):** „Entscheiden sie sich für die Teilnahme am System der gleitenden Marktprämie, so stehen die bereits in Anspruch genommenen Investitionsbeiträge (Art. 24) dem Netzzuschlagsfonds (Art. 37) zu.“\n*   **Art. 29b Abs. 2 EnFV (Dokument 4, FGA SR BBl 2023 2301):** „Entscheiden sie sich für die Teilnahme am System der gleitenden Marktprämie, so stehen die bereits in Anspruch genommenen Investitionsbeiträge (Art. 24) dem Netzzuschlagsfond (Art. 37) zu.“",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

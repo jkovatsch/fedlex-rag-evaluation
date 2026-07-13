@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r3",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-13-B",
+  "level": "B",
+  "question": "Welche Kriterien (mindestens drei) berücksichtigt der Bundesrat bei der Festlegung der erforderlichen Grösse und Bedeutung von Anlagen nach Art. 12 Abs. 4 (Art. 12 Abs. 5)?",
+  "timestamp": "2026-04-08T13:28:42.003558+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 17479,
+  "input_tokens": 17390,
+  "output_tokens": 89,
+  "total_duration_s": 2.053,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "distance": 0.2238
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29",
+      "distance": 0.2591
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_13",
+      "distance": 0.2705
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2",
+      "distance": 0.2894
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_44",
+      "distance": 0.2928
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_2",
+      "distance": 0.3028
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.3046
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "distance": 0.3055
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5",
+      "distance": 0.307
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_20",
+      "distance": 0.3093
+    }
+  ],
+  "answer": "Gemäss Artikel 12 Absatz 5 des Energiegesetzes (EnG, SR 730.0) berücksichtigt der Bundesrat bei der Festlegung der erforderlichen Grösse und Bedeutung von Anlagen nach Absatz 4 unter anderem folgende Kriterien:\n\n*   Leistung\n*   Produktion\n*   Produktion im Winter\n*   Fähigkeit, zeitlich flexibel und marktorientiert zu produzieren",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

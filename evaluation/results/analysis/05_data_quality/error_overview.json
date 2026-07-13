@@ -1,0 +1,98 @@
+{
+  "total_rows": 4920,
+  "total_errors": 218,
+  "error_rate": 0.0443,
+  "systems": [
+    "macro-graphRAG",
+    "macro-vRAG",
+    "micro-graphRAG",
+    "micro-vRAG"
+  ],
+  "models": [
+    "flash",
+    "lite"
+  ],
+  "runs_per_config": 5,
+  "datasets": [
+    "cross_law",
+    "enG"
+  ],
+  "concentration": {
+    "macro-graphRAG_flash": {
+      "total_errors": 164,
+      "unique_questions_affected": 31,
+      "total_unique_questions": 33,
+      "question_coverage": 0.939,
+      "top_3_offenders": [
+        {
+          "question": "Q-06-A",
+          "count": 16
+        },
+        {
+          "question": "Q-13-B",
+          "count": 11
+        },
+        {
+          "question": "Q-24-C",
+          "count": 10
+        }
+      ],
+      "errors_in_top_3_pct": 0.226
+    },
+    "macro-graphRAG_lite": {
+      "total_errors": 51,
+      "unique_questions_affected": 21,
+      "total_unique_questions": 33,
+      "question_coverage": 0.636,
+      "top_3_offenders": [
+        {
+          "question": "Q-24-C",
+          "count": 13
+        },
+        {
+          "question": "Q-18-B",
+          "count": 8
+        },
+        {
+          "question": "Q-06-A",
+          "count": 4
+        }
+      ],
+      "errors_in_top_3_pct": 0.49
+    },
+    "micro-graphRAG_flash": {
+      "total_errors": 2,
+      "unique_questions_affected": 1,
+      "total_unique_questions": 33,
+      "question_coverage": 0.03,
+      "top_3_offenders": [
+        {
+          "question": "Q-10-A",
+          "count": 2
+        }
+      ],
+      "errors_in_top_3_pct": 1.0
+    },
+    "micro-vRAG_flash": {
+      "total_errors": 1,
+      "unique_questions_affected": 1,
+      "total_unique_questions": 33,
+      "question_coverage": 0.03,
+      "top_3_offenders": [
+        {
+          "question": "Q-18-B",
+          "count": 1
+        }
+      ],
+      "errors_in_top_3_pct": 1.0
+    }
+  },
+  "error_types": {
+    "agent_timeout_context_agent": 12,
+    "agent_timeout_planner": 6,
+    "agent_timeout_rule_extractor": 16,
+    "agent_timeout_scope_agent": 8,
+    "api_deadline": 1,
+    "pipeline_timeout": 175
+  }
+}

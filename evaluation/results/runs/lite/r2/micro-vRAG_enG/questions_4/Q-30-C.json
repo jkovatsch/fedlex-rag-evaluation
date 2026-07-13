@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r2",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-30-C",
+  "level": "C",
+  "question": "wann muss man bei einem neubau keine solaranlage aufs dach machen obwol man eigentlich müsste?",
+  "timestamp": "2026-04-08T13:28:13.453509+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_45_a\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 18600,
+  "input_tokens": 18329,
+  "output_tokens": 271,
+  "total_duration_s": 2.47,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_45_a"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_45_a",
+      "distance": 0.222
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45_b",
+      "distance": 0.281
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_28",
+      "distance": 0.3232
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_2",
+      "distance": 0.3364
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_8",
+      "distance": 0.343
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "distance": 0.3434
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_25",
+      "distance": 0.3452
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_71_a",
+      "distance": 0.3452
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_25_a",
+      "distance": 0.3478
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.3506
+    }
+  ],
+  "answer": "Gemäss Art. 45a des Energiegesetzes (EnG) sind die Kantone dafür zuständig, Ausnahmen von der Pflicht zur Erstellung einer Solaranlage bei Neubauten mit einer anrechenbaren Gebäudefläche von mehr als 300 m² zu regeln.\n\nEine Ausnahme von der Solarpflicht kann gemäss **Art. 45a Abs. 2 EnG** insbesondere dann gewährt werden, wenn das Erstellen einer Solaranlage:\n\n*   **a.** anderen öffentlich-rechtlichen Vorschriften widerspricht;\n*   **b.** technisch nicht möglich ist; oder\n*   **c.** wirtschaftlich unverhältnismässig ist.\n\nZudem sind gemäss **Art. 45a Abs. 4 EnG** Kantone von der Umsetzung dieser Pflicht befreit, wenn sie bereits bis zum 1. Januar 2023 Anforderungen zur Eigenstromerzeugung bei Neubauten gemäss MuKEn 2014 Teil E oder weitergehende Anforderungen eingeführt haben.\n\n*Hinweis: Bis zum Inkrafttreten der entsprechenden kantonalen Gesetzesbestimmungen regeln die Kantonsregierungen diese Ausnahmen auf Verordnungsstufe (Art. 45a Abs. 3 EnG).*",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

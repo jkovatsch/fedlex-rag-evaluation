@@ -1,0 +1,314 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-30-C",
+  "level": "C",
+  "question": "Unter welchen drei Umständen können die Kantone Ausnahmen von der Pflicht zur Erstellung einer Solaranlage bei neuen Gebäuden mit mehr als 300 m² anrechenbarer Gebäudefläche vorsehen?",
+  "timestamp": "2026-04-09T04:48:48.936006+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5714,
+  "precision_art": 0.1429,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_45_a\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 182308,
+  "input_tokens": 171881,
+  "output_tokens": 10427,
+  "total_duration_s": 252.9,
+  "total_tool_calls": 52,
+  "loops": 2,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_45_a"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_45",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_44a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45_a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 45a Abs. 2 des Energiegesetzes vom 30. September 2016 (EnG, SR 730.0) können die Kantone in ihrer Gesetzgebung Ausnahmen von der Pflicht zur Erstellung einer Solaranlage bei neuen Gebäuden mit einer anrechenbaren Gebäudefläche von mehr als 300 m² vorsehen, sofern die Installation technisch nicht möglich, wirtschaftlich unverhältnismässig oder aufgrund anderer öffentlich-rechtlicher Vorschriften (insbesondere Denkmalschutz oder Ortsbildschutz) nicht zulässig ist.\", \"untersatz\": \"Die Rechtsfrage betrifft die kantonalen Ausnahmeregelungen zur Solarpflicht gemäss Art. 45a EnG. Diese Bestimmung erlaubt den Kantonen, die generelle Pflicht zur Solarenergienutzung bei Neubauten (ab 300 m² anrechenbarer Gebäudefläche) zu lockern oder aufzuheben, wenn spezifische Hindernisse vorliegen, die eine Umsetzung verhindern oder unzumutbar machen.\", \"rechtsfolge\": \"Die Kantone sind befugt, in ihrer Gesetzgebung Ausnahmen von der Solarpflicht für Neubauten zu definieren, sofern die Fälle der technischen Unmöglichkeit, der wirtschaftlichen Unverhältnismässigkeit oder des Widerspruchs zu anderen öffentlich-rechtlichen Vorschriften (z.B. Denkmalschutz) vorliegen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_45_a\", \"text\": \"Regelung der Solarpflicht bei Neubauten und die Befugnis der Kantone für Ausnahmen.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 45a Abs. 4 EnG\", \"beschreibung\": \"Befreiung von der Umsetzung der bundesrechtlichen Regelung für Kantone, die bereits vor dem 1. Januar 2023 gleichwertige oder weitergehende Anforderungen an die Eigenstromerzeugung eingeführt haben.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.55
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.13
+    },
+    {
+      "tool": "explore_triples",
+      "arguments": {
+        "uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 723,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_45"
+      },
+      "cached": false,
+      "result_chars": 448,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.52
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz Solarpflicht Neubauten"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.38
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_45/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.12
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 17.39
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.45
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz Änderung Solaranlage Gebäude Pflicht"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.43
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz Solarpflicht Neubauten"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsgesetz"
+      },
+      "cached": false,
+      "result_chars": 201,
+      "duration_s": 1.55
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.3
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.72
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Bundesgesetz über eine sichere Stromversorgung mit erneuerbaren Energien"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.37
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 1069,
+      "output_tokens": 383,
+      "total_tokens": 1452
+    },
+    "norm_finder": {
+      "input_tokens": 11259,
+      "output_tokens": 893,
+      "total_tokens": 12152
+    },
+    "rule_extractor": {
+      "input_tokens": 75767,
+      "output_tokens": 3803,
+      "total_tokens": 79570
+    },
+    "context_agent": {
+      "input_tokens": 35618,
+      "output_tokens": 1400,
+      "total_tokens": 37018
+    },
+    "scope_agent": {
+      "input_tokens": 41454,
+      "output_tokens": 2488,
+      "total_tokens": 43942
+    },
+    "synthesizer": {
+      "input_tokens": 4735,
+      "output_tokens": 969,
+      "total_tokens": 5704
+    },
+    "evaluator": {
+      "input_tokens": 1979,
+      "output_tokens": 491,
+      "total_tokens": 2470
+    }
+  }
+}

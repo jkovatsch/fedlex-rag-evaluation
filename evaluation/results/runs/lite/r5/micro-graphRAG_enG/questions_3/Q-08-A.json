@@ -1,0 +1,64 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r5",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-08-A",
+  "level": "A",
+  "question": "Welche Strafe droht wenn jemand beim Einspeisevergütungssystem falsche Angaben macht?",
+  "timestamp": "2026-04-08T14:33:24.408789+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_70\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 6349,
+  "input_tokens": 6141,
+  "output_tokens": 208,
+  "total_duration_s": 5.631,
+  "total_tool_calls": 4,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_70"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_70"
+    }
+  ],
+  "answer": "Artikel: Art. 70\neId: art_70\nBegründung: Artikel 70 Absatz 1 Buchstabe b des Energiegesetzes (EnG) legt fest, dass mit einer Busse bis zu 100 000 Franken bestraft wird, wer im Rahmen des Einspeisevergütungssystems vorsätzlich unrichtige oder unvollständige Angaben macht. Bei fahrlässiger Begehung beträgt die Strafe gemäss Absatz 2 bis zu 20 000 Franken.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "falsche Angaben Einspeisevergütung Strafe",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Strafbestimmungen Einspeisevergütung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Strafbestimmungen",
+      "hits": 2
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_70",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

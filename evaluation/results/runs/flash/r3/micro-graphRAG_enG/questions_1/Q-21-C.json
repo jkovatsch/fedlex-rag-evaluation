@@ -1,0 +1,56 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r3",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-21-C",
+  "level": "C",
+  "question": "Vergleichen Sie die Verbrauchsziele für den durchschnittlichen Energieverbrauch und den durchschnittlichen Elektrizitätsverbrauch pro Person bis zum Jahr 2050 im Vergleich zum Jahr 2000 (Art. 3). Welche Schlussfolgerung kann hinsichtlich der relativen Sparsamkeit in den beiden Bereichen gezogen werden?",
+  "timestamp": "2026-04-08T08:21:18.591182+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_3\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 2836,
+  "input_tokens": 2601,
+  "output_tokens": 235,
+  "total_duration_s": 5.739,
+  "total_tool_calls": 2,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_3"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_3"
+    }
+  ],
+  "answer": "Artikel: Art. 3\neId: art_3\nBegründung: Gemäss Art. 3 Abs. 1 EnG soll der durchschnittliche Energieverbrauch pro Person bis 2050 um 53 % gegenüber dem Jahr 2000 gesenkt werden. Im Gegensatz dazu sieht Art. 3 Abs. 2 EnG für den durchschnittlichen Elektrizitätsverbrauch lediglich eine Senkung um 5 % bis zum Jahr 2050 vor. Daraus lässt sich schliessen, dass im Bereich des allgemeinen Energieverbrauchs (der auch fossile Energieträger für Wärme und Mobilität umfasst) eine wesentlich höhere relative Sparsamkeit bzw. Effizienzsteigerung gefordert ist als beim Strom, da Letzterer im Zuge der Dekarbonisierung (z. B. durch Wärmepumpen und Elektromobilität) eine wichtigere Rolle einnimmt.",
+  "tool_log": [
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_3",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_3",
+      "articles": [
+        "art_3"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

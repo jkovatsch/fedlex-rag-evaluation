@@ -1,0 +1,73 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-30-C",
+  "level": "C",
+  "question": "Unter welchen drei Umständen können die Kantone Ausnahmen von der Pflicht zur Erstellung einer Solaranlage bei neuen Gebäuden mit mehr als 300 m² anrechenbarer Gebäudefläche vorsehen?",
+  "timestamp": "2026-04-08T10:09:06.074589+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_45_a\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 13562,
+  "input_tokens": 13343,
+  "output_tokens": 219,
+  "total_duration_s": 8.303,
+  "total_tool_calls": 5,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_45_a"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_45_a"
+    }
+  ],
+  "answer": "Artikel: Art. 45a\neId: art_45_a\nBegründung: Gemäss Art. 45a Abs. 2 EnG regeln die Kantone Ausnahmen von der Solaranlagenpflicht bei neuen Gebäuden mit mehr als 300 m² anrechenbarer Gebäudefläche, insbesondere wenn die Erstellung einer Solaranlage: a) anderen öffentlich-rechtlichen Vorschriften widerspricht, b) technisch nicht möglich ist oder c) wirtschaftlich unverhältnismässig ist.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "300 m2",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Solaranlage neue Gebäude",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Solaranlage",
+      "hits": 15
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_45_a",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_45",
+      "articles": [
+        "art_45",
+        "art_45_a",
+        "art_45_b"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

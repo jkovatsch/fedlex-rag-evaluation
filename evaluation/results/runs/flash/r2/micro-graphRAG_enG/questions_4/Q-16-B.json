@@ -1,0 +1,88 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r2",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-16-B",
+  "level": "B",
+  "question": "wann bekommt eine firma den strom zuschlag zurück erstatet?",
+  "timestamp": "2026-04-08T08:11:12.128727+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 1,
+  "recall": 0.0,
+  "precision_law": 1.0,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 51329,
+  "input_tokens": 51011,
+  "output_tokens": 318,
+  "total_duration_s": 16.68,
+  "total_tool_calls": 8,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_40"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_39"
+    }
+  ],
+  "answer": "Artikel: Art. 39\neId: art_39\nBegründung: Dieser Artikel regelt die Anspruchsberechtigung für die Rückerstattung des Netzzuschlags. Eine Firma (Endverbraucher) erhält den Zuschlag vollumfänglich zurück, wenn die Elektrizitätskosten mindestens 10 % der Bruttowertschöpfung ausmachen, und teilweise, wenn sie zwischen 5 % und 10 % liegen. Die weiteren formellen Voraussetzungen (wie Zielvereinbarung und Mindestbetrag von 20'000 CHF) sind in Art. 40 EnG ergänzt.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Stromzuschlag Rückerstattung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Netzzuschlag Rückerstattung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Netzzuschlag",
+      "hits": 58
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_39",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_40",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_39",
+      "articles": [
+        "art_39"
+      ]
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_40",
+      "articles": [
+        "art_40"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_42",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

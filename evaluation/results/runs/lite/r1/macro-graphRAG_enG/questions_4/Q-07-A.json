@@ -1,0 +1,174 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r1",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-07-A",
+  "level": "A",
+  "question": "bis wan bekommen grosse wasserkraftwerke noch förderung?",
+  "timestamp": "2026-04-08T10:52:37.975985+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6,
+  "precision_art": 0.2,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_38\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 81328,
+  "input_tokens": 76461,
+  "output_tokens": 4867,
+  "total_duration_s": 92.5,
+  "total_tool_calls": 16,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_38"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_38",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Artikel 30 Absatz 1 des Energiegesetzes vom 30. September 2016 (EnG) haben Grosswasserkraftanlagen mit einer installierten Leistung von mehr als 10 MW Anspruch auf eine Marktprämie zur Deckung der Gestehungskosten. Artikel 38 Absatz 2 EnG legt hierzu fest, dass ab dem 1. Januar des sechsten Jahres nach Inkrafttreten dieses Gesetzes (1. Januar 2023) keine Marktprämien nach Artikel 30 mehr ausgerichtet werden können.\", \"untersatz\": \"Die Förderung für Grosswasserkraftanlagen durch die Marktprämie ist an die Bedingung geknüpft, dass die Anlage eine Leistung von über 10 MW aufweist und die Gestehungskosten die Marktpreise übersteigen. Diese Förderung war zeitlich befristet. Da das Energiegesetz am 1. Januar 2017 in Kraft trat, endete die Berechtigung für die Ausrichtung der Marktprämie gemäss der gesetzlichen Übergangsregelung mit Ablauf des 31. Dezember 2022.\", \"rechtsfolge\": \"Seit dem 1. Januar 2023 besteht für Grosswasserkraftanlagen kein Anspruch mehr auf die Ausrichtung einer Marktprämie gemäss Artikel 30 EnG.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_30\", \"text\": \"Anspruch auf Marktprämie für Grosswasserkraftanlagen.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_38\", \"text\": \"Zeitliche Befristung der Marktprämie bis zum 1. Januar des sechsten Jahres nach Inkrafttreten.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 30 Abs. 1 EnG\", \"beschreibung\": \"Anforderung einer installierten Leistung von mehr als 10 MW.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 38 Abs. 2 EnG\", \"beschreibung\": \"Zeitliche Befristung: Keine Auszahlung von Marktprämien mehr ab 1. Januar 2023.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.52
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.44
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.89
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.43
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_30"
+      },
+      "cached": false,
+      "result_chars": 145,
+      "duration_s": 0.28
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_38"
+      },
+      "cached": false,
+      "result_chars": 407,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 339,
+      "output_tokens": 165,
+      "total_tokens": 504
+    },
+    "norm_finder": {
+      "input_tokens": 6453,
+      "output_tokens": 457,
+      "total_tokens": 6910
+    },
+    "rule_extractor": {
+      "input_tokens": 24386,
+      "output_tokens": 1405,
+      "total_tokens": 25791
+    },
+    "context_agent": {
+      "input_tokens": 31644,
+      "output_tokens": 852,
+      "total_tokens": 32496
+    },
+    "scope_agent": {
+      "input_tokens": 9800,
+      "output_tokens": 1295,
+      "total_tokens": 11095
+    },
+    "synthesizer": {
+      "input_tokens": 2768,
+      "output_tokens": 600,
+      "total_tokens": 3368
+    },
+    "evaluator": {
+      "input_tokens": 1071,
+      "output_tokens": 93,
+      "total_tokens": 1164
+    }
+  }
+}

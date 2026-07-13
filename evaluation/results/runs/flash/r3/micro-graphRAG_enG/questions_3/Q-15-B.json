@@ -1,0 +1,86 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r3",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-15-B",
+  "level": "B",
+  "question": "Was muss ein Stromversorger bezüglich Transparenz und Buchführung gegenüber seinen Kunden einhalten?",
+  "timestamp": "2026-04-08T09:47:09.449763+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_9\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 38979,
+  "input_tokens": 38723,
+  "output_tokens": 256,
+  "total_duration_s": 13.078,
+  "total_tool_calls": 8,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_9"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_9"
+    }
+  ],
+  "answer": "Artikel: Art. 9\neId: art_9\nBegründung: Dieser Artikel regelt explizit die Pflichten von Stromlieferanten gegenüber Endverbrauchern in Bezug auf Transparenz und Buchführung. Gemäss Absatz 3 müssen Lieferanten eine Elektrizitätsbuchhaltung führen (Buchführung) und ihre Kunden über die Menge, die eingesetzten Energieträger sowie den Produktionsort des gelieferten Stroms informieren (Kennzeichnung/Transparenz).",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Transparenz",
+      "hits": 5
+    },
+    {
+      "tool": "search_text",
+      "query": "Buchführung",
+      "hits": 0
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_59",
+      "found": true
+    },
+    {
+      "tool": "search_text",
+      "query": "Rechnung",
+      "hits": 36
+    },
+    {
+      "tool": "search_text",
+      "query": "Kennzeichnung",
+      "hits": 11
+    },
+    {
+      "tool": "search_text",
+      "query": "Herkunftsnachweis",
+      "hits": 23
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_9",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_9",
+      "articles": [
+        "art_9"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

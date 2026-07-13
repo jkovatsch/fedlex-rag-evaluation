@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-24-C",
+  "level": "C",
+  "question": "Was passiert finanziell wenn ein Kraftwerksbetreiber zuerst einen Investitionszuschuss bekommen hat und dann zur gleitenden Marktprämie wechselt?",
+  "timestamp": "2026-04-08T07:38:48.085304+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_29_b\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 16901,
+  "input_tokens": 16775,
+  "output_tokens": 126,
+  "total_duration_s": 1.847,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_29_b"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_29_b",
+      "distance": 0.2086
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.2797
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.2885
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.2997
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "distance": 0.3019
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_75_a",
+      "distance": 0.3136
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_d",
+      "distance": 0.3142
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_a",
+      "distance": 0.3146
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.3166
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_c",
+      "distance": 0.3185
+    }
+  ],
+  "answer": "Wenn ein Betreiber einer Anlage, der sowohl Anspruch auf die gleitende Marktprämie als auch auf einen Investitionsbeitrag hat, sich für die Teilnahme am System der gleitenden Marktprämie entscheidet, hat dies finanzielle Konsequenzen für bereits erhaltene Leistungen:\n\nDie bereits in Anspruch genommenen Investitionsbeiträge (gemäss Art. 24) stehen in diesem Fall dem Netzzuschlagsfonds (Art. 37) zu.\n\nDies ist in **Art. 29b Absatz 2** des Energiegesetzes (EnG) geregelt.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

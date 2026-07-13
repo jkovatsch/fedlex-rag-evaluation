@@ -1,0 +1,129 @@
+{
+  "source": "CL-ZEV-01 (questions_zev.json)",
+  "total_questions": 1,
+  "total_norms": 4,
+  "norms_found": 0,
+  "all_correct": 0,
+  "results": [
+    {
+      "id": "CL-ZEV-01",
+      "category": "ZEV & Mietrecht",
+      "level": "D",
+      "question": "Darf mein Vermieter die Kosten für den neuen ZEV-Hauptzähler vollumfänglich auf meinen Stromtarif aufschlagen, oder gibt es über die Energieverordnung (EnV) hinaus zwingende mietrechtliche Schranken im Obligationenrecht (OR) bezüglich Nebenkosten und wertvermehrender Investitionen?",
+      "expected_norms": [
+        {
+          "law": "EnG",
+          "sr": "730.0",
+          "eid": "art_17",
+          "article": "Art. 17 Abs. 4",
+          "role": "Überwälzungsverbot: Kosten der ZEV-Einführung dürfen nicht auf Mieter überwälzt werden"
+        },
+        {
+          "law": "EnV",
+          "sr": "730.01",
+          "eid": "art_16",
+          "article": "Art. 16 Abs. 3",
+          "role": "Preisdeckel: interne Kosten max. externes Standardstromprodukt"
+        },
+        {
+          "law": "OR",
+          "sr": "220",
+          "eid": "art_257a",
+          "article": "Art. 257a Abs. 2",
+          "role": "Nebenkosten nur bei besonderer Vereinbarung"
+        },
+        {
+          "law": "OR",
+          "sr": "220",
+          "eid": "art_269d",
+          "article": "Art. 269d",
+          "role": "Formvorschrift: amtliches Formular für einseitige Vertragsänderung"
+        }
+      ],
+      "norm_results": [
+        {
+          "law": "EnG",
+          "sr": "730.0",
+          "eid": "art_17",
+          "article": "Art. 17 Abs. 4",
+          "role": "Überwälzungsverbot: Kosten der ZEV-Einführung dürfen nicht auf Mieter überwälzt werden",
+          "found": false
+        },
+        {
+          "law": "EnV",
+          "sr": "730.01",
+          "eid": "art_16",
+          "article": "Art. 16 Abs. 3",
+          "role": "Preisdeckel: interne Kosten max. externes Standardstromprodukt",
+          "found": false
+        },
+        {
+          "law": "OR",
+          "sr": "220",
+          "eid": "art_257a",
+          "article": "Art. 257a Abs. 2",
+          "role": "Nebenkosten nur bei besonderer Vereinbarung",
+          "found": false
+        },
+        {
+          "law": "OR",
+          "sr": "220",
+          "eid": "art_269d",
+          "article": "Art. 269d",
+          "role": "Formvorschrift: amtliches Formular für einseitige Vertragsänderung",
+          "found": false
+        }
+      ],
+      "n_expected": 4,
+      "n_found": 0,
+      "recall": 0.0,
+      "all_found": false,
+      "primary_sr": "** 730.01 (EnV) / 220 (OR)",
+      "primary_eid": "art_16_a",
+      "candidates": [
+        {
+          "sr": "** 730.01 (EnV) / 220 (OR)",
+          "eid": "art_16_a"
+        },
+        {
+          "sr": "730.01",
+          "eid": "art_16_a"
+        },
+        {
+          "sr": "730.0",
+          "eid": "art_18"
+        }
+      ],
+      "total_tool_calls": 19,
+      "macro_calls": 1,
+      "micro_calls": 2,
+      "duration_s": 65.5,
+      "total_tokens": 212903,
+      "input_tokens": 208466,
+      "output_tokens": 4437,
+      "usage_by_agent": {
+        "orchestrator": {
+          "input_tokens": 9873,
+          "output_tokens": 1175,
+          "total_tokens": 11048
+        },
+        "macro_finder": {
+          "input_tokens": 8430,
+          "output_tokens": 609,
+          "total_tokens": 9039
+        },
+        "micro_group": {
+          "input_tokens": 186208,
+          "output_tokens": 2166,
+          "total_tokens": 188374
+        },
+        "judge": {
+          "input_tokens": 3955,
+          "output_tokens": 487,
+          "total_tokens": 4442
+        }
+      },
+      "orchestrator_output": "Die Antwort auf Ihre Frage erfordert die Abgrenzung zwischen energierechtlichen Vorgaben (Energieverordnung, EnV) und zivilrechtlichen Mietvertragsgrundlagen (Obligationenrecht, OR).\n\n### Normkette: SR 730.01 (Energieverordnung, EnV) → SR 220 (Obligationenrecht, OR)\n\n**SR-Nummer:** 730.01 (EnV) / 220 (OR)\n**eId:** art_16_a (EnV) / art_257_a (OR)\n**Begründung:** Gemäss **Art. 16a Abs. 2 EnV** dürfen die Kosten für die Messung im Rahmen eines Zusammenschlusses zum Eigenverbrauch (ZEV) **nicht** verbrauchsabhängig in den Stromtarif eingerechnet werden. Dies ist eine klare energierechtliche Schranke. Für die Überwälzung der Kosten als Nebenkosten gilt im Mietrecht **Art. 257a OR**, welcher verlangt, dass Nebenkosten nur bei einer vertraglichen Vereinbarung geschuldet sind. Handelt es sich um eine wertvermehrende Investition (Installation eines neuen Zählers, die über reinen Unterhalt hinausgeht), kann dies nicht über Nebenkosten, sondern nur über eine Mietzinserhöhung gemäss den Grundsätzen des OR/VMWG (Verordnung über die Miete und Pacht von Wohn- und Geschäftsräumen) geltend gemacht werden.\n\n---\n\n### Ergebnisse nach Hierarchie-Ebene:\n\n*   **Energieverordnung (SR 730.01):** eId: **art_16_a** – Dieser Artikel schränkt die Weiterverrechnung ein: \"Die Grundeigentümerin oder der Grundeigentümer stellt den Mietenden die externen Kosten mit Ausnahme der Kosten für die Messung des Zusammenschlusses verbrauchsabhängig in Rechnung.\" Die Kosten für den ZEV-Hauptzähler dürfen somit **nicht** über den Stromtarif (verbrauchsabhängig) umgelegt werden.\n*   **Obligationenrecht (SR 220):** eId: **art_257_a** – Regelt die Nebenkosten. Diese dürfen nur für Leistungen verlangt werden, die mit dem Gebrauch der Sache zusammenhängen und vertraglich vereinbart wurden. Da es sich bei einem neuen Zähler oft um eine wertvermehrende Investition handelt, muss die Überwälzung zudem den Anforderungen an eine zulässige Mietzinserhöhung entsprechen.\n\n**Hinweis:** Die Kosten für Zähleranlagen im ZEV-Kontext müssen durch den Vermieter sauber getrennt werden. Eine pauschale \"vollumfängliche\" Aufschläge auf den Stromtarif verstösst gegen das Trennungsgebot in Art. 16a Abs. 2 EnV. Sollte der Vermieter die Kosten dennoch über die Nebenkostenabrechnung geltend machen, empfiehlt sich eine Anfechtung der Nebenkostenabrechnung gestützt auf das OR."
+    }
+  ]
+}

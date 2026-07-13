@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r2",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-02-A",
+  "level": "A",
+  "question": "Welche Behörde erstellt die methodischen Grundlagen zur Unterstützung der Kantone bei der Festlegung von Gebieten für erneuerbare Energien (Art. 11 Abs. 2)?",
+  "timestamp": "2026-04-08T13:22:33.353512+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_11\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 21493,
+  "input_tokens": 21423,
+  "output_tokens": 70,
+  "total_duration_s": 1.793,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_11"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_11",
+      "distance": 0.1908
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_2",
+      "distance": 0.2279
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2",
+      "distance": 0.2351
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_9/sec_1",
+      "distance": 0.2636
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_10",
+      "distance": 0.264
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_9",
+      "distance": 0.2645
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_14_a",
+      "distance": 0.2675
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_49",
+      "distance": 0.2705
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_8",
+      "distance": 0.2755
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_47",
+      "distance": 0.2799
+    }
+  ],
+  "answer": "Gemäss Art. 11 Abs. 2 des Energiegesetzes (EnG) werden die methodischen Grundlagen zur Unterstützung der Kantone durch das **Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK)** erarbeitet. Das UVEK bezieht dabei die anderen betroffenen Departemente angemessen ein.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

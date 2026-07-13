@@ -1,0 +1,186 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r3",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-28-C",
+  "level": "C",
+  "question": "was ist der unterschied zwischen pauschalen zuschüssen an kantone und direkte förderung von einzelnen energieprojekten?",
+  "timestamp": "2026-04-08T20:21:54.702504+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.75,
+  "precision_art": 0.125,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_51\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 53582,
+  "input_tokens": 48371,
+  "output_tokens": 5211,
+  "total_duration_s": 96.9,
+  "total_tool_calls": 15,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_51"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_34",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_36",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_51",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_52",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Die finanzielle Unterstützung von Energieprojekten regelt das Energiegesetz vom 30. September 2016 (EnG). Art. 51 Abs. 1 EnG sieht die direkte Gewährung von Finanzhilfen an Projektträger für Massnahmen in den Bereichen Information, Beratung, Aus- und Weiterbildung sowie Energie- und Abwärmenutzung vor. Demgegenüber regelt Art. 52 EnG die Ausrichtung von Globalbeiträgen an Kantone, sofern diese über ein entsprechendes Förderprogramm verfügen.\", \"untersatz\": \"Die Unterscheidung erfolgt primär über den Empfänger und die Voraussetzungen der Zuwendung. Globalbeiträge (Art. 52 EnG) werden ausschliesslich an Kantone für ihre eigenen Förderprogramme vergeben, wobei die Höhe von der kantonalen Wirksamkeit und dem bereitgestellten Eigenkredit abhängt. Im Gegensatz dazu sind direkte Finanzhilfen an Einzelprojektträger (Art. 51 EnG) als Ausnahmefall konzipiert, insbesondere für Projekte mit exemplarischer Bedeutung oder zur Markteinführung neuer Technologien.\", \"rechtsfolge\": \"Während Kantone für ihre Programme pauschale Beiträge erhalten, die an die Höhe ihrer eigenen Kredite gebunden sind, werden Einzelprojektträger im Ausnahmefall direkt durch den Bund gefördert, sofern sie spezifische Kriterien (exemplarische Bedeutung oder technologische Markteinführung) erfüllen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_51\", \"text\": \"Finanzhilfen des Bundes für Einzelprojekte als Ausnahmefall.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_52\", \"text\": \"Globalbeiträge des Bundes an Kantone für Förderprogramme.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 51 Abs. 1 EnG\", \"beschreibung\": \"Finanzhilfen für Einzelprojekte sind auf Ausnahmefälle beschränkt (exemplarische Bedeutung oder Bundesprogramm zur Markteinführung).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 52 Abs. 1 EnG\", \"beschreibung\": \"Globalbeiträge dürfen den vom Kanton bewilligten Kredit nicht übersteigen.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 52 Abs. 3 EnG\", \"beschreibung\": \"Zweckbindung: Mindestens 50 Prozent der Beiträge für Energie- und Abwärmenutzung müssen in Massnahmen Privater fliessen; zudem GEAK-Pflicht für Gebäudemassnahmen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.84
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.51
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.56
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_51"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.39
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_52"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.21
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 30.68
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 354,
+      "output_tokens": 177,
+      "total_tokens": 531
+    },
+    "norm_finder": {
+      "input_tokens": 6477,
+      "output_tokens": 513,
+      "total_tokens": 6990
+    },
+    "rule_extractor": {
+      "input_tokens": 13058,
+      "output_tokens": 1875,
+      "total_tokens": 14933
+    },
+    "context_agent": {
+      "input_tokens": 18989,
+      "output_tokens": 721,
+      "total_tokens": 19710
+    },
+    "scope_agent": {
+      "input_tokens": 5206,
+      "output_tokens": 1139,
+      "total_tokens": 6345
+    },
+    "synthesizer": {
+      "input_tokens": 3108,
+      "output_tokens": 693,
+      "total_tokens": 3801
+    },
+    "evaluator": {
+      "input_tokens": 1179,
+      "output_tokens": 93,
+      "total_tokens": 1272
+    }
+  }
+}

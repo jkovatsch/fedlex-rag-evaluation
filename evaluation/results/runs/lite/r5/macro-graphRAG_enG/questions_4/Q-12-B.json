@@ -1,0 +1,174 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-12-B",
+  "level": "B",
+  "question": "kann eine kleine energieanlage auch als wichtig gelten obwol sie klein ist?",
+  "timestamp": "2026-04-09T04:58:54.667765+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6,
+  "precision_art": 0.2,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_13\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 51955,
+  "input_tokens": 47921,
+  "output_tokens": 4034,
+  "total_duration_s": 85.2,
+  "total_tool_calls": 12,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_13"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_13",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Nach Art. 13 Abs. 1 des Energiegesetzes (EnG) vom 30. September 2016 (SR 730.0) kann der Bundesrat Anlagen zur Nutzung erneuerbarer Energien oder Pumpspeicherkraftwerke, die die Kriterien für eine Bedeutung von nationalem Interesse gemäss Art. 12 EnG nicht erfüllen, dennoch ein solches Interesse zuerkennen, sofern sie einen zentralen Beitrag zur Erreichung der Ausbaurichtwerte leisten und der Standortkanton einen entsprechenden Antrag stellt.\", \"untersatz\": \"Eine kleine Energieanlage, die die regulären Grössenkriterien für ein nationales Interesse (Art. 12 EnG) verfehlt, kann im Rahmen einer Ausnahmeprüfung als von nationalem Interesse eingestuft werden. Hierfür muss die Anlage kumulativ zwei Tatbestandsmerkmale erfüllen: Erstens muss sie einen zentralen Beitrag zur Erreichung der gesetzlichen Ausbaurichtwerte leisten (Art. 13 Abs. 1 lit. a EnG). Zweitens muss der Standortkanton beim Bundesrat förmlich beantragen, dass der Anlage ein nationales Interesse zuerkannt wird (Art. 13 Abs. 1 lit. b EnG). Dabei hat der Bundesrat gemäss Art. 13 Abs. 2 EnG zwingend zu prüfen, ob Alternativstandorte verfügbar sind.\", \"rechtsfolge\": \"Bei positiver Beurteilung durch den Bundesrat gilt die kleine Energieanlage im Rahmen der Interessenabwägung als von nationalem Interesse, was ihr bei Zielkonflikten ein höheres Gewicht verleiht.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_12\", \"text\": \"Festlegung der Kriterien für Anlagen von nationalem Interesse.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_13\", \"text\": \"Ausnahmeregelung für Anlagen, die die Kriterien nach Art. 12 nicht erfüllen.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 13 Abs. 1 EnG\", \"beschreibung\": \"Beschränkung auf Anlagen zur Nutzung erneuerbarer Energien oder Pumpspeicherkraftwerke.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 13 Abs. 2 EnG\", \"beschreibung\": \"Prüfungspflicht bezüglich der Verfügbarkeit von Alternativstandorten als Ausschlusskriterium.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.54
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.38
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.5
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 1.92
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_12"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_13"
+      },
+      "cached": false,
+      "result_chars": 406,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 14.92
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 342,
+      "output_tokens": 169,
+      "total_tokens": 511
+    },
+    "norm_finder": {
+      "input_tokens": 11656,
+      "output_tokens": 578,
+      "total_tokens": 12234
+    },
+    "rule_extractor": {
+      "input_tokens": 9255,
+      "output_tokens": 1067,
+      "total_tokens": 10322
+    },
+    "context_agent": {
+      "input_tokens": 18883,
+      "output_tokens": 730,
+      "total_tokens": 19613
+    },
+    "scope_agent": {
+      "input_tokens": 4276,
+      "output_tokens": 741,
+      "total_tokens": 5017
+    },
+    "synthesizer": {
+      "input_tokens": 2379,
+      "output_tokens": 656,
+      "total_tokens": 3035
+    },
+    "evaluator": {
+      "input_tokens": 1130,
+      "output_tokens": 93,
+      "total_tokens": 1223
+    }
+  }
+}

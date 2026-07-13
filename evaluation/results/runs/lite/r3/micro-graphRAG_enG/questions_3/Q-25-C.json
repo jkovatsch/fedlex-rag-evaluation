@@ -1,0 +1,64 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r3",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-25-C",
+  "level": "C",
+  "question": "Was ist der Unterschied zwischen der normalen Pflicht Strom abzunehmen und dem Einspeisevergütungssystem?",
+  "timestamp": "2026-04-08T13:55:52.011176+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 19356,
+  "input_tokens": 19115,
+  "output_tokens": 241,
+  "total_duration_s": 5.731,
+  "total_tool_calls": 4,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "answer": "Artikel: Art. 15\neId: art_15\nBegründung: Art. 15 regelt die allgemeine Abnahme- und Vergütungspflicht der Netzbetreiber für Strom aus erneuerbaren Energien (bis zu einer bestimmten Anlagengrösse). Absatz 4 stellt klar, dass diese allgemeine Pflicht nicht anwendbar ist, wenn der Produzent stattdessen am Einspeisevergütungssystem (nach Art. 19) teilnimmt oder Betriebskostenbeiträge erhält. Das Einspeisevergütungssystem ist somit ein spezifisches Förderinstrument, das die allgemeine Abnahme- und Vergütungspflicht für die Dauer der Teilnahme ersetzt.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Abnahmepflicht Einspeisevergütung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Abnahmepflicht Strom",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Einspeisevergütung",
+      "hits": 59
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_15",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

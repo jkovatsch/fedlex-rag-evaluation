@@ -1,0 +1,56 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r2",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-08-A",
+  "level": "A",
+  "question": "Wie hoch ist die maximale Busse für vorsätzliche Übertretungen (z.B. falsche Angaben im Rahmen des Einspeisevergütungssystems) gemäß Art. 70 Abs. 1?",
+  "timestamp": "2026-04-08T07:52:16.977865+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_70\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 2947,
+  "input_tokens": 2787,
+  "output_tokens": 160,
+  "total_duration_s": 3.792,
+  "total_tool_calls": 2,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_70"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_70"
+    }
+  ],
+  "answer": "Artikel: Art. 70\neId: art_70\nBegründung: Gemäss Art. 70 Abs. 1 EnG wird mit einer Busse bis zu 100'000 Franken bestraft, wer vorsätzlich unrichtige oder unvollständige Angaben macht, unter anderem im Rahmen des Einspeisevergütungssystems (Bst. b). bei fahrlässiger Begehung beträgt die Busse bis zu 20'000 Franken (Abs. 2).",
+  "tool_log": [
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_70",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_70",
+      "articles": [
+        "art_70"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

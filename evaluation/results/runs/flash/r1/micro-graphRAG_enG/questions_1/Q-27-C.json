@@ -1,0 +1,131 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-27-C",
+  "level": "C",
+  "question": "Erklären Sie die Regelung zur Abgrenzung von Projekten bei der Förderung erneuerbarer Energien. Welche Konsequenz droht einem Investor, der mit dem Bau beginnt, bevor die zuständige Behörde die Zusicherung erteilt hat, und welcher Vorgang ist zur Vermeidung dieses Risikos vorgesehen?",
+  "timestamp": "2026-04-08T04:29:10.466699+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_28\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 84033,
+  "input_tokens": 83356,
+  "output_tokens": 677,
+  "total_duration_s": 41.849,
+  "total_tool_calls": 15,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_28"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_28"
+    }
+  ],
+  "answer": "Die Regelung zur Abgrenzung von Projekten und zum Baubeginn im Rahmen der Investitionsbeiträge für erneuerbare Energien findet sich in **Art. 28 EnG**.\n\n**Erläuterung:**\n*   **Regelung zur Abgrenzung/Baubeginn:** Gemäss Art. 28 Abs. 1 EnG darf ein Investor mit den Bau-, Erweiterungs- oder Erneuerungsarbeiten an einer Anlage erst beginnen, nachdem das Bundesamt für Energie (BFE) eine **Zusicherung** für den Investitionsbeitrag abgegeben hat. Die \"Abgrenzung\" bezieht sich hierbei auf den sachlichen Umfang des Projekts (Bau, Erweiterung oder Erneuerung), für den die Förderung beansprucht wird.\n*   **Konsequenz:** Wer mit den Arbeiten beginnt, bevor die Zusicherung vorliegt (und keine Ausnahmebewilligung hat), verliert den Anspruch auf den Investitionsbeitrag vollständig (**Art. 28 Abs. 2 EnG**).\n*   **Vermeidung des Risikos:** Um dieses Risiko zu vermeiden, muss der Investor entweder die formelle Zusicherung des BFE abwarten oder vorab eine **Bewilligung eines früheren Baubeginns** beim BFE einholen (Art. 28 Abs. 1 Satz 2 EnG).\n\nArtikel: Art. 28\neId: art_28\nBegründung: Dieser Artikel regelt explizit die zeitlichen Bedingungen für den Baubeginn im Verhältnis zur behördlichen Zusicherung, nennt die Sanktion (Ausschluss von der Förderung) und sieht das Instrument der Bewilligung eines vorzeitigen Baubeginns zur Risikominimierung vor.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Abgrenzung",
+      "hits": 5
+    },
+    {
+      "tool": "search_text",
+      "query": "Baubeginn",
+      "hits": 5
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_28",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_28",
+      "articles": [
+        "art_28"
+      ]
+    },
+    {
+      "tool": "search_text",
+      "query": "Abgrenzung von Projekten",
+      "hits": 0
+    },
+    {
+      "tool": "get_section_articles",
+      "section_eid": "chap_5",
+      "articles": [
+        "art_24",
+        "art_25",
+        "art_25_a",
+        "art_26",
+        "art_27",
+        "art_27_a",
+        "art_27_b",
+        "art_28",
+        "art_29"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_29",
+      "found": true
+    },
+    {
+      "tool": "search_text",
+      "query": "Projekt Abgrenzung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Zusicherung Baubeginn",
+      "hits": 0
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_24",
+      "found": true
+    },
+    {
+      "tool": "search_text",
+      "query": "Abgrenzung",
+      "hits": 5
+    },
+    {
+      "tool": "search_text",
+      "query": "Zusammenfassung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Zusicherung",
+      "hits": 5
+    },
+    {
+      "tool": "search_text",
+      "query": "Projekt",
+      "hits": 48
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_25",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

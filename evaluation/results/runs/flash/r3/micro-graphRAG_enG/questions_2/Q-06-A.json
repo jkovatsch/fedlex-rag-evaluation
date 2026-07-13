@@ -1,0 +1,73 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r3",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-06-A",
+  "level": "A",
+  "question": "Welche Mindestleistung müssen neue Windenergieanlagen haben, um einen Investitionsbeitrag beanspruchen zu können?",
+  "timestamp": "2026-04-08T09:38:31.020735+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_27_a\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 29358,
+  "input_tokens": 29176,
+  "output_tokens": 182,
+  "total_duration_s": 7.755,
+  "total_tool_calls": 5,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_27_a"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_27_a"
+    }
+  ],
+  "answer": "Artikel: Art. 27a\neId: art_27_a\nBegründung: Gemäss Art. 27a Abs. 1 des Energiegesetzes (EnG) kann für die Erstellung neuer Windenergieanlagen ein Investitionsbeitrag in Anspruch genommen werden, sofern diese eine Leistung von mindestens 2 MW aufweisen.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Investitionsbeitrag Windenergie",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Investitionsbeitrag",
+      "hits": 46
+    },
+    {
+      "tool": "search_text",
+      "query": "Windenergieanlage",
+      "hits": 27
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_27",
+      "articles": [
+        "art_27",
+        "art_27_a",
+        "art_27_b"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_27_a",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,71 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-11-B",
+  "level": "B",
+  "question": "Was will die Schweiz mit ihrer Energiepolitik grundsätzlich erreichen?",
+  "timestamp": "2026-04-08T03:15:05.677260+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_1\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 18054,
+  "input_tokens": 17859,
+  "output_tokens": 195,
+  "total_duration_s": 15.324,
+  "total_tool_calls": 5,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_1"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_1"
+    }
+  ],
+  "answer": "Artikel: Art. 1\neId: art_1\nBegründung: Dieser Artikel definiert den Zweck des Gesetzes und damit die grundlegenden Ziele der Schweizer Energiepolitik: eine ausreichende, breit gefächerte, sichere, wirtschaftliche und umweltverträgliche Energieversorgung, die sparsame und effiziente Energienutzung sowie den Übergang zu einer Versorgung auf Basis erneuerbarer Energien.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Zweck",
+      "hits": 18
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_1",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_1",
+      "articles": [
+        "art_1"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_2",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_3",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

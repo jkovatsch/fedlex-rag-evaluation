@@ -1,0 +1,64 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r5",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-29-C",
+  "level": "C",
+  "question": "wer kriegt die marktpremie für grosse wasserkraftwerke wenn das risiko weiter gegeben wurde?",
+  "timestamp": "2026-04-08T14:42:49.768768+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_30\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 17182,
+  "input_tokens": 16955,
+  "output_tokens": 227,
+  "total_duration_s": 6.189,
+  "total_tool_calls": 4,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_30"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_30"
+    }
+  ],
+  "answer": "Artikel: Art. 30\neId: art_30\nBegründung: Artikel 30 Absatz 2 regelt explizit, wer anstelle der Betreiber die Marktprämie erhält, wenn das Risiko der nicht gedeckten Gestehungskosten weitergegeben wurde. Wenn die Eigner das Risiko tragen, steht ihnen die Prämie zu (sofern die Betreiber dies bestätigen). Wenn Elektrizitätsversorgungsunternehmen das Risiko tragen (aufgrund vertraglicher Verpflichtungen zum Bezug zu Gestehungskosten), steht diesen Unternehmen die Prämie zu (sofern die Eigner dies bestätigen).",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Marktprämie Wasserkraftwerk Risiko",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Marktprämie Wasserkraftwerke",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Marktprämie",
+      "hits": 52
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_30",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

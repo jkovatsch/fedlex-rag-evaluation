@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-26-C",
+  "level": "C",
+  "question": "können mieter die bei einem solar zusammenschluss mitmachen wider zurück zum normalen stromanbieter?",
+  "timestamp": "2026-04-08T01:59:42.928598+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_17\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 14495,
+  "input_tokens": 13647,
+  "output_tokens": 323,
+  "total_duration_s": 6.339,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "distance": 0.2639
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_18",
+      "distance": 0.326
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.3378
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_b",
+      "distance": 0.3541
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_75",
+      "distance": 0.3579
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.3592
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_20",
+      "distance": 0.3645
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_14",
+      "distance": 0.3711
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.3738
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.3763
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG, SR 730.0) gilt für Mieterinnen und Mieter in Bezug auf einen Zusammenschluss zum Eigenverbrauch (ZEV) Folgendes:\n\n*   **Bei Einführung des Zusammenschlusses:** Mieter haben das Recht, sich bei der Einführung des gemeinsamen Eigenverbrauchs gegen die Teilnahme und für die Grundversorgung durch den lokalen Netzbetreiber zu entscheiden (**Art. 17 Abs. 3 EnG**).\n*   **Nachträglicher Rückkehr zur Grundversorgung:** Ein Mieter, der am Zusammenschluss teilnimmt, kann den Anspruch auf die Grundversorgung durch den Netzbetreiber zu einem späteren Zeitpunkt **nur dann** wieder geltend machen, wenn die Grundeigentümerin oder der Grundeigentümer ihren Pflichten zur Versorgung der Beteiligten nicht nachkommt (**Art. 17 Abs. 3 EnG** in Verbindung mit **Art. 17 Abs. 2 EnG**).\n*   **Netzzugang:** Die Mieter behalten grundsätzlich ihren Anspruch auf Netzzugang nach Artikel 13 des Stromversorgungsgesetzes (StromVG) (**Art. 17 Abs. 3 EnG**).\n\n**Zusammenfassend:** Ein einfacher Wechsel zurück zum normalen Stromanbieter (Grundversorgung) ist für Mieter, die bereits Teil eines ZEV sind, gemäss Gesetz nur vorgesehen, wenn der Grundeigentümer seine Pflichten als Versorger des Zusammenschlusses verletzt.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

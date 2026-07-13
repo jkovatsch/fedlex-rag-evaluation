@@ -1,0 +1,190 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-07-A",
+  "level": "A",
+  "question": "Wie lange bekommen grosse Wasserkraftwerke noch eine finanzielle Unterstützung vom Bund?",
+  "timestamp": "2026-04-08T23:06:10.310725+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6667,
+  "precision_art": 0.1667,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_38\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 84114,
+  "input_tokens": 79582,
+  "output_tokens": 4532,
+  "total_duration_s": 95.5,
+  "total_tool_calls": 17,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_38"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_38",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_26",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_27",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 38 Abs. 1 Bst. b Ziff. 2 des Energiegesetzes vom 30. September 2016 (EnG) geht der Bund für Investitionsbeiträge nach den Artikeln 26 und 27 EnG ab dem 1. Januar 2031 keine neuen Verpflichtungen mehr ein.\", \"untersatz\": \"Die finanzielle Unterstützung in Form von Investitionsbeiträgen für grosse Wasserkraftwerke unterliegt der in Art. 38 Abs. 1 EnG normierten zeitlichen Befristung. Da der Gesetzgeber den 1. Januar 2031 als Stichtag für das Ende der Begründung neuer Verpflichtungen festgelegt hat, sind ab diesem Datum keine neuen Förderzusagen für Investitionsbeiträge für solche Anlagen mehr möglich.\", \"rechtsfolge\": \"Nach dem 1. Januar 2031 können grosse Wasserkraftwerke keine neuen Investitionsbeiträge gemäss Art. 26 und 27 EnG mehr vom Bund erhalten, da die gesetzliche Ermächtigung zur Eingehung neuer Verpflichtungen ab diesem Datum erlischt.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_38\", \"text\": \"Der Bund geht für Investitionsbeiträge nach den Artikeln 26 und 27 ab dem 1. Januar 2031 keine neuen Verpflichtungen mehr ein.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_26\", \"text\": \"Regelung der Investitionsbeiträge für Wasserkraftanlagen.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_27\", \"text\": \"Bestimmungen zur Auszahlung von Investitionsbeiträgen.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 38 Abs. 2 EnG\", \"beschreibung\": \"Für Grosswasserkraftanlagen endete die Möglichkeit zur Ausrichtung von Marktprämien bereits per 1. Januar 2023.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 26 Abs. 1 EnG\", \"beschreibung\": \"Begrenzung der Investitionsbeiträge auf höchstens 40 Prozent der anrechenbaren Investitionskosten bei Anlagen über 10 MW.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.52
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 1.52
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.64
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.82
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 2.22
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_38"
+      },
+      "cached": false,
+      "result_chars": 407,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.05
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 343,
+      "output_tokens": 226,
+      "total_tokens": 569
+    },
+    "norm_finder": {
+      "input_tokens": 13277,
+      "output_tokens": 641,
+      "total_tokens": 13918
+    },
+    "rule_extractor": {
+      "input_tokens": 22151,
+      "output_tokens": 1033,
+      "total_tokens": 23184
+    },
+    "context_agent": {
+      "input_tokens": 31272,
+      "output_tokens": 771,
+      "total_tokens": 32043
+    },
+    "scope_agent": {
+      "input_tokens": 9200,
+      "output_tokens": 1113,
+      "total_tokens": 10313
+    },
+    "synthesizer": {
+      "input_tokens": 2209,
+      "output_tokens": 655,
+      "total_tokens": 2864
+    },
+    "evaluator": {
+      "input_tokens": 1130,
+      "output_tokens": 93,
+      "total_tokens": 1223
+    }
+  }
+}

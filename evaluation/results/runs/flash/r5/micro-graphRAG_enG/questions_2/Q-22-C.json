@@ -1,0 +1,85 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r5",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-22-C",
+  "level": "C",
+  "question": "Angenommen, ein Windkraftprojekt ist von nationalem Interesse. Wie ist dieses Interesse gegenüber anderen nationalen, kantonalen, regionalen oder lokalen Interessen in der Interessenabwägung zu gewichten?",
+  "timestamp": "2026-04-08T10:32:06.906882+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 18399,
+  "input_tokens": 18158,
+  "output_tokens": 241,
+  "total_duration_s": 9.638,
+  "total_tool_calls": 6,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "answer": "Artikel: Art. 12\neId: art_12\nBegründung: Gemäss Art. 12 Abs. 3 EnG ist das nationale Interesse an der Realisierung von Anlagen zur Nutzung erneuerbarer Energien (wie Windkraftanlagen) bei der Interessenabwägung als gleichrangig mit anderen nationalen Interessen zu betrachten. Gegenüber entgegenstehenden Interessen von kantonaler, regionaler oder lokaler Bedeutung geht das nationale Interesse an der Nutzung erneuerbarer Energien vor.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "nationales Interesse Windkraft",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "nationales Interesse",
+      "hits": 7
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_12",
+      "articles": [
+        "art_12"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_12",
+      "found": true
+    },
+    {
+      "tool": "get_section_articles",
+      "section_eid": "chap_2/sec_2",
+      "articles": [
+        "art_10",
+        "art_11",
+        "art_12",
+        "art_13",
+        "art_14",
+        "art_14_a",
+        "art_14_b",
+        "art_14_c"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_13",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

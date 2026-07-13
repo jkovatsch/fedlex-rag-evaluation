@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-26-C",
+  "level": "C",
+  "question": "Können Mieter die bei einem Solarstrom-Zusammenschluss mitmachen später wieder zum normalen Stromanbieter zurückwechseln?",
+  "timestamp": "2026-04-08T01:55:23.747426+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_17\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 15098,
+  "input_tokens": 14254,
+  "output_tokens": 331,
+  "total_duration_s": 6.528,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "distance": 0.2546
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_18",
+      "distance": 0.3119
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.3368
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_b",
+      "distance": 0.3562
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_75",
+      "distance": 0.3613
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.3652
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_20",
+      "distance": 0.367
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_14",
+      "distance": 0.3781
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "distance": 0.3788
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.3798
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG, SR 730.0) gilt für Mieterinnen und Mieter in Bezug auf den Wechsel zurück zum normalen Stromanbieter (Grundversorgung durch den Netzbetreiber) Folgendes:\n\n1.  **Wahlrecht bei Einführung:** Bei der erstmaligen Einführung eines Zusammenschlusses zum Eigenverbrauch haben Mieter das Recht, sich gegen die Teilnahme und für die Grundversorgung durch den Netzbetreiber zu entscheiden (**Art. 17 Abs. 3 Satz 1 EnG**).\n2.  **Eingeschränktes Wechselrecht zu einem späteren Zeitpunkt:** Haben sich Mieter einmal für den Zusammenschluss entschieden (oder sind diesem beigetreten), können sie den Anspruch auf die Grundversorgung durch den Netzbetreiber später nur noch unter einer bestimmten Bedingung geltend machen: Dies ist nur möglich, wenn die Grundeigentümerin oder der Grundeigentümer ihren Pflichten zur Versorgung der am Zusammenschluss Beteiligten nach Absatz 2 nicht nachkommt (**Art. 17 Abs. 3 Satz 2 EnG**).\n3.  **Netzzugang:** Grundsätzlich behalten Mieter jedoch ihren Anspruch auf Netzzugang nach Artikel 13 StromVG (**Art. 17 Abs. 3 Satz 3 EnG**).\n\n**Zusammenfassend:** Ein späterer Wechsel zurück zum normalen Stromanbieter (Grundversorgung) ist gemäss Gesetz nur dann zulässig, wenn der Grundeigentümer seine Versorgungspflichten innerhalb des Zusammenschlusses verletzt.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

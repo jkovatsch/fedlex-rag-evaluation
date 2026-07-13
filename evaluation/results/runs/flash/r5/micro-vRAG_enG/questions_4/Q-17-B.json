@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r5",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-17-B",
+  "level": "B",
+  "question": "welche kraftwerke bekomen kein geld vom einspeisevergütungs system?",
+  "timestamp": "2026-04-08T09:59:28.116603+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_19\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 19559,
+  "input_tokens": 17904,
+  "output_tokens": 797,
+  "total_duration_s": 10.883,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_19"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.25
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "distance": 0.2591
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.2838
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.2957
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.3026
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "distance": 0.3083
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.3099
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5",
+      "distance": 0.3112
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.3119
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_a",
+      "distance": 0.3125
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) können folgende Kraftwerke **nicht** am Einspeisevergütungssystem teilnehmen bzw. erhalten daraus keine Vergütung:\n\n### 1. Ausschluss aufgrund der Technologie oder Leistung (Art. 19 Abs. 4)\nBetreiber der folgenden Anlagen sind explizit von der Teilnahme ausgeschlossen:\n*   **Wasserkraftanlagen** mit einer Leistung von weniger als 1 MW oder von mehr als 10 MW (Art. 19 Abs. 4 Bst. a).\n    *   *Ausnahme:* Wasserkraftanlagen an Trinkwasserversorgungs- oder Abwasseranlagen können auch unter 1 MW teilnehmen (Art. 19 Abs. 5).\n*   **Photovoltaikanlagen** mit einer Leistung von weniger als 30 kW (Art. 19 Abs. 4 Bst. b).\n*   **Verbrennungsanlagen für Siedlungsabfälle** (Kehrichtverbrennungsanlagen) (Art. 19 Abs. 4 Bst. c).\n*   **Schlammverbrennungs-, Klärgas- und Deponiegasanlagen** (Art. 19 Abs. 4 Bst. d).\n*   **Anlagen, die teilweise fossile Brenn- oder Treibstoffe nutzen** (Art. 19 Abs. 4 Bst. e).\n\n### 2. Ausschluss aufgrund des Inbetriebnahmedatums (Art. 19 Abs. 3)\n*   Anlagen, die **vor dem 1. Januar 2013** in Betrieb genommen worden sind, gelten nicht als Neuanlagen und sind somit grundsätzlich ausgeschlossen (Art. 19 Abs. 3).\n    *   *Hinweis:* Für Anlagen mit Wartelistenbescheid vor dem 31. Juli 2013 gelten besondere Übergangsbestimmungen (Art. 72 Abs. 4).\n\n### 3. Zeitliche Befristung für Neuanmeldungen (Art. 38 Abs. 1)\n*   Seit dem **sechsten Jahr nach Inkrafttreten des Gesetzes** (das Gesetz trat am 1. Januar 2018 in Kraft, also seit dem 1. Januar 2023) werden **keine neuen Verpflichtungen** für das Einspeisevergütungssystem mehr eingegangen (Art. 38 Abs. 1 Bst. a).\n\n### 4. Ausschluss aufgrund fehlender Mittel (Art. 19 Abs. 2)\n*   Eine Teilnahme ist nur möglich, **soweit die Mittel** aus dem Netzzuschlagsfonds **reichen** (Art. 19 Abs. 2 in Verbindung mit Art. 35 und 36).\n\n### 5. Ausschluss bei Wahl anderer Fördermodelle (Art. 19 Abs. 6)\n*   Besteht eine Überschneidung mit der **Einmalvergütung** (z. B. bei Photovoltaikanlagen), können Betreiber wählen. Wer sich für die Einmalvergütung entscheidet, erhält keine Einspeisevergütung (Art. 19 Abs. 6).\n*   Ebenso besteht ein Wahlrecht zwischen der **gleitenden Marktprämie** und Investitionsbeiträgen (Art. 29b).\n\n### 6. Ausschluss bei Eigenverbrauch (Art. 20)\n*   Der Bundesrat kann vorsehen, dass Anlagenbetreiber nur für den Teil der Elektrizität vergütet werden, den sie **nicht selber verbrauchen** (Art. 20 Abs. 1).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

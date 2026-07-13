@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r3",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-13-B",
+  "level": "B",
+  "question": "Wie wird entschieden ob eine Energieanlage gross und wichtig genug ist um bevorzugt behandelt zu werden?",
+  "timestamp": "2026-04-08T13:31:41.823081+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 23856,
+  "input_tokens": 23502,
+  "output_tokens": 354,
+  "total_duration_s": 3.481,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "distance": 0.2964
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2",
+      "distance": 0.3096
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_13",
+      "distance": 0.3218
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_1",
+      "distance": 0.3377
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.3399
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.3405
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_2",
+      "distance": 0.342
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_8",
+      "distance": 0.3421
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_14",
+      "distance": 0.3436
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5",
+      "distance": 0.3472
+    }
+  ],
+  "answer": "Gemäss dem Energiegesetz (EnG) wird die Entscheidung über die Grösse und Bedeutung einer Anlage wie folgt getroffen:\n\n*   **Festlegung durch den Bundesrat:** Der Bundesrat legt für Wasser-, Solar- und Windkraftanlagen die erforderliche Grösse und Bedeutung fest, ab welcher eine Anlage von nationalem Interesse ist. Dies gilt sowohl für neue Anlagen als auch für Erweiterungen und Erneuerungen bestehender Anlagen (Art. 12 Abs. 4 EnG).\n*   **Berücksichtigte Kriterien:** Bei dieser Festlegung berücksichtigt der Bundesrat Kriterien wie die Leistung, die Produktion oder die Produktion im Winter sowie die Fähigkeit der Anlage, zeitlich flexibel und marktorientiert zu produzieren (Art. 12 Abs. 5 EnG).\n*   **Zuerkennung in weiteren Fällen:** Sollte eine Anlage die vom Bundesrat festgelegten Kriterien für Grösse und Bedeutung nicht erfüllen, kann ihr der Bundesrat dennoch ein nationales Interesse im Sinne von Artikel 12 EnG zuerkennen, sofern zwei Bedingungen erfüllt sind:\n    1.  Die Ziele für den Ausbau der Produktion von Elektrizität aus erneuerbaren Energien sind noch nicht erreicht.\n    2.  Die Anlage leistet einen zentralen Beitrag zur Erreichung dieser Ausbauziele und der Standortkanton stellt einen entsprechenden Antrag (Art. 13 Abs. 1 EnG).\n*   **Befugnis für weitere Technologien:** Der Bundesrat kann nötigenfalls auch für andere Technologien als die genannten sowie für Pumpspeicherkraftwerke die erforderliche Grösse und Bedeutung festlegen (Art. 12 Abs. 4 EnG).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

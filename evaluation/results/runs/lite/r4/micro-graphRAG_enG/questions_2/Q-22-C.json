@@ -1,0 +1,68 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r4",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-22-C",
+  "level": "C",
+  "question": "Angenommen, ein Windkraftprojekt ist von nationalem Interesse. Wie ist dieses Interesse gegenüber anderen nationalen, kantonalen, regionalen oder lokalen Interessen in der Interessenabwägung zu gewichten?",
+  "timestamp": "2026-04-08T14:09:19.091651+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 157647,
+  "input_tokens": 157450,
+  "output_tokens": 197,
+  "total_duration_s": 9.139,
+  "total_tool_calls": 5,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "answer": "Artikel: Art. 12\neId: art_12\nBegründung: Artikel 12 Absatz 3 des Energiegesetzes regelt explizit die Interessenabwägung für Anlagen von nationalem Interesse. Demnach ist das nationale Interesse an der Realisierung solcher Vorhaben bei der Interessenabwägung als gleichrangig mit anderen nationalen Interessen zu betrachten und geht entgegenstehenden Interessen von kantonaler, regionaler oder lokaler Bedeutung vor.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Windkraft nationales Interesse Interessenabwägung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "nationales Interesse Interessenabwägung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Windkraft Interesse",
+      "hits": 0
+    },
+    {
+      "tool": "get_document_structure",
+      "total_nodes": 780
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_12",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

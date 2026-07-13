@@ -1,0 +1,49 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r3",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-04-A",
+  "level": "A",
+  "question": "Welchen maximalen Betrag darf der Netzzuschlag pro Kilowattstunde (kWh) gemäß Art. 35 Abs. 3 betragen?",
+  "timestamp": "2026-04-08T13:42:53.047320+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_35\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 3032,
+  "input_tokens": 2951,
+  "output_tokens": 81,
+  "total_duration_s": 2.163,
+  "total_tool_calls": 1,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "answer": "Artikel: Art. 35\neId: art_35\nBegründung: Gemäß Art. 35 Abs. 3 des Energiegesetzes beträgt der Netzzuschlag höchstens 2,3 Rappen pro Kilowattstunde (kWh).",
+  "tool_log": [
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_35",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

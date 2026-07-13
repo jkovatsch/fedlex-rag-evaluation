@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r5",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-03-A",
+  "level": "A",
+  "question": "Wie hoch soll die Nettoproduktion von Elektrizität aus Wasserkraft im Jahr 2050 mindestens betragen?",
+  "timestamp": "2026-04-08T09:47:12.412841+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_2\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 21063,
+  "input_tokens": 20605,
+  "output_tokens": 113,
+  "total_duration_s": 4.157,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_2"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_2",
+      "distance": 0.2187
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_1",
+      "distance": 0.2844
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_3",
+      "distance": 0.305
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_26",
+      "distance": 0.3321
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_2_a",
+      "distance": 0.352
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2",
+      "distance": 0.354
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_50",
+      "distance": 0.3548
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.358
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.3659
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5",
+      "distance": 0.3665
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) gilt für die Produktion aus Wasserkraft folgendes Ziel:\n\nDie Nettoproduktion von Elektrizität aus Wasserkraft hat im Jahr 2050 mindestens **39 200 GWh** zu betragen (**Art. 2 Abs. 2 EnG**).\n\nDabei ist zu beachten, dass bei Pumpspeicherkraftwerken nur die Produktion aufgrund von natürlichen Zuflüssen anrechnet wird (**Art. 2 Abs. 2 EnG**).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

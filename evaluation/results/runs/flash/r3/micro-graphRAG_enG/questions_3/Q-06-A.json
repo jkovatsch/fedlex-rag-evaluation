@@ -1,0 +1,83 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r3",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-06-A",
+  "level": "A",
+  "question": "Ab welcher Grösse werden Windräder vom Bund finanziell unterstützt?",
+  "timestamp": "2026-04-08T09:43:07.548456+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_27_a\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 47180,
+  "input_tokens": 46899,
+  "output_tokens": 281,
+  "total_duration_s": 23.168,
+  "total_tool_calls": 7,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_27_a"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_27_a"
+    }
+  ],
+  "answer": "Windenergieanlagen werden vom Bund finanziell unterstützt, wenn sie eine bestimmte Grösse erreichen. Gemäss dem Energiegesetz (EnG) gilt für Investitionsbeiträge eine Mindestleistung.\n\nArtikel: Art. 27a\neId: art_27_a\nBegründung: Dieser Artikel legt in Absatz 1 fest, dass für die Erstellung neuer Windenergieanlagen ein Investitionsbeitrag in Anspruch genommen werden kann, sofern die Anlage eine Leistung von mindestens 2 MW aufweist. Zudem können gemäss Absatz 3 auch Beiträge für die Projektierung solcher Anlagen beansprucht werden.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Windenergie",
+      "hits": 31
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_27_a",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_19",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_29_a",
+      "found": true
+    },
+    {
+      "tool": "search_text",
+      "query": "Kleinwind",
+      "hits": 0
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_27",
+      "articles": [
+        "art_27",
+        "art_27_a",
+        "art_27_b"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_24",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r2",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-10-A",
+  "level": "A",
+  "question": "Für welche Anlagenkategorien gilt die Pflicht zur Abnahme und Vergütung von Elektrizität durch Netzbetreiber gemäß Art. 15 Abs. 2 nicht?",
+  "timestamp": "2026-04-08T07:52:25.394541+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 22906,
+  "input_tokens": 21001,
+  "output_tokens": 386,
+  "total_duration_s": 13.083,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "distance": 0.1669
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.2113
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.2589
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "distance": 0.2767
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "distance": 0.2781
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_a",
+      "distance": 0.2793
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.2808
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.29
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_14",
+      "distance": 0.2954
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.2981
+    }
+  ],
+  "answer": "Basierend auf dem bereitgestellten Text des Energiegesetzes (EnG) gilt die Pflicht zur Abnahme und Vergütung von Elektrizität durch Netzbetreiber für folgende Anlagenkategorien **nicht**:\n\n1.  **Anlagen, die bestimmte Leistungs- und Produktionsgrenzen überschreiten (Art. 15 Abs. 2):**\n    Die Pflicht gilt nur für Anlagen, die entweder eine Leistung von höchstens **3 MW** oder eine jährliche Produktion (abzüglich eines allfälligen Eigenverbrauchs) von höchstens **5000 MWh** aufweisen. Folglich besteht keine Pflicht für Anlagen, die **beide** Werte überschreiten (also mehr als 3 MW Leistung *und* mehr als 5000 MWh Netto-Jahresproduktion).\n\n2.  **Anlagen im Einspeisevergütungssystem (Art. 15 Abs. 4 i.V.m. Art. 19):**\n    Die Abnahme- und Vergütungspflicht ist nicht anwendbar, solange die Produzenten am Einspeisevergütungssystem nach Artikel 19 teilnehmen.\n\n3.  **Anlagen, die Betriebskostenbeiträge erhalten (Art. 15 Abs. 4 i.V.m. Art. 33a):**\n    Die Pflicht entfällt ebenfalls für Produzenten, die Betriebskostenbeiträge nach Artikel 33a erhalten.\n\nZusammenfassend lässt sich sagen, dass Art. 15 Abs. 2 die Pflicht primär auf kleinere Anlagen oder Anlagen mit geringerer Einspeisung beschränkt, während Art. 15 Abs. 4 jene Anlagen ausschliesst, die bereits über andere spezifische Fördersysteme des Bundes unterstützt werden.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,254 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-19-B",
+  "level": "B",
+  "question": "Wie lautet die Formel für die Einspeiseprämie bei der Direktvermarktung von Elektrizität aus erneuerbaren Energien gemäß Art. 21 Abs. 4 und welche Konsequenz ergibt sich, wenn der Referenz-Marktpreis den Vergütungssatz übersteigt (Art. 21 Abs. 5)?",
+  "timestamp": "2026-04-08T17:11:46.285900+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.4,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_21\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 140752,
+  "input_tokens": 122563,
+  "output_tokens": 8969,
+  "total_duration_s": 166.6,
+  "total_tool_calls": 32,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_21"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_16",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_15",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_25",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_22",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_14",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_12",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_13_1",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Nach Art. 21 Abs. 4 des Energiegesetzes (EnG) entspricht die Einspeiseprämie bei der Direktvermarktung der Differenz zwischen dem Vergütungssatz und dem Referenz-Marktpreis. Die Berechnung des Referenz-Marktpreises sowie die Festlegung der Vergütungssätze richten sich nach den Bestimmungen der Energieförderungsverordnung (EnFV), insbesondere Art. 15 und 16 EnFV. Übersteigt der Referenz-Marktpreis den Vergütungssatz, so ist gemäss Art. 21 Abs. 5 EnG der den Vergütungssatz übersteigende Teil dem Netzzuschlagsfonds geschuldet.\", \"untersatz\": \"Anlagenbetreiber, die Elektrizität aus erneuerbaren Energien (Wasserkraft, Sonnenenergie, Windenergie, Geothermie, Biomasse) direkt vermarkten, erhalten eine Prämie zur Deckung der Differenz zu ihren Gestehungskosten. Der Vergütungssatz wird technologieabhängig festgelegt (Art. 16 EnFV), während der Referenz-Marktpreis vierteljährlich vom BFE berechnet wird (Art. 15 EnFV). Bei einer Marktsituation, in der die Börsenpreise (Day-Ahead Marktgebiet Schweiz) so hoch steigen, dass der berechnete Referenz-Marktpreis den individuellen Vergütungssatz der Anlage überschreitet, wird die mathematische Differenz negativ.\", \"rechtsfolge\": \"Die Rechtsfolge bei einem Referenz-Marktpreis, der den Vergütungssatz übersteigt, ist die Rückzahlungspflicht des Betreibers. Der Mehrerlös steht rechtlich dem Netzzuschlagsfonds zu (Art. 21 Abs. 5 EnG). Die Vollzugsstelle stellt diesen Differenzbetrag dem Anlagenbetreiber vierteljährlich in Rechnung (Art. 25 Abs. 4 EnFV). Im Normalfall (Marktpreis unter Vergütungssatz) resultiert hingegen ein Auszahlungsanspruch des Betreibers gegenüber dem Fonds.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_21\", \"text\": \"Art. 21 Abs. 4: Die Einspeiseprämie entspricht der Differenz zwischen dem Vergütungssatz und dem Referenz-Marktpreis. Abs. 5: Übersteigt der Referenz-Marktpreis den Vergütungssatz, so steht der übersteigende Teil dem Netzzuschlagsfonds zu.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/766\", \"eid\": \"art_15\", \"text\": \"Regelt die Berechnung des Referenz-Marktpreises für Photovoltaik und übrige Technologien durch das BFE.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/766\", \"eid\": \"art_16\", \"text\": \"Legt die Vergütungssätze fest und regelt den Abzug der Mehrwertsteuer (Art. 16 Abs. 4: Reduktion um 7,1495 %).\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/766\", \"eid\": \"art_25\", \"text\": \"Art. 25 Abs. 4: Die Vollzugsstelle stellt den den Vergütungssatz übersteigenden Teil des Referenz-Marktpreises vierteljährlich in Rechnung.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 19 Abs. 4 EnG\", \"beschreibung\": \"Leistungsgrenzen für den Anspruch (PV erst ab 30 kW, Wasserkraft i.d.R. 1 MW bis 10 MW).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 16 Abs. 4 EnFV\", \"beschreibung\": \"Kürzung der Einspeiseprämie um 7,1495 % für mehrwertsteuerpflichtige Betreiber.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 14 Abs. 1 EnFV\", \"beschreibung\": \"Anlagen unter 100 kW sind von der Pflicht zur Direktvermarktung befreit.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 14 Abs. 3 EnFV\", \"beschreibung\": \"Einmal gewählte Direktvermarktung ist irreversibel; eine Rückkehr zur Fixvergütung ist ausgeschlossen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.55
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 2.91
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/766"
+      },
+      "cached": false,
+      "result_chars": 851,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.9
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/766"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 1.07
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_21"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.85
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/766/art_15"
+      },
+      "cached": false,
+      "result_chars": 498,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/766/art_16"
+      },
+      "cached": false,
+      "result_chars": 249,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/766/art_25"
+      },
+      "cached": false,
+      "result_chars": 249,
+      "duration_s": 0.27
+    },
+    {
+      "tool": "get_drafts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 6072,
+      "duration_s": 0.7
+    },
+    {
+      "tool": "get_consultations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.73
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 403,
+      "output_tokens": 149,
+      "total_tokens": 1106
+    },
+    "norm_finder": {
+      "input_tokens": 11744,
+      "output_tokens": 896,
+      "total_tokens": 13367
+    },
+    "rule_extractor": {
+      "input_tokens": 20627,
+      "output_tokens": 1961,
+      "total_tokens": 24135
+    },
+    "context_agent": {
+      "input_tokens": 50242,
+      "output_tokens": 1267,
+      "total_tokens": 52894
+    },
+    "scope_agent": {
+      "input_tokens": 33572,
+      "output_tokens": 3423,
+      "total_tokens": 39019
+    },
+    "synthesizer": {
+      "input_tokens": 4260,
+      "output_tokens": 1180,
+      "total_tokens": 6102
+    },
+    "evaluator": {
+      "input_tokens": 1715,
+      "output_tokens": 93,
+      "total_tokens": 4129
+    }
+  }
+}

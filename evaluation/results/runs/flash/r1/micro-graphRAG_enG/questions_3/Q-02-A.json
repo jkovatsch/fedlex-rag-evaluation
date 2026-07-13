@@ -1,0 +1,115 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-02-A",
+  "level": "A",
+  "question": "Wer hilft den Kantonen dabei, geeignete Standorte für erneuerbare Energien zu bestimmen?",
+  "timestamp": "2026-04-08T03:12:21.556599+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_11\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 54992,
+  "input_tokens": 54634,
+  "output_tokens": 358,
+  "total_duration_s": 21.538,
+  "total_tool_calls": 12,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_11"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_11"
+    }
+  ],
+  "answer": "Artikel: Art. 11\neId: art_11\nBegründung: Gemäss Art. 11 Abs. 1 EnG erarbeitet der Bund zur Unterstützung der Kantone methodische Grundlagen und stellt die Gesamtsicht, Einheitlichkeit und Koordination sicher. Diese Grundlagen dienen den Kantonen dazu, die für die Nutzung erneuerbarer Energien geeigneten Gebiete in ihren Richtplänen festzulegen (wie in Art. 10 EnG gefordert).",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Standorte Kantone",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Standorte",
+      "hits": 7
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_10",
+      "found": true
+    },
+    {
+      "tool": "search_text",
+      "query": "Bund Kantone Unterstützung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Bund Kantone Grundlagen",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "geeignete Gebiete",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "unterstützt",
+      "hits": 15
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_11",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_11",
+      "articles": [
+        "art_11"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_12",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_13",
+      "found": true
+    },
+    {
+      "tool": "get_section_articles",
+      "section_eid": "chap_2/sec_2",
+      "articles": [
+        "art_10",
+        "art_11",
+        "art_12",
+        "art_13",
+        "art_14",
+        "art_14_a",
+        "art_14_b",
+        "art_14_c"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

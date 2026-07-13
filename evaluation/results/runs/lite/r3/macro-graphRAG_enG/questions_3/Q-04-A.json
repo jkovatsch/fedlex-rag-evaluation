@@ -1,0 +1,156 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r3",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-04-A",
+  "level": "A",
+  "question": "Wie viel darf maximal pro Kilowattstunde für die Förderung erneuerbarer Energien verlangt werden?",
+  "timestamp": "2026-04-08T18:01:49.816787+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6,
+  "precision_art": 0.2,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_35\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 52698,
+  "input_tokens": 48550,
+  "output_tokens": 4148,
+  "total_duration_s": 80.4,
+  "total_tool_calls": 14,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_36",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 35 Abs. 3 des Energiegesetzes (EnG) vom 30. September 2016 (SR 730.0) wird der Netzzuschlag vom Bundesrat festgelegt und darf höchstens 2,3 Rappen pro Kilowattstunde betragen.\", \"untersatz\": \"Die Rechtsfrage zielt auf die gesetzliche Obergrenze des Netzzuschlags für die Förderung erneuerbarer Energien ab. Gemäss Art. 35 EnG sind Netzbetreiber berechtigt, einen Zuschlag auf das Netznutzungsentgelt zur Finanzierung spezifischer Fördermassnahmen zu erheben. Die Subsumtion ergibt, dass dieser Zuschlag zwingend durch die im Gesetz festgeschriebene Obergrenze von 2,3 Rp./kWh limitiert ist.\", \"rechtsfolge\": \"Die maximale Belastung der Endverbraucherinnen und Endverbraucher durch den Netzzuschlag zur Förderung erneuerbarer Energien ist gesetzlich auf 2,3 Rappen pro Kilowattstunde begrenzt.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_35\", \"text\": \"Art. 35 Abs. 3 EnG: Der Netzzuschlag beträgt höchstens 2,3 Rappen pro Kilowattstunde.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_36\", \"text\": \"Art. 36 EnG regelt die Mittelverwendung und Kontingentierung der Fördermittel.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 35 Abs. 3 EnG\", \"beschreibung\": \"Die Höhe des Netzzuschlags ist auf maximal 2,3 Rappen pro Kilowattstunde gedeckelt.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 36 Abs. 2-4 EnG\", \"beschreibung\": \"Mögliche Kontingentierung oder Wartelisten für Förderungen bei unzureichenden Mitteln.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.41
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.36
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.59
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_35"
+      },
+      "cached": false,
+      "result_chars": 893,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 17.19
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 350,
+      "output_tokens": 145,
+      "total_tokens": 495
+    },
+    "norm_finder": {
+      "input_tokens": 6442,
+      "output_tokens": 442,
+      "total_tokens": 6884
+    },
+    "rule_extractor": {
+      "input_tokens": 3895,
+      "output_tokens": 522,
+      "total_tokens": 4417
+    },
+    "context_agent": {
+      "input_tokens": 18756,
+      "output_tokens": 608,
+      "total_tokens": 19364
+    },
+    "scope_agent": {
+      "input_tokens": 15858,
+      "output_tokens": 1767,
+      "total_tokens": 17625
+    },
+    "synthesizer": {
+      "input_tokens": 2196,
+      "output_tokens": 571,
+      "total_tokens": 2767
+    },
+    "evaluator": {
+      "input_tokens": 1053,
+      "output_tokens": 93,
+      "total_tokens": 1146
+    }
+  }
+}

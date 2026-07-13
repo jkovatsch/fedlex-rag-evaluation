@@ -1,0 +1,212 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r1",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-19-B",
+  "level": "B",
+  "question": "Wie lautet die Formel für die Einspeiseprämie bei der Direktvermarktung von Elektrizität aus erneuerbaren Energien und welche Konsequenz ergibt sich, wenn der Referenz-Marktpreis den Vergütungssatz übersteigt?",
+  "timestamp": "2026-04-08T10:04:16.477790+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.25,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_21\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 56317,
+  "input_tokens": 52057,
+  "output_tokens": 4260,
+  "total_duration_s": 82.0,
+  "total_tool_calls": 17,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_21"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 21 Abs. 4 des Energiegesetzes vom 30. September 2016 (EnG, SR 730.0) ergibt sich die Einspeiseprämie aus der Differenz zwischen dem Vergütungssatz und dem Referenz-Marktpreis. Gemäss Art. 21 Abs. 5 EnG fällt der übersteigende Teil des Markterlöses, wenn der Referenz-Marktpreis den Vergütungssatz übersteigt, in den Netzzuschlagsfonds gemäss Artikel 37 EnG.\", \"untersatz\": \"Die Subsumtion erfolgt in zwei Schritten: Erstens wird bei einer Direktvermarktung von Strom aus erneuerbaren Energien geprüft, ob der Vergütungssatz den Referenz-Marktpreis übersteigt; in diesem Fall besteht ein Anspruch auf die Differenzzahlung als Einspeiseprämie. Zweitens wird geprüft, ob der Referenz-Marktpreis den Vergütungssatz übersteigt; ist dies der Fall, entfällt der Prämienanspruch und es tritt eine Pflicht zur Abführung des Überschusses ein.\", \"rechtsfolge\": \"Die Einspeiseprämie ist die Differenz zwischen Vergütungssatz und Referenz-Marktpreis. Übersteigt der Referenz-Marktpreis den Vergütungssatz, so hat der Anlagenbetreiber keinen Anspruch auf eine Prämie; der überschüssige Ertrag fliesst stattdessen gemäss gesetzlicher Vorgabe in den Netzzuschlagsfonds.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_21\", \"text\": \"Regelung der Direktvermarktung, der Einspeiseprämie und der Behandlung von Erlösüberschüssen gegenüber dem Vergütungssatz.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 21 Abs. 2 EnG\", \"beschreibung\": \"Ausnahme von der Pflicht zur Direktvermarktung für bestimmte Anlagetypen (kleine Anlagen) durch den Bundesrat.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 21 Abs. 5 EnG\", \"beschreibung\": \"Verbot der Überkompensation: Übersteigende Markterlöse fliessen in den Netzzuschlagsfonds.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.57
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieförderverordnung EnFV SR 730.03"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.48
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.43
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieförderverordnung"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.41
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.55
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieförderverordnung EnFV"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.44
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 2.6
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/766"
+      },
+      "cached": false,
+      "result_chars": 851,
+      "duration_s": 0.5
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_21"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.13
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_37"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_23"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.34
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.01
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 383,
+      "output_tokens": 210,
+      "total_tokens": 593
+    },
+    "norm_finder": {
+      "input_tokens": 11775,
+      "output_tokens": 740,
+      "total_tokens": 12515
+    },
+    "rule_extractor": {
+      "input_tokens": 9469,
+      "output_tokens": 1092,
+      "total_tokens": 10561
+    },
+    "context_agent": {
+      "input_tokens": 18989,
+      "output_tokens": 663,
+      "total_tokens": 19652
+    },
+    "scope_agent": {
+      "input_tokens": 7956,
+      "output_tokens": 853,
+      "total_tokens": 8809
+    },
+    "synthesizer": {
+      "input_tokens": 2361,
+      "output_tokens": 609,
+      "total_tokens": 2970
+    },
+    "evaluator": {
+      "input_tokens": 1124,
+      "output_tokens": 93,
+      "total_tokens": 1217
+    }
+  }
+}

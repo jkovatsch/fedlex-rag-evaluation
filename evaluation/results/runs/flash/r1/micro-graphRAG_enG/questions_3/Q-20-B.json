@@ -1,0 +1,68 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-20-B",
+  "level": "B",
+  "question": "Wann müssen Kantone bei Gebäudeabständen eine Ausnahme machen für Wärmedämmung oder Solaranlagen?",
+  "timestamp": "2026-04-08T03:16:41.513771+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_45\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 9134,
+  "input_tokens": 8928,
+  "output_tokens": 206,
+  "total_duration_s": 9.681,
+  "total_tool_calls": 4,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_45"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_45"
+    }
+  ],
+  "answer": "Artikel: Art. 45\neId: art_45\nBegründung: Gemäss Art. 45 Abs. 4 EnG müssen die Kantone sicherstellen, dass bei beheizten Gebäuden, die bestimmte Energiestandards (wie Minergie oder MuKEn) erfüllen, eine Überschreitung von bis zu 20 cm bei Gebäude-, Grenz- oder anderen Abständen nicht mitgezählt wird, sofern diese durch Wärmedämmung oder Anlagen zur Nutzung erneuerbarer Energien (z. B. Solaranlagen) verursacht wird.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Gebäudeabstände",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Wärmedämmung",
+      "hits": 4
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_45",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_45",
+      "articles": [
+        "art_45",
+        "art_45_a",
+        "art_45_b"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

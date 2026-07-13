@@ -1,0 +1,137 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r1",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-04-A",
+  "level": "A",
+  "question": "Welchen maximalen Betrag darf der Netzzuschlag pro Kilowattstunde (kWh) gemäß Art. 35 Abs. 3 betragen?",
+  "timestamp": "2026-04-08T07:50:20.725078+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_35\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 58634,
+  "input_tokens": 54866,
+  "output_tokens": 3768,
+  "total_duration_s": 89.3,
+  "total_tool_calls": 13,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "art_35",
+      "eli": "https://www.fedlex.admin.ch/eli/cc/2017/762/de",
+      "heading": "",
+      "in_force": ""
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 35 Abs. 3 des Energiegesetzes vom 30. September 2016 (EnG; SR 730.0) beträgt der Netzzuschlag höchstens 2,3 Rappen pro Kilowattstunde (kWh).\", \"untersatz\": \"Die Rechtsfrage zielt auf die gesetzlich zulässige Höchstgrenze des Netzzuschlags ab. Art. 35 Abs. 3 EnG legt diesen Schwellenwert explizit auf 2,3 Rappen fest, wobei dem Bundesrat innerhalb dieses Rahmens die Kompetenz zur bedarfsgerechten Festlegung übertragen wird.\", \"rechtsfolge\": \"Der Netzzuschlag darf einen Betrag von 2,3 Rappen pro Kilowattstunde nicht überschreiten.\", \"quellen\": [{\"eli\": \"https://www.fedlex.admin.ch/eli/cc/2017/762/de\", \"eid\": \"art_35\", \"text\": \"Art. 35 Abs. 3 EnG: Der Netzzuschlag beträgt höchstens 2,3 Rappen pro Kilowattstunde.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 35 Abs. 3 EnG\", \"beschreibung\": \"Gesetzliche Obergrenze des Netzzuschlags von 2,3 Rappen pro kWh.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 35 Abs. 1 EnG\", \"beschreibung\": \"Beschränkung der Erhebung auf das Netznutzungsentgelt für das Übertragungsnetz.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.87
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.34
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de/art_35"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 389,
+      "duration_s": 2.08
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_35"
+      },
+      "cached": false,
+      "result_chars": 893,
+      "duration_s": 0.68
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.37
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 361,
+      "output_tokens": 170,
+      "total_tokens": 531
+    },
+    "norm_finder": {
+      "input_tokens": 7513,
+      "output_tokens": 470,
+      "total_tokens": 7983
+    },
+    "rule_extractor": {
+      "input_tokens": 4200,
+      "output_tokens": 415,
+      "total_tokens": 4615
+    },
+    "context_agent": {
+      "input_tokens": 18593,
+      "output_tokens": 706,
+      "total_tokens": 19299
+    },
+    "scope_agent": {
+      "input_tokens": 21244,
+      "output_tokens": 1479,
+      "total_tokens": 22723
+    },
+    "synthesizer": {
+      "input_tokens": 2027,
+      "output_tokens": 435,
+      "total_tokens": 2462
+    },
+    "evaluator": {
+      "input_tokens": 928,
+      "output_tokens": 93,
+      "total_tokens": 1021
+    }
+  }
+}

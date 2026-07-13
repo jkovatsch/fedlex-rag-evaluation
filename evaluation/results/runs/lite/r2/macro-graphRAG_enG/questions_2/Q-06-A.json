@@ -1,0 +1,282 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r2",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-06-A",
+  "level": "A",
+  "question": "Welche Mindestleistung müssen neue Windenergieanlagen haben, um einen Investitionsbeitrag beanspruchen zu können?",
+  "timestamp": "2026-04-08T12:21:36.457536+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 3,
+  "recall": 0.0,
+  "precision_law": 0.4,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 116046,
+  "input_tokens": 107576,
+  "output_tokens": 8470,
+  "total_duration_s": 177.0,
+  "total_tool_calls": 40,
+  "loops": 2,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_27_a"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_24",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "art_24",
+      "eli": "https://fedlex.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": ""
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 24 Abs. 1 des Energiegesetzes (EnG) vom 30. September 2016 (SR 730.0) können Investitionsbeiträge für Photovoltaikanlagen, Wasserkraftanlagen (ausgenommen Pumpspeicherkraftwerke) und Biomasseanlagen gewährt werden.\", \"untersatz\": \"Die Prüfung der Rechtsfrage, welche Mindestleistung Windenergieanlagen für einen Investitionsbeitrag erbringen müssen, ergibt, dass Windenergieanlagen in der abschliessenden Aufzählung der förderfähigen Anlagetypen gemäss Art. 24 Abs. 1 EnG nicht enthalten sind. Somit ist eine Subsumtion von Windenergieanlagen unter diesen Artikel rechtlich nicht möglich.\", \"rechtsfolge\": \"Da Windenergieanlagen nicht in den gesetzlichen Katalog der förderfähigen Anlagen für Investitionsbeiträge gemäss Art. 24 ff. EnG aufgenommen wurden, besteht für sie kein Anspruch auf einen solchen Beitrag. Folglich ist die Frage nach einer erforderlichen Mindestleistung gegenstandslos.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_24\", \"text\": \"Art. 24 Abs. 1 EnG legt die förderfähigen Anlagen für Investitionsbeiträge abschliessend fest.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 24 Abs. 1 EnG\", \"beschreibung\": \"Die Liste der förderfähigen Anlagetypen ist abschliessend; Windenergieanlagen sind nicht aufgeführt.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.39
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.38
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.57
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 2.87
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.5
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_24"
+      },
+      "cached": false,
+      "result_chars": 407,
+      "duration_s": 0.4
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/766"
+      },
+      "cached": false,
+      "result_chars": 851,
+      "duration_s": 1.14
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/763/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.73
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.21
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.admin.ch/eli/cc/2017/762/art_24"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 16.27
+    },
+    {
+      "tool": "explore_triples",
+      "arguments": {
+        "uri": "https://fedlex.admin.ch/eli/cc/2017/762/art_24"
+      },
+      "cached": false,
+      "result_chars": 89,
+      "duration_s": 0.13
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.31
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 957,
+      "output_tokens": 341,
+      "total_tokens": 1298
+    },
+    "norm_finder": {
+      "input_tokens": 14762,
+      "output_tokens": 1154,
+      "total_tokens": 15916
+    },
+    "rule_extractor": {
+      "input_tokens": 37220,
+      "output_tokens": 2436,
+      "total_tokens": 39656
+    },
+    "context_agent": {
+      "input_tokens": 24101,
+      "output_tokens": 1239,
+      "total_tokens": 25340
+    },
+    "scope_agent": {
+      "input_tokens": 24648,
+      "output_tokens": 2074,
+      "total_tokens": 26722
+    },
+    "synthesizer": {
+      "input_tokens": 4119,
+      "output_tokens": 803,
+      "total_tokens": 4922
+    },
+    "evaluator": {
+      "input_tokens": 1769,
+      "output_tokens": 423,
+      "total_tokens": 2192
+    }
+  }
+}

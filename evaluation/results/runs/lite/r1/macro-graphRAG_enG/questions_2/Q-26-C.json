@@ -1,0 +1,167 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r1",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-26-C",
+  "level": "C",
+  "question": "Unter welcher Bedingung können Mieter und Pächter zu einem späteren Zeitpunkt den Anspruch auf Grundversorgung durch den Netzbetreiber noch geltend machen, nachdem ein Zusammenschluss zum Eigenverbrauch (ZEV) eingeführt wurde?",
+  "timestamp": "2026-04-08T10:23:15.481102+00:00",
+  "hit": 0,
+  "candidate_match": 1,
+  "norm_distance": 1,
+  "recall": 0.0,
+  "precision_law": 0.0,
+  "precision_art": 0.25,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 30281,
+  "input_tokens": 26784,
+  "output_tokens": 3497,
+  "total_duration_s": 66.2,
+  "total_tool_calls": 11,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "732.11",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2005/68",
+      "heading": "Kernenergieverordnung vom 10. Dezember 2004 (KEV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "Energieverordnung vom 1. November 2017 (EnV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/28",
+      "heading": "Energieverordnung vom 7. Dezember 1998 (EnV)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "art_17",
+      "eli": "https://fedlex.admin.ch/eli/cc/2017/762/de",
+      "heading": "",
+      "in_force": ""
+    }
+  ],
+  "answer": "{\"obersatz\": \"Art. 17 Abs. 3 des Energiegesetzes (EnG) besagt: Kommen die Grundeigentümerinnen oder Grundeigentümer ihren Pflichten nach Absatz 2 nicht nach, so können die Mieterinnen oder Mieter oder die Pächterinnen oder Pächter ihren Anspruch auf Grundversorgung durch den Netzbetreiber gemäss den Artikeln 6 oder 7 des Stromversorgungsgesetzes vom 23. März 2007 (StromVG) geltend machen.\", \"untersatz\": \"Die Subsumtion setzt voraus, dass ein Zusammenschluss zum Eigenverbrauch (ZEV) besteht und die Grundeigentümerin oder der Grundeigentümer die Versorgungsverpflichtungen, die für die Teilnehmenden des ZEV gelten (gemäss Art. 17 Abs. 2 EnG), nicht erfüllt. Wenn diese Pflichtverletzung vorliegt, ist das Tatbestandsmerkmal für die Geltendmachung des Anspruchs auf Grundversorgung gegenüber dem Netzbetreiber erfüllt.\", \"rechtsfolge\": \"Mieterinnen, Mieter, Pächterinnen oder Pächter haben das Recht, ihren Anspruch auf Grundversorgung durch den Netzbetreiber nachträglich geltend zu machen, sofern die Pflichten der Grundeigentümer nicht eingehalten werden.\", \"quellen\": [{\"eli\": \"https://fedlex.admin.ch/eli/cc/2017/762/de\", \"eid\": \"art_17\", \"text\": \"Regelung zur Versorgung bei Zusammenschluss zum Eigenverbrauch und das Recht auf Rückkehr zur Grundversorgung bei Pflichtverletzung.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 17 Abs. 2 EnG\", \"beschreibung\": \"Der Anspruch ist akzessorisch an die Nichterfüllung der Versorgungspflichten der Grundeigentümer durch den ZEV-Verantwortlichen gebunden.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 17 Abs. 2 Satz 4 EnG\", \"beschreibung\": \"Der Bundesrat kann Ausnahmen von der sinngemässen Anwendung der Versorgungspflichten gemäss StromVG vorsehen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.56
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung EnV"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.68
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung"
+      },
+      "cached": false,
+      "result_chars": 474,
+      "duration_s": 1.7
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 0.78
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de/art_17"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.34
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 15.45
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.2
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 374,
+      "output_tokens": 242,
+      "total_tokens": 616
+    },
+    "norm_finder": {
+      "input_tokens": 6570,
+      "output_tokens": 507,
+      "total_tokens": 7077
+    },
+    "rule_extractor": {
+      "input_tokens": 8208,
+      "output_tokens": 856,
+      "total_tokens": 9064
+    },
+    "context_agent": {
+      "input_tokens": 4029,
+      "output_tokens": 604,
+      "total_tokens": 4633
+    },
+    "scope_agent": {
+      "input_tokens": 4470,
+      "output_tokens": 651,
+      "total_tokens": 5121
+    },
+    "synthesizer": {
+      "input_tokens": 2083,
+      "output_tokens": 544,
+      "total_tokens": 2627
+    },
+    "evaluator": {
+      "input_tokens": 1050,
+      "output_tokens": 93,
+      "total_tokens": 1143
+    }
+  }
+}

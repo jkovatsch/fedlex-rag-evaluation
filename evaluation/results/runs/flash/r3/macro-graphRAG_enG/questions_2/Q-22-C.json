@@ -1,0 +1,421 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r3",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-22-C",
+  "level": "C",
+  "question": "Angenommen, ein Windkraftprojekt ist von nationalem Interesse. Wie ist dieses Interesse gegenüber anderen nationalen, kantonalen, regionalen oder lokalen Interessen in der Interessenabwägung zu gewichten?",
+  "timestamp": "2026-04-08T16:51:26.357892+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.1429,
+  "precision_art": 0.0476,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 248475,
+  "input_tokens": 229129,
+  "output_tokens": 8107,
+  "total_duration_s": 282.2,
+  "total_tool_calls": 53,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.03",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "Verordnung vom 1. November 2017 über die Förderung der Produktion von Elektrizität aus erneuerbaren Energien (Energieförderungsverordnung, EnFV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1993/2463_2463_2463",
+      "heading": "Verordnung vom 7. Juli 1993 über das energietechnische Prüfverfahren für Wassererwärmer, Warmwasser- und Wärmespeicher",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2016/440",
+      "heading": "Verordnung des UVEK vom 1. Juli 2016 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2003/148",
+      "heading": "Verordnung vom 15. April 2003 über das energietechnische Prüfverfahren für Wassererwärmer, Warmwasser- und Wärmespeicher",
+      "in_force": ""
+    },
+    {
+      "sr": "0.730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734",
+      "heading": "Vertrag vom 17. Dezember 1994 über die Energiecharta (mit Anlagen, Beschlüssen und Schlussakte)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1992/397_397_397",
+      "heading": "Verordnung vom 22. Januar 1992 über eine sparsame und rationelle Energienutzung (Energienutzungsverordnung, ENV)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.010.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/764",
+      "heading": "Verordnung des UVEK vom 1. November 2017 über den Herkunftsnachweis und die Stromkennzeichnung (HKSV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2019/655",
+      "heading": "Verordnung des UVEK vom 7. November 2019 über Angaben zur Energieeffizienz neuer Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2011/472",
+      "heading": "Verordnung des UVEK vom 5. Juli 2011 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "mod_u6/para_3",
+      "eli": "https://fedlex.data.admin.ch/eli/oc/2024/679",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "mod_u6",
+      "eli": "https://fedlex.data.admin.ch/eli/oc/2024/679",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "mod_u7",
+      "eli": "https://fedlex.data.admin.ch/eli/oc/2024/679",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "mod_u8",
+      "eli": "https://fedlex.data.admin.ch/eli/oc/2024/679",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "mod_u48",
+      "eli": "https://fedlex.data.admin.ch/eli/oc/2024/679",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_13",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "mod_u5",
+      "eli": "https://fedlex.data.admin.ch/eli/oc/2024/679",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "mod_u19",
+      "eli": "https://fedlex.data.admin.ch/eli/oc/2024/679",
+      "heading": "",
+      "in_force": ""
+    }
+  ],
+  "answer": "{\"obersatz\": \"Nach Art. 12 Abs. 1 EnG (SR 730.0) kommt Anlagen zur Nutzung erneuerbarer Energien ab einer bestimmten Größe und Bedeutung ein nationales Interesse zu. Gemäß Art. 13 Abs. 1 EnG, in der seit dem 1. Januar 2025 geltenden Fassung, gehen diese nationalen Interessen an der Realisierung solcher Anlagen anderen Interessen von nationalem, kantonalem oder lokalem Interesse in der Regel vor.\", \"untersatz\": \"Sofern ein Windkraftprojekt die Voraussetzungen des nationalen Interesses nach Art. 12 EnG erfüllt, ist dieses Interesse in der Interessenabwägung nach Art. 13 EnG vorrangig zu behandeln. Da der Gesetzgeber durch den sogenannten 'Mantelerlass' (AS 2024 679) einen gesetzlichen Regelvorrang für die Stromproduktion aus erneuerbaren Energien geschaffen hat, wird die Abwägung gegenüber konkurrierenden Interessen (wie z. B. Natur- und Landschaftsschutz oder regionaler Raumplanung) nicht mehr offen, sondern zugunsten des Energieprojekts vorstrukturiert.\", \"rechtsfolge\": \"Das nationale Interesse am Windkraftprojekt überwiegt andere nationale, kantonale, regionale oder lokale Interessen in der Regel. Konkurrierende Interessen müssen im Einzelfall deutlich schwerer wiegen, um den gesetzlichen Regelvorrang zu durchbrechen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_12\", \"text\": \"Festlegung des nationalen Interesses an Anlagen zur Nutzung erneuerbarer Energien.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_13\", \"text\": \"Interessenabwägung: Nationales Interesse geht anderen Interessen in der Regel vor.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/oc/2024/679\", \"eid\": \"mod_u5\", \"text\": \"Änderung von Art. 13 EnG zur Statuierung des Regelvorrangs (Mantelerlass).\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 13 Abs. 1 EnG\", \"beschreibung\": \"Einschränkung durch die Formulierung 'in der Regel': In absoluten Ausnahmefällen können andere Schutzinteressen dennoch überwiegen.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 12 EnG\", \"beschreibung\": \"Voraussetzung der nationalen Bedeutung: Kleine Anlagen ohne nationale Bedeutung profitieren nicht von diesem Vorrang.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.41
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "730.0"
+      },
+      "cached": false,
+      "result_chars": 2219,
+      "duration_s": 0.74
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 1.17
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 2.13
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2024/679"
+      },
+      "cached": false,
+      "result_chars": 830,
+      "duration_s": 0.72
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2023/804"
+      },
+      "cached": false,
+      "result_chars": 835,
+      "duration_s": 0.53
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.6
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_12"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_13"
+      },
+      "cached": false,
+      "result_chars": 406,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_14a"
+      },
+      "cached": false,
+      "result_chars": 144,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_oc_details",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2023/804"
+      },
+      "cached": false,
+      "result_chars": 303,
+      "duration_s": 0.43
+    },
+    {
+      "tool": "get_oc_details",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2024/679"
+      },
+      "cached": false,
+      "result_chars": 303,
+      "duration_s": 0.33
+    },
+    {
+      "tool": "get_oc_details",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2026/99"
+      },
+      "cached": false,
+      "result_chars": 301,
+      "duration_s": 0.31
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.6
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "AS 2024 679"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.83
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Bundesgesetz über eine sichere Stromversorgung mit erneuerbaren Energien"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.38
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz Mantelerlass"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.36
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2024/679"
+      },
+      "cached": true,
+      "result_chars": 830,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2023/804"
+      },
+      "cached": true,
+      "result_chars": 835,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 369,
+      "output_tokens": 131,
+      "total_tokens": 894
+    },
+    "norm_finder": {
+      "input_tokens": 10298,
+      "output_tokens": 1364,
+      "total_tokens": 12366
+    },
+    "rule_extractor": {
+      "input_tokens": 85041,
+      "output_tokens": 2427,
+      "total_tokens": 90501
+    },
+    "context_agent": {
+      "input_tokens": 35522,
+      "output_tokens": 1218,
+      "total_tokens": 38296
+    },
+    "scope_agent": {
+      "input_tokens": 94269,
+      "output_tokens": 2181,
+      "total_tokens": 99267
+    },
+    "synthesizer": {
+      "input_tokens": 2436,
+      "output_tokens": 693,
+      "total_tokens": 4820
+    },
+    "evaluator": {
+      "input_tokens": 1194,
+      "output_tokens": 93,
+      "total_tokens": 2331
+    }
+  }
+}

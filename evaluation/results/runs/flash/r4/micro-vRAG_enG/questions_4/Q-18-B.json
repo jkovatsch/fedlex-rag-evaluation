@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-18-B",
+  "level": "B",
+  "question": "wo darf man keine energie anlagen in naturschutzgebiten bauen?",
+  "timestamp": "2026-04-08T09:42:03.185648+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 24920,
+  "input_tokens": 23471,
+  "output_tokens": 670,
+  "total_duration_s": 10.289,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_2",
+      "distance": 0.2698
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_2",
+      "distance": 0.2745
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "distance": 0.2777
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_14",
+      "distance": 0.3018
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_8",
+      "distance": 0.3074
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_14_a",
+      "distance": 0.3098
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_71_a",
+      "distance": 0.3128
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_10",
+      "distance": 0.3139
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45_a",
+      "distance": 0.3171
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_1",
+      "distance": 0.3212
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG, SR 730.0) gelten für den Bau von Energieanlagen in Schutzgebieten folgende Bestimmungen:\n\n**1. Generelle Ausschlussgebiete (Art. 12 Abs. 2bis)**\nNeue Anlagen zur Nutzung erneuerbarer Energien sind grundsätzlich in folgenden Gebieten ausgeschlossen:\n*   **Biotope von nationaler Bedeutung** gemäss Artikel 18a des Natur- und Heimatschutzgesetzes (NHG).\n*   **Wasser- und Zugvogelreservate** gemäss Artikel 11 des Jagdgesetzes.\n\n**2. Spezifische Ausschlüsse für Photovoltaik-Grossanlagen (Art. 71a Abs. 1 Bst. e)**\nFür Photovoltaik-Grossanlagen (gemäss den Übergangsbestimmungen) gilt ein explizites Bauverbot in:\n*   **Mooren und Moorlandschaften** (gemäss Art. 78 Abs. 5 der Bundesverfassung).\n*   **Biotopen von nationaler Bedeutung** (Art. 18a NHG).\n*   **Wasser- und Zugvogelreservaten** (Art. 11 Jagdgesetz).\n\n**3. Ausnahmen vom Bauverbot (Art. 12 Abs. 2bis)**\nDer Ausschluss in Biotopen von nationaler Bedeutung und Wasser-/Zugvogelreservaten gilt **nicht** für:\n*   **Bestimmte Auengebiete:** Gletschervorfelder oder alpine Schwemmebenen, die erst nach dem 1. Januar 2023 in das Bundesinventar aufgenommen wurden (Art. 12 Abs. 2bis Bst. a).\n*   **Ökologische Sanierungen:** Schwall-Ausleitkraftwerke zur ökologischen Sanierung, wenn dadurch wesentliche Beeinträchtigungen der Schutzziele beseitigt werden können (Art. 12 Abs. 2bis Bst. b).\n*   **Restwasserstrecken:** Fälle, in denen lediglich die Restwasserstrecke im Schutzobjekt liegt (Art. 12 Abs. 2bis Bst. c).\n\n**4. Kantonaler Richtplan (Art. 10 Abs. 1bis)**\nZusätzlich können die Kantone in ihren Richtplänen Gebiete und Gewässerstrecken bezeichnen, die grundsätzlich von der energetischen Nutzung **freizuhalten** sind.\n\n**5. Interessenabwägung in Inventarobjekten (Art. 12 Abs. 3bis)**\nFalls ein Vorhaben ein Objekt betrifft, das in einem Inventar nach Artikel 5 NHG (z.B. Bundesinventar der Landschaften und Naturdenkmäler) aufgeführt ist, darf ein Abweichen von der ungeschmälerten Erhaltung in Erwägung gezogen werden, wobei auf Schutz- oder Ersatzmassnahmen verzichtet werden kann, sofern es sich um eine Anlage von nationalem Interesse handelt. Davon unberührt bleiben jedoch die strikten Verbote in Biotopen und Reservaten gemäss Art. 12 Abs. 2bis.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

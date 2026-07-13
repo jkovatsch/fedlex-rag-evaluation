@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-30-C",
+  "level": "C",
+  "question": "wann muss man bei einem neubau keine solaranlage aufs dach machen obwol man eigentlich müsste?",
+  "timestamp": "2026-04-08T02:00:13.641061+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_45_a\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 19790,
+  "input_tokens": 18329,
+  "output_tokens": 674,
+  "total_duration_s": 10.683,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_45_a"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_45_a",
+      "distance": 0.222
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45_b",
+      "distance": 0.281
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_28",
+      "distance": 0.3232
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_2",
+      "distance": 0.3364
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_8",
+      "distance": 0.343
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "distance": 0.3434
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_25",
+      "distance": 0.3452
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_71_a",
+      "distance": 0.3452
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_25_a",
+      "distance": 0.3478
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.3506
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG, SR 730.0) gibt es folgende Situationen, in denen bei einem Neubau keine Solaranlage erstellt werden muss, obwohl die grundsätzliche Pflicht (bei einer anrechenbaren Gebäudefläche von mehr als 300 m²) besteht:\n\n**1. Gesetzliche Ausnahmebereiche (Art. 45a Abs. 2)**\nDie Kantone regeln Ausnahmen von der Pflicht. Eine Solaranlage muss insbesondere dann nicht erstellt werden, wenn:\n*   das Erstellen anderen **öffentlich-rechtlichen Vorschriften widerspricht** (Art. 45a Abs. 2 Bst. a);\n*   es **technisch nicht möglich** ist (Art. 45a Abs. 2 Bst. b);\n*   es **wirtschaftlich unverhältnismässig** ist (Art. 45a Abs. 2 Bst. c).\n\n**2. Befreiung aufgrund kantonaler Vorreiterrolle (Art. 45a Abs. 4)**\nKantone sind von der Umsetzung der bundesrechtlichen Pflicht (Abs. 1–3) befreit, wenn sie bereits bis zum 1. Januar 2023 Anforderungen zur Eigenstromerzeugung bei Neubauten gemäss **MuKEn 2014 Teil E** oder weitergehende Bestimmungen eingeführt haben. In diesen Kantonen gelten stattdessen die jeweiligen kantonalen Vorschriften.\n\n**3. Schutzgebiete (Art. 12 Abs. 2bis)**\nIn bestimmten Schutzgebieten sind neue Anlagen zur Nutzung erneuerbarer Energien grundsätzlich ausgeschlossen:\n*   In **Biotopen von nationaler Bedeutung** (nach Art. 18a NHG).\n*   In **Wasser- und Zugvogelreservaten** (nach Art. 11 Jagdgesetz).\n*   *Ausnahme:* Dies gilt nicht für bestimmte Auengebiete (Gletschervorfelder/alpine Schwemmebenen), die nach dem 1. Januar 2023 neu inventarisiert wurden (Art. 12 Abs. 2bis Bst. a).\n\n**4. Infrastrukturen des Bundes (Art. 45b Abs. 2)**\nFür Infrastrukturen der Bundesverwaltung und bundesnaher Betriebe gelten analoge Ausnahmeregelungen, die der Bundesrat festlegt, wenn der Bau:\n*   anderen öffentlich-rechtlichen Vorschriften widerspricht;\n*   technisch nicht möglich ist;\n*   wirtschaftlich unverhältnismässig ist.\n\n**5. Ergänzender Hinweis zum Ortsbild- und Denkmalschutz (Art. 45 Abs. 2)**\nObwohl die Kantone der Nutzung erneuerbarer Energien nach Möglichkeit Vorrang geben sollen, müssen sie den Anliegen des **Ortsbild-, Heimat- und Denkmalschutzes** angemessen Rechnung tragen. Dies kann im Einzelfall (über die kantonalen Ausführungsbestimmungen zu Art. 45a Abs. 2 Bst. a) zu einer Befreiung führen.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,183 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-12-B",
+  "level": "B",
+  "question": "kann eine kleine energieanlage auch als wichtig gelten obwol sie klein ist?",
+  "timestamp": "2026-04-09T00:44:02.080105+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6,
+  "precision_art": 0.2,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_13\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 83639,
+  "input_tokens": 78352,
+  "output_tokens": 5287,
+  "total_duration_s": 100.4,
+  "total_tool_calls": 17,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_13"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_13",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Nach Art. 13 Abs. 1 des Energiegesetzes vom 30. September 2016 (EnG) kann der Bundesrat einer Anlage zur Nutzung erneuerbarer Energien, welche die Kriterien für das nationale Interesse nach Art. 12 EnG hinsichtlich ihrer Grösse nicht erfüllt, ausnahmsweise dennoch ein nationales Interesse zuerkennen, sofern die Anlage einen zentralen Beitrag zur Erreichung der Ausbaurichtwerte leistet und der Standortkanton einen entsprechenden Antrag stellt.\", \"untersatz\": \"Obwohl eine Anlage aufgrund ihrer geringen Grösse grundsätzlich nicht unter die Regelung des nationalen Interesses nach Art. 12 EnG fällt, ist eine Zuerkennung des Status durch den Bundesrat möglich. Die Subsumtion erfordert die kumulative Erfüllung von zwei Voraussetzungen: Erstens muss die Anlage einen zentralen Beitrag zur Erreichung der gesetzlichen Ausbaurichtwerte leisten (Art. 13 Abs. 1 lit. a EnG). Zweitens muss der Standortkanton einen förmlichen Antrag beim Bundesrat einreichen (Art. 13 Abs. 1 lit. b EnG). Zudem ist nach Art. 13 Abs. 2 EnG das Vorhandensein, die Anzahl und die Art von Alternativstandorten zwingend zu prüfen.\", \"rechtsfolge\": \"Bei Vorliegen der Voraussetzungen nach Art. 13 Abs. 1 EnG gilt die kleine Energieanlage rechtlich als Anlage von nationalem Interesse. Dies führt dazu, dass bei behördlichen Bewilligungsverfahren das Interesse an der Realisierung der Anlage bei der Interessenabwägung als gleichrangig mit anderen nationalen Interessen zu betrachten ist (Art. 12 Abs. 3 in Verbindung mit Art. 13 Abs. 1 EnG).\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_12\", \"text\": \"Kriterien für nationales Interesse und Interessenabwägung\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_13\", \"text\": \"Zuerkennung des nationalen Interesses in Ausnahmefällen für Anlagen unterhalb der Grössenkriterien\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 12 Abs. 2 EnG\", \"beschreibung\": \"Ausschluss von Anlagen in Biotopen von nationaler Bedeutung sowie Wasser- und Zugvogelreservaten.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 13 Abs. 2 EnG\", \"beschreibung\": \"Zwingende Prüfung von Alternativstandorten bei der Zuerkennung des nationalen Interesses für kleine Anlagen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.38
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.44
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.62
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 2.84
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.34
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_12"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_13"
+      },
+      "cached": false,
+      "result_chars": 406,
+      "duration_s": 0.22
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.61
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 342,
+      "output_tokens": 176,
+      "total_tokens": 518
+    },
+    "norm_finder": {
+      "input_tokens": 11659,
+      "output_tokens": 799,
+      "total_tokens": 12458
+    },
+    "rule_extractor": {
+      "input_tokens": 25295,
+      "output_tokens": 1673,
+      "total_tokens": 26968
+    },
+    "context_agent": {
+      "input_tokens": 31954,
+      "output_tokens": 754,
+      "total_tokens": 32708
+    },
+    "scope_agent": {
+      "input_tokens": 5181,
+      "output_tokens": 1093,
+      "total_tokens": 6274
+    },
+    "synthesizer": {
+      "input_tokens": 2748,
+      "output_tokens": 699,
+      "total_tokens": 3447
+    },
+    "evaluator": {
+      "input_tokens": 1173,
+      "output_tokens": 93,
+      "total_tokens": 1266
+    }
+  }
+}

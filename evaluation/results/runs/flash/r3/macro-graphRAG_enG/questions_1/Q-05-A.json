@@ -1,0 +1,267 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r3",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-05-A",
+  "level": "A",
+  "question": "Was gilt als Eigenverbrauch gemäß EnG Art. 16 Abs. 1?",
+  "timestamp": "2026-04-08T14:29:28.232985+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.125,
+  "precision_art": 0.125,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_16\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 131774,
+  "input_tokens": 116471,
+  "output_tokens": 8001,
+  "total_duration_s": 177.7,
+  "total_tool_calls": 30,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_16"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_14",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_15",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_16",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_16_a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_18",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_74",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Nach Art. 16 Abs. 1 des Energiegesetzes (EnG; SR 730.0) dürfen Anlagenbetreiber die selbst produzierte Energie am Ort der Produktion ganz oder teilweise selbst verbrauchen oder für den Verbrauch am Ort der Produktion veräussern. Die nähere Ausgestaltung des 'Orts der Produktion' und die technischen Voraussetzungen für den Eigenverbrauch werden in der Energieverordnung (EnV; SR 730.01) präzisiert, insbesondere in Art. 14 (Ort der Produktion), Art. 15 (Zusammenschluss zum Eigenverbrauch) und Art. 16 (Preise bei Zusammenschlüssen).\", \"untersatz\": \"Der Tatbestand des Eigenverbrauchs ist erfüllt, wenn erstens die Energie am Ort der Produktion (gleiches Grundstück oder angrenzende Grundstücke gemäss Art. 14 Abs. 1-2 EnV) verbraucht wird und zweitens das öffentliche Verteilnetz dabei nicht in Anspruch genommen wird (Art. 14 Abs. 3 EnV). Handelt es sich um einen Zusammenschluss mehrerer Endverbraucher (ZEV), muss zusätzlich die Produktionsleistung der Anlage mindestens 10 Prozent der Anschlussleistung des gesamten Zusammenschlusses betragen (Art. 15 Abs. 1 EnV). Der Betreiber kann die Energie entweder selbst nutzen oder an Dritte am selben Ort veräussern.\", \"rechtsfolge\": \"Sofern die Voraussetzungen erfüllt sind, gilt die Nutzung als Eigenverbrauch. Dies entbindet den Eigenverbraucher von der Pflicht zur Inanspruchnahme des öffentlichen Netzes für diesen Anteil und erlaubt die Direktvermarktung am Ort der Produktion. In einem ZEV tritt der Zusammenschluss gegenüber dem Netzbetreiber als ein einziger Endverbraucher auf, wobei spezifische Preisschutzbestimmungen für Mieter und Pächter greifen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_16\", \"text\": \"Anlagenbetreiber dürfen die selbst produzierte Energie am Ort der Produktion ganz oder teilweise selbst verbrauchen; sie dürfen die selbst produzierte Energie am Ort der Produktion auch ganz oder teilweise für den Verbrauch am Ort der Produktion veräussern.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/763\", \"eid\": \"art_14\", \"text\": \"Als am Ort der Produktion verbraucht gilt Elektrizität, die das Verteilnetz des Netzbetreibers nicht in Anspruch nimmt.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/763\", \"eid\": \"art_15\", \"text\": \"Die Produktionsleistung der Anlage muss mindestens 10 Prozent der Anschlussleistung des Zusammenschlusses betragen.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/763\", \"eid\": \"art_16\", \"text\": \"Regelt die Preisbildung und den Kostendeckel für den intern produzierten Strom gegenüber Mietern und Pächtern.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 14 Abs. 3 EnV\", \"beschreibung\": \"Netznutzungsverbot: Eigenverbrauch ist nur zulässig, wenn das öffentliche Verteilnetz nicht beansprucht wird.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 14 Abs. 2 EnV\", \"beschreibung\": \"Zustimmungserfordernis: Bei Trennung durch Strassen oder Gewässer müssen die Grundeigentümer dem Zusammenschluss zustimmen.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 16 Abs. 3 EnV\", \"beschreibung\": \"Preisschranke: Die Kosten für internen Strom dürfen bei Mietern/Pächtern die Kosten des externen Standardprodukts nicht übersteigen.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 16 Abs. 5 EnV\", \"beschreibung\": \"Austrittsrecht: Mieter können unter bestimmten Bedingungen (z.B. Verbrauch > 100 MWh) aus dem ZEV austreten.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 2.39
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 0.82
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/766"
+      },
+      "cached": false,
+      "result_chars": 851,
+      "duration_s": 1.02
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": true,
+      "result_chars": 751,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.67
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.82
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_16"
+      },
+      "cached": false,
+      "result_chars": 407,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763/art_14"
+      },
+      "cached": false,
+      "result_chars": 298,
+      "duration_s": 0.59
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763/art_15"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.43
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763/art_16"
+      },
+      "cached": false,
+      "result_chars": 447,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_16"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 23.76
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 9908,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.97
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 345,
+      "output_tokens": 124,
+      "total_tokens": 1031
+    },
+    "norm_finder": {
+      "input_tokens": 13622,
+      "output_tokens": 1198,
+      "total_tokens": 15426
+    },
+    "rule_extractor": {
+      "input_tokens": 27928,
+      "output_tokens": 1566,
+      "total_tokens": 30541
+    },
+    "context_agent": {
+      "input_tokens": 55640,
+      "output_tokens": 1334,
+      "total_tokens": 58335
+    },
+    "scope_agent": {
+      "input_tokens": 13783,
+      "output_tokens": 2616,
+      "total_tokens": 18122
+    },
+    "synthesizer": {
+      "input_tokens": 3606,
+      "output_tokens": 1070,
+      "total_tokens": 5697
+    },
+    "evaluator": {
+      "input_tokens": 1547,
+      "output_tokens": 93,
+      "total_tokens": 2622
+    }
+  }
+}

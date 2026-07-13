@@ -1,0 +1,211 @@
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP1
+  System:     micro-graphRAG
+  Modell:     gemini-3.1-flash-lite-preview (lite)
+  Datensatz:  enG (30 Fragen)
+  Run-ID:     micro-graphRAG_enG_lite_r1
+════════════════════════════════════════════════════════════
+
+  [1/30] Q-01-A: Was ist der Zweck des Energiegesetzes gemäss Art. 1 Abs. 1?... ✅ 2.8s 2,288tok  recall=1.00 (1/1 Normen)
+  [2/30] Q-02-A: Welche Behörde erstellt die methodischen Grundlagen zur Unte... ✅ 4.3s 3,870tok  recall=1.00 (1/1 Normen)
+  [3/30] Q-03-A: Wie hoch soll die Nettoproduktion von Elektrizität aus Wasse... ✅ 4.5s 4,565tok  recall=1.00 (1/1 Normen)
+  [4/30] Q-04-A: Welchen maximalen Betrag darf der Netzzuschlag pro Kilowatts... ✅ 4.6s 5,466tok  recall=1.00 (1/1 Normen)
+  [5/30] Q-05-A: Was gilt als Eigenverbrauch gemäß EnG Art. 16 Abs. 1?... ✅ 4.7s 4,331tok  recall=1.00 (1/1 Normen)
+  [6/30] Q-06-A: Welche Mindestleistung müssen neue Windenergieanlagen haben,... ✅ 4.6s 4,406tok  recall=1.00 (1/1 Normen)
+  [7/30] Q-07-A: Bis zu welchem Jahr wird die Marktprämie für Elektrizität au... ✅ 4.8s 5,467tok  recall=1.00 (1/1 Normen)
+  [8/30] Q-08-A: Wie hoch ist die maximale Busse für vorsätzliche Übertretung... ✅ 3.6s 2,944tok  recall=1.00 (1/1 Normen)
+  [9/30] Q-09-A: Welche Endverbraucherinnen und Endverbraucher erhalten den b... ✅ 4.7s 4,215tok  recall=1.00 (1/1 Normen)
+  [10/30] Q-10-A: Für welche Anlagenkategorien gilt die Pflicht zur Abnahme un...     ⚠️ API-Fehler (Versuch 1): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
+    ⚠️ API-Fehler (Versuch 2): 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
+⏱️ TIMEOUT: TIMEOUT nach 360s
+  [11/30] Q-11-B: Nennen Sie die drei Hauptziele, die mit dem Energiegesetz ge... ✅ 2.9s 2,372tok  recall=1.00 (1/1 Normen)
+  [12/30] Q-12-B: Welche beiden Bedingungen müssen erfüllt sein, damit der Bun... ✅ 5.7s 4,926tok  recall=1.00 (1/1 Normen)
+  [13/30] Q-13-B: Welche Kriterien (mindestens drei) berücksichtigt der Bundes... ✅ 6.0s 6,631tok  recall=1.00 (1/1 Normen)
+  [14/30] Q-14-B: Welche fünf Verwendungszwecke (neben Vollzugskosten) des Net... ✅ 15.2s 81,319tok  recall=1.00 (1/1 Normen)
+  [15/30] Q-15-B: Welche beiden Hauptpflichten hat ein Lieferant, der Endverbr... ✅ 6.1s 12,984tok  recall=1.00 (1/1 Normen)
+  [16/30] Q-16-B: Welche vier Bedingungen (Art. 40) müssen für die Rückerstatt... ✅ 4.6s 3,844tok  recall=1.00 (1/1 Normen)
+  [17/30] Q-17-B: Welche Anlagekategorien sind gemäß Art. 19 Abs. 4 vom Einspe... ✅ 4.4s 3,203tok  recall=1.00 (1/1 Normen)
+  [18/30] Q-18-B: Für welche drei Fälle gilt der grundsätzliche Ausschluss von... ✅ 4.8s 3,859tok  recall=1.00 (1/1 Normen)
+  [19/30] Q-19-B: Wie lautet die Formel für die Einspeiseprämie bei der Direkt... ✅ 5.3s 4,601tok  recall=1.00 (1/1 Normen)
+  [20/30] Q-20-B: Unter welchen Voraussetzungen müssen die Kantone gemäß EnGAr... ✅ 6.5s 5,714tok  recall=1.00 (1/1 Normen)
+  [21/30] Q-21-C: Vergleichen Sie die Verbrauchsziele für den durchschnittlich... ✅ 5.9s 2,796tok  recall=1.00 (1/1 Normen)
+  [22/30] Q-22-C: Angenommen, ein Windkraftprojekt ist von nationalem Interess... ✅ 8.7s 81,719tok  recall=1.00 (1/1 Normen)
+  [23/30] Q-23-C: Interpretieren Sie die Regelung in Art. 17 Abs. 4 bezüglich ... ✅ 8.4s 3,304tok  recall=1.00 (1/1 Normen)
+  [24/30] Q-24-C: Welche finanzielle Konsequenz ergibt sich für einen Anlagenb... ✅ 8.8s 16,408tok  recall=1.00 (1/1 Normen)
+  [25/30] Q-25-C: Erläutern Sie den Unterschied zwischen der Abnahme- und Verg... ✅ 16.2s 29,808tok  recall=1.00 (1/1 Normen)
+  [26/30] Q-26-C: Unter welcher Bedingung können Mieter und Pächter zu einem s... ✅ 6.5s 7,824tok  recall=1.00 (1/1 Normen)
+  [27/30] Q-27-C: Erklären Sie die Regelung zur Abgrenzung von Projekten bei d... ❌ 35.3s 96,905tok  recall=0.00 (0/1 Normen)
+  [28/30] Q-28-C: Was ist der zentrale Unterschied zwischen der Förderung von ... ✅ 7.7s 10,133tok  recall=1.00 (1/1 Normen)
+  [29/30] Q-29-C: Analysieren Sie die Regelungen zur Marktprämie für Grosswass... ✅ 7.9s 23,644tok  recall=1.00 (1/1 Normen)
+  [30/30] Q-30-C: Unter welchen drei Umständen können die Kantone Ausnahmen vo... ✅ 11.0s 16,917tok  recall=1.00 (1/1 Normen)
+
+────────────────────────────────────────────────────────────
+  Normen:     28/30 gefunden (93%)
+  Ø Recall:   0.93
+  Vollst.:    28/30 Fragen alle Normen (93%)
+  Errors:     1/30
+  Ø Tokens:   15,215
+  Ø Latenz:   19.2s
+  Ergebnisse: ./evaluation/results/runs/micro-graphRAG_enG_lite_r1/micro-graphRAG/questions_1
+  CSV:        ./evaluation/results/runs/all_results.csv
+────────────────────────────────────────────────────────────
+
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP1
+  System:     micro-graphRAG
+  Modell:     gemini-3.1-flash-lite-preview (lite)
+  Datensatz:  enG (30 Fragen)
+  Run-ID:     micro-graphRAG_enG_lite_r1
+════════════════════════════════════════════════════════════
+
+  [1/30] Q-01-A: Was ist der Zweck des Energiegesetzes?... ✅ 4.3s 3,708tok  recall=1.00 (1/1 Normen)
+  [2/30] Q-02-A: Welche Behörde erstellt die methodischen Grundlagen zur Unte... ✅ 5.6s 6,340tok  recall=1.00 (1/1 Normen)
+  [3/30] Q-03-A: Wie hoch soll die Nettoproduktion von Elektrizität aus Wasse... ✅ 13.3s 233,180tok  recall=1.00 (1/1 Normen)
+  [4/30] Q-04-A: Welchen maximalen Betrag darf der Netzzuschlag pro Kilowatts... ✅ 5.4s 15,386tok  recall=1.00 (1/1 Normen)
+  [5/30] Q-05-A: Was gilt im Rahmen des Energiegesetzes als Eigenverbrauch?... ✅ 7.8s 18,278tok  recall=1.00 (1/1 Normen)
+  [6/30] Q-06-A: Welche Mindestleistung müssen neue Windenergieanlagen haben,... ✅ 7.7s 20,355tok  recall=1.00 (1/1 Normen)
+  [7/30] Q-07-A: Bis zu welchem Jahr wird die Marktprämie für Elektrizität au... ✅ 7.7s 30,925tok  recall=1.00 (1/1 Normen)
+  [8/30] Q-08-A: Wie hoch ist die maximale Busse für vorsätzliche Übertretung... ✅ 6.4s 8,606tok  recall=1.00 (1/1 Normen)
+  [9/30] Q-09-A: Welche Endverbraucherinnen und Endverbraucher erhalten den b... ✅ 7.6s 24,842tok  recall=1.00 (1/1 Normen)
+  [10/30] Q-10-A: Für welche Anlagenkategorien gilt die Pflicht zur Abnahme un... ✅ 14.1s 26,961tok  recall=1.00 (1/1 Normen)
+  [11/30] Q-11-B: Nennen Sie die drei Hauptziele, die mit dem Energiegesetz ve... ✅ 7.1s 13,588tok  recall=1.00 (1/1 Normen)
+  [12/30] Q-12-B: Welche beiden Bedingungen müssen erfüllt sein, damit der Bun... ✅ 5.0s 5,619tok  recall=1.00 (1/1 Normen)
+  [13/30] Q-13-B: Welche Kriterien (mindestens drei) berücksichtigt der Bundes... ✅ 6.9s 10,404tok  recall=1.00 (1/1 Normen)
+  [14/30] Q-14-B: Welche fünf Verwendungszwecke (neben Vollzugskosten) des Net... ✅ 18.2s 100,365tok  recall=1.00 (1/1 Normen)
+  [15/30] Q-15-B: Welche beiden Hauptpflichten hat ein Lieferant, der Endverbr... ✅ 6.2s 13,401tok  recall=1.00 (1/1 Normen)
+  [16/30] Q-16-B: Welche vier Bedingungen müssen für die Rückerstattung des Ne... ✅ 8.7s 16,694tok  recall=1.00 (1/1 Normen)
+  [17/30] Q-17-B: Welche Anlagekategorien sind vom Einspeisevergütungssystem a... ✅ 6.9s 23,561tok  recall=1.00 (1/1 Normen)
+  [18/30] Q-18-B: Für welche drei Fälle gilt der grundsätzliche Ausschluss von... ✅ 9.5s 15,756tok  recall=1.00 (1/1 Normen)
+  [19/30] Q-19-B: Wie lautet die Formel für die Einspeiseprämie bei der Direkt... ✅ 6.4s 9,935tok  recall=1.00 (1/1 Normen)
+  [20/30] Q-20-B: Unter welchen Voraussetzungen müssen die Kantone bei der Ber... ✅ 8.8s 6,660tok  recall=1.00 (1/1 Normen)
+  [21/30] Q-21-C: Vergleichen Sie die Verbrauchsziele für den durchschnittlich... ✅ 6.6s 6,502tok  recall=1.00 (1/1 Normen)
+  [22/30] Q-22-C: Angenommen, ein Windkraftprojekt ist von nationalem Interess... ✅ 10.2s 18,389tok  recall=1.00 (1/1 Normen)
+  [23/30] Q-23-C: Interpretieren Sie die Regelung bezüglich der Kostenüberwälz... ✅ 19.8s 403,468tok  recall=1.00 (1/1 Normen)
+  [24/30] Q-24-C: Welche finanzielle Konsequenz ergibt sich für einen Anlagenb... ✅ 7.4s 11,685tok  recall=1.00 (1/1 Normen)
+  [25/30] Q-25-C: Erläutern Sie den Unterschied zwischen der Abnahme- und Verg... ✅ 21.5s 30,418tok  recall=1.00 (1/1 Normen)
+  [26/30] Q-26-C: Unter welcher Bedingung können Mieter und Pächter zu einem s... ✅ 7.7s 9,273tok  recall=1.00 (1/1 Normen)
+  [27/30] Q-27-C: Erklären Sie die Regelung zur Abgrenzung von Projekten bei d... ❌ 39.5s 168,998tok  recall=0.00 (0/1 Normen)
+  [28/30] Q-28-C: Was ist der zentrale Unterschied zwischen der Förderung von ... ✅ 7.1s 10,133tok  recall=1.00 (1/1 Normen)
+  [29/30] Q-29-C: Analysieren Sie die Regelungen zur Marktprämie für Grosswass... ✅ 7.6s 23,704tok  recall=1.00 (1/1 Normen)
+  [30/30] Q-30-C: Unter welchen drei Umständen können die Kantone Ausnahmen vo... ✅ 8.2s 13,578tok  recall=1.00 (1/1 Normen)
+
+────────────────────────────────────────────────────────────
+  Normen:     29/30 gefunden (97%)
+  Ø Recall:   0.97
+  Vollst.:    29/30 Fragen alle Normen (97%)
+  Errors:     0/30
+  Ø Tokens:   43,357
+  Ø Latenz:   10.0s
+  Ergebnisse: ./evaluation/results/runs/micro-graphRAG_enG_lite_r1/micro-graphRAG/questions_2
+  CSV:        ./evaluation/results/runs/all_results.csv
+────────────────────────────────────────────────────────────
+
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP1
+  System:     micro-graphRAG
+  Modell:     gemini-3.1-flash-lite-preview (lite)
+  Datensatz:  enG (30 Fragen)
+  Run-ID:     micro-graphRAG_enG_lite_r1
+════════════════════════════════════════════════════════════
+
+  [1/30] Q-01-A: Warum gibt es eigentlich ein Energiegesetz in der Schweiz?... ✅ 5.7s 9,979tok  recall=1.00 (1/1 Normen)
+  [2/30] Q-02-A: Wer hilft den Kantonen dabei, geeignete Standorte für erneue... ✅ 12.7s 21,089tok  recall=1.00 (1/1 Normen)
+  [3/30] Q-03-A: Wie viel Strom aus Wasserkraft soll die Schweiz bis 2050 pro... ✅ 26.9s 234,574tok  recall=1.00 (1/1 Normen)
+  [4/30] Q-04-A: Wie viel darf maximal pro Kilowattstunde für die Förderung e... ✅ 6.3s 23,817tok  recall=1.00 (1/1 Normen)
+  [5/30] Q-05-A: Wann darf man den selbst produzierten Strom selber brauchen ... ✅ 7.0s 13,059tok  recall=1.00 (1/1 Normen)
+  [6/30] Q-06-A: Ab welcher Grösse werden Windräder vom Bund finanziell unter... ✅ 45.4s 71,833tok  recall=1.00 (1/1 Normen)
+  [7/30] Q-07-A: Wie lange bekommen grosse Wasserkraftwerke noch eine finanzi... ✅ 12.7s 25,588tok  recall=1.00 (1/1 Normen)
+  [8/30] Q-08-A: Welche Strafe droht wenn jemand beim Einspeisevergütungssyst... ✅ 5.6s 4,876tok  recall=1.00 (1/1 Normen)
+  [9/30] Q-09-A: Welche Stromkonsumenten bekommen die bezahlten Netzgebühren ... ✅ 13.4s 28,949tok  recall=1.00 (1/1 Normen)
+  [10/30] Q-10-A: Welche Stromproduzenten sind davon ausgenommen, dass der Net... ✅ 13.9s 24,102tok  recall=1.00 (1/1 Normen)
+  [11/30] Q-11-B: Was will die Schweiz mit ihrer Energiepolitik grundsätzlich ... ✅ 8.6s 19,008tok  recall=1.00 (1/1 Normen)
+  [12/30] Q-12-B: Unter welchen Umständen kann eine kleinere Energieanlage tro... ✅ 8.6s 6,808tok  recall=1.00 (1/1 Normen)
+  [13/30] Q-13-B: Wie wird entschieden ob eine Energieanlage gross und wichtig... ✅ 10.1s 13,438tok  recall=1.00 (1/1 Normen)
+  [14/30] Q-14-B: Wofür wird das Geld aus dem Stromzuschlag eigentlich verwend... ✅ 9.3s 25,007tok  recall=1.00 (1/1 Normen)
+  [15/30] Q-15-B: Was muss ein Stromversorger bezüglich Transparenz und Buchfü... ✅ 15.9s 57,638tok  recall=1.00 (1/1 Normen)
+  [16/30] Q-16-B: Unter welchen Voraussetzungen bekommt ein Unternehmen den be... ✅ 16.2s 56,022tok  recall=1.00 (1/1 Normen)
+  [17/30] Q-17-B: Welche Arten von Kraftwerken bekommen keine Einspeisevergütu... ✅ 9.4s 26,038tok  recall=1.00 (1/1 Normen)
+  [18/30] Q-18-B: In welchen drei Ausnahmefällen dürfen trotz des grundsätzlic... ✅ 9.8s 16,989tok  recall=1.00 (1/1 Normen)
+  [19/30] Q-19-B: Wie wird der Zuschuss berechnet wenn Ökostrom direkt am Mark... ✅ 8.5s 11,234tok  recall=1.00 (1/1 Normen)
+  [20/30] Q-20-B: Wann müssen Kantone bei Gebäudeabständen eine Ausnahme mache... ✅ 7.5s 8,850tok  recall=1.00 (1/1 Normen)
+  [21/30] Q-21-C: Soll die Schweiz bis 2050 mehr beim Stromverbrauch oder mehr... ✅ 12.4s 35,819tok  recall=1.00 (1/1 Normen)
+  [22/30] Q-22-C: Wie wichtig ist ein grosses Windkraftprojekt gegenüber Natur... ✅ 6.7s 6,506tok  recall=1.00 (1/1 Normen)
+  [23/30] Q-23-C: Wie werden Mieter geschützt wenn der Vermieter eine Solaranl... ✅ 10.9s 24,588tok  recall=1.00 (1/1 Normen)
+  [24/30] Q-24-C: Was passiert finanziell wenn ein Kraftwerksbetreiber zuerst ... ✅ 9.8s 16,343tok  recall=1.00 (1/1 Normen)
+  [25/30] Q-25-C: Was ist der Unterschied zwischen der normalen Pflicht Strom ... ❌ 13.7s 27,005tok  recall=0.00 (0/1 Normen)
+  [26/30] Q-26-C: Können Mieter die bei einem Solarstrom-Zusammenschluss mitma... ✅ 10.3s 12,386tok  recall=1.00 (1/1 Normen)
+  [27/30] Q-27-C: Was passiert wenn jemand mit dem Bau einer Energieanlage anf... ✅ 5.2s 5,015tok  recall=1.00 (1/1 Normen)
+  [28/30] Q-28-C: Was ist der Unterschied zwischen den pauschalen Zuschüssen d... ✅ 6.7s 7,029tok  recall=1.00 (1/1 Normen)
+  [29/30] Q-29-C: Wer bekommt die Marktprämie für grosse Wasserkraftwerke wenn... ✅ 8.2s 23,639tok  recall=1.00 (1/1 Normen)
+  [30/30] Q-30-C: Wann muss man bei einem Neubau mit grossem Dach keine Solara... ✅ 10.0s 14,405tok  recall=1.00 (1/1 Normen)
+
+────────────────────────────────────────────────────────────
+  Normen:     29/30 gefunden (97%)
+  Ø Recall:   0.97
+  Vollst.:    29/30 Fragen alle Normen (97%)
+  Errors:     0/30
+  Ø Tokens:   29,054
+  Ø Latenz:   11.6s
+  Ergebnisse: ./evaluation/results/runs/micro-graphRAG_enG_lite_r1/micro-graphRAG/questions_3
+  CSV:        ./evaluation/results/runs/all_results.csv
+────────────────────────────────────────────────────────────
+
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP1
+  System:     micro-graphRAG
+  Modell:     gemini-3.1-flash-lite-preview (lite)
+  Datensatz:  enG (30 Fragen)
+  Run-ID:     micro-graphRAG_enG_lite_r1
+════════════════════════════════════════════════════════════
+
+  [1/30] Q-01-A: wiso gibt es das energi gesetz?... ✅ 4.9s 10,114tok  recall=1.00 (1/1 Normen)
+  [2/30] Q-02-A: wer hilft den kantonen beim finden von standorten für solar ... ✅ 19.8s 119,768tok  recall=1.00 (1/1 Normen)
+  [3/30] Q-03-A: wieviel wasserkraft strom soll die schweiz bis 2050 haben?... ✅ 8.4s 9,535tok  recall=1.00 (1/1 Normen)
+  [4/30] Q-04-A: wieviel darf der strom zuschlag pro kilowattstude maximal ko... ✅ 7.0s 23,892tok  recall=1.00 (1/1 Normen)
+  [5/30] Q-05-A: darf ich meinen eignen solarstrom selber verbrauchen?... ✅ 6.2s 12,501tok  recall=1.00 (1/1 Normen)
+  [6/30] Q-06-A: wie gross muss ein windrad sein damit man geld vom bund beko... ✅ 17.4s 41,008tok  recall=1.00 (1/1 Normen)
+  [7/30] Q-07-A: bis wan bekommen grosse wasserkraftwerke noch förderung?... ✅ 23.7s 140,336tok  recall=1.00 (1/1 Normen)
+  [8/30] Q-08-A: was passirt wenn man beim strom einspeisen betrugt?... ✅ 7.1s 8,659tok  recall=1.00 (1/1 Normen)
+  [9/30] Q-09-A: welche firmen kriegen den netz zuschlag zurük?... ✅ 9.1s 33,033tok  recall=1.00 (1/1 Normen)
+  [10/30] Q-10-A: wer muss seinen strom nicht an den netzbetreiber verkaufen?... ❌ 15.1s 29,810tok  recall=0.00 (0/1 Normen)
+  [11/30] Q-11-B: was sind die ziele vom energi gesetz? also was will man erre... ✅ 14.6s 30,213tok  recall=1.00 (1/1 Normen)
+  [12/30] Q-12-B: kann eine kleine energieanlage auch als wichtig gelten obwol... ✅ 5.5s 5,561tok  recall=1.00 (1/1 Normen)
+  [13/30] Q-13-B: wie entscheidet man ob eine anlage groos genug ist für bevor... ✅ 9.6s 12,390tok  recall=1.00 (1/1 Normen)
+  [14/30] Q-14-B: wofür wird das geld vom stromzuschlag eigentlich ausgegben?... ✅ 8.2s 26,248tok  recall=1.00 (1/1 Normen)
+  [15/30] Q-15-B: was muss ein stromversorger seinen kunden sagen und aufschre... ✅ 19.4s 61,520tok  recall=1.00 (1/1 Normen)
+  [16/30] Q-16-B: wann bekommt eine firma den strom zuschlag zurück erstatet?... ❌ 16.9s 51,329tok  recall=0.00 (0/1 Normen)
+  [17/30] Q-17-B: welche kraftwerke bekomen kein geld vom einspeisevergütungs ... ✅ 13.3s 35,828tok  recall=1.00 (1/1 Normen)
+  [18/30] Q-18-B: wo darf man keine energie anlagen in naturschutzgebiten baue... ✅ 11.7s 16,467tok  recall=1.00 (1/1 Normen)
+  [19/30] Q-19-B: wie rechnet man den zuschuss aus wenn ökostrom direkt verkau... ✅ 11.0s 19,520tok  recall=1.00 (1/1 Normen)
+  [20/30] Q-20-B: müssen kantone eine ausname machen bei gebäude abständen weg... ✅ 6.0s 5,128tok  recall=1.00 (1/1 Normen)
+  [21/30] Q-21-C: muss die schweiz mer strom oder mer gesamtenergie einsparen ... ✅ 8.8s 25,315tok  recall=1.00 (1/1 Normen)
+  [22/30] Q-22-C: ist ein grosses windrad wichtiger als naturschutz?... ✅ 10.0s 27,594tok  recall=1.00 (1/1 Normen)
+  [23/30] Q-23-C: wie werden mieter geschüzt wenn der vermieter solar baut und... ✅ 7.5s 19,119tok  recall=1.00 (1/1 Normen)
+  [24/30] Q-24-C: was passiert mit dem geld wenn ein kraftwerk zuerst investit... ✅ 11.9s 23,477tok  recall=1.00 (1/1 Normen)
+  [25/30] Q-25-C: was ist der unterschid zwischen strom abnahme pflicht und ei... ✅ 14.4s 22,951tok  recall=1.00 (1/1 Normen)
+  [26/30] Q-26-C: können mieter die bei einem solar zusammenschluss mitmachen ... ✅ 7.2s 9,365tok  recall=1.00 (1/1 Normen)
+Traceback (most recent call last):
+  File "./evaluation/experiment/micro_graphRAG/run_exp_enG.py", line 32, in <module>
+    main()
+    ~~~~^^
+  File "./evaluation/experiment/micro_graphRAG/run_exp_enG.py", line 28, in main
+    run_experiment(system=SYSTEM, dataset="enG", model_key=args.model,
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                   run_id=run_id, questions_file=qf)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./evaluation/experiment/run.py", line 741, in run_experiment
+    "traceback": traceback.format_exc(),
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/pathlib/_local.py", line 555, in write_text
+    return PathBase.write_text(self, data, encoding, errors, newline)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/pathlib/_abc.py", line 651, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/pathlib/_local.py", line 537, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: './evaluation/results/runs/micro-graphRAG_enG_lite_r1/micro-graphRAG/questions_4/Q-26-C.json'

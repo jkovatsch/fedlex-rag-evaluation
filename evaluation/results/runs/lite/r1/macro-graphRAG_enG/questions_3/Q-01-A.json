@@ -1,0 +1,337 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r1",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-01-A",
+  "level": "A",
+  "question": "Warum gibt es eigentlich ein Energiegesetz in der Schweiz?",
+  "timestamp": "2026-04-08T09:26:07.566046+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.3333,
+  "precision_art": 0.2222,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_1\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 230533,
+  "input_tokens": 216797,
+  "output_tokens": 13736,
+  "total_duration_s": 198.6,
+  "total_tool_calls": 39,
+  "loops": 3,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_1"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_1",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_2",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "art_1",
+      "eli": "https://fedlex.admin.ch/eli/cc/2017/762/de",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "art_89",
+      "eli": "https://fedlex.admin.ch/eli/cc/1999/404/de",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "art_2",
+      "eli": "https://fedlex.admin.ch/eli/cc/2017/762/de",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "101",
+      "eid": "art_89",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/404",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 89 Abs. 1 bis 3 der Bundesverfassung (BV) legen Bund und Kantone im Rahmen ihrer Zuständigkeiten die Grundsätze für eine ausreichende, breit gefächerte, sichere, wirtschaftliche und umweltverträgliche Energieversorgung sowie für den sparsamen und rationellen Energieverbrauch fest. Der Bund erlässt Vorschriften über den Energieverbrauch von Anlagen, Fahrzeugen und Geräten und fördert die Entwicklung von Energietechniken. Das Energiegesetz (EnG) konkretisiert diesen Verfassungsauftrag in Art. 1, wonach das Gesetz die wirtschaftliche und umweltverträgliche Bereitstellung und Verteilung von Energie sicherstellen, eine sparsame und effiziente Energienutzung fördern sowie den Übergang zu einer auf erneuerbaren Energien basierenden Versorgung unterstützen soll.\", \"untersatz\": \"Das Energiegesetz dient als gesetzgeberisches Instrument des Bundes, um den verfassungsrechtlichen Auftrag aus Art. 89 BV zu erfüllen. Durch die Definition der Energieziele in Art. 1 EnG (Sicherheit, Effizienz, Nachhaltigkeit) setzt der Bund die verfassungsrechtlichen Vorgaben in verbindliche gesetzliche Massnahmen um. Die Existenz des Gesetzes ist somit die direkte Ausführung der in der Bundesverfassung verankerten Kompetenzen zur Energiepolitik.\", \"rechtsfolge\": \"Die Schweiz verfügt über ein Energiegesetz, welches den rechtlichen Rahmen für die Umsetzung der nationalen Energiepolitik bildet und die verfassungsrechtliche Zuständigkeit des Bundes für eine nachhaltige und sichere Energieversorgung ausfüllt.\", \"quellen\": [{\"eli\": \"https://fedlex.admin.ch/eli/cc/1999/404/de\", \"eid\": \"art_89\", \"text\": \"Art. 89 BV - Energiepolitik: Auftrag an Bund und Kantone zur Sicherstellung der Energieversorgung und Förderung des sparsamen Verbrauchs.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_1\", \"text\": \"Art. 1 EnG - Zweck: Sicherstellung der Energieversorgung, Effizienz und Förderung erneuerbarer Energien.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 2 EnG\", \"beschreibung\": \"Differenzierung nach Energieträgern und Ausnahmen für spezifische Technologien bei der Zielsetzung.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.52
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.5
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.51
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.48
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_1"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.44
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 18.72
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/1999/404/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.79
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/1999/404/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.73
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 389,
+      "duration_s": 1.7
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1999/404/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.73
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1999/404"
+      },
+      "cached": false,
+      "result_chars": 834,
+      "duration_s": 0.55
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1999/404"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.44
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/1999/404/art_89"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.21
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_1"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 1521,
+      "output_tokens": 760,
+      "total_tokens": 2281
+    },
+    "norm_finder": {
+      "input_tokens": 20987,
+      "output_tokens": 2258,
+      "total_tokens": 23245
+    },
+    "rule_extractor": {
+      "input_tokens": 25380,
+      "output_tokens": 2608,
+      "total_tokens": 27988
+    },
+    "context_agent": {
+      "input_tokens": 106917,
+      "output_tokens": 2095,
+      "total_tokens": 109012
+    },
+    "scope_agent": {
+      "input_tokens": 51120,
+      "output_tokens": 3555,
+      "total_tokens": 54675
+    },
+    "synthesizer": {
+      "input_tokens": 7753,
+      "output_tokens": 1709,
+      "total_tokens": 9462
+    },
+    "evaluator": {
+      "input_tokens": 3119,
+      "output_tokens": 751,
+      "total_tokens": 3870
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-11-B",
+  "level": "B",
+  "question": "Nennen Sie die drei Hauptziele, die mit dem Energiegesetz verfolgt werden.",
+  "timestamp": "2026-04-08T03:08:21.780375+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_1\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 3865,
+  "input_tokens": 3711,
+  "output_tokens": 154,
+  "total_duration_s": 5.092,
+  "total_tool_calls": 2,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_1"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_1"
+    }
+  ],
+  "answer": "Artikel: Art. 1\neId: art_1\nBegründung: Art. 1 Abs. 2 des Energiegesetzes (EnG) legt die drei Hauptziele des Gesetzes fest: die Sicherstellung einer wirtschaftlichen und umweltverträglichen Energiebereitstellung und -verteilung (Lit. a), die sparsame und effiziente Energienutzung (Lit. b) sowie den Übergang zu einer Energieversorgung, die verstärkt auf erneuerbaren Energien basiert (Lit. c).",
+  "tool_log": [
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_1",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_1",
+      "articles": [
+        "art_1"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

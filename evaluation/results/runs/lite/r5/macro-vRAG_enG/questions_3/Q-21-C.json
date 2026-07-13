@@ -1,0 +1,417 @@
+{
+  "run_id": "macro-vRAG_enG_lite_r5",
+  "experiment": "EXP2",
+  "system": "macro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-21-C",
+  "level": "C",
+  "question": "Soll die Schweiz bis 2050 mehr beim Stromverbrauch oder mehr beim Gesamtenergieverbrauch einsparen?",
+  "timestamp": "2026-04-08T13:48:14.492475+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.2778,
+  "precision_art": 0.0185,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_3\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 32145,
+  "input_tokens": 31982,
+  "output_tokens": 163,
+  "total_duration_s": 2.053,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_3"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "FF 2025 2563",
+      "eid": "lvl_2/lvl_2.1",
+      "score": 50.39,
+      "n_hits": 16,
+      "mean_dist": 0.3075
+    },
+    {
+      "sr": "FF 2025 2563",
+      "eid": "lvl_2/lvl_2.3",
+      "score": 50.39,
+      "n_hits": 16,
+      "mean_dist": 0.3075
+    },
+    {
+      "sr": "FF 2025 2563",
+      "eid": "lvl_2/lvl_2.4/lvl_2.4.1_p0",
+      "score": 50.39,
+      "n_hits": 16,
+      "mean_dist": 0.3075
+    },
+    {
+      "sr": "FF 2025 2563",
+      "eid": "lvl_2/lvl_2.4/lvl_2.4.1_p1",
+      "score": 50.39,
+      "n_hits": 16,
+      "mean_dist": 0.3075
+    },
+    {
+      "sr": "FF 2025 2563",
+      "eid": "lvl_2/lvl_2.4/lvl_2.4.1_p2",
+      "score": 50.39,
+      "n_hits": 16,
+      "mean_dist": 0.3075
+    },
+    {
+      "sr": "FF 2025 2563",
+      "eid": "lvl_2/lvl_2.4/lvl_2.4.2_p0",
+      "score": 50.39,
+      "n_hits": 16,
+      "mean_dist": 0.3075
+    },
+    {
+      "sr": "FF 2025 2563",
+      "eid": "lvl_2/lvl_2.4/lvl_2.4.2_p1",
+      "score": 50.39,
+      "n_hits": 16,
+      "mean_dist": 0.3075
+    },
+    {
+      "sr": "FF 2025 2563",
+      "eid": "lvl_2/lvl_2.4/lvl_2.4.3",
+      "score": 50.39,
+      "n_hits": 16,
+      "mean_dist": 0.3075
+    },
+    {
+      "sr": "FF 2025 2563",
+      "eid": "lvl_2/lvl_2.4/lvl_2.4.4",
+      "score": 50.39,
+      "n_hits": 16,
+      "mean_dist": 0.3075
+    },
+    {
+      "sr": "FF 2025 2563",
+      "eid": "lvl_2/lvl_2.5",
+      "score": 50.39,
+      "n_hits": 16,
+      "mean_dist": 0.3075
+    },
+    {
+      "sr": "FF 2025 2563",
+      "eid": "lvl_4/lvl_4.1",
+      "score": 50.39,
+      "n_hits": 16,
+      "mean_dist": 0.3075
+    },
+    {
+      "sr": "FF 2025 2563",
+      "eid": "lvl_4/lvl_4.3",
+      "score": 50.39,
+      "n_hits": 16,
+      "mean_dist": 0.3075
+    },
+    {
+      "sr": "FF 2025 2563",
+      "eid": "lvl_5/lvl_5.1",
+      "score": 50.39,
+      "n_hits": 16,
+      "mean_dist": 0.3075
+    },
+    {
+      "sr": "FF 2025 2563",
+      "eid": "lvl_5/lvl_5.2/lvl_5.2.1",
+      "score": 50.39,
+      "n_hits": 16,
+      "mean_dist": 0.3075
+    },
+    {
+      "sr": "FF 2025 2563",
+      "eid": "lvl_6/lvl_6.1",
+      "score": 50.39,
+      "n_hits": 16,
+      "mean_dist": 0.3075
+    },
+    {
+      "sr": "FF 2025 2563",
+      "eid": "lvl_6/lvl_6.4/lvl_6.4.2",
+      "score": 50.39,
+      "n_hits": 16,
+      "mean_dist": 0.3075
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_1",
+      "score": 47.1,
+      "n_hits": 15,
+      "mean_dist": 0.3084
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_18",
+      "score": 47.1,
+      "n_hits": 15,
+      "mean_dist": 0.3084
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_2",
+      "score": 47.1,
+      "n_hits": 15,
+      "mean_dist": 0.3084
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_3",
+      "score": 47.1,
+      "n_hits": 15,
+      "mean_dist": 0.3084
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_32",
+      "score": 47.1,
+      "n_hits": 15,
+      "mean_dist": 0.3084
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45",
+      "score": 47.1,
+      "n_hits": 15,
+      "mean_dist": 0.3084
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45a",
+      "score": 47.1,
+      "n_hits": 15,
+      "mean_dist": 0.3084
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45b",
+      "score": 47.1,
+      "n_hits": 15,
+      "mean_dist": 0.3084
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_46",
+      "score": 47.1,
+      "n_hits": 15,
+      "mean_dist": 0.3084
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_46a",
+      "score": 47.1,
+      "n_hits": 15,
+      "mean_dist": 0.3084
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_46b",
+      "score": 47.1,
+      "n_hits": 15,
+      "mean_dist": 0.3084
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_5",
+      "score": 47.1,
+      "n_hits": 15,
+      "mean_dist": 0.3084
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_50",
+      "score": 47.1,
+      "n_hits": 15,
+      "mean_dist": 0.3084
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_50a",
+      "score": 47.1,
+      "n_hits": 15,
+      "mean_dist": 0.3084
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_8",
+      "score": 47.1,
+      "n_hits": 15,
+      "mean_dist": 0.3084
+    },
+    {
+      "sr": "FF 2022 1536",
+      "eid": "lvl_u1/lvl_u2",
+      "score": 30.57,
+      "n_hits": 10,
+      "mean_dist": 0.3171
+    },
+    {
+      "sr": "FF 2022 1536",
+      "eid": "lvl_u2/lvl_2.5",
+      "score": 30.57,
+      "n_hits": 10,
+      "mean_dist": 0.3171
+    },
+    {
+      "sr": "FF 2022 1536",
+      "eid": "lvl_u2/lvl_u2/lvl_u1/lvl_u1",
+      "score": 30.57,
+      "n_hits": 10,
+      "mean_dist": 0.3171
+    },
+    {
+      "sr": "FF 2022 1536",
+      "eid": "lvl_u2/lvl_u2/lvl_u1/lvl_u2",
+      "score": 30.57,
+      "n_hits": 10,
+      "mean_dist": 0.3171
+    },
+    {
+      "sr": "FF 2022 1536",
+      "eid": "lvl_u2/lvl_u2/lvl_u1/lvl_u3",
+      "score": 30.57,
+      "n_hits": 10,
+      "mean_dist": 0.3171
+    },
+    {
+      "sr": "FF 2022 1536",
+      "eid": "lvl_u3/lvl_u1_p0",
+      "score": 30.57,
+      "n_hits": 10,
+      "mean_dist": 0.3171
+    },
+    {
+      "sr": "FF 2022 1536",
+      "eid": "lvl_u3/lvl_u1_p1",
+      "score": 30.57,
+      "n_hits": 10,
+      "mean_dist": 0.3171
+    },
+    {
+      "sr": "FF 2022 1536",
+      "eid": "lvl_u3/lvl_u2_p0",
+      "score": 30.57,
+      "n_hits": 10,
+      "mean_dist": 0.3171
+    },
+    {
+      "sr": "FF 2022 1536",
+      "eid": "lvl_u4/lvl_u1_p0",
+      "score": 30.57,
+      "n_hits": 10,
+      "mean_dist": 0.3171
+    },
+    {
+      "sr": "FF 2022 1536",
+      "eid": "lvl_u4/lvl_u2_p0",
+      "score": 30.57,
+      "n_hits": 10,
+      "mean_dist": 0.3171
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_51a",
+      "score": 21.31,
+      "n_hits": 7,
+      "mean_dist": 0.3185
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_51b",
+      "score": 21.31,
+      "n_hits": 7,
+      "mean_dist": 0.3185
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_51c",
+      "score": 21.31,
+      "n_hits": 7,
+      "mean_dist": 0.3185
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_51d",
+      "score": 21.31,
+      "n_hits": 7,
+      "mean_dist": 0.3185
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_51e",
+      "score": 21.31,
+      "n_hits": 7,
+      "mean_dist": 0.3185
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_51f",
+      "score": 21.31,
+      "n_hits": 7,
+      "mean_dist": 0.3185
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_51g",
+      "score": 21.31,
+      "n_hits": 7,
+      "mean_dist": 0.3185
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_2",
+      "score": 19.89,
+      "n_hits": 6,
+      "mean_dist": 0.2916
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_3/para_1",
+      "score": 19.89,
+      "n_hits": 6,
+      "mean_dist": 0.2916
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_3/para_2",
+      "score": 19.89,
+      "n_hits": 6,
+      "mean_dist": 0.2916
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_46a",
+      "score": 19.89,
+      "n_hits": 6,
+      "mean_dist": 0.2916
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_46b",
+      "score": 19.89,
+      "n_hits": 6,
+      "mean_dist": 0.2916
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_9_a_bis",
+      "score": 19.89,
+      "n_hits": 6,
+      "mean_dist": 0.2916
+    }
+  ],
+  "answer": "Basierend auf den gelieferten Rechtstexten (insbesondere **Art. 3 Energiegesetz vom 30. September 2016 (EnG)**, SR 730.0) sind für beide Bereiche Senkungsziele gegenüber dem Stand im Jahr 2000 bis zum Jahr 2050 festgelegt:\n\n*   **Gesamtenergieverbrauch:** Dieser ist bis zum Jahr 2050 um **53 Prozent** zu senken.\n*   **Elektrizitätsverbrauch:** Dieser ist bis zum Jahr 2050 um **5 Prozent** zu senken.\n\nSomit ist das prozentuale Einsparungsziel für den Gesamtenergieverbrauch (53 %) deutlich höher als für den Elektrizitätsverbrauch (5 %).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

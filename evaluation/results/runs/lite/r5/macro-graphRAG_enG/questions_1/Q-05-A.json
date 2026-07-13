@@ -1,0 +1,174 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-05-A",
+  "level": "A",
+  "question": "Was gilt als Eigenverbrauch gemäß EnG Art. 16 Abs. 1?",
+  "timestamp": "2026-04-09T01:45:12.228059+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.4,
+  "precision_art": 0.2,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_16\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 67571,
+  "input_tokens": 63363,
+  "output_tokens": 4208,
+  "total_duration_s": 90.0,
+  "total_tool_calls": 12,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_16"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_14",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 16 Abs. 1 des Energiegesetzes (EnG) vom 30. September 2016 gilt als Eigenverbrauch die Elektrizität, die von den Betreibern von Produktionsanlagen am Ort der Produktion selbst verbraucht oder an Dritte veräussert wird, die die Elektrizität am Ort der Produktion verbrauchen.\", \"untersatz\": \"Der Tatbestand des Eigenverbrauchs nach Art. 16 Abs. 1 EnG setzt voraus, dass erstens Energie durch eine Anlage produziert wird und zweitens diese Energie unmittelbar am Ort der Produktion durch den Betreiber selbst verbraucht wird oder an Dritte zum Verbrauch am selben Ort veräussert wird. Gemäss Art. 14 EnV ist der Ort der Produktion dabei auf das Grundstück der Anlage sowie unmittelbar angrenzende Grundstücke beschränkt, wobei die Elektrizität für die Qualifikation als Eigenverbrauch das öffentliche Verteilnetz nicht in Anspruch nehmen darf.\", \"rechtsfolge\": \"Sofern die Bedingungen der Produktion und des Verbrauchs am Ort der Produktion erfüllt sind, qualifiziert sich die Elektrizität rechtlich als Eigenverbrauch, was für den Betreiber insbesondere hinsichtlich der netzseitigen Behandlung und der Förderregelungen gemäss Art. 16 Abs. 2 EnG relevant ist.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_16\", \"text\": \"Definition des Eigenverbrauchs durch Produktion und Verbrauch am Ort der Produktion.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/763\", \"eid\": \"art_14\", \"text\": \"Eingrenzung des Orts der Produktion und Ausschluss der Nutzung des öffentlichen Verteilnetzes.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 14 EnV\", \"beschreibung\": \"Der Eigenverbrauch ist räumlich auf das Grundstück der Produktionsanlage und unmittelbar angrenzende Grundstücke begrenzt.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 14 Abs. 3 EnV\", \"beschreibung\": \"Die Elektrizität darf das öffentliche Verteilnetz nicht in Anspruch nehmen, um als Eigenverbrauch zu gelten.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.6
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 1.4
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.74
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.55
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 2.81
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_16"
+      },
+      "cached": false,
+      "result_chars": 407,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.25
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 345,
+      "output_tokens": 174,
+      "total_tokens": 519
+    },
+    "norm_finder": {
+      "input_tokens": 13240,
+      "output_tokens": 897,
+      "total_tokens": 14137
+    },
+    "rule_extractor": {
+      "input_tokens": 4002,
+      "output_tokens": 557,
+      "total_tokens": 4559
+    },
+    "context_agent": {
+      "input_tokens": 18967,
+      "output_tokens": 725,
+      "total_tokens": 19692
+    },
+    "scope_agent": {
+      "input_tokens": 23392,
+      "output_tokens": 1179,
+      "total_tokens": 24571
+    },
+    "synthesizer": {
+      "input_tokens": 2357,
+      "output_tokens": 583,
+      "total_tokens": 2940
+    },
+    "evaluator": {
+      "input_tokens": 1060,
+      "output_tokens": 93,
+      "total_tokens": 1153
+    }
+  }
+}

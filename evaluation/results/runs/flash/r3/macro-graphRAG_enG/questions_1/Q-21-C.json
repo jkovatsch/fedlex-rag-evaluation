@@ -1,0 +1,480 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r3",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-21-C",
+  "level": "C",
+  "question": "Vergleichen Sie die Verbrauchsziele für den durchschnittlichen Energieverbrauch und den durchschnittlichen Elektrizitätsverbrauch pro Person bis zum Jahr 2050 im Vergleich zum Jahr 2000 (Art. 3). Welche Schlussfolgerung kann hinsichtlich der relativen Sparsamkeit in den beiden Bereichen gezogen werden?",
+  "timestamp": "2026-04-08T15:28:10.326656+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.2188,
+  "precision_art": 0.0625,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_3\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 218927,
+  "input_tokens": 199440,
+  "output_tokens": 8088,
+  "total_duration_s": 239.5,
+  "total_tool_calls": 39,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_3"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2025/867",
+      "heading": "Notenaustausch vom 12. Dezember 2025 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der delegierten Verordnung (EU) 2025/1411 zur Änderung der Verordnung (EU) 2018/1240 hinsichtlich der Reisegenehmigungsgebühr des Europäischen Reiseinformations- und -genehmigungssystems (ETIAS) (Weiterentwicklung des Schengen-Besitzstands)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/18/616_551_591",
+      "heading": "Bundesratsbeschluss betreffend die Organisation und den Betrieb des eidgenössischen Hengsten- und Fohlendepots in Avenches",
+      "in_force": ""
+    },
+    {
+      "sr": "741.511",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997",
+      "heading": "Verordnung vom 19. Juni 1995 über die Typengenehmigung von Strassenfahrzeugen (TGV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/683",
+      "heading": "Verordnung des EDI vom 21. Oktober 2004 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells für den Studiengang zum eidgenössischen Apothekerdiplom an der Universität Basel, der Ecole de Pharmacie Genève-Lausanne und der Eidgenössischen Technischen Hochschule Zürich",
+      "in_force": ""
+    },
+    {
+      "sr": "811.115.4",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/542",
+      "heading": "Verordnung des EDI vom 20. August 2007 über die anerkannten Studiengänge für Chiropraktik ausländischer universitärer Hochschulen",
+      "in_force": "Nicht mehr in Kraft"
+    },
+    {
+      "sr": "0.362.380.076",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2018/430",
+      "heading": "Notenaustausch vom 19. September 2017 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) Nr. 514/2014 zur Festlegung allgemeiner Bestimmungen für den Asyl-, Migrations- und Integrationsfonds (Weiterentwicklung des Schengen-Besitzstands)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "0.741.611.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933",
+      "heading": "Protokoll vom 5. Juli 1978 zum Übereinkommen über den Beförderungsvertrag im internationalen Strassengüterverkehr (CMR)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1988/158_158_158",
+      "heading": "Verordnung vom 28. Dezember 1987 über die Festsetzung der Einfuhrmengen von Importpferden",
+      "in_force": ""
+    },
+    {
+      "sr": "0.632.401.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1990/478_478_478",
+      "heading": "Zusatzprotokoll vom 12. Juli 1989 zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft betreffend die Beseitigung bestehender und Verhinderung neuer mengenmässiger Beschränkungen bei der Ausfuhr sowie von Massnahmen gleicher Wirkung (mit Prot. Nr. 6 und Erkl.)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1998/1614_1614_1614",
+      "heading": "Verordnung vom 8. Juni 1998 über das Abmessen und die Mengendeklaration von Waren in Handel und Verkehr (Deklarationsverordnung)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.03",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "Verordnung vom 1. November 2017 über die Förderung der Produktion von Elektrizität aus erneuerbaren Energien (Energieförderungsverordnung, EnFV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1993/2463_2463_2463",
+      "heading": "Verordnung vom 7. Juli 1993 über das energietechnische Prüfverfahren für Wassererwärmer, Warmwasser- und Wärmespeicher",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2016/440",
+      "heading": "Verordnung des UVEK vom 1. Juli 2016 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2003/148",
+      "heading": "Verordnung vom 15. April 2003 über das energietechnische Prüfverfahren für Wassererwärmer, Warmwasser- und Wärmespeicher",
+      "in_force": ""
+    },
+    {
+      "sr": "0.730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734",
+      "heading": "Vertrag vom 17. Dezember 1994 über die Energiecharta (mit Anlagen, Beschlüssen und Schlussakte)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1992/397_397_397",
+      "heading": "Verordnung vom 22. Januar 1992 über eine sparsame und rationelle Energienutzung (Energienutzungsverordnung, ENV)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.010.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/764",
+      "heading": "Verordnung des UVEK vom 1. November 2017 über den Herkunftsnachweis und die Stromkennzeichnung (HKSV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2019/655",
+      "heading": "Verordnung des UVEK vom 7. November 2019 über Angaben zur Energieeffizienz neuer Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2011/472",
+      "heading": "Verordnung des UVEK vom 5. Juli 2011 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_3",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "art_3",
+      "eli": "https://fedlex.data.admin.ch/eli/oc/2024/679",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "mod_u2",
+      "eli": "https://fedlex.data.admin.ch/eli/oc/2024/679",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "mod_u3",
+      "eli": "https://fedlex.data.admin.ch/eli/oc/2024/679",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "mod_u4",
+      "eli": "https://fedlex.data.admin.ch/eli/oc/2024/679",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_1",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_4",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_74",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_2",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_40",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 3 Abs. 1 des Energiegesetzes (EnG) in der Fassung vom 29. September 2023 (Mantelerlass, AS 2024 679) strebt der Bund eine Senkung des durchschnittlichen Energieverbrauchs pro Person und Jahr gegenüber dem Stand im Jahr 2000 um 43 % bis zum Jahr 2035 und um 53 % bis zum Jahr 2050 an. Nach Art. 3 Abs. 2 EnG gelten für den durchschnittlichen Elektrizitätsverbrauch pro Person und Jahr Richtwerte für eine Senkung gegenüber dem Jahr 2000 um 13 % bis zum Jahr 2035 und um 5 % bis zum Jahr 2050.\", \"untersatz\": \"Der Vergleich der Zielvorgaben für das Jahr 2050 zeigt eine Divergenz in der angestrebten Sparsamkeit: Während das Sparziel für den gesamten Energieverbrauch von 43 % (2035) auf 53 % (2050) verschärft wird, wird das Sparziel für den Elektrizitätsverbrauch von 13 % (2035) auf lediglich 5 % (2050) reduziert. Dies bedeutet, dass im Bereich Elektrizität zwischen 2035 und 2050 eine relative Zunahme des Pro-Kopf-Verbrauchs (im Verhältnis zum Referenzjahr 2000) gesetzlich eingeplant ist, während der Gesamtenergieverbrauch über alle Sektoren hinweg stetig weiter sinken muss.\", \"rechtsfolge\": \"Hinsichtlich der relativen Sparsamkeit ergibt sich, dass der Gesetzgeber im Bereich der Elektrizität eine geringere Sparquote vorgibt als beim Gesamtenergieverbrauch. Die Schlussfolgerung lautet, dass die Sparanstrengungen primär in anderen Sektoren (Wärme, Mobilität durch Verzicht auf fossile Energieträger) erfolgen müssen, während beim Strom eine moderate Erhöhung des Verbrauchsanteils im Sinne einer Dekarbonisierungsstrategie (Elektrifizierung) zulässig ist, um die weitreichenderen Gesamtenergieziele zu erreichen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/oc/2024/679\", \"eid\": \"art_3\", \"text\": \"Festlegung der Richtwerte für den Energie- und Elektrizitätsverbrauch 2035 und 2050.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_3\", \"text\": \"Energiegesetz (EnG) - Grundlage der Verbrauchsziele.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_2\", \"text\": \"Produktionsziele für erneuerbare Energien als systematischer Kontext.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 3 Abs. 1 & 2 EnG\", \"beschreibung\": \"Die Werte sind als Richtwerte definiert, die lediglich «anzustreben» sind (keine direkten Sanktionen).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 5 Abs. 2 EnG\", \"beschreibung\": \"Massnahmen zur Zielerreichung müssen technisch möglich und wirtschaftlich tragbar sein.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 4 EnG\", \"beschreibung\": \"Bei Zielverfehlung ist der Bundesrat lediglich verpflichtet, dem Parlament neue Massnahmen vorzuschlagen (Monitoring).\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.84
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "EnG"
+      },
+      "cached": false,
+      "result_chars": 3097,
+      "duration_s": 0.26
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "730.0"
+      },
+      "cached": false,
+      "result_chars": 2219,
+      "duration_s": 1.59
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz 30. September 2016"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.55
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.48
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.67
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 20563,
+      "duration_s": 0.32
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_3"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.39
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Bundesgesetz über eine sichere Stromversorgung mit erneuerbaren Energien"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.63
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2024/679"
+      },
+      "cached": false,
+      "result_chars": 830,
+      "duration_s": 1.27
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.94
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_3"
+      },
+      "cached": true,
+      "result_chars": 262,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.63
+    },
+    {
+      "tool": "get_oc_details",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2024/679"
+      },
+      "cached": false,
+      "result_chars": 303,
+      "duration_s": 0.29
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "730.0"
+      },
+      "cached": true,
+      "result_chars": 2219,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 20563,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "sichere Stromversorgung mit erneuerbaren Energien"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.89
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 393,
+      "output_tokens": 114,
+      "total_tokens": 932
+    },
+    "norm_finder": {
+      "input_tokens": 30318,
+      "output_tokens": 904,
+      "total_tokens": 32679
+    },
+    "rule_extractor": {
+      "input_tokens": 41995,
+      "output_tokens": 1870,
+      "total_tokens": 46080
+    },
+    "context_agent": {
+      "input_tokens": 32781,
+      "output_tokens": 1155,
+      "total_tokens": 34952
+    },
+    "scope_agent": {
+      "input_tokens": 87108,
+      "output_tokens": 2958,
+      "total_tokens": 93949
+    },
+    "synthesizer": {
+      "input_tokens": 5399,
+      "output_tokens": 921,
+      "total_tokens": 7703
+    },
+    "evaluator": {
+      "input_tokens": 1446,
+      "output_tokens": 166,
+      "total_tokens": 2632
+    }
+  }
+}

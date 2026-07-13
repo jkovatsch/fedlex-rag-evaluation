@@ -1,0 +1,76 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r5",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-25-C",
+  "level": "C",
+  "question": "Was ist der Unterschied zwischen der normalen Pflicht Strom abzunehmen und dem Einspeisevergütungssystem?",
+  "timestamp": "2026-04-08T10:38:13.686266+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 1,
+  "recall": 0.0,
+  "precision_law": 1.0,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 27347,
+  "input_tokens": 26930,
+  "output_tokens": 417,
+  "total_duration_s": 10.769,
+  "total_tool_calls": 6,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_15**"
+    }
+  ],
+  "answer": "Der Unterschied zwischen der allgemeinen Abnahmepflicht und dem Einspeisevergütungssystem wird primär in **Artikel 15** des Energiegesetzes (EnG) geregelt.\n\n**Artikel: Art. 15**\n**eId: art_15**\n\n**Begründung:**\nDieser Artikel legt die allgemeine **Abnahme- und Vergütungspflicht** fest (Abs. 1). Netzbetreiber müssen Elektrizität aus erneuerbaren Energien in ihrem Netzgebiet abnehmen und zu einem Marktpreis (bzw. für kleine Anlagen zu einer Minimalvergütung) vergüten. \n\nDer entscheidende Unterschied zum **Einspeisevergütungssystem** (gemäss Art. 19 ff.) wird in **Absatz 4** festgehalten: Die allgemeine Abnahmepflicht gilt nur dann, wenn der Produzent **nicht** am Einspeisevergütungssystem teilnimmt. Während die normale Abnahmepflicht eine Grundregelung für alle Produzenten ist (bis zu gewissen Leistungsgrenzen), ist das Einspeisevergütungssystem ein spezifisches Fördermodell für Neuanlagen, bei dem die Vergütung über eine Einspeiseprämie (Differenz zwischen festem Vergütungssatz und Marktpreis) erfolgt.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Abnahmepflicht",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Einspeisevergütungssystem",
+      "hits": 50
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_15",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_19",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_15",
+      "articles": [
+        "art_15"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_21",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

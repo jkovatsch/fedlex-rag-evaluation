@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-19-B",
+  "level": "B",
+  "question": "wie rechnet man den zuschuss aus wenn ökostrom direkt verkauft wird?",
+  "timestamp": "2026-04-08T01:58:43.980821+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_21\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 19555,
+  "input_tokens": 17828,
+  "output_tokens": 806,
+  "total_duration_s": 12.009,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_21"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.2558
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_d",
+      "distance": 0.2775
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_31",
+      "distance": 0.2876
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.2937
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.2943
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.3025
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.3089
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.311
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "distance": 0.3123
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_1",
+      "distance": 0.3163
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) hängt die Berechnung des Zuschusses (der Förderung) davon ab, in welchem Fördersystem sich die Anlage befindet. Es werden primär zwei Systeme für die Direktvermarktung unterschieden:\n\n### 1. Im Einspeisevergütungssystem (Art. 21 EnG)\nWenn ein Betreiber seinen Strom direkt am Markt verkauft, setzt sich die gesamte Einspeisevergütung aus zwei Komponenten zusammen:\n\n*   **Markterlös:** Der Erlös, den der Betreiber selbst am Markt erzielt (**Art. 21 Abs. 3 EnG**).\n*   **Einspeiseprämie:** Dies ist der eigentliche \"Zuschuss\". Sie berechnet sich aus der Differenz zwischen dem festgelegten Vergütungssatz und dem Referenz-Marktpreis (**Art. 21 Abs. 4 EnG**).\n\n**Formel für die Einspeiseprämie:**\n`Einspeiseprämie = Vergütungssatz - Referenz-Marktpreis`\n\n*   **Besonderheit bei hohen Preisen:** Übersteigt der Referenz-Marktpreis den Vergütungssatz, erhält der Betreiber keine Prämie mehr. Der übersteigende Teil steht dem Netzzuschlagsfonds zu (**Art. 21 Abs. 5 EnG**).\n\n### 2. Im System der gleitenden Marktprämie (Art. 29d EnG)\nFür neuere Anlagen (gemäss Art. 29a) gilt das System der gleitenden Marktprämie. Hier erfolgt die Berechnung grundsätzlich analog zum Einspeisevergütungssystem (**Art. 29d Abs. 1 EnG**).\n\nEs gibt jedoch eine wichtige Ausnahme bei sehr hohen Marktpreisen:\n*   **Wintermonate (Dezember bis März):** Übersteigt der Referenz-Marktpreis den Vergütungssatz, muss der Betreiber den Mehrerlös grundsätzlich an den Netzzuschlagsfonds abgeben. Er darf jedoch **10 bis 40 Prozent** dieses übersteigenden Teils einbehalten. Den genauen Prozentsatz setzt der Bundesrat fest (**Art. 29d Abs. 3 EnG**).\n\n### 3. Marktprämie für Grosswasserkraft (Art. 30 EnG)\nFür Elektrizität aus Grosswasserkraftanlagen (Leistung > 10 MW), die am Markt unter den Gestehungskosten verkauft werden muss, gilt:\n*   Die Marktprämie soll die nicht gedeckten Gestehungskosten ausgleichen.\n*   Sie beträgt **höchstens 1,0 Rappen/kWh** (**Art. 30 Abs. 1 EnG**).\n\n### 4. Vergütung ohne Fördersystem (Art. 15 EnG)\nNimmt ein Produzent an keinem der oben genannten Fördersysteme teil, ist der Netzbetreiber zur Abnahme verpflichtet:\n*   Die Vergütung richtet sich nach dem **vierteljährlich gemittelten Marktpreis** zum Zeitpunkt der Einspeisung (**Art. 15 Abs. 1bis EnG**).\n*   Für Anlagen unter 150 kW legt der Bundesrat Minimalvergütungen fest, die sich an der Amortisation von Referenzanlagen orientieren (**Art. 15 Abs. 1bis EnG**).\n\n**Zusammenfassend:** Der \"Zuschuss\" (die Prämie) ist im Regelfall die Differenz zwischen den (verordneten oder gestehungskostenbasierten) Vergütungssätzen und dem Referenz-Marktpreis.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

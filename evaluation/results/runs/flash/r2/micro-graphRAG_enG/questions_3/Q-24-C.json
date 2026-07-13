@@ -1,0 +1,71 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r2",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-24-C",
+  "level": "C",
+  "question": "Was passiert finanziell wenn ein Kraftwerksbetreiber zuerst einen Investitionszuschuss bekommen hat und dann zur gleitenden Marktprämie wechselt?",
+  "timestamp": "2026-04-08T08:06:40.560718+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_29_b\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 16364,
+  "input_tokens": 16170,
+  "output_tokens": 194,
+  "total_duration_s": 8.698,
+  "total_tool_calls": 4,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_29_b"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_29_b"
+    }
+  ],
+  "answer": "Artikel: Art. 29b\neId: art_29_b\nBegründung: Gemäss Art. 29b Abs. 2 EnG stehen bereits in Anspruch genommene Investitionsbeiträge dem Netzzuschlagsfonds zu, wenn sich der Betreiber für die Teilnahme am System der gleitenden Marktprämie entscheidet. Das bedeutet, dass die erhaltenen Investitionszuschüsse zurückerstattet werden müssen.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "gleitende Marktprämie",
+      "hits": 18
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_29",
+      "articles": [
+        "art_29",
+        "art_29_a",
+        "art_29_b",
+        "art_29_c",
+        "art_29_d",
+        "art_29_e"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_29_b",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_29_a",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

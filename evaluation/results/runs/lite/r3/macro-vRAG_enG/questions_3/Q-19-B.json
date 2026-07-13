@@ -1,0 +1,641 @@
+{
+  "run_id": "macro-vRAG_enG_lite_r3",
+  "experiment": "EXP2",
+  "system": "macro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-19-B",
+  "level": "B",
+  "question": "Wie wird der Zuschuss berechnet wenn Ökostrom direkt am Markt verkauft wird statt über eine feste Vergütung?",
+  "timestamp": "2026-04-08T13:34:00.121495+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.1279,
+  "precision_art": 0.0116,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_21\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 44721,
+  "input_tokens": 44185,
+  "output_tokens": 536,
+  "total_duration_s": 4.426,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_21"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.03",
+      "eid": "annex_2_1/lvl_u1/lvl_2",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_6_1/lvl_u1/lvl_3",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_6_1/lvl_u1/lvl_4_p0",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_6_1/lvl_u1/lvl_4_p1",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_6_2/lvl_u1/lvl_3",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_6_3/lvl_u1/lvl_3",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_6_3/lvl_u1/lvl_5",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_105",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_14",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_15",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_16",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_24",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_25",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_25a",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_25b",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_26",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_27",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_a_decies",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_a_novies",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_a_octies",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_a_quinquies",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_b_octies",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_b_undecies",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_c_quater",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_c_sexies",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_d_octies",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_d_quinquies",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_d_sexies",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_e_bis",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_e_novies",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_e_quater",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_e_undecies",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30c",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30d",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_38a",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_46_d_bis",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_46c",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_46e",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_46p",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_46t",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_63",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_83",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_87_z_ter",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_89",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_91",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_92",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_93",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_94",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_95",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_96a",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_96g",
+      "score": 154.47,
+      "n_hits": 51,
+      "mean_dist": 0.3202
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_5/lvl_u1",
+      "score": 42.84,
+      "n_hits": 14,
+      "mean_dist": 0.3168
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_6_1/lvl_u1/lvl_3",
+      "score": 42.84,
+      "n_hits": 14,
+      "mean_dist": 0.3168
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_6_1/lvl_u1/lvl_4_p0",
+      "score": 42.84,
+      "n_hits": 14,
+      "mean_dist": 0.3168
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_6_1/lvl_u1/lvl_4_p1",
+      "score": 42.84,
+      "n_hits": 14,
+      "mean_dist": 0.3168
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_6_2/lvl_u1/lvl_3",
+      "score": 42.84,
+      "n_hits": 14,
+      "mean_dist": 0.3168
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_6_3/lvl_u1/lvl_3",
+      "score": 42.84,
+      "n_hits": 14,
+      "mean_dist": 0.3168
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_6_3/lvl_u1/lvl_5",
+      "score": 42.84,
+      "n_hits": 14,
+      "mean_dist": 0.3168
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p1",
+      "score": 42.84,
+      "n_hits": 14,
+      "mean_dist": 0.3168
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p11",
+      "score": 42.84,
+      "n_hits": 14,
+      "mean_dist": 0.3168
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p2",
+      "score": 42.84,
+      "n_hits": 14,
+      "mean_dist": 0.3168
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p3",
+      "score": 42.84,
+      "n_hits": 14,
+      "mean_dist": 0.3168
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p4",
+      "score": 42.84,
+      "n_hits": 14,
+      "mean_dist": 0.3168
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p5",
+      "score": 42.84,
+      "n_hits": 14,
+      "mean_dist": 0.3168
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p6",
+      "score": 42.84,
+      "n_hits": 14,
+      "mean_dist": 0.3168
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "score": 33.6,
+      "n_hits": 11,
+      "mean_dist": 0.3174
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "score": 33.6,
+      "n_hits": 11,
+      "mean_dist": 0.3174
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_23",
+      "score": 33.6,
+      "n_hits": 11,
+      "mean_dist": 0.3174
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29a",
+      "score": 33.6,
+      "n_hits": 11,
+      "mean_dist": 0.3174
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29b",
+      "score": 33.6,
+      "n_hits": 11,
+      "mean_dist": 0.3174
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29c",
+      "score": 33.6,
+      "n_hits": 11,
+      "mean_dist": 0.3174
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29d",
+      "score": 33.6,
+      "n_hits": 11,
+      "mean_dist": 0.3174
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29e",
+      "score": 33.6,
+      "n_hits": 11,
+      "mean_dist": 0.3174
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "score": 33.6,
+      "n_hits": 11,
+      "mean_dist": 0.3174
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_31",
+      "score": 33.6,
+      "n_hits": 11,
+      "mean_dist": 0.3174
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "score": 33.6,
+      "n_hits": 11,
+      "mean_dist": 0.3174
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_29a",
+      "score": 21.82,
+      "n_hits": 7,
+      "mean_dist": 0.3107
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_29b",
+      "score": 21.82,
+      "n_hits": 7,
+      "mean_dist": 0.3107
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_29c",
+      "score": 21.82,
+      "n_hits": 7,
+      "mean_dist": 0.3107
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_29d",
+      "score": 21.82,
+      "n_hits": 7,
+      "mean_dist": 0.3107
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_29e",
+      "score": 21.82,
+      "n_hits": 7,
+      "mean_dist": 0.3107
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_3/para_1bis_dup1",
+      "score": 21.82,
+      "n_hits": 7,
+      "mean_dist": 0.3107
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_34",
+      "score": 21.82,
+      "n_hits": 7,
+      "mean_dist": 0.3107
+    },
+    {
+      "sr": "FF 2026 832",
+      "eid": "art_6",
+      "score": 8.91,
+      "n_hits": 3,
+      "mean_dist": 0.3265
+    },
+    {
+      "sr": "FF 2026 832",
+      "eid": "lvl_1/lvl_1.1",
+      "score": 8.91,
+      "n_hits": 3,
+      "mean_dist": 0.3265
+    },
+    {
+      "sr": "FF 2026 832",
+      "eid": "lvl_3/lvl_3.1",
+      "score": 8.91,
+      "n_hits": 3,
+      "mean_dist": 0.3265
+    }
+  ],
+  "answer": "Wenn Betreiber ihre Elektrizität direkt am Markt verkaufen (Direktvermarktung), setzt sich die Einspeisevergütung aus dem am Markt erzielten Erlös und einer Einspeiseprämie zusammen.\n\nDie Berechnung der Einspeiseprämie erfolgt gemäss den gelieferten Rechtstexten wie folgt:\n\n*   **Berechnungsgrundlage:** Die Einspeiseprämie ergibt sich aus der Differenz zwischen dem Vergütungssatz und dem Referenz-Marktpreis (Art. 21 Abs. 4 EnG).\n*   **Referenz-Marktpreis:** Dieser entspricht dem Durchschnitt der Preise, die an der Strombörse für das Marktgebiet Schweiz festgesetzt werden, gewichtet nach der tatsächlichen viertelstündlichen Einspeisung der lastganggemessenen Anlagen der jeweiligen Technologie (Art. 15 EnFV).\n*   **Zusätzliche Entschädigungen:**\n    *   **Bewirtschaftungsentgelt:** Produzenten in der Direktvermarktung erhalten zusätzlich vierteljährlich ein Bewirtschaftungsentgelt pro kWh eingespeiste Elektrizität. Dieses setzt sich aus einem fixen Anteil für Vermarktungskosten (0,11 Rp./kWh für alle Technologien) und einem variablen Anteil für Ausgleichsenergiekosten zusammen (Art. 26 EnFV).\n*   **Besonderheiten bei mehrwertsteuerpflichtigen Betreibern:** Bei Betreibern, die nach den Artikeln 10–13 des Mehrwertsteuergesetzes (MWSTG) steuerpflichtig sind, reduziert sich die Einspeiseprämie um einen spezifischen Faktor (Art. 16 Abs. 4 EnFV).\n\n**Wichtige Hinweise:**\n*   Übersteigt der Referenz-Marktpreis den Vergütungssatz, steht der übersteigende Teil dem Netzzuschlagsfonds zu (Art. 21 Abs. 5 EnG).\n*   Betreiber von Anlagen mit einer Leistung von weniger als 100 kW sind von der Pflicht zur Direktvermarktung ausgenommen (Art. 14 Abs. 1 EnFV).\n*   Für Anlagen im System der gleitenden Marktprämie gelten analoge Bestimmungen zur Direktvermarktung (Art. 29d EnG). Hier wird bei einem übersteigenden Referenz-Marktpreis der Betrag der Vollzugsstelle in Rechnung gestellt (Art. 30anovies EnFV).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

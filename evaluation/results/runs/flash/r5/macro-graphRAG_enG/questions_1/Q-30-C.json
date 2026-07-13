@@ -1,0 +1,199 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-30-C",
+  "level": "C",
+  "question": "Unter welchen drei Umständen können die Kantone Ausnahmen von der Pflicht zur Erstellung einer Solaranlage bei neuen Gebäuden mit mehr als 300 m² anrechenbarer Gebäudefläche vorsehen?",
+  "timestamp": "2026-04-08T19:52:27.799121+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6667,
+  "precision_art": 0.3333,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_45_a\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 74904,
+  "input_tokens": 63858,
+  "output_tokens": 4691,
+  "total_duration_s": 129.0,
+  "total_tool_calls": 14,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_45_a"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45_a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_75b",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 45a Abs. 1 des Energiegesetzes (EnG; SR 730.0) muss bei neuen Gebäuden mit einer anrechenbaren Gebäudefläche von mehr als 300 m² auf den Dächern oder an den Fassaden eine Solaranlage erstellt werden. Nach Art. 45a Abs. 2 EnG können die Kantone jedoch Ausnahmen von dieser Erstellungspflicht vorsehen, wenn bestimmte gesetzlich definierte Voraussetzungen erfüllt sind.\", \"untersatz\": \"Die Kantone können unter drei spezifischen Umständen Ausnahmen gewähren: Erstens, wenn das Erstellen einer Solaranlage anderen öffentlich-rechtlichen Vorschriften (z. B. Denkmalschutz) widerspricht (Art. 45a Abs. 2 Bst. a EnG). Zweitens, wenn die Erstellung der Anlage technisch unmöglich ist (Art. 45a Abs. 2 Bst. b EnG). Drittens, wenn die Erstellung der Anlage wirtschaftlich unverhältnismässig ist (Art. 45a Abs. 2 Bst. c EnG).\", \"rechtsfolge\": \"Liegt einer dieser drei Umstände vor, ist die rechtliche Verpflichtung zur Erstellung einer Solaranlage für das betroffene Neubauprojekt aufgehoben bzw. sind die Kantone ermächtigt, eine entsprechende Befreiung von der Erstellungspflicht vorzusehen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_45a\", \"text\": \"Art. 45a Abs. 2: Die Kantone können Ausnahmen vorsehen, wenn: a. das Erstellen einer Solaranlage anderen öffentlich-rechtlichen Vorschriften widerspricht; b. die Erstellung technisch unmöglich ist; oder c. die Erstellung wirtschaftlich unverhältnismässig ist.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_75b\", \"text\": \"Die Pflicht zur Erstellung einer Solaranlage nach Artikel 45a Absatz 1 findet keine Anwendung auf Baugesuche, die vor dem 1. Januar 2023 eingereicht worden sind.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 45a Abs. 1 EnG\", \"beschreibung\": \"Schwellenwert: Die Pflicht gilt nur für Gebäude mit einer anrechenbaren Gebäudefläche von mehr als 300 m².\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 45a Abs. 4 EnG\", \"beschreibung\": \"Bereichsausnahme: Kantone, die bis zum 1. Januar 2023 Anforderungen zur Eigenstromerzeugung gemäss MuKEn 2014 eingeführt haben, sind von der Pflicht befreit.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 75b EnG\", \"beschreibung\": \"Zeitliche Beschränkung: Keine Anwendung auf Baugesuche, die vor dem 1. Januar 2023 eingereicht wurden.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 45a EnG (Befristung)\", \"beschreibung\": \"Die gesamte Bestimmung ist gemäss gesetzlicher Grundlage befristet bis zum 31. Dezember 2025.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.44
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.63
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 20563,
+      "duration_s": 0.59
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_45a"
+      },
+      "cached": false,
+      "result_chars": 748,
+      "duration_s": 0.19
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 18.77
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_45a"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 15.77
+    },
+    {
+      "tool": "get_oc_details",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2022/543"
+      },
+      "cached": false,
+      "result_chars": 303,
+      "duration_s": 0.55
+    },
+    {
+      "tool": "get_oc_details",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2024/679"
+      },
+      "cached": false,
+      "result_chars": 303,
+      "duration_s": 0.44
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 373,
+      "output_tokens": 169,
+      "total_tokens": 938
+    },
+    "norm_finder": {
+      "input_tokens": 17522,
+      "output_tokens": 559,
+      "total_tokens": 18685
+    },
+    "rule_extractor": {
+      "input_tokens": 4298,
+      "output_tokens": 676,
+      "total_tokens": 5483
+    },
+    "context_agent": {
+      "input_tokens": 21958,
+      "output_tokens": 971,
+      "total_tokens": 23728
+    },
+    "scope_agent": {
+      "input_tokens": 15518,
+      "output_tokens": 1381,
+      "total_tokens": 18500
+    },
+    "synthesizer": {
+      "input_tokens": 2810,
+      "output_tokens": 874,
+      "total_tokens": 4935
+    },
+    "evaluator": {
+      "input_tokens": 1379,
+      "output_tokens": 61,
+      "total_tokens": 2635
+    }
+  }
+}

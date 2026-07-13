@@ -1,0 +1,61 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-29-C",
+  "level": "C",
+  "question": "Wer bekommt die Marktprämie für grosse Wasserkraftwerke wenn das finanzielle Risiko vertraglich vom Betreiber an den Eigentümer und weiter an den Stromversorger weitergegeben wurde?",
+  "timestamp": "2026-04-08T03:18:07.522119+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_30\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 23402,
+  "input_tokens": 23202,
+  "output_tokens": 200,
+  "total_duration_s": 10.665,
+  "total_tool_calls": 3,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_30"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_30"
+    }
+  ],
+  "answer": "Artikel: Art. 30\neId: art_30\nBegründung: Gemäss Art. 30 Abs. 2 EnG steht die Marktprämie für Grosswasserkraftanlagen dem Elektrizitätsversorgungsunternehmen zu, wenn dieses vertraglich verpflichtet ist, die Elektrizität zu Gestehungskosten (oder ähnlichen Konditionen) zu beziehen und somit das finanzielle Risiko der nicht gedeckten Gestehungskosten vom Betreiber über den Eigner an den Versorger weitergegeben wurde. Die Voraussetzung ist, dass die Eigner diese Risikotragung bestätigen.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Marktprämie",
+      "hits": 52
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_30",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_30",
+      "articles": [
+        "art_30"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

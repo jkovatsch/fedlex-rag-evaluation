@@ -1,0 +1,30 @@
+{
+  "type": "object",
+  "description": "Output des Query Planners: Recherche-Strategie für die Rechtsfrage",
+  "properties": {
+    "rechtsgebiet": {
+      "type": "string",
+      "description": "Identifiziertes Rechtsgebiet (z.B. Energierecht, Obligationenrecht, Strafrecht)"
+    },
+    "suchbegriffe": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "Suchbegriffe für search_law (Gesetzesnamen, Abkürzungen, SR-Nummern)"
+    },
+    "eli_hints": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "Bereits bekannte ELI-URIs (falls vorhanden, z.B. aus Critique)"
+    },
+    "strategie": {
+      "type": "string",
+      "description": "Kurze Beschreibung der Recherche-Strategie (1-3 Sätze)"
+    },
+    "fokus_artikel": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "Bestimmte Artikel die geprüft werden sollen (z.B. 'Art. 14a EnG')"
+    }
+  },
+  "required": ["rechtsgebiet", "suchbegriffe", "strategie"]
+}

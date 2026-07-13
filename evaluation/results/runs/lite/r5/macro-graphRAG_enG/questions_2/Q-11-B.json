@@ -1,0 +1,174 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-11-B",
+  "level": "B",
+  "question": "Nennen Sie die drei Hauptziele, die mit dem Energiegesetz verfolgt werden.",
+  "timestamp": "2026-04-09T03:16:15.828826+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6,
+  "precision_art": 0.2,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_1\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 43678,
+  "input_tokens": 40411,
+  "output_tokens": 3267,
+  "total_duration_s": 65.3,
+  "total_tool_calls": 11,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_1"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_1",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_2",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Art. 1 Abs. 2 des Energiegesetzes vom 30. September 2016 (EnG) legt die Ziele des Gesetzes fest: Der Bund verfolgt das Ziel einer ausreichenden, breit gefächerten, sicheren, wirtschaftlichen und umweltverträglichen Energieversorgung (lit. a), einer sparsamen und effizienten Energienutzung (lit. b) und einer verstärkten Nutzung erneuerbarer Energien (lit. c).\", \"untersatz\": \"Die Rechtsfrage zielt auf die Identifikation der drei Hauptziele des Energiegesetzes ab. Eine Analyse von Art. 1 Abs. 2 lit. a-c EnG ergibt, dass der Gesetzgeber die Energieversorgung, die Energieeffizienz sowie die Förderung erneuerbarer Energien als zentrale Zielsetzungen definiert hat. Diese Normen finden unmittelbar auf die Fragestellung Anwendung, da sie den Zweck des Gesetzes abschliessend normieren.\", \"rechtsfolge\": \"Die drei Hauptziele des Energiegesetzes sind: 1. Sicherstellung einer sicheren, wirtschaftlichen und umweltverträglichen Energieversorgung, 2. Förderung der Energieeffizienz sowie 3. Förderung der Nutzung erneuerbarer Energien.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_1\", \"text\": \"Art. 1 Abs. 2 lit. a-c EnG definiert die Ziele des Energiegesetzes.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 2 EnG\", \"beschreibung\": \"Differenzierung der Richtwerte für den Ausbau erneuerbarer Energien, insbesondere Ausschluss der Wasserkraft von den allgemeinen Zielvorgaben zugunsten spezifischer Werte.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.57
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.53
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.74
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_1"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 14.98
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 344,
+      "output_tokens": 119,
+      "total_tokens": 463
+    },
+    "norm_finder": {
+      "input_tokens": 7882,
+      "output_tokens": 483,
+      "total_tokens": 8365
+    },
+    "rule_extractor": {
+      "input_tokens": 3597,
+      "output_tokens": 528,
+      "total_tokens": 4125
+    },
+    "context_agent": {
+      "input_tokens": 18759,
+      "output_tokens": 509,
+      "total_tokens": 19268
+    },
+    "scope_agent": {
+      "input_tokens": 6786,
+      "output_tokens": 1087,
+      "total_tokens": 7873
+    },
+    "synthesizer": {
+      "input_tokens": 2119,
+      "output_tokens": 448,
+      "total_tokens": 2567
+    },
+    "evaluator": {
+      "input_tokens": 924,
+      "output_tokens": 93,
+      "total_tokens": 1017
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r5",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-10-A",
+  "level": "A",
+  "question": "Welche Stromproduzenten sind davon ausgenommen, dass der Netzbetreiber ihren Strom abnehmen muss?",
+  "timestamp": "2026-04-08T10:35:43.047280+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 38290,
+  "input_tokens": 37957,
+  "output_tokens": 333,
+  "total_duration_s": 14.58,
+  "total_tool_calls": 8,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "answer": "Artikel: Art. 15\neId: art_15\nBegründung: Gemäss Art. 15 Abs. 2 EnG gilt die Abnahme- und Vergütungspflicht des Netzbetreibers nur für Anlagen mit einer Leistung von höchstens 3 MW oder einer jährlichen Produktion (abzüglich Eigenverbrauch) von höchstens 5000 MWh. Produzenten, deren Anlagen diese Grenzwerte überschreiten, sind somit von der gesetzlichen Abnahmepflicht ausgenommen. Zudem gilt die Pflicht nach Abs. 4 nicht für Produzenten, die am Einspeisevergütungssystem (Art. 19) teilnehmen oder Betriebskostenbeiträge (Art. 33a) erhalten.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Abnahmepflicht",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "abnehmen",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Netzbetreiber",
+      "hits": 24
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_15",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_15",
+      "articles": [
+        "art_15"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_19",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_21",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_16",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

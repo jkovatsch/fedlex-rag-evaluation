@@ -1,0 +1,53 @@
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP2
+  System:     macro-graphRAG
+  Modell:     gemini-3-flash-preview (flash)
+  Datensatz:  enG (30 Fragen)
+  Run-ID:     macro-graphRAG_enG_flash_r5
+════════════════════════════════════════════════════════════
+
+  [1/30] Q-01-A: wiso gibt es das energi gesetz?... ./macro-graphRAG-fedlex/src/agents/planner.py:76: UserWarning: Interactions usage is experimental and may change in future versions.
+  interaction = client.interactions.create(
+✅ 146.7s 112,502tok  recall=1.00 (1/1 Normen)
+  [2/30] Q-02-A: wer hilft den kantonen beim finden von standorten für solar ... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [3/30] Q-03-A: wieviel wasserkraft strom soll die schweiz bis 2050 haben?... ✅ 189.0s 140,516tok  recall=1.00 (1/1 Normen)
+  [4/30] Q-04-A: wieviel darf der strom zuschlag pro kilowattstude maximal ko... ✅ 122.2s 106,170tok  recall=1.00 (1/1 Normen)
+  [5/30] Q-05-A: darf ich meinen eignen solarstrom selber verbrauchen?... ✅ 138.2s 129,206tok  recall=1.00 (1/1 Normen)
+  [6/30] Q-06-A: wie gross muss ein windrad sein damit man geld vom bund beko... 💥 ERROR: scope_agent: Gemini-API hat nach 120s nicht geantwortet
+  [7/30] Q-07-A: bis wan bekommen grosse wasserkraftwerke noch förderung?... ✅ 217.7s 193,929tok  recall=1.00 (1/1 Normen)
+  [8/30] Q-08-A: was passirt wenn man beim strom einspeisen betrugt?... ✅ 197.7s 160,652tok  recall=1.00 (1/1 Normen)
+  [9/30] Q-09-A: welche firmen kriegen den netz zuschlag zurük?... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [10/30] Q-10-A: wer muss seinen strom nicht an den netzbetreiber verkaufen?... ✅ 194.6s 156,168tok  recall=1.00 (1/1 Normen)
+  [11/30] Q-11-B: was sind die ziele vom energi gesetz? also was will man erre... ✅ 285.9s 268,942tok  recall=1.00 (1/1 Normen)
+  [12/30] Q-12-B: kann eine kleine energieanlage auch als wichtig gelten obwol... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [13/30] Q-13-B: wie entscheidet man ob eine anlage groos genug ist für bevor... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [14/30] Q-14-B: wofür wird das geld vom stromzuschlag eigentlich ausgegben?... ✅ 235.8s 185,729tok  recall=1.00 (1/1 Normen)
+  [15/30] Q-15-B: was muss ein stromversorger seinen kunden sagen und aufschre... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [16/30] Q-16-B: wann bekommt eine firma den strom zuschlag zurück erstatet?... ✅ 231.4s 214,326tok  recall=1.00 (1/1 Normen)
+  [17/30] Q-17-B: welche kraftwerke bekomen kein geld vom einspeisevergütungs ... ✅ 155.0s 135,263tok  recall=1.00 (1/1 Normen)
+  [18/30] Q-18-B: wo darf man keine energie anlagen in naturschutzgebiten baue... ✅ 219.9s 191,173tok  recall=1.00 (1/1 Normen)
+  [19/30] Q-19-B: wie rechnet man den zuschuss aus wenn ökostrom direkt verkau... ✅ 234.0s 186,445tok  recall=1.00 (1/1 Normen)
+  [20/30] Q-20-B: müssen kantone eine ausname machen bei gebäude abständen weg... ✅ 201.6s 197,570tok  recall=1.00 (1/1 Normen)
+  [21/30] Q-21-C: muss die schweiz mer strom oder mer gesamtenergie einsparen ... ✅ 207.6s 169,795tok  recall=1.00 (1/1 Normen)
+  [22/30] Q-22-C: ist ein grosses windrad wichtiger als naturschutz?... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [23/30] Q-23-C: wie werden mieter geschüzt wenn der vermieter solar baut und... ✅ 175.0s 172,441tok  recall=1.00 (1/1 Normen)
+  [24/30] Q-24-C: was passiert mit dem geld wenn ein kraftwerk zuerst investit... ❌ 230.6s 184,833tok  recall=0.00 (0/1 Normen)
+  [25/30] Q-25-C: was ist der unterschid zwischen strom abnahme pflicht und ei... ✅ 166.5s 120,388tok  recall=1.00 (1/1 Normen)
+  [26/30] Q-26-C: können mieter die bei einem solar zusammenschluss mitmachen ... ✅ 174.5s 121,146tok  recall=1.00 (1/1 Normen)
+  [27/30] Q-27-C: was passirt wenn man schon baut befor man die fördergelder g... ✅ 195.9s 184,178tok  recall=1.00 (1/1 Normen)
+  [28/30] Q-28-C: was ist der unterschied zwischen pauschalen zuschüssen an ka... ❌ 259.7s 226,214tok  recall=0.00 (0/1 Normen)
+  [29/30] Q-29-C: wer kriegt die marktpremie für grosse wasserkraftwerke wenn ... ✅ 186.4s 163,833tok  recall=1.00 (1/1 Normen)
+  [30/30] Q-30-C: wann muss man bei einem neubau keine solaranlage aufs dach m... ✅ 274.5s 295,192tok  recall=1.00 (1/1 Normen)
+
+────────────────────────────────────────────────────────────
+  Normen:     21/30 gefunden (70%)
+  Ø Recall:   0.70
+  Vollst.:    21/30 Fragen alle Normen (70%)
+  Errors:     7/30
+  Ø Tokens:   133,887
+  Ø Latenz:   237.5s
+  Ergebnisse: ./evaluation/results/runs/flash/r5/macro-graphRAG_enG/questions_4
+  CSV:        ./evaluation/results/runs/all_results.csv
+────────────────────────────────────────────────────────────
+

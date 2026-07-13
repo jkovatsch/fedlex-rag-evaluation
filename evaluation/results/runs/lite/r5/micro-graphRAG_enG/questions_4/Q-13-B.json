@@ -1,0 +1,69 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r5",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-13-B",
+  "level": "B",
+  "question": "wie entscheidet man ob eine anlage groos genug ist für bevorzugte behandlung?",
+  "timestamp": "2026-04-08T14:40:12.548145+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 1,
+  "recall": 0.0,
+  "precision_law": 1.0,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 20065,
+  "input_tokens": 19844,
+  "output_tokens": 221,
+  "total_duration_s": 6.836,
+  "total_tool_calls": 5,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_19"
+    }
+  ],
+  "answer": "Artikel: Art. 19\neId: art_19\nBegründung: Artikel 19 des Energiegesetzes regelt die Teilnahme am Einspeisevergütungssystem. Er legt in Absatz 4 spezifische Leistungsgrenzen fest, bei deren Unterschreitung eine Teilnahme am System ausgeschlossen ist (z. B. Photovoltaikanlagen unter 30 kW oder Wasserkraftanlagen unter 1 MW). Zudem ermächtigt er den Bundesrat, diese Grenzen anzupassen.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "bevorzugte Behandlung Anlage Grösse",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Anlage Einspeisevergütung Grösse",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Anlage Vergütung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Einspeisevergütung",
+      "hits": 59
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_19",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

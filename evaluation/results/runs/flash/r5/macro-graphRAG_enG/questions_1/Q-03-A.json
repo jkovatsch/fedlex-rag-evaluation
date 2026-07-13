@@ -1,0 +1,481 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-03-A",
+  "level": "A",
+  "question": "Wie hoch soll die Nettoproduktion von Elektrizität aus Wasserkraft im Jahr 2050 gemäß Art. 2 Abs. 2 mindestens betragen?",
+  "timestamp": "2026-04-08T18:09:43.499527+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.1111,
+  "precision_art": 0.0741,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_2\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 220774,
+  "input_tokens": 202054,
+  "output_tokens": 7193,
+  "total_duration_s": 233.7,
+  "total_tool_calls": 42,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_2"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.03",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "Verordnung vom 1. November 2017 über die Förderung der Produktion von Elektrizität aus erneuerbaren Energien (Energieförderungsverordnung, EnFV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1993/2463_2463_2463",
+      "heading": "Verordnung vom 7. Juli 1993 über das energietechnische Prüfverfahren für Wassererwärmer, Warmwasser- und Wärmespeicher",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2016/440",
+      "heading": "Verordnung des UVEK vom 1. Juli 2016 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2003/148",
+      "heading": "Verordnung vom 15. April 2003 über das energietechnische Prüfverfahren für Wassererwärmer, Warmwasser- und Wärmespeicher",
+      "in_force": ""
+    },
+    {
+      "sr": "0.730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734",
+      "heading": "Vertrag vom 17. Dezember 1994 über die Energiecharta (mit Anlagen, Beschlüssen und Schlussakte)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1992/397_397_397",
+      "heading": "Verordnung vom 22. Januar 1992 über eine sparsame und rationelle Energienutzung (Energienutzungsverordnung, ENV)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.010.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/764",
+      "heading": "Verordnung des UVEK vom 1. November 2017 über den Herkunftsnachweis und die Stromkennzeichnung (HKSV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2019/655",
+      "heading": "Verordnung des UVEK vom 7. November 2019 über Angaben zur Energieeffizienz neuer Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2011/472",
+      "heading": "Verordnung des UVEK vom 5. Juli 2011 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2025/867",
+      "heading": "Notenaustausch vom 12. Dezember 2025 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der delegierten Verordnung (EU) 2025/1411 zur Änderung der Verordnung (EU) 2018/1240 hinsichtlich der Reisegenehmigungsgebühr des Europäischen Reiseinformations- und -genehmigungssystems (ETIAS) (Weiterentwicklung des Schengen-Besitzstands)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/18/616_551_591",
+      "heading": "Bundesratsbeschluss betreffend die Organisation und den Betrieb des eidgenössischen Hengsten- und Fohlendepots in Avenches",
+      "in_force": ""
+    },
+    {
+      "sr": "741.511",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997",
+      "heading": "Verordnung vom 19. Juni 1995 über die Typengenehmigung von Strassenfahrzeugen (TGV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/683",
+      "heading": "Verordnung des EDI vom 21. Oktober 2004 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells für den Studiengang zum eidgenössischen Apothekerdiplom an der Universität Basel, der Ecole de Pharmacie Genève-Lausanne und der Eidgenössischen Technischen Hochschule Zürich",
+      "in_force": ""
+    },
+    {
+      "sr": "811.115.4",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/542",
+      "heading": "Verordnung des EDI vom 20. August 2007 über die anerkannten Studiengänge für Chiropraktik ausländischer universitärer Hochschulen",
+      "in_force": "Nicht mehr in Kraft"
+    },
+    {
+      "sr": "0.362.380.076",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2018/430",
+      "heading": "Notenaustausch vom 19. September 2017 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) Nr. 514/2014 zur Festlegung allgemeiner Bestimmungen für den Asyl-, Migrations- und Integrationsfonds (Weiterentwicklung des Schengen-Besitzstands)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "0.741.611.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933",
+      "heading": "Protokoll vom 5. Juli 1978 zum Übereinkommen über den Beförderungsvertrag im internationalen Strassengüterverkehr (CMR)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1988/158_158_158",
+      "heading": "Verordnung vom 28. Dezember 1987 über die Festsetzung der Einfuhrmengen von Importpferden",
+      "in_force": ""
+    },
+    {
+      "sr": "0.632.401.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1990/478_478_478",
+      "heading": "Zusatzprotokoll vom 12. Juli 1989 zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft betreffend die Beseitigung bestehender und Verhinderung neuer mengenmässiger Beschränkungen bei der Ausfuhr sowie von Massnahmen gleicher Wirkung (mit Prot. Nr. 6 und Erkl.)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1998/1614_1614_1614",
+      "heading": "Verordnung vom 8. Juni 1998 über das Abmessen und die Mengendeklaration von Waren in Handel und Verkehr (Deklarationsverordnung)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_2",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "Stromversorgungsverordnung vom 14. März 2008 (StromVV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "art_2",
+      "eli": "https://fedlex.data.admin.ch/eli/oc/2024/679",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_13",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 2 Abs. 2 des Energiegesetzes (EnG) vom 30. September 2016 (Stand am 1. Januar 2025) ist bei der Produktion von Elektrizität aus Wasserkraft ein Ausbau auf eine durchschnittliche jährliche Nettoproduktion von mindestens 37 900 GWh im Jahr 2035 und mindestens 39 200 GWh im Jahr 2050 anzustreben.\", \"untersatz\": \"Die Rechtsfrage bezieht sich auf den gesetzlichen Richtwert für die Nettoproduktion aus Wasserkraft im Zieljahr 2050. Nach der geltenden Fassung des EnG (revidiert durch das Bundesgesetz vom 29. September 2023 über eine sichere Stromversorgung mit erneuerbaren Energien) ist ein Zielwert von 39 200 GWh festgelegt. Dabei ist zu beachten, dass bei Pumpspeicherkraftwerken gemäss Abs. 2 Satz 2 nur die Produktion aufgrund von natürlichen Zuflüssen in diesen Richtwerten enthalten ist; der Umwälzbetrieb wird somit nicht angerechnet.\", \"rechtsfolge\": \"Die durchschnittliche jährliche Nettoproduktion von Elektrizität aus Wasserkraft soll im Jahr 2050 mindestens 39 200 GWh betragen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_2\", \"text\": \"Bei der Produktion von Elektrizität aus Wasserkraft ist ein Ausbau auf eine durchschnittliche jährliche Nettoproduktion von [...] mindestens 39 200 GWh im Jahr 2050 anzustreben.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/oc/2024/679\", \"eid\": \"art_2\", \"text\": \"Bundesgesetz über eine sichere Stromversorgung mit erneuerbaren Energien (Änderung vom 29. Sept. 2023, in Kraft seit 1. Jan. 2025).\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 2 Abs. 2 Satz 2 EnG\", \"beschreibung\": \"Ausschluss des Umwälzbetriebs bei Pumpspeicherkraftwerken; nur natürliche Zuflüsse zählen.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 10 Abs. 1 EnG\", \"beschreibung\": \"Kantone können Gebiete und Gewässerstrecken bezeichnen, die von der Nutzung der Wasserkraft freizuhalten sind.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 19 Abs. 2 EnG\", \"beschreibung\": \"Finanzierungsvorbehalt: Fördermaßnahmen stehen unter dem Vorbehalt der verfügbaren Mittel.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.36
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "730.0"
+      },
+      "cached": false,
+      "result_chars": 2219,
+      "duration_s": 0.73
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz 2016"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.4
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "EnG"
+      },
+      "cached": false,
+      "result_chars": 3097,
+      "duration_s": 0.19
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz vom 30. September 2016"
+      },
+      "cached": false,
+      "result_chars": 154,
+      "duration_s": 1.71
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.58
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 20563,
+      "duration_s": 0.37
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "730.0"
+      },
+      "cached": true,
+      "result_chars": 2219,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz 2024"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.34
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgung"
+      },
+      "cached": false,
+      "result_chars": 368,
+      "duration_s": 1.35
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 803,
+      "duration_s": 0.59
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 20563,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/20250101"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.59
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "sichere Stromversorgung"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.44
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_2"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.31
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2024/679"
+      },
+      "cached": false,
+      "result_chars": 830,
+      "duration_s": 0.55
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_2"
+      },
+      "cached": true,
+      "result_chars": 262,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.56
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 17.07
+    },
+    {
+      "tool": "get_oc_details",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2024/679"
+      },
+      "cached": false,
+      "result_chars": 303,
+      "duration_s": 0.3
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Sichere Stromversorgung erneuerbare Energien"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.66
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.48
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 363,
+      "output_tokens": 115,
+      "total_tokens": 1022
+    },
+    "norm_finder": {
+      "input_tokens": 27842,
+      "output_tokens": 648,
+      "total_tokens": 29741
+    },
+    "rule_extractor": {
+      "input_tokens": 84028,
+      "output_tokens": 1934,
+      "total_tokens": 89601
+    },
+    "context_agent": {
+      "input_tokens": 32360,
+      "output_tokens": 989,
+      "total_tokens": 34029
+    },
+    "scope_agent": {
+      "input_tokens": 51398,
+      "output_tokens": 2685,
+      "total_tokens": 57870
+    },
+    "synthesizer": {
+      "input_tokens": 4829,
+      "output_tokens": 739,
+      "total_tokens": 6383
+    },
+    "evaluator": {
+      "input_tokens": 1234,
+      "output_tokens": 83,
+      "total_tokens": 2128
+    }
+  }
+}

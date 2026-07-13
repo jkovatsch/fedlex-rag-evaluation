@@ -1,0 +1,61 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-18-B",
+  "level": "B",
+  "question": "Für welche drei Fälle gilt der grundsätzliche Ausschluss von neuen Anlagen zur Nutzung erneuerbarer Energien in Biotopen von nationaler Bedeutung nicht?",
+  "timestamp": "2026-04-08T03:09:38.693507+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 11666,
+  "input_tokens": 11430,
+  "output_tokens": 236,
+  "total_duration_s": 7.372,
+  "total_tool_calls": 3,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "answer": "Artikel: Art. 12\neId: art_12\nBegründung: Gemäss Artikel 12 Absatz 2bis EnG gilt der Ausschluss von neuen Anlagen zur Nutzung erneuerbarer Energien in Biotopen von nationaler Bedeutung in folgenden drei Fällen nicht:\na. für Auengebiete, die Gletschervorfelder oder alpine Schwemmebenen sind und nach dem 1. Januar 2023 ins Bundesinventar aufgenommen wurden;\nb. bei Schwall-Ausleitkraftwerken zur ökologischen Sanierung (nach Art. 39a GschG), wenn wesentliche Beeinträchtigungen der Schutzziele beseitigt werden können;\nc. in Fällen, in denen lediglich die Restwasserstrecke im Schutzobjekt liegt.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Biotopen von nationaler Bedeutung",
+      "hits": 11
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_12",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_12",
+      "articles": [
+        "art_12"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

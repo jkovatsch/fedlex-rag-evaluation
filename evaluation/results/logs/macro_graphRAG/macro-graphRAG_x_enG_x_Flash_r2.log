@@ -1,0 +1,427 @@
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP2
+  System:     macro-graphRAG
+  Modell:     gemini-3-flash-preview (flash)
+  Datensatz:  enG (30 Fragen)
+  Run-ID:     macro-graphRAG_enG_flash_r1
+════════════════════════════════════════════════════════════
+
+  [1/30] Q-01-A: ⏭ übersprungen (existiert bereits)
+  [2/30] Q-02-A: ⏭ übersprungen (existiert bereits)
+  [3/30] Q-03-A: ⏭ übersprungen (existiert bereits)
+  [4/30] Q-04-A: ⏭ übersprungen (existiert bereits)
+  [5/30] Q-05-A: ⏭ übersprungen (existiert bereits)
+  [6/30] Q-06-A: ⏭ übersprungen (existiert bereits)
+  [7/30] Q-07-A: ⏭ übersprungen (existiert bereits)
+  [8/30] Q-08-A: ⏭ übersprungen (existiert bereits)
+  [9/30] Q-09-A: ⏭ übersprungen (existiert bereits)
+  [10/30] Q-10-A: ⏭ übersprungen (existiert bereits)
+  [11/30] Q-11-B: ⏭ übersprungen (existiert bereits)
+  [12/30] Q-12-B: ⏭ übersprungen (existiert bereits)
+  [13/30] Q-13-B: ⏭ übersprungen (existiert bereits)
+  [14/30] Q-14-B: ⏭ übersprungen (existiert bereits)
+  [15/30] Q-15-B: ⏭ übersprungen (existiert bereits)
+  [16/30] Q-16-B: ⏭ übersprungen (existiert bereits)
+  [17/30] Q-17-B: ⏭ übersprungen (existiert bereits)
+  [18/30] Q-18-B: ⏭ übersprungen (existiert bereits)
+  [19/30] Q-19-B: ⏭ übersprungen (existiert bereits)
+  [20/30] Q-20-B: ⏭ übersprungen (existiert bereits)
+  [21/30] Q-21-C: ⏭ übersprungen (existiert bereits)
+  [22/30] Q-22-C: ⏭ übersprungen (existiert bereits)
+  [23/30] Q-23-C: ⏭ übersprungen (existiert bereits)
+  [24/30] Q-24-C: ⏭ übersprungen (existiert bereits)
+  [25/30] Q-25-C: ⏭ übersprungen (existiert bereits)
+  [26/30] Q-26-C: ⏭ übersprungen (existiert bereits)
+  [27/30] Q-27-C: ⏭ übersprungen (existiert bereits)
+  [28/30] Q-28-C: ⏭ übersprungen (existiert bereits)
+  [29/30] Q-29-C: ⏭ übersprungen (existiert bereits)
+  [30/30] Q-30-C: ⏭ übersprungen (existiert bereits)
+
+────────────────────────────────────────────────────────────
+  Übersprungen: 30/30 (bereits vorhanden)
+  Normen:     29/30 gefunden (97%)
+  Ø Recall:   0.97
+  Vollst.:    29/30 Fragen alle Normen (97%)
+  Errors:     0/30
+  Ø Tokens:   171,068
+  Ø Latenz:   211.6s
+  Ergebnisse: ./evaluation/results/runs/flash/r1/macro-graphRAG_enG/questions_1
+  CSV:        ./evaluation/results/runs/all_results.csv
+────────────────────────────────────────────────────────────
+
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP2
+  System:     macro-graphRAG
+  Modell:     gemini-3-flash-preview (flash)
+  Datensatz:  enG (30 Fragen)
+  Run-ID:     macro-graphRAG_enG_flash_r1
+════════════════════════════════════════════════════════════
+
+  [1/30] Q-01-A: ⏭ übersprungen (existiert bereits)
+  [2/30] Q-02-A: ⏭ übersprungen (existiert bereits)
+  [3/30] Q-03-A: ⏭ übersprungen (existiert bereits)
+  [4/30] Q-04-A: ⏭ übersprungen (existiert bereits)
+  [5/30] Q-05-A: ⏭ übersprungen (existiert bereits)
+  [6/30] Q-06-A: ⏭ übersprungen (existiert bereits)
+  [7/30] Q-07-A: Bis zu welchem Jahr wird die Marktprämie für Elektrizität au... ./macro-graphRAG-fedlex/src/agents/planner.py:76: UserWarning: Interactions usage is experimental and may change in future versions.
+  interaction = client.interactions.create(
+💥 ERROR: scope_agent: Gemini-API hat nach 120s nicht geantwortet
+  [8/30] Q-08-A: ⏭ übersprungen (existiert bereits)
+  [9/30] Q-09-A: ⏭ übersprungen (existiert bereits)
+  [10/30] Q-10-A: ⏭ übersprungen (existiert bereits)
+  [11/30] Q-11-B: ⏭ übersprungen (existiert bereits)
+  [12/30] Q-12-B: ⏭ übersprungen (existiert bereits)
+  [13/30] Q-13-B: ⏭ übersprungen (existiert bereits)
+  [14/30] Q-14-B: ⏭ übersprungen (existiert bereits)
+  [15/30] Q-15-B: ⏭ übersprungen (existiert bereits)
+  [16/30] Q-16-B: ⏭ übersprungen (existiert bereits)
+  [17/30] Q-17-B: ⏭ übersprungen (existiert bereits)
+  [18/30] Q-18-B: ⏭ übersprungen (existiert bereits)
+  [19/30] Q-19-B: ⏭ übersprungen (existiert bereits)
+  [20/30] Q-20-B: ⏭ übersprungen (existiert bereits)
+  [21/30] Q-21-C: Vergleichen Sie die Verbrauchsziele für den durchschnittlich... ✅ 223.9s 198,662tok  recall=1.00 (1/1 Normen)
+  [22/30] Q-22-C: Angenommen, ein Windkraftprojekt ist von nationalem Interess... ✅ 188.3s 122,383tok  recall=1.00 (1/1 Normen)
+  [23/30] Q-23-C: Interpretieren Sie die Regelung bezüglich der Kostenüberwälz... ✅ 215.8s 169,349tok  recall=1.00 (1/1 Normen)
+  [24/30] Q-24-C: Welche finanzielle Konsequenz ergibt sich für einen Anlagenb...   ⚠ Quelle entfernt (eId nicht verifiziert): https://fedlex.data.admin.ch/eli/cc/2017/762 / art_33_a
+  ⚠ Quelle entfernt (eId nicht verifiziert): https://fedlex.data.admin.ch/eli/cc/2017/766 / none
+⏱️ TIMEOUT: TIMEOUT nach 360s
+  [25/30] Q-25-C: Erläutern Sie den Unterschied zwischen der Abnahme- und Verg...   ⚠ Quelle entfernt (eId nicht verifiziert): https://fedlex.data.admin.ch/eli/cc/2017/766 / art_46a
+⏱️ TIMEOUT: TIMEOUT nach 360s
+  [26/30] Q-26-C: ⏭ übersprungen (existiert bereits)
+  [27/30] Q-27-C: Erklären Sie die Regelung zur Abgrenzung von Projekten bei d... 💥 ERROR: rule_extractor: Gemini-API hat nach 120s nicht geantwortet
+  [28/30] Q-28-C: Was ist der zentrale Unterschied zwischen der Förderung von ... ✅ 174.0s 142,545tok  recall=1.00 (1/1 Normen)
+  [29/30] Q-29-C: Analysieren Sie die Regelungen zur Marktprämie für Grosswass... ✅ 266.7s 225,904tok  recall=1.00 (1/1 Normen)
+  [30/30] Q-30-C: Unter welchen drei Umständen können die Kantone Ausnahmen vo...   ⚠ Quelle entfernt (eId nicht verifiziert): https://fedlex.data.admin.ch/eli/cc/2017/762 / art_45_a/para_1
+⏱️ TIMEOUT: TIMEOUT nach 360s
+
+────────────────────────────────────────────────────────────
+  Übersprungen: 20/30 (bereits vorhanden)
+  Normen:     24/30 gefunden (80%)
+  Ø Recall:   0.80
+  Vollst.:    24/30 Fragen alle Normen (80%)
+  Errors:     5/30
+  Ø Tokens:   153,454
+  Ø Latenz:   229.7s
+  Ergebnisse: ./evaluation/results/runs/flash/r1/macro-graphRAG_enG/questions_2
+  CSV:        ./evaluation/results/runs/all_results.csv
+────────────────────────────────────────────────────────────
+
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP2
+  System:     macro-graphRAG
+  Modell:     gemini-3-flash-preview (flash)
+  Datensatz:  enG (30 Fragen)
+  Run-ID:     macro-graphRAG_enG_flash_r1
+════════════════════════════════════════════════════════════
+
+  [1/30] Q-01-A: ⏭ übersprungen (existiert bereits)
+  [2/30] Q-02-A: ⏭ übersprungen (existiert bereits)
+  [3/30] Q-03-A: ⏭ übersprungen (existiert bereits)
+  [4/30] Q-04-A: ⏭ übersprungen (existiert bereits)
+  [5/30] Q-05-A: ⏭ übersprungen (existiert bereits)
+  [6/30] Q-06-A: ⏭ übersprungen (existiert bereits)
+  [7/30] Q-07-A: ⏭ übersprungen (existiert bereits)
+  [8/30] Q-08-A: ⏭ übersprungen (existiert bereits)
+  [9/30] Q-09-A: ⏭ übersprungen (existiert bereits)
+  [10/30] Q-10-A: ⏭ übersprungen (existiert bereits)
+  [11/30] Q-11-B: ⏭ übersprungen (existiert bereits)
+  [12/30] Q-12-B: ⏭ übersprungen (existiert bereits)
+  [13/30] Q-13-B: ⏭ übersprungen (existiert bereits)
+  [14/30] Q-14-B: ⏭ übersprungen (existiert bereits)
+  [15/30] Q-15-B: ⏭ übersprungen (existiert bereits)
+  [16/30] Q-16-B: ⏭ übersprungen (existiert bereits)
+  [17/30] Q-17-B: ⏭ übersprungen (existiert bereits)
+  [18/30] Q-18-B: ⏭ übersprungen (existiert bereits)
+  [19/30] Q-19-B: ⏭ übersprungen (existiert bereits)
+  [20/30] Q-20-B: ⏭ übersprungen (existiert bereits)
+  [21/30] Q-21-C: Soll die Schweiz bis 2050 mehr beim Stromverbrauch oder mehr... ✅ 243.6s 211,333tok  recall=1.00 (1/1 Normen)
+  [22/30] Q-22-C: Wie wichtig ist ein grosses Windkraftprojekt gegenüber Natur... ✅ 225.1s 155,672tok  recall=1.00 (1/1 Normen)
+  [23/30] Q-23-C: Wie werden Mieter geschützt wenn der Vermieter eine Solaranl... ✅ 224.9s 215,490tok  recall=1.00 (1/1 Normen)
+  [24/30] Q-24-C: ⏭ übersprungen (existiert bereits)
+  [25/30] Q-25-C: Was ist der Unterschied zwischen der normalen Pflicht Strom ... ✅ 203.3s 160,189tok  recall=1.00 (1/1 Normen)
+  [26/30] Q-26-C: Können Mieter die bei einem Solarstrom-Zusammenschluss mitma... ✅ 179.6s 124,043tok  recall=1.00 (1/1 Normen)
+  [27/30] Q-27-C: ⏭ übersprungen (existiert bereits)
+  [28/30] Q-28-C: Was ist der Unterschied zwischen den pauschalen Zuschüssen d... ✅ 190.1s 156,305tok  recall=1.00 (1/1 Normen)
+  [29/30] Q-29-C: Wer bekommt die Marktprämie für grosse Wasserkraftwerke wenn... ✅ 208.8s 164,223tok  recall=1.00 (1/1 Normen)
+  [30/30] Q-30-C: Wann muss man bei einem Neubau mit grossem Dach keine Solara... 💥 ERROR: rule_extractor: Gemini-API hat nach 120s nicht geantwortet
+
+────────────────────────────────────────────────────────────
+  Übersprungen: 22/30 (bereits vorhanden)
+  Normen:     22/30 gefunden (73%)
+  Ø Recall:   0.73
+  Vollst.:    22/30 Fragen alle Normen (73%)
+  Errors:     8/30
+  Ø Tokens:   137,285
+  Ø Latenz:   228.6s
+  Ergebnisse: ./evaluation/results/runs/flash/r1/macro-graphRAG_enG/questions_3
+  CSV:        ./evaluation/results/runs/all_results.csv
+────────────────────────────────────────────────────────────
+
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP2
+  System:     macro-graphRAG
+  Modell:     gemini-3-flash-preview (flash)
+  Datensatz:  enG (30 Fragen)
+  Run-ID:     macro-graphRAG_enG_flash_r1
+════════════════════════════════════════════════════════════
+
+  [1/30] Q-01-A: ⏭ übersprungen (existiert bereits)
+  [2/30] Q-02-A: ⏭ übersprungen (existiert bereits)
+  [3/30] Q-03-A: ⏭ übersprungen (existiert bereits)
+  [4/30] Q-04-A: ⏭ übersprungen (existiert bereits)
+  [5/30] Q-05-A: ⏭ übersprungen (existiert bereits)
+  [6/30] Q-06-A: ⏭ übersprungen (existiert bereits)
+  [7/30] Q-07-A: ⏭ übersprungen (existiert bereits)
+  [8/30] Q-08-A: ⏭ übersprungen (existiert bereits)
+  [9/30] Q-09-A: ⏭ übersprungen (existiert bereits)
+  [10/30] Q-10-A: ⏭ übersprungen (existiert bereits)
+  [11/30] Q-11-B: ⏭ übersprungen (existiert bereits)
+  [12/30] Q-12-B: ⏭ übersprungen (existiert bereits)
+  [13/30] Q-13-B: ⏭ übersprungen (existiert bereits)
+  [14/30] Q-14-B: ⏭ übersprungen (existiert bereits)
+  [15/30] Q-15-B: ⏭ übersprungen (existiert bereits)
+  [16/30] Q-16-B: ⏭ übersprungen (existiert bereits)
+  [17/30] Q-17-B: ⏭ übersprungen (existiert bereits)
+  [18/30] Q-18-B: ⏭ übersprungen (existiert bereits)
+  [19/30] Q-19-B: ⏭ übersprungen (existiert bereits)
+  [20/30] Q-20-B: ⏭ übersprungen (existiert bereits)
+  [21/30] Q-21-C: ⏭ übersprungen (existiert bereits)
+  [22/30] Q-22-C: ⏭ übersprungen (existiert bereits)
+  [23/30] Q-23-C: ⏭ übersprungen (existiert bereits)
+  [24/30] Q-24-C: ⏭ übersprungen (existiert bereits)
+  [25/30] Q-25-C: ⏭ übersprungen (existiert bereits)
+  [26/30] Q-26-C: ⏭ übersprungen (existiert bereits)
+  [27/30] Q-27-C: ⏭ übersprungen (existiert bereits)
+  [28/30] Q-28-C: ⏭ übersprungen (existiert bereits)
+  [29/30] Q-29-C: ⏭ übersprungen (existiert bereits)
+  [30/30] Q-30-C: wann muss man bei einem neubau keine solaranlage aufs dach m... ✅ 193.7s 147,609tok  recall=1.00 (1/1 Normen)
+
+────────────────────────────────────────────────────────────
+  Übersprungen: 29/30 (bereits vorhanden)
+  Normen:     23/30 gefunden (77%)
+  Ø Recall:   0.77
+  Vollst.:    23/30 Fragen alle Normen (77%)
+  Errors:     5/30
+  Ø Tokens:   135,747
+  Ø Latenz:   215.5s
+  Ergebnisse: ./evaluation/results/runs/flash/r1/macro-graphRAG_enG/questions_4
+  CSV:        ./evaluation/results/runs/all_results.csv
+────────────────────────────────────────────────────────────
+
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP2
+  System:     macro-graphRAG
+  Modell:     gemini-3-flash-preview (flash)
+  Datensatz:  enG (30 Fragen)
+  Run-ID:     macro-graphRAG_enG_flash_r2
+════════════════════════════════════════════════════════════
+
+  [1/30] Q-01-A: ⏭ übersprungen (existiert bereits)
+  [2/30] Q-02-A: Welche Behörde erstellt die methodischen Grundlagen zur Unte... ✅ 228.7s 191,051tok  recall=1.00 (1/1 Normen)
+  [3/30] Q-03-A: Wie hoch soll die Nettoproduktion von Elektrizität aus Wasse... ✅ 198.0s 196,018tok  recall=1.00 (1/1 Normen)
+  [4/30] Q-04-A: Welchen maximalen Betrag darf der Netzzuschlag pro Kilowatts... ✅ 115.8s 71,456tok  recall=1.00 (1/1 Normen)
+  [5/30] Q-05-A: Was gilt als Eigenverbrauch gemäß EnG Art. 16 Abs. 1?... ✅ 136.0s 87,606tok  recall=1.00 (1/1 Normen)
+  [6/30] Q-06-A: Welche Mindestleistung müssen neue Windenergieanlagen haben,...   ⚠ Quelle entfernt (eId nicht verifiziert): https://fedlex.data.admin.ch/eli/cc/2017/766 / art_68
+⏱️ TIMEOUT: TIMEOUT nach 360s
+  [7/30] Q-07-A: Bis zu welchem Jahr wird die Marktprämie für Elektrizität au... ✅ 287.1s 299,398tok  recall=1.00 (1/1 Normen)
+  [8/30] Q-08-A: ⏭ übersprungen (existiert bereits)
+  [9/30] Q-09-A: Welche Endverbraucherinnen und Endverbraucher erhalten den b... ✅ 262.4s 266,984tok  recall=1.00 (1/1 Normen)
+  [10/30] Q-10-A: Für welche Anlagenkategorien gilt die Pflicht zur Abnahme un... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [11/30] Q-11-B: ⏭ übersprungen (existiert bereits)
+  [12/30] Q-12-B: Welche beiden Bedingungen müssen erfüllt sein, damit der Bun... ✅ 139.5s 96,148tok  recall=1.00 (1/1 Normen)
+  [13/30] Q-13-B: Welche Kriterien (mindestens drei) berücksichtigt der Bundes... ✅ 139.5s 113,001tok  recall=1.00 (1/1 Normen)
+  [14/30] Q-14-B: Welche fünf Verwendungszwecke (neben Vollzugskosten) des Net... ✅ 253.5s 219,178tok  recall=1.00 (1/1 Normen)
+  [15/30] Q-15-B: Welche beiden Hauptpflichten hat ein Lieferant, der Endverbr... ✅ 194.2s 126,098tok  recall=1.00 (1/1 Normen)
+  [16/30] Q-16-B: Welche vier Bedingungen (Art. 40) müssen für die Rückerstatt... ✅ 154.0s 119,450tok  recall=1.00 (1/1 Normen)
+  [17/30] Q-17-B: Welche Anlagekategorien sind gemäß Art. 19 Abs. 4 vom Einspe... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [18/30] Q-18-B: ⏭ übersprungen (existiert bereits)
+  [19/30] Q-19-B: Wie lautet die Formel für die Einspeiseprämie bei der Direkt... ✅ 153.7s 103,093tok  recall=1.00 (1/1 Normen)
+  [20/30] Q-20-B: Unter welchen Voraussetzungen müssen die Kantone gemäß EnGAr... ✅ 137.5s 96,467tok  recall=1.00 (1/1 Normen)
+  [21/30] Q-21-C: Vergleichen Sie die Verbrauchsziele für den durchschnittlich...   ⚠ Quelle entfernt (eId nicht verifiziert): https://fedlex.data.admin.ch/eli/cc/2017/762 / art_5
+✅ 220.1s 187,152tok  recall=1.00 (1/1 Normen)
+  [22/30] Q-22-C: Angenommen, ein Windkraftprojekt ist von nationalem Interess... ✅ 203.1s 144,559tok  recall=1.00 (1/1 Normen)
+  [23/30] Q-23-C: Interpretieren Sie die Regelung in Art. 17 Abs. 4 bezüglich ... ✅ 129.8s 96,582tok  recall=1.00 (1/1 Normen)
+  [24/30] Q-24-C: Welche finanzielle Konsequenz ergibt sich für einen Anlagenb... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [25/30] Q-25-C: ⏭ übersprungen (existiert bereits)
+  [26/30] Q-26-C: Unter welcher Bedingung können Mieter und Pächter zu einem s... ✅ 201.8s 124,873tok  recall=1.00 (1/1 Normen)
+  [27/30] Q-27-C: Erklären Sie die Regelung zur Abgrenzung von Projekten bei d...   ⚠ Quelle entfernt (eId nicht verifiziert): https://fedlex.data.admin.ch/eli/cc/2017/762/20250101 / art_29
+💥 ERROR: rule_extractor: Gemini-API hat nach 120s nicht geantwortet
+  [28/30] Q-28-C: Was ist der zentrale Unterschied zwischen der Förderung von ... ✅ 235.5s 171,122tok  recall=1.00 (1/1 Normen)
+  [29/30] Q-29-C: Analysieren Sie die Regelungen zur Marktprämie für Grosswass... ✅ 206.3s 120,294tok  recall=1.00 (1/1 Normen)
+  [30/30] Q-30-C: Unter welchen drei Umständen können die Kantone Ausnahmen vo... ✅ 166.9s 101,749tok  recall=1.00 (1/1 Normen)
+
+────────────────────────────────────────────────────────────
+  Übersprungen: 5/30 (bereits vorhanden)
+  Normen:     25/30 gefunden (83%)
+  Ø Recall:   0.83
+  Vollst.:    25/30 Fragen alle Normen (83%)
+  Errors:     5/30
+  Ø Tokens:   119,670
+  Ø Latenz:   206.4s
+  Ergebnisse: ./evaluation/results/runs/flash/r2/macro-graphRAG_enG/questions_1
+  CSV:        ./evaluation/results/runs/all_results.csv
+────────────────────────────────────────────────────────────
+
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP2
+  System:     macro-graphRAG
+  Modell:     gemini-3-flash-preview (flash)
+  Datensatz:  enG (30 Fragen)
+  Run-ID:     macro-graphRAG_enG_flash_r2
+════════════════════════════════════════════════════════════
+
+  [1/30] Q-01-A: Was ist der Zweck des Energiegesetzes?... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [2/30] Q-02-A: Welche Behörde erstellt die methodischen Grundlagen zur Unte... ✅ 338.9s 350,548tok  recall=1.00 (1/1 Normen)
+  [3/30] Q-03-A: ⏭ übersprungen (existiert bereits)
+  [4/30] Q-04-A: Welchen maximalen Betrag darf der Netzzuschlag pro Kilowatts... ✅ 198.9s 177,991tok  recall=1.00 (1/1 Normen)
+  [5/30] Q-05-A: Was gilt im Rahmen des Energiegesetzes als Eigenverbrauch?... ✅ 165.7s 115,314tok  recall=1.00 (1/1 Normen)
+  [6/30] Q-06-A: Welche Mindestleistung müssen neue Windenergieanlagen haben,... 💥 ERROR: rule_extractor: Gemini-API hat nach 120s nicht geantwortet
+  [7/30] Q-07-A: Bis zu welchem Jahr wird die Marktprämie für Elektrizität au... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [8/30] Q-08-A: Wie hoch ist die maximale Busse für vorsätzliche Übertretung... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [9/30] Q-09-A: Welche Endverbraucherinnen und Endverbraucher erhalten den b... ✅ 298.5s 205,754tok  recall=1.00 (1/1 Normen)
+  [10/30] Q-10-A: Für welche Anlagenkategorien gilt die Pflicht zur Abnahme un... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [11/30] Q-11-B: ⏭ übersprungen (existiert bereits)
+  [12/30] Q-12-B: ⏭ übersprungen (existiert bereits)
+  [13/30] Q-13-B: Welche Kriterien (mindestens drei) berücksichtigt der Bundes... ✅ 142.6s 115,617tok  recall=1.00 (1/1 Normen)
+  [14/30] Q-14-B: Welche fünf Verwendungszwecke (neben Vollzugskosten) des Net... 💥 ERROR: rule_extractor: Gemini-API hat nach 120s nicht geantwortet
+  [15/30] Q-15-B: Welche beiden Hauptpflichten hat ein Lieferant, der Endverbr... ✅ 235.3s 170,785tok  recall=1.00 (1/1 Normen)
+  [16/30] Q-16-B: Welche vier Bedingungen müssen für die Rückerstattung des Ne... ✅ 270.0s 234,332tok  recall=1.00 (1/1 Normen)
+  [17/30] Q-17-B: Welche Anlagekategorien sind vom Einspeisevergütungssystem a... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [18/30] Q-18-B: ⏭ übersprungen (existiert bereits)
+  [19/30] Q-19-B: Wie lautet die Formel für die Einspeiseprämie bei der Direkt... ✅ 179.6s 115,301tok  recall=1.00 (1/1 Normen)
+  [20/30] Q-20-B: Unter welchen Voraussetzungen müssen die Kantone bei der Ber... ✅ 251.6s 226,204tok  recall=1.00 (1/1 Normen)
+  [21/30] Q-21-C: Vergleichen Sie die Verbrauchsziele für den durchschnittlich... ✅ 218.3s 202,478tok  recall=1.00 (1/1 Normen)
+  [22/30] Q-22-C: Angenommen, ein Windkraftprojekt ist von nationalem Interess... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [23/30] Q-23-C: ⏭ übersprungen (existiert bereits)
+  [24/30] Q-24-C: Welche finanzielle Konsequenz ergibt sich für einen Anlagenb... 💥 ERROR: rule_extractor: Gemini-API hat nach 120s nicht geantwortet
+  [25/30] Q-25-C: Erläutern Sie den Unterschied zwischen der Abnahme- und Verg... ✅ 189.6s 127,229tok  recall=1.00 (1/1 Normen)
+  [26/30] Q-26-C: Unter welcher Bedingung können Mieter und Pächter zu einem s... 💥 ERROR: 'NoneType' object is not iterable
+  [27/30] Q-27-C: Erklären Sie die Regelung zur Abgrenzung von Projekten bei d... 💥 ERROR: rule_extractor: Gemini-API hat nach 120s nicht geantwortet
+  [28/30] Q-28-C: Was ist der zentrale Unterschied zwischen der Förderung von ... ✅ 209.3s 142,083tok  recall=1.00 (1/1 Normen)
+  [29/30] Q-29-C: Analysieren Sie die Regelungen zur Marktprämie für Grosswass... ✅ 287.2s 321,208tok  recall=1.00 (1/1 Normen)
+  [30/30] Q-30-C: Unter welchen drei Umständen können die Kantone Ausnahmen vo... ✅ 256.0s 215,345tok  recall=1.00 (1/1 Normen)
+
+────────────────────────────────────────────────────────────
+  Übersprungen: 5/30 (bereits vorhanden)
+  Normen:     17/30 gefunden (57%)
+  Ø Recall:   0.57
+  Vollst.:    17/30 Fragen alle Normen (57%)
+  Errors:     13/30
+  Ø Tokens:   104,840
+  Ø Latenz:   233.0s
+  Ergebnisse: ./evaluation/results/runs/flash/r2/macro-graphRAG_enG/questions_2
+  CSV:        ./evaluation/results/runs/all_results.csv
+────────────────────────────────────────────────────────────
+
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP2
+  System:     macro-graphRAG
+  Modell:     gemini-3-flash-preview (flash)
+  Datensatz:  enG (30 Fragen)
+  Run-ID:     macro-graphRAG_enG_flash_r2
+════════════════════════════════════════════════════════════
+
+  [1/30] Q-01-A: ⏭ übersprungen (existiert bereits)
+  [2/30] Q-02-A: ⏭ übersprungen (existiert bereits)
+  [3/30] Q-03-A: ⏭ übersprungen (existiert bereits)
+  [4/30] Q-04-A: ⏭ übersprungen (existiert bereits)
+  [5/30] Q-05-A: ⏭ übersprungen (existiert bereits)
+  [6/30] Q-06-A: ⏭ übersprungen (existiert bereits)
+  [7/30] Q-07-A: ⏭ übersprungen (existiert bereits)
+  [8/30] Q-08-A: ⏭ übersprungen (existiert bereits)
+  [9/30] Q-09-A: ⏭ übersprungen (existiert bereits)
+  [10/30] Q-10-A: ⏭ übersprungen (existiert bereits)
+  [11/30] Q-11-B: ⏭ übersprungen (existiert bereits)
+  [12/30] Q-12-B: ⏭ übersprungen (existiert bereits)
+  [13/30] Q-13-B: ⏭ übersprungen (existiert bereits)
+  [14/30] Q-14-B: ⏭ übersprungen (existiert bereits)
+  [15/30] Q-15-B: ⏭ übersprungen (existiert bereits)
+  [16/30] Q-16-B: ⏭ übersprungen (existiert bereits)
+  [17/30] Q-17-B: ⏭ übersprungen (existiert bereits)
+  [18/30] Q-18-B: ⏭ übersprungen (existiert bereits)
+  [19/30] Q-19-B: ⏭ übersprungen (existiert bereits)
+  [20/30] Q-20-B: ⏭ übersprungen (existiert bereits)
+  [21/30] Q-21-C: ⏭ übersprungen (existiert bereits)
+  [22/30] Q-22-C: ⏭ übersprungen (existiert bereits)
+  [23/30] Q-23-C: ⏭ übersprungen (existiert bereits)
+  [24/30] Q-24-C: Was passiert finanziell wenn ein Kraftwerksbetreiber zuerst ... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [25/30] Q-25-C: Was ist der Unterschied zwischen der normalen Pflicht Strom ... ✅ 165.5s 112,707tok  recall=1.00 (1/1 Normen)
+  [26/30] Q-26-C: Können Mieter die bei einem Solarstrom-Zusammenschluss mitma... ✅ 126.7s 98,594tok  recall=1.00 (1/1 Normen)
+  [27/30] Q-27-C: Was passiert wenn jemand mit dem Bau einer Energieanlage anf... ✅ 258.5s 167,924tok  recall=1.00 (1/1 Normen)
+  [28/30] Q-28-C: Was ist der Unterschied zwischen den pauschalen Zuschüssen d... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [29/30] Q-29-C: ⏭ übersprungen (existiert bereits)
+  [30/30] Q-30-C: Wann muss man bei einem Neubau mit grossem Dach keine Solara...   ⚠ Quelle entfernt (eId nicht verifiziert): https://fedlex.data.admin.ch/eli/cc/2017/762 / art_45_a
+  ⚠ Quelle entfernt (eId nicht verifiziert): https://fedlex.data.admin.ch/eli/cc/2017/762 / art_75_b
+⏱️ TIMEOUT: TIMEOUT nach 360s
+
+────────────────────────────────────────────────────────────
+  Übersprungen: 24/30 (bereits vorhanden)
+  Normen:     16/30 gefunden (53%)
+  Ø Recall:   0.53
+  Vollst.:    16/30 Fragen alle Normen (53%)
+  Errors:     14/30
+  Ø Tokens:   89,489
+  Ø Latenz:   263.7s
+  Ergebnisse: ./evaluation/results/runs/flash/r2/macro-graphRAG_enG/questions_3
+  CSV:        ./evaluation/results/runs/all_results.csv
+────────────────────────────────────────────────────────────
+
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP2
+  System:     macro-graphRAG
+  Modell:     gemini-3-flash-preview (flash)
+  Datensatz:  enG (30 Fragen)
+  Run-ID:     macro-graphRAG_enG_flash_r2
+════════════════════════════════════════════════════════════
+
+  [1/30] Q-01-A: ⏭ übersprungen (existiert bereits)
+  [2/30] Q-02-A: ⏭ übersprungen (existiert bereits)
+  [3/30] Q-03-A: ⏭ übersprungen (existiert bereits)
+  [4/30] Q-04-A: ⏭ übersprungen (existiert bereits)
+  [5/30] Q-05-A: ⏭ übersprungen (existiert bereits)
+  [6/30] Q-06-A: ⏭ übersprungen (existiert bereits)
+  [7/30] Q-07-A: ⏭ übersprungen (existiert bereits)
+  [8/30] Q-08-A: ⏭ übersprungen (existiert bereits)
+  [9/30] Q-09-A: ⏭ übersprungen (existiert bereits)
+  [10/30] Q-10-A: ⏭ übersprungen (existiert bereits)
+  [11/30] Q-11-B: ⏭ übersprungen (existiert bereits)
+  [12/30] Q-12-B: ⏭ übersprungen (existiert bereits)
+  [13/30] Q-13-B: ⏭ übersprungen (existiert bereits)
+  [14/30] Q-14-B: ⏭ übersprungen (existiert bereits)
+  [15/30] Q-15-B: ⏭ übersprungen (existiert bereits)
+  [16/30] Q-16-B: ⏭ übersprungen (existiert bereits)
+  [17/30] Q-17-B: ⏭ übersprungen (existiert bereits)
+  [18/30] Q-18-B: ⏭ übersprungen (existiert bereits)
+  [19/30] Q-19-B: ⏭ übersprungen (existiert bereits)
+  [20/30] Q-20-B: ⏭ übersprungen (existiert bereits)
+  [21/30] Q-21-C: ⏭ übersprungen (existiert bereits)
+  [22/30] Q-22-C: ⏭ übersprungen (existiert bereits)
+  [23/30] Q-23-C: ⏭ übersprungen (existiert bereits)
+  [24/30] Q-24-C: ⏭ übersprungen (existiert bereits)
+  [25/30] Q-25-C: ⏭ übersprungen (existiert bereits)
+  [26/30] Q-26-C: ⏭ übersprungen (existiert bereits)
+  [27/30] Q-27-C: ⏭ übersprungen (existiert bereits)
+  [28/30] Q-28-C: ⏭ übersprungen (existiert bereits)
+  [29/30] Q-29-C: ⏭ übersprungen (existiert bereits)
+  [30/30] Q-30-C: ⏭ übersprungen (existiert bereits)
+
+────────────────────────────────────────────────────────────
+  Übersprungen: 30/30 (bereits vorhanden)
+  Normen:     20/30 gefunden (67%)
+  Ø Recall:   0.67
+  Vollst.:    20/30 Fragen alle Normen (67%)
+  Errors:     9/30
+  Ø Tokens:   109,101
+  Ø Latenz:   237.8s
+  Ergebnisse: ./evaluation/results/runs/flash/r2/macro-graphRAG_enG/questions_4
+  CSV:        ./evaluation/results/runs/all_results.csv
+────────────────────────────────────────────────────────────
+

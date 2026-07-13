@@ -1,0 +1,412 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r2",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-23-C",
+  "level": "C",
+  "question": "wie werden mieter geschüzt wenn der vermieter solar baut und sie dafür zahlen müssen?",
+  "timestamp": "2026-04-08T15:17:35.027554+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 1,
+  "recall": 0.0,
+  "precision_law": 0.0,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 215835,
+  "input_tokens": 197232,
+  "output_tokens": 18603,
+  "total_duration_s": 323.7,
+  "total_tool_calls": 77,
+  "loops": 3,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "220",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377",
+      "heading": "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/5/635_577_577",
+      "heading": "Bundesgesetz über das Obligationenrecht",
+      "in_force": ""
+    },
+    {
+      "sr": "220",
+      "eid": "art_269_a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Nach Art. 269a lit. b des Obligationenrechts (SR 220) sind Mietzinse namentlich dann nicht missbräuchlich, wenn sie durch Kostensteigerungen oder durch Mehrleistungen des Vermieters, wie wertvermehrende Investitionen (einschliesslich solcher für energetische Massnahmen wie Solaranlagen), begründet sind.\", \"untersatz\": \"Der Vermieter baut eine Solaranlage, was als wertvermehrende Investition qualifiziert. Die Prüfung erfolgt durch Subsumtion unter Art. 269a lit. b OR: Der Vermieter darf die Netto-Investitionskosten (Bruttokosten abzüglich öffentlicher Subventionen) auf den Mietzins überwälzen. Der Mieter ist geschützt, da der Vermieter die Werthaltigkeit der Investition nachweisen muss und eine Anfechtung gemäss Art. 270a OR möglich ist, falls die Erhöhung missbräuchlich ist oder formale Vorschriften (wie Art. 269d OR) nicht eingehalten wurden.\", \"rechtsfolge\": \"Die Mietzinserhöhung ist zulässig, sofern sie die nachgewiesenen Netto-Mehrkosten widerspiegelt, die Rendite nicht über das ortsübliche Mass hebt und unter Einhaltung der gesetzlichen Formvorschriften sowie Fristen erfolgt.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/27/317_321_377\", \"eid\": \"art_269_a\", \"text\": \"Nicht missbräuchlich sind Mietzinse, die durch Kostensteigerungen oder durch Mehrleistungen des Vermieters begründet sind.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 269d OR\", \"beschreibung\": \"Formvorschriften: Mietzinserhöhungen müssen schriftlich und auf dem vorgeschriebenen Formular mitgeteilt werden, ansonsten sind sie nichtig.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 269a lit. b OR\", \"beschreibung\": \"Kostenprinzip: Öffentliche Subventionen (z. B. Einmalvergütungen) müssen zwingend von den Investitionskosten abgezogen werden.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 269 OR\", \"beschreibung\": \"Missbrauchsverbot: Mietzinse sind missbräuchlich, wenn sie einen übersetzten Ertrag aus der Mietsache ermöglichen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Obligationenrecht"
+      },
+      "cached": false,
+      "result_chars": 394,
+      "duration_s": 1.5
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
+      },
+      "cached": false,
+      "result_chars": 861,
+      "duration_s": 0.55
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.84
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/art_269"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.33
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/art_269a"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.39
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/art_269d"
+      },
+      "cached": false,
+      "result_chars": 173,
+      "duration_s": 0.24
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/art_270b"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.31
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 27.48
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 1.83
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1990/690_690_690/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 1.1
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Obligationenrecht"
+      },
+      "cached": true,
+      "result_chars": 394,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1990/690_690_690/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.12
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.2
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1990/690_690_690/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.31
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 15.64
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/de/art_269d"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/1990/690_690_690/de/art_14"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.92
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/1990/807_807_807/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.73
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Obligationenrecht"
+      },
+      "cached": true,
+      "result_chars": 394,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/27/317_321_377/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.57
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/art_269a"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/art_270a"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.2
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/1990/807_807_807/art_14"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/de"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1990/807_807_807/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.22
+    },
+    {
+      "tool": "explore_triples",
+      "arguments": {
+        "uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/art_269a"
+      },
+      "cached": false,
+      "result_chars": 102,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/de"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.31
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Mietrecht Mietzins energetische Sanierung"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.36
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 1578,
+      "output_tokens": 1159,
+      "total_tokens": 2737
+    },
+    "norm_finder": {
+      "input_tokens": 11663,
+      "output_tokens": 1573,
+      "total_tokens": 13236
+    },
+    "rule_extractor": {
+      "input_tokens": 78992,
+      "output_tokens": 5898,
+      "total_tokens": 84890
+    },
+    "context_agent": {
+      "input_tokens": 47546,
+      "output_tokens": 2707,
+      "total_tokens": 50253
+    },
+    "scope_agent": {
+      "input_tokens": 45822,
+      "output_tokens": 4205,
+      "total_tokens": 50027
+    },
+    "synthesizer": {
+      "input_tokens": 8345,
+      "output_tokens": 2107,
+      "total_tokens": 10452
+    },
+    "evaluator": {
+      "input_tokens": 3286,
+      "output_tokens": 954,
+      "total_tokens": 4240
+    }
+  }
+}

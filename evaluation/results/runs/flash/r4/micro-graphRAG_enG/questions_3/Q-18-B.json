@@ -1,0 +1,61 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-18-B",
+  "level": "B",
+  "question": "In welchen drei Ausnahmefällen dürfen trotz des grundsätzlichen Verbots neue Energieanlagen in geschützten Biotopen gebaut werden?",
+  "timestamp": "2026-04-08T10:12:28.357654+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 11995,
+  "input_tokens": 11649,
+  "output_tokens": 346,
+  "total_duration_s": 7.086,
+  "total_tool_calls": 3,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "answer": "Gemäss dem Energiegesetz (EnG) dürfen neue Anlagen zur Nutzung erneuerbarer Energien in Biotopen von nationaler Bedeutung und in Wasser- und Zugvogelreservaten grundsätzlich nicht gebaut werden. Es gibt jedoch drei spezifische Ausnahmefälle:\n\n1. **Gletschervorfelder und alpine Schwemmebenen:** In Auengebieten, die Gletschervorfelder oder alpine Schwemmebenen sind und die der Bundesrat nach dem 1. Januar 2023 in das Bundesinventar aufgenommen hat.\n2. **Ökologische Sanierung (Schwall-Ausleitkraftwerke):** Bei Kraftwerken zur ökologischen Sanierung (gemäss Art. 39a GschG), sofern dadurch wesentliche Beeinträchtigungen der Schutzziele des Objekts beseitigt werden können.\n3. **Restwasserstrecken:** In Fällen, in denen lediglich die Restwasserstrecke der Anlage innerhalb des Schutzobjekts liegt.\n\nArtikel: Art. 12\neId: art_12\nBegründung: Art. 12 Abs. 2bis EnG regelt explizit das Verbot von neuen Energieanlagen in geschützten Biotopen von nationaler Bedeutung und führt in den Buchstaben a, b und c die drei zulässigen Ausnahmen auf.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Biotop",
+      "hits": 13
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_12",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_12",
+      "articles": [
+        "art_12"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

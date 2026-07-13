@@ -1,0 +1,233 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-23-C",
+  "level": "C",
+  "question": "wie werden mieter geschüzt wenn der vermieter solar baut und sie dafür zahlen müssen?",
+  "timestamp": "2026-04-09T05:34:57.336265+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.4286,
+  "precision_art": 0.1429,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_17\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 107466,
+  "input_tokens": 101958,
+  "output_tokens": 5508,
+  "total_duration_s": 117.5,
+  "total_tool_calls": 22,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "220",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377",
+      "heading": "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/5/635_577_577",
+      "heading": "Bundesgesetz über das Obligationenrecht",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 17 Abs. 2 bis 4 des Energiegesetzes vom 30. September 2016 (EnG, SR 730.0) sind Vermieter für die Versorgung der am Zusammenschluss zum Eigenverbrauch (ZEV) beteiligten Mieter verantwortlich. Mieter haben das Recht, die Grundversorgung durch den Netzbetreiber beizubehalten, und Investitionskosten für den ZEV dürfen nicht auf die Mieter überwälzt werden.\", \"untersatz\": \"Der Vermieter, der eine Solaranlage betreibt und einen ZEV anbietet, unterliegt den Transparenz- und Versorgungspflichten gegenüber seinen Mietern. Die Mieter sind in ihrer Wahlfreiheit geschützt, da sie die Versorgung durch den Netzbetreiber wählen können (Art. 17 Abs. 3 EnG). Zudem sind die Investitionskosten für die Anlage als Teil der Erstellungskosten vom Vermieter zu tragen und dürfen nicht als Nebenkosten auf die Mieter umgelegt werden (Art. 17 Abs. 4 EnG).\", \"rechtsfolge\": \"Mieter sind vor unzulässigen Kostenbelastungen durch den ZEV geschützt. Der Vermieter darf keine Investitionskosten der Anlage auf die Mieter überwälzen und muss das Wahlrecht der Mieter auf Grundversorgung respektieren.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_17\", \"text\": \"Bestimmungen zum Zusammenschluss zum Eigenverbrauch, Wahlrecht der Mieter und Verbot der Kostenüberwälzung.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_16\", \"text\": \"Definition des Eigenverbrauchs.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 17 Abs. 3 EnG\", \"beschreibung\": \"Wahlrecht der Mieter: Diese können sich gegen den ZEV entscheiden und die Grundversorgung durch den Netzbetreiber beibehalten.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 17 Abs. 4 EnG\", \"beschreibung\": \"Verbot der Kostenüberwälzung: Investitionskosten für den ZEV dürfen nicht auf die Mieter überwälzt werden.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Obligationenrecht OR Mietrecht Nebenkosten Mietzinsanpassung"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.32
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegerecht EnG Eigenverbrauch ZEV"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.31
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Obligationenrecht"
+      },
+      "cached": false,
+      "result_chars": 394,
+      "duration_s": 1.32
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.34
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
+      },
+      "cached": false,
+      "result_chars": 861,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.52
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
+      },
+      "cached": true,
+      "result_chars": 861,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.49
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.31
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 17.21
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.53
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 347,
+      "output_tokens": 277,
+      "total_tokens": 624
+    },
+    "norm_finder": {
+      "input_tokens": 7124,
+      "output_tokens": 761,
+      "total_tokens": 7885
+    },
+    "rule_extractor": {
+      "input_tokens": 21875,
+      "output_tokens": 1764,
+      "total_tokens": 23639
+    },
+    "context_agent": {
+      "input_tokens": 60449,
+      "output_tokens": 982,
+      "total_tokens": 61431
+    },
+    "scope_agent": {
+      "input_tokens": 8247,
+      "output_tokens": 1019,
+      "total_tokens": 9266
+    },
+    "synthesizer": {
+      "input_tokens": 2825,
+      "output_tokens": 612,
+      "total_tokens": 3437
+    },
+    "evaluator": {
+      "input_tokens": 1091,
+      "output_tokens": 93,
+      "total_tokens": 1184
+    }
+  }
+}

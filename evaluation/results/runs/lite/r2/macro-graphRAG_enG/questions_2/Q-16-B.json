@@ -1,0 +1,156 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r2",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-16-B",
+  "level": "B",
+  "question": "Welche vier Bedingungen müssen für die Rückerstattung des Netzzuschlags erfüllt sein?",
+  "timestamp": "2026-04-08T12:39:37.211375+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6,
+  "precision_art": 0.2,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_40\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 50889,
+  "input_tokens": 46586,
+  "output_tokens": 4303,
+  "total_duration_s": 77.6,
+  "total_tool_calls": 12,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_40"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_39",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_40",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Der Anspruch auf Rückerstattung des Netzzuschlags richtet sich nach Art. 40 des Energiegesetzes (EnG) vom 30. September 2016. Dieser besagt: 'Der Netzzuschlag wird auf Gesuch hin zurückerstattet, wenn: a. die Endverbraucherin oder der Endverbraucher sich in einer Zielvereinbarung mit dem Bund verpflichtet hat, die Energieeffizienz zu steigern; b. die Endverbraucherin oder der Endverbraucher dem Bund regelmässig über die Umsetzung der Zielvereinbarung Bericht erstattet; c. die Endverbraucherin oder der Endverbraucher für das betreffende Geschäftsjahr ein Gesuch stellt; d. der Rückerstattungsbetrag im betreffenden Geschäftsjahr mindestens 20 000 Franken beträgt.'\", \"untersatz\": \"Für eine Rückerstattung müssen vier kumulative Bedingungen erfüllt sein: Erstens muss eine rechtsverbindliche Zielvereinbarung zur Steigerung der Energieeffizienz mit dem Bund bestehen (Art. 40 lit. a EnG). Zweitens ist eine regelmässige Berichterstattung über die Fortschritte dieser Vereinbarung an den Bund erforderlich (Art. 40 lit. b EnG). Drittens muss für jedes betroffene Geschäftsjahr ein formeller Rückerstattungsantrag eingereicht werden (Art. 40 lit. c EnG). Viertens muss der berechnete Rückerstattungsbetrag für das entsprechende Geschäftsjahr einen Schwellenwert von mindestens 20'000 Schweizer Franken erreichen (Art. 40 lit. d EnG). Sind diese Anforderungen nicht alle gleichzeitig erfüllt, entfällt der Anspruch.\", \"rechtsfolge\": \"Bei Erfüllung der vier Bedingungen besteht ein Anspruch auf Rückerstattung des Netzzuschlags. Die Höhe richtet sich nach Art. 39 EnG: Vollständige Rückerstattung bei Stromkosten von mindestens 10 % der Bruttowertschöpfung bzw. eine anteilige Rückerstattung bei Stromkosten zwischen 5 % und unter 10 % der Bruttowertschöpfung.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_39\", \"text\": \"Regelung der Anspruchshöhe bei Rückerstattung des Netzzuschlags.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_40\", \"text\": \"Abschliessende Aufzählung der vier kumulativen Bedingungen für die Rückerstattung.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 39 Abs. 3 EnG\", \"beschreibung\": \"Ausschluss von Endverbrauchern, die überwiegend öffentlich-rechtliche Aufgaben wahrnehmen, sofern es sich nicht um Grossforschungsanlagen handelt.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 40 lit. d EnG\", \"beschreibung\": \"Mindestbetrag von 20'000 Franken als sachliche Schranke.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 3.22
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.6
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.72
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_40"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.28
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.25
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 346,
+      "output_tokens": 151,
+      "total_tokens": 497
+    },
+    "norm_finder": {
+      "input_tokens": 6442,
+      "output_tokens": 495,
+      "total_tokens": 6937
+    },
+    "rule_extractor": {
+      "input_tokens": 7787,
+      "output_tokens": 1072,
+      "total_tokens": 8859
+    },
+    "context_agent": {
+      "input_tokens": 18723,
+      "output_tokens": 510,
+      "total_tokens": 19233
+    },
+    "scope_agent": {
+      "input_tokens": 9659,
+      "output_tokens": 1210,
+      "total_tokens": 10869
+    },
+    "synthesizer": {
+      "input_tokens": 2379,
+      "output_tokens": 772,
+      "total_tokens": 3151
+    },
+    "evaluator": {
+      "input_tokens": 1250,
+      "output_tokens": 93,
+      "total_tokens": 1343
+    }
+  }
+}

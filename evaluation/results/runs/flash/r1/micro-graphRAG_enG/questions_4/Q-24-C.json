@@ -1,0 +1,81 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-24-C",
+  "level": "C",
+  "question": "was passiert mit dem geld wenn ein kraftwerk zuerst investitionszuschuss bekomt und dan zur marktprämie wechselt?",
+  "timestamp": "2026-04-08T03:23:18.417667+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_29_b\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 39389,
+  "input_tokens": 39135,
+  "output_tokens": 254,
+  "total_duration_s": 12.855,
+  "total_tool_calls": 6,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_29_b"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_29_b"
+    }
+  ],
+  "answer": "Artikel: Art. 29b\neId: art_29_b\nBegründung: Dieser Artikel regelt die Wahl zwischen der gleitenden Marktprämie und einem Investitionsbeitrag. Absatz 2 legt explizit fest, dass bereits in Anspruch genommene Investitionsbeiträge dem Netzzuschlagsfonds zustehen, wenn sich der Betreiber für die Teilnahme am System der gleitenden Marktprämie entscheidet. Das bedeutet, das Geld muss zurückerstattet werden oder wird verrechnet.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Investitionsbeitrag Marktprämie",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Marktprämie",
+      "hits": 52
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_29_b",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_24_a",
+      "found": false
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_24",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_29",
+      "articles": [
+        "art_29",
+        "art_29_a",
+        "art_29_b",
+        "art_29_c",
+        "art_29_d",
+        "art_29_e"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

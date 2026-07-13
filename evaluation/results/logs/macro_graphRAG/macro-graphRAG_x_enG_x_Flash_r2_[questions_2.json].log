@@ -1,0 +1,55 @@
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP2
+  System:     macro-graphRAG
+  Modell:     gemini-3-flash-preview (flash)
+  Datensatz:  enG (30 Fragen)
+  Run-ID:     macro-graphRAG_enG_flash_r2
+════════════════════════════════════════════════════════════
+
+  [1/30] Q-01-A: Was ist der Zweck des Energiegesetzes?... ./macro-graphRAG-fedlex/src/agents/planner.py:76: UserWarning: Interactions usage is experimental and may change in future versions.
+  interaction = client.interactions.create(
+⏱️ TIMEOUT: TIMEOUT nach 360s
+  [2/30] Q-02-A: Welche Behörde erstellt die methodischen Grundlagen zur Unte... ✅ 258.0s 233,556tok  recall=1.00 (1/1 Normen)
+  [3/30] Q-03-A: Wie hoch soll die Nettoproduktion von Elektrizität aus Wasse... ✅ 239.0s 178,026tok  recall=1.00 (1/1 Normen)
+  [4/30] Q-04-A: Welchen maximalen Betrag darf der Netzzuschlag pro Kilowatts... ✅ 200.5s 171,415tok  recall=1.00 (1/1 Normen)
+  [5/30] Q-05-A: Was gilt im Rahmen des Energiegesetzes als Eigenverbrauch?... ✅ 178.7s 157,268tok  recall=1.00 (1/1 Normen)
+  [6/30] Q-06-A: Welche Mindestleistung müssen neue Windenergieanlagen haben,... ✅ 227.2s 158,514tok  recall=1.00 (1/1 Normen)
+  [7/30] Q-07-A: Bis zu welchem Jahr wird die Marktprämie für Elektrizität au... ✅ 246.0s 219,691tok  recall=1.00 (1/1 Normen)
+  [8/30] Q-08-A: Wie hoch ist die maximale Busse für vorsätzliche Übertretung... ✅ 253.9s 135,659tok  recall=1.00 (1/1 Normen)
+  [9/30] Q-09-A: Welche Endverbraucherinnen und Endverbraucher erhalten den b... ✅ 267.1s 256,415tok  recall=1.00 (1/1 Normen)
+  [10/30] Q-10-A: Für welche Anlagenkategorien gilt die Pflicht zur Abnahme un... ✅ 225.5s 131,082tok  recall=1.00 (1/1 Normen)
+  [11/30] Q-11-B: Nennen Sie die drei Hauptziele, die mit dem Energiegesetz ve... ✅ 182.5s 142,619tok  recall=1.00 (1/1 Normen)
+  [12/30] Q-12-B: Welche beiden Bedingungen müssen erfüllt sein, damit der Bun... 💥 ERROR: context_agent: Gemini-API hat nach 120s nicht geantwortet
+  [13/30] Q-13-B: ⏭ übersprungen (existiert bereits)
+  [14/30] Q-14-B: Welche fünf Verwendungszwecke (neben Vollzugskosten) des Net... ✅ 198.1s 125,692tok  recall=1.00 (1/1 Normen)
+  [15/30] Q-15-B: Welche beiden Hauptpflichten hat ein Lieferant, der Endverbr...   ⚠ Quelle entfernt (eId nicht verifiziert): https://fedlex.data.admin.ch/eli/cc/2017/764 / art_8
+✅ 263.8s 203,304tok  recall=1.00 (1/1 Normen)
+  [16/30] Q-16-B: Welche vier Bedingungen müssen für die Rückerstattung des Ne... ✅ 250.4s 208,849tok  recall=1.00 (1/1 Normen)
+  [17/30] Q-17-B: ⏭ übersprungen (existiert bereits)
+  [18/30] Q-18-B: Für welche drei Fälle gilt der grundsätzliche Ausschluss von... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [19/30] Q-19-B: Wie lautet die Formel für die Einspeiseprämie bei der Direkt... ✅ 349.0s 284,785tok  recall=1.00 (1/1 Normen)
+  [20/30] Q-20-B: ⏭ übersprungen (existiert bereits)
+  [21/30] Q-21-C: Vergleichen Sie die Verbrauchsziele für den durchschnittlich... ✅ 199.3s 172,293tok  recall=1.00 (1/1 Normen)
+  [22/30] Q-22-C: Angenommen, ein Windkraftprojekt ist von nationalem Interess... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [23/30] Q-23-C: ⏭ übersprungen (existiert bereits)
+  [24/30] Q-24-C: Welche finanzielle Konsequenz ergibt sich für einen Anlagenb... 💥 ERROR: scope_agent: Gemini-API hat nach 120s nicht geantwortet
+  [25/30] Q-25-C: ⏭ übersprungen (existiert bereits)
+  [26/30] Q-26-C: Unter welcher Bedingung können Mieter und Pächter zu einem s... ✅ 165.5s 129,384tok  recall=1.00 (1/1 Normen)
+  [27/30] Q-27-C: Erklären Sie die Regelung zur Abgrenzung von Projekten bei d... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [28/30] Q-28-C: ⏭ übersprungen (existiert bereits)
+  [29/30] Q-29-C: Analysieren Sie die Regelungen zur Marktprämie für Grosswass... ✅ 187.4s 152,756tok  recall=1.00 (1/1 Normen)
+  [30/30] Q-30-C: Unter welchen drei Umständen können die Kantone Ausnahmen vo... 💥 ERROR: planner: Gemini-API hat nach 120s nicht geantwortet
+
+────────────────────────────────────────────────────────────
+  Übersprungen: 6/30 (bereits vorhanden)
+  Normen:     22/30 gefunden (73%)
+  Ø Recall:   0.73
+  Vollst.:    22/30 Fragen alle Normen (73%)
+  Errors:     8/30
+  Ø Tokens:   126,309
+  Ø Latenz:   238.2s
+  Ergebnisse: ./evaluation/results/runs/flash/r2/macro-graphRAG_enG/questions_2
+  CSV:        ./evaluation/results/runs/all_results.csv
+────────────────────────────────────────────────────────────
+

@@ -1,0 +1,194 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-27-C",
+  "level": "C",
+  "question": "was passirt wenn man schon baut befor man die fördergelder genehmigt bekommt?",
+  "timestamp": "2026-04-09T05:47:30.184509+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 1,
+  "recall": 0.0,
+  "precision_law": 0.0,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 64984,
+  "input_tokens": 59901,
+  "output_tokens": 5083,
+  "total_duration_s": 90.6,
+  "total_tool_calls": 18,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_28"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "616.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1991/857_857_857",
+      "heading": "Bundesgesetz vom 5. Oktober 1990 über Finanzhilfen und Abgeltungen (Subventionsgesetz, SuG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.03",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "Verordnung vom 1. November 2017 über die Förderung der Produktion von Elektrizität aus erneuerbaren Energien (Energieförderungsverordnung, EnFV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "616.1",
+      "eid": "art_26",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1991/857_857_857",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "616.1",
+      "eid": "art_27",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1991/857_857_857",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Nach Art. 26 Abs. 1 des Bundesgesetzes über Finanzhilfen und Abgeltungen (Subventionsgesetz, SuG) dürfen Gesuchsteller mit der Ausführung eines Vorhabens erst nach der Zusicherung der Finanzhilfe oder Abgeltung beginnen. Eine Ausnahme hierzu bildet Art. 26 Abs. 2 SuG, welcher der zuständigen Behörde erlaubt, einen vorzeitigen Baubeginn zu bewilligen, sofern das Abwarten auf die Prüfung des Gesuchs mit schwerwiegenden Nachteilen verbunden wäre.\", \"untersatz\": \"Werden Bauarbeiten oder grössere Anschaffungen ohne die erforderliche Zusicherung oder ohne eine explizite vorzeitige Bewilligung der Behörde aufgenommen, ist die gesetzliche Voraussetzung für die Förderfähigkeit gemäss Art. 26 Abs. 1 SuG nicht erfüllt. Ein eigenmächtiger Beginn entzieht dem Projekt die Grundlage für einen Rechtsanspruch auf Fördergelder.\", \"rechtsfolge\": \"Die Rechtsfolge bei einem Baubeginn ohne die gemäss Art. 26 Abs. 1 SuG erforderliche Zusicherung oder Bewilligung ist grundsätzlich der Ausschluss von der Gewährung der Finanzhilfe oder Abgeltung gemäss Art. 26 Abs. 3 SuG. Im Falle von Abgeltungen kann die Behörde ausnahmsweise von dieser Folge absehen, wenn die Umstände dies rechtfertigen; bei anderen Finanzhilfen führt die Missachtung des Verbots zwingend zum Verlust des Anspruchs.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/1991/857_857_857\", \"eid\": \"art_26\", \"text\": \"Regelungen zum vorzeitigen Baubeginn und den Folgen bei Nichtbeachtung.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 26 Abs. 2 SuG\", \"beschreibung\": \"Ermächtigung zur Bewilligung eines vorzeitigen Baubeginns bei schwerwiegenden Nachteilen.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 26 Abs. 3 SuG\", \"beschreibung\": \"Ermessensspielraum der Behörde bei Abgeltungen, trotz vorzeitigem Baubeginn Leistungen zu gewähren.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Subventionsgesetz SR 616.1"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.36
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieförderverordnung SR 730.03"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.34
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Subventionsgesetz"
+      },
+      "cached": false,
+      "result_chars": 211,
+      "duration_s": 1.45
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieförderverordnung"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.35
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "EnFV"
+      },
+      "cached": false,
+      "result_chars": 257,
+      "duration_s": 1.37
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1991/857_857_857"
+      },
+      "cached": false,
+      "result_chars": 837,
+      "duration_s": 0.62
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/766"
+      },
+      "cached": false,
+      "result_chars": 851,
+      "duration_s": 0.65
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/1991/857_857_857/art_26"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1991/857_857_857"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 14.9
+    },
+    {
+      "tool": "get_oc_details",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1991/857_857_857"
+      },
+      "cached": false,
+      "result_chars": 232,
+      "duration_s": 0.33
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 347,
+      "output_tokens": 179,
+      "total_tokens": 526
+    },
+    "norm_finder": {
+      "input_tokens": 8333,
+      "output_tokens": 932,
+      "total_tokens": 9265
+    },
+    "rule_extractor": {
+      "input_tokens": 18783,
+      "output_tokens": 1383,
+      "total_tokens": 20166
+    },
+    "context_agent": {
+      "input_tokens": 20027,
+      "output_tokens": 765,
+      "total_tokens": 20792
+    },
+    "scope_agent": {
+      "input_tokens": 8767,
+      "output_tokens": 1148,
+      "total_tokens": 9915
+    },
+    "synthesizer": {
+      "input_tokens": 2582,
+      "output_tokens": 583,
+      "total_tokens": 3165
+    },
+    "evaluator": {
+      "input_tokens": 1062,
+      "output_tokens": 93,
+      "total_tokens": 1155
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-14-B",
+  "level": "B",
+  "question": "wofür wird das geld vom stromzuschlag eigentlich ausgegben?",
+  "timestamp": "2026-04-08T10:17:02.034725+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_35\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 26301,
+  "input_tokens": 25953,
+  "output_tokens": 348,
+  "total_duration_s": 9.577,
+  "total_tool_calls": 4,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "answer": "Das Geld aus dem sogenannten **Netzzuschlag** (oft als Stromzuschlag bezeichnet) wird gemäss dem Energiegesetz für die Förderung erneuerbarer Energien und die Steigerung der Energieeffizienz verwendet. Die Details sind in **Art. 35** geregelt.\n\nArtikel: Art. 35\neId: art_35\nBegründung: In Art. 35 Abs. 2 EnG wird abschliessend aufgelistet, wofür die Mittel aus dem Netzzuschlag verwendet werden. Dazu gehören unter anderem:\n- Die **Einspeiseprämien** und das Einspeisevergütungssystem (KEV).\n- **Investitionsbeiträge** für verschiedene Technologien (z. B. Photovoltaik, Wasserkraft, Wind).\n- Die **gleitende Marktprämie** für Grossanlagen.\n- Die **Marktprämie** für Grosswasserkraft.\n- **Wettbewerbliche Ausschreibungen** für Effizienzmassnahmen.\n- Absicherung von **Geothermie-Projekten** (Garantien).\n- Die **Vollzugskosten** der beteiligten Stellen (Vollzugsstelle und BFE).",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Stromzuschlag",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Netzzuschlag",
+      "hits": 58
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_35",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_35",
+      "articles": [
+        "art_35"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

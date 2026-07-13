@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-19-B",
+  "level": "B",
+  "question": "wie rechnet man den zuschuss aus wenn ökostrom direkt verkauft wird?",
+  "timestamp": "2026-04-08T09:42:13.498163+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_21\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 19569,
+  "input_tokens": 17828,
+  "output_tokens": 793,
+  "total_duration_s": 12.319,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_21"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.2558
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_d",
+      "distance": 0.2775
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_31",
+      "distance": 0.2876
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.2937
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.2943
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.3025
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.3089
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.311
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "distance": 0.3123
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_1",
+      "distance": 0.3163
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) wird die Vergütung (der «Zuschuss») bei der Direktvermarktung von Elektrizität aus erneuerbaren Energien wie folgt berechnet:\n\n### 1. Im Einspeisevergütungssystem (Art. 21)\nWenn ein Betreiber seinen Strom direkt am Markt verkauft, setzt sich die gesamte Einspeisevergütung aus zwei Komponenten zusammen:\n*   **Markterlös:** Der vom Betreiber am Markt tatsächlich erzielte Erlös.\n*   **Einspeiseprämie:** Ein zusätzlicher Betrag, der die Differenz zwischen den Kosten und dem Marktpreis ausgleicht.\n\n**Berechnung der Einspeiseprämie (Art. 21 Abs. 4):**\nDie Einspeiseprämie ergibt sich aus der Differenz zwischen dem festgelegten **Vergütungssatz** (orientiert an den Gestehungskosten, Art. 22) und dem **Referenz-Marktpreis** (ein gemittelter Marktpreis, Art. 23).\n*   *Formel: Einspeiseprämie = Vergütungssatz - Referenz-Marktpreis*\n\n**Besonderheiten:**\n*   **Überschuss (Art. 21 Abs. 5):** Wenn der Referenz-Marktpreis den Vergütungssatz übersteigt, steht dieser übersteigende Teil dem Netzzuschlagsfonds zu.\n*   **Ausnahme für kleine Anlagen (Art. 21 Abs. 2 & 3):** Falls der Aufwand für die Direktvermarktung unverhältnismässig gross wäre, kann der Bundesrat vorsehen, dass Betreiber nicht direkt vermarkten müssen. In diesem Fall erhält der Betreiber den **Referenz-Marktpreis plus die Einspeiseprämie**.\n\n### 2. Im System der gleitenden Marktprämie (Art. 29d)\nFür die gleitende Marktprämie gelten die Regeln der Einspeisevergütung (Art. 21 Abs. 1–4) sinngemäss (Art. 29d Abs. 1).\n\n**Besonderheit im Winter (Art. 29d Abs. 3):**\nÜbersteigt der Referenz-Marktpreis den Vergütungssatz in den Monaten **Dezember bis März**, darf der Betreiber einen Teil des Mehrerlöses behalten:\n*   Der Betreiber kann **10 bis 40 Prozent** des übersteigenden Teils einbehalten (den genauen Prozentsatz setzt der Bundesrat fest). Der Rest fliesst in den Netzzuschlagsfonds.\n\n### 3. Marktprämie für Grosswasserkraft (Art. 30)\nFür Grosswasserkraftanlagen (über 10 MW), die ihren Strom am Markt unter den Gestehungskosten verkaufen müssen, gilt:\n*   Die Marktprämie soll die nicht gedeckten Gestehungskosten ausgleichen.\n*   Sie beträgt **höchstens 1,0 Rappen/kWh** (Art. 30 Abs. 1).\n\n### 4. Betriebskostenbeitrag für Biomasseanlagen (Art. 33a)\nFür Biomasseanlagen wird der Beitrag wie folgt berechnet:\n*   **Beitragssatz** (festgelegt durch den Bundesrat) abzüglich des **Referenz-Marktpreises**.\n*   Die Auszahlung erfolgt pro Kilowattstunde eingespeister Elektrizität (Art. 33a Abs. 2).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

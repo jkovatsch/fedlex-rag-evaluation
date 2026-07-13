@@ -1,0 +1,238 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r1",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-04-A",
+  "level": "A",
+  "question": "wieviel darf der strom zuschlag pro kilowattstude maximal kosten?",
+  "timestamp": "2026-04-08T09:40:01.817688+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.3333,
+  "precision_art": 0.1111,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_35\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 107270,
+  "input_tokens": 93882,
+  "output_tokens": 6214,
+  "total_duration_s": 136.5,
+  "total_tool_calls": 21,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "732.11",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2005/68",
+      "heading": "Kernenergieverordnung vom 10. Dezember 2004 (KEV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "Energieverordnung vom 1. November 2017 (EnV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/28",
+      "heading": "Energieverordnung vom 7. Dezember 1998 (EnV)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_35",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_39",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 35 Abs. 3 des Energiegesetzes (EnG) vom 30. September 2016 beträgt der Netzzuschlag (Stromzuschlag) zur Finanzierung von Fördermassnahmen höchstens 2,3 Rappen pro Kilowattstunde (kWh). Die Festlegung der tatsächlichen Höhe innerhalb dieses Rahmens obliegt dem Bundesrat auf Verordnungsebene (Art. 35 Abs. 1 EnV).\", \"untersatz\": \"Der Netzzuschlag wird von den Netzbetreibern bei den Endverbraucherinnen und Endverbrauchern entsprechend der bezogenen elektrischen Energie erhoben (Art. 35 Abs. 1 EnG i.V.m. Art. 35 Abs. 2 EnV). Mit Art. 35 Abs. 1 der Energieverordnung (EnV) hat der Bundesrat den Zuschlag aktuell auf den gesetzlich zulässigen Maximalwert festgesetzt. Eine Überschreitung dieses Wertes wäre ohne Gesetzesänderung unzulässig.\", \"rechtsfolge\": \"Der Stromzuschlag (Netzzuschlag) darf rechtlich maximal 2,3 Rappen pro Kilowattstunde betragen. Dieser Maximalwert entspricht gleichzeitig dem aktuell gültigen Tarif.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_35\", \"text\": \"Der Netzzuschlag beträgt höchstens 2,3 Rappen pro Kilowattstunde.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/763\", \"eid\": \"art_35\", \"text\": \"Der Netzzuschlag nach Artikel 35 EnG beträgt 2,3 Rappen pro Kilowattstunde.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_39\", \"text\": \"Endverbrauchern [...] werden die Kosten des Netzzuschlags auf Antrag teilweise oder vollständig zurückerstattet.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 39 EnG\", \"beschreibung\": \"Stromintensive Unternehmen können eine teilweise oder vollständige Rückerstattung verlangen, wenn die Elektrizitätskosten einen bestimmten Anteil der Bruttowertschöpfung ausmachen.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 35 Abs. 2 EnV\", \"beschreibung\": \"Der Zuschlag entfällt faktisch auf Eigenverbrauch, da er nur auf die aus dem Netz bezogene Energie erhoben wird.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 40 lit. d EnG\", \"beschreibung\": \"Rückerstattungen werden erst ab einem Betrag von 20'000 Franken pro Geschäftsjahr gewährt.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.44
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung"
+      },
+      "cached": false,
+      "result_chars": 474,
+      "duration_s": 1.8
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 0.52
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": true,
+      "result_chars": 751,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.36
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_35"
+      },
+      "cached": false,
+      "result_chars": 893,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763/art_35"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.35
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.45
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 20.66
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 342,
+      "output_tokens": 133,
+      "total_tokens": 883
+    },
+    "norm_finder": {
+      "input_tokens": 9864,
+      "output_tokens": 895,
+      "total_tokens": 11354
+    },
+    "rule_extractor": {
+      "input_tokens": 11570,
+      "output_tokens": 1224,
+      "total_tokens": 13614
+    },
+    "context_agent": {
+      "input_tokens": 49212,
+      "output_tokens": 1012,
+      "total_tokens": 51487
+    },
+    "scope_agent": {
+      "input_tokens": 18039,
+      "output_tokens": 2267,
+      "total_tokens": 21508
+    },
+    "synthesizer": {
+      "input_tokens": 3629,
+      "output_tokens": 622,
+      "total_tokens": 5566
+    },
+    "evaluator": {
+      "input_tokens": 1226,
+      "output_tokens": 61,
+      "total_tokens": 2858
+    }
+  }
+}

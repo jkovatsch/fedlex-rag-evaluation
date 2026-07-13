@@ -1,0 +1,403 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-23-C",
+  "level": "C",
+  "question": "Wie werden Mieter geschützt wenn der Vermieter eine Solaranlage installiert und die Kosten auf sie abwälzt?",
+  "timestamp": "2026-04-08T21:28:18.486356+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.1905,
+  "precision_art": 0.0476,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_17\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 100467,
+  "input_tokens": 82299,
+  "output_tokens": 9127,
+  "total_duration_s": 161.3,
+  "total_tool_calls": 37,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "220",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377",
+      "heading": "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/5/635_577_577",
+      "heading": "Bundesgesetz über das Obligationenrecht",
+      "in_force": ""
+    },
+    {
+      "sr": "221.213.11",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1990/835_835_835",
+      "heading": "Verordnung vom 9. Mai 1990 über die Miete und Pacht von Wohn- und Geschäftsräumen (VMWG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "732.11",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2005/68",
+      "heading": "Kernenergieverordnung vom 10. Dezember 2004 (KEV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "Energieverordnung vom 1. November 2017 (EnV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/28",
+      "heading": "Energieverordnung vom 7. Dezember 1998 (EnV)",
+      "in_force": ""
+    },
+    {
+      "sr": "220",
+      "eid": "art_269",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "220",
+      "eid": "art_269a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "221.213.11",
+      "eid": "art_14",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1990/835_835_835",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_14",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_15",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_16",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_16_a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_18",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_18",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Der Mieterschutz bei der Installation von Solaranlagen basiert auf dem Zusammenwirken von Mietrecht und Energierecht. Nach Art. 269a Bst. b OR gelten Investitionen fuer energetische Verbesserungen als wertvermehrend und rechtfertigen Mietzinserhoehungen. Praezisierend legt Art. 14 Abs. 2 Bst. d VMWG fest, dass Solaranlagen als Mehrleistungen gelten. Im Falle eines Zusammenschlusses zum Eigenverbrauch (ZEV) regelt Art. 16 EnV die Preisbildung fuer Solarstrom, waehrend Art. 17 EnG die Rechte der Endverbraucher schuetzt.\", \"untersatz\": \"Wenn ein Vermieter eine Solaranlage installiert, wird rechtlich geprueft, ob die Kostenabwaelzung die gesetzlichen Limiten einhaelt. Bei der Mietzinserhoehung muessen staatliche Foerderbeitraege gemaess Art. 14 Abs. 3bis VMWG zwingend von der Investitionssumme abgezogen werden (Nettoprinzip). Bei der Stromabrechnung innerhalb eines ZEV darf der Preis fuer den Solarstrom nach Art. 16 Abs. 3 EnV die Kosten fuer den Bezug des externen Standardstromprodukts des Netzbetreibers nicht uebersteigen. Bestehende Mieter koennen gemaess Art. 17 Abs. 3 EnG die Teilnahme am ZEV bei dessen Einfuehrung ablehnen (Opt-out).\", \"rechtsfolge\": \"Die Mieter sind vor uebermaessiger Kostenabwaelzung geschuetzt: Sie muessen nur Mietzinserhoehungen akzeptieren, die auf Nettoinvestitionen basieren. Zudem profitieren sie von einer Preisgarantie, die sicherstellt, dass Solarstrom niemals teurer ist als der reguläre Netzstrom. Bei Verstoss gegen diese Preisvorgaben steht den Mietern ein Sonderkuendigungsrecht bezueglich der Stromabnahme zu.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/27/317_321_377\", \"eid\": \"art_269a\", \"text\": \"Mietzinse sind in der Regel nicht missbraeuchlich, wenn sie durch wertvermehrende Investitionen begruendet sind.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/1990/835_835_835\", \"eid\": \"art_14\", \"text\": \"Investitionen fuer den Einsatz erneuerbarer Energien gelten als wertvermehrend; Foerderbeitraege sind abzuziehen.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/763\", \"eid\": \"art_16\", \"text\": \"Die Kosten fuer den Solarstrom duerfen nicht hoeher sein als die Kosten fuer den Bezug des externen Standardstromprodukts.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_17\", \"text\": \"Endverbraucher koennen die Teilnahme am ZEV ablehnen, sofern sie bereits vorher Mieter waren.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 14 Abs. 3bis VMWG\", \"beschreibung\": \"Zwingender Abzug staatlicher Subventionen vor Berechnung der Mietzinserhoehung.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 17 Abs. 4 EnG\", \"beschreibung\": \"Kosten fuer die Einführung des ZEV (Infrastruktur) duerfen nicht auf Mieter ueberwaelzt werden.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 16 Abs. 3 EnV\", \"beschreibung\": \"Gewinnteilungspflicht: Mieter muessen an Einsparungen durch guenstigen Solarstrom beteiligt werden.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Obligationenrecht"
+      },
+      "cached": false,
+      "result_chars": 394,
+      "duration_s": 1.39
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "VMWG"
+      },
+      "cached": false,
+      "result_chars": 213,
+      "duration_s": 1.51
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.46
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung"
+      },
+      "cached": false,
+      "result_chars": 474,
+      "duration_s": 1.36
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
+      },
+      "cached": false,
+      "result_chars": 861,
+      "duration_s": 0.53
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1990/835_835_835"
+      },
+      "cached": false,
+      "result_chars": 835,
+      "duration_s": 0.87
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.58
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 0.82
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 2.8
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
+      },
+      "cached": true,
+      "result_chars": 861,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1990/835_835_835"
+      },
+      "cached": true,
+      "result_chars": 835,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": true,
+      "result_chars": 751,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1990/835_835_835"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.28
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.33
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/1990/835_835_835/art_14"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.33
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763/art_16"
+      },
+      "cached": false,
+      "result_chars": 447,
+      "duration_s": 0.48
+    },
+    {
+      "tool": "get_drafts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 6072,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1990/835_835_835/art_14"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 15.32
+    },
+    {
+      "tool": "get_oc_details",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2024/702"
+      },
+      "cached": false,
+      "result_chars": 303,
+      "duration_s": 0.7
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 353,
+      "output_tokens": 236,
+      "total_tokens": 1032
+    },
+    "norm_finder": {
+      "input_tokens": 13081,
+      "output_tokens": 1571,
+      "total_tokens": 15391
+    },
+    "rule_extractor": {
+      "input_tokens": 7335,
+      "output_tokens": 2185,
+      "total_tokens": 10573
+    },
+    "context_agent": {
+      "input_tokens": 40519,
+      "output_tokens": 1420,
+      "total_tokens": 43576
+    },
+    "scope_agent": {
+      "input_tokens": 14972,
+      "output_tokens": 2624,
+      "total_tokens": 19209
+    },
+    "synthesizer": {
+      "input_tokens": 4556,
+      "output_tokens": 998,
+      "total_tokens": 6842
+    },
+    "evaluator": {
+      "input_tokens": 1483,
+      "output_tokens": 93,
+      "total_tokens": 3844
+    }
+  }
+}

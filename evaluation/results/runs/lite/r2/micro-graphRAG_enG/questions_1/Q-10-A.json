@@ -1,0 +1,49 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r2",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-10-A",
+  "level": "A",
+  "question": "Für welche Anlagenkategorien gilt die Pflicht zur Abnahme und Vergütung von Elektrizität durch Netzbetreiber gemäß Art. 15 Abs. 2 nicht?",
+  "timestamp": "2026-04-08T13:22:53.744886+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 3432,
+  "input_tokens": 3258,
+  "output_tokens": 174,
+  "total_duration_s": 2.249,
+  "total_tool_calls": 1,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "answer": "Artikel: Art. 15\neId: art_15\nBegründung: Gemäß Art. 15 Abs. 2 EnG gilt die Abnahme- und Vergütungspflicht nur für Anlagen mit einer Leistung von höchstens 3 MW oder einer jährlichen Produktion (abzüglich Eigenverbrauch) von höchstens 5000 MWh. Anlagen, die diese Grenzwerte überschreiten, fallen somit nicht unter diese Pflicht. Zudem sind gemäß Art. 15 Abs. 4 EnG Anlagen ausgenommen, deren Produzenten am Einspeisevergütungssystem (Art. 19) teilnehmen oder Betriebskostenbeiträge (Art. 33a) erhalten.",
+  "tool_log": [
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_15",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

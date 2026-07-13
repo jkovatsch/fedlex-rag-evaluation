@@ -1,0 +1,172 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r2",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-19-B",
+  "level": "B",
+  "question": "Wie lautet die Formel für die Einspeiseprämie bei der Direktvermarktung von Elektrizität aus erneuerbaren Energien und welche Konsequenz ergibt sich, wenn der Referenz-Marktpreis den Vergütungssatz übersteigt?",
+  "timestamp": "2026-04-08T12:46:54.974189+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6667,
+  "precision_art": 0.1667,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_21\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 61890,
+  "input_tokens": 57690,
+  "output_tokens": 4200,
+  "total_duration_s": 73.4,
+  "total_tool_calls": 13,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_21"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 21 Abs. 4 des Energiegesetzes (EnG) vom 30. September 2016 entspricht die Einspeiseprämie der Differenz zwischen dem Vergütungssatz und dem Referenz-Marktpreis. Gemäss Art. 21 Abs. 5 EnG fällt der übersteigende Betrag an den Netzzuschlagsfonds, falls der Referenz-Marktpreis den Vergütungssatz übersteigt.\", \"untersatz\": \"Der Anlagenbetreiber nimmt an der Direktvermarktung teil oder speist Strom unter dem Einspeisevergütungssystem ein. Bei der Berechnung der staatlichen Unterstützung ist der für die Anlage festgelegte Vergütungssatz als Obergrenze massgebend. Der Referenz-Marktpreis dient als variabler Abzug, wobei das Tatbestandsmerkmal der Differenzbildung in Art. 21 Abs. 4 EnG die Berechnungsgrundlage bildet. Übersteigt der Referenz-Marktpreis diesen Satz, ist die positive Differenz zugunsten des Betreibers ausgeschlossen.\", \"rechtsfolge\": \"Der Betreiber erhält als Einspeiseprämie die Differenz zwischen dem Vergütungssatz und dem Referenz-Marktpreis. Übersteigt der Referenz-Marktpreis den Vergütungssatz, so fliesst dieser Mehrbetrag zwingend in den Netzzuschlagsfonds.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_21\", \"text\": \"Regelungen zur Einspeiseprämie, Berechnung als Differenz und Zuweisung an Netzzuschlagsfonds.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 21 Abs. 2 EnG\", \"beschreibung\": \"Ausnahmen von der Direktvermarktungspflicht für Anlagetypen mit unverhältnismässig hohem Aufwand.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 21 Abs. 5 EnG\", \"beschreibung\": \"Begrenzung der Vergütung auf den Vergütungssatz; Überschüsse fallen an den Netzzuschlagsfonds.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.44
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.42
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.58
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_21"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.48
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.99
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 383,
+      "output_tokens": 186,
+      "total_tokens": 569
+    },
+    "norm_finder": {
+      "input_tokens": 6507,
+      "output_tokens": 466,
+      "total_tokens": 6973
+    },
+    "rule_extractor": {
+      "input_tokens": 8300,
+      "output_tokens": 1140,
+      "total_tokens": 9440
+    },
+    "context_agent": {
+      "input_tokens": 31322,
+      "output_tokens": 829,
+      "total_tokens": 32151
+    },
+    "scope_agent": {
+      "input_tokens": 7589,
+      "output_tokens": 911,
+      "total_tokens": 8500
+    },
+    "synthesizer": {
+      "input_tokens": 2499,
+      "output_tokens": 575,
+      "total_tokens": 3074
+    },
+    "evaluator": {
+      "input_tokens": 1090,
+      "output_tokens": 93,
+      "total_tokens": 1183
+    }
+  }
+}

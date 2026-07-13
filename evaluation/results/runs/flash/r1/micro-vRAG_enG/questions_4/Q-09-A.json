@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-09-A",
+  "level": "A",
+  "question": "welche firmen kriegen den netz zuschlag zurük?",
+  "timestamp": "2026-04-08T01:57:01.453331+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_39\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 14666,
+  "input_tokens": 13405,
+  "output_tokens": 592,
+  "total_duration_s": 8.663,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_39"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.2765
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "distance": 0.2844
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_2",
+      "distance": 0.2912
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_39",
+      "distance": 0.2926
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.3053
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_40",
+      "distance": 0.3107
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_1",
+      "distance": 0.3165
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_42",
+      "distance": 0.325
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_61",
+      "distance": 0.3348
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_75",
+      "distance": 0.3385
+    }
+  ],
+  "answer": "Basierend auf den Bestimmungen des Energiegesetzes (EnG) erhalten folgende Endverbraucherinnen und Endverbraucher (Firmen) den bezahlten Netzzuschlag zurückerstattet:\n\n### 1. Anspruchsberechtigte nach Stromintensität (Art. 39)\n*   **Vollständige Rückerstattung:** Endverbraucher, deren Elektrizitätskosten mindestens **10 Prozent der Bruttowertschöpfung** ausmachen (Art. 39 Abs. 1).\n*   **Teilweise Rückerstattung:** Endverbraucher, deren Elektrizitätskosten mindestens **5, aber weniger als 10 Prozent der Bruttowertschöpfung** ausmachen. Der Betrag richtet sich nach dem Verhältnis zwischen Elektrizitätskosten und Bruttowertschöpfung (Art. 39 Abs. 2).\n\n### 2. Besondere Kategorien und Ausnahmen (Art. 39 & 42)\n*   **Grossforschungsanlagen:** Forschungseinrichtungen mit nationaler Bedeutung erhalten den Netzzuschlag für den Betrieb von Grossforschungsanlagen unabhängig von ihrer Stromintensität zurückerstattet (Art. 39 Abs. 3).\n*   **Härtefälle:** Der Bundesrat kann eine teilweise Rückerstattung für Firmen vorsehen, die nicht unter die oben genannten Prozentwerte fallen, aber durch den Netzzuschlag in ihrer **Wettbewerbsfähigkeit erheblich beeinträchtigt** würden (Art. 42).\n\n### 3. Zwingende Voraussetzungen für eine Rückerstattung (Art. 40 & 41)\nEine Rückerstattung erfolgt nur, wenn die Firma folgende Bedingungen erfüllt:\n*   **Zielvereinbarung:** Verpflichtung gegenüber dem Bund zur Steigerung der Energieeffizienz (Art. 40 Bst. a). Diese muss spätestens im betreffenden Geschäftsjahr abgeschlossen worden sein (Art. 41 Abs. 1).\n*   **Berichterstattung:** Regelmässige Berichterstattung an den Bund über die Fortschritte (Art. 40 Bst. b).\n*   **Gesuch:** Einreichung eines entsprechenden Gesuchs für das betreffende Geschäftsjahr (Art. 40 Bst. c).\n*   **Mindestbetrag:** Der Rückerstattungsbetrag muss im Geschäftsjahr mindestens **20'000 Franken** betragen (Art. 40 Bst. d).\n\n### 4. Ausschlüsse (Art. 39 Abs. 3)\nKeinen Anspruch haben Endverbraucher des öffentlichen oder privaten Rechts, die **überwiegend eine öffentlich-rechtliche Aufgabe** wahrnehmen (gesetzlich oder vertraglich übertragen), sofern es sich nicht um die oben genannten Grossforschungsanlagen handelt.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

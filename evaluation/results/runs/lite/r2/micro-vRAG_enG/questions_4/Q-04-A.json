@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r2",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-04-A",
+  "level": "A",
+  "question": "wieviel darf der strom zuschlag pro kilowattstude maximal kosten?",
+  "timestamp": "2026-04-08T13:26:45.870388+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_35\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 15684,
+  "input_tokens": 15629,
+  "output_tokens": 55,
+  "total_duration_s": 1.755,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "distance": 0.2693
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.2858
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_1",
+      "distance": 0.2916
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.3097
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_31",
+      "distance": 0.3169
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "distance": 0.3238
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.3316
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_33_a",
+      "distance": 0.3317
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_61",
+      "distance": 0.3333
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_2",
+      "distance": 0.3341
+    }
+  ],
+  "answer": "Der Netzzuschlag beträgt gemäss Art. 35 Abs. 3 des Energiegesetzes (EnG) höchstens 2,3 Rappen pro Kilowattstunde (kWh). Der Bundesrat legt diesen Zuschlag bedarfsgerecht fest.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

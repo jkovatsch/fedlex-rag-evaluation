@@ -1,0 +1,66 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r2",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-14-B",
+  "level": "B",
+  "question": "Wofür wird das Geld aus dem Stromzuschlag eigentlich verwendet?",
+  "timestamp": "2026-04-08T08:04:37.869144+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_35\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 25067,
+  "input_tokens": 24839,
+  "output_tokens": 228,
+  "total_duration_s": 8.749,
+  "total_tool_calls": 4,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "answer": "Die Verwendung des Geldes aus dem Netzzuschlag (umgangssprachlich oft «Stromzuschlag» genannt) ist in **Art. 35** des Energiegesetzes geregelt.\n\nArtikel: Art. 35\neId: art_35\nBegründung: Dieser Artikel legt im zweiten Absatz fest, welche Massnahmen und Kosten mit dem Netzzuschlag finanziert werden. Dazu gehören unter anderem die Einspeiseprämien für erneuerbare Energien, Investitionsbeiträge, Marktprämien für Grosswasserkraft, Kosten für wettbewerbliche Ausschreibungen, Geothermie-Garantien sowie die Vollzugskosten.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Stromzuschlag",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Netzzuschlag",
+      "hits": 58
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_35",
+      "articles": [
+        "art_35"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_35",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

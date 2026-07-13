@@ -1,0 +1,494 @@
+{
+  "run_id": "macro-graphRAG_cross_law_flash_r4",
+  "experiment": "EXP3",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions.json",
+  "question_id": "D2",
+  "level": "D",
+  "question": "Darf der Netzbetreiber die Kosten für diesen Solarstrom über die Grundversorgungstarife an die Grossbäckerei weiterverrechnen, wenn diese einen jährlichen Stromverbrauch von 150 MWh hat?",
+  "timestamp": "2026-04-08T16:06:09.881820+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.4839,
+  "precision_art": 0.0968,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}, {\"sr\": \"734.7\", \"eid\": \"art_6\"}, {\"sr\": \"734.71\", \"eid\": \"art_4\"}, {\"sr\": \"734.71\", \"eid\": \"art_4\"}]",
+  "expected_norms_count": 4,
+  "total_tokens": 203321,
+  "input_tokens": 176593,
+  "output_tokens": 10908,
+  "total_duration_s": 290.5,
+  "total_tool_calls": 50,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_6"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_4"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_4"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "734.74",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/923",
+      "heading": "Geschäftsreglement vom 12. September 2007 der Elektrizitätskommission",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "Stromversorgungsverordnung vom 14. März 2008 (StromVV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.713.3",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/798",
+      "heading": "Verordnung des UVEK vom 3. Dezember 2008 über Ausnahmen beim Netzzugang und bei den anrechenbaren Netzkosten im grenzüberschreitenden Übertragungsnetz (VAN)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.03",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "Verordnung vom 1. November 2017 über die Förderung der Produktion von Elektrizität aus erneuerbaren Energien (Energieförderungsverordnung, EnFV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1993/2463_2463_2463",
+      "heading": "Verordnung vom 7. Juli 1993 über das energietechnische Prüfverfahren für Wassererwärmer, Warmwasser- und Wärmespeicher",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2016/440",
+      "heading": "Verordnung des UVEK vom 1. Juli 2016 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2003/148",
+      "heading": "Verordnung vom 15. April 2003 über das energietechnische Prüfverfahren für Wassererwärmer, Warmwasser- und Wärmespeicher",
+      "in_force": ""
+    },
+    {
+      "sr": "0.730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734",
+      "heading": "Vertrag vom 17. Dezember 1994 über die Energiecharta (mit Anlagen, Beschlüssen und Schlussakte)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1992/397_397_397",
+      "heading": "Verordnung vom 22. Januar 1992 über eine sparsame und rationelle Energienutzung (Energienutzungsverordnung, ENV)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.010.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/764",
+      "heading": "Verordnung des UVEK vom 1. November 2017 über den Herkunftsnachweis und die Stromkennzeichnung (HKSV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2019/655",
+      "heading": "Verordnung des UVEK vom 7. November 2019 über Angaben zur Energieeffizienz neuer Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2011/472",
+      "heading": "Verordnung des UVEK vom 5. Juli 2011 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.014.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2016/168",
+      "heading": "Verordnung des UVEK vom 11. März 2016 über die Berechnung der anrechenbaren Kosten von betrieblichen Sanierungsmassnahmen bei Wasserkraftwerken (VKSWk)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "Energieverordnung vom 1. November 2017 (EnV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1994/2133_2133_2133",
+      "heading": "Verordnung vom 29. August 1994 über das energietechnische Prüfverfahren für Drucker",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1994/2140_2140_2140",
+      "heading": "Verordnung vom 29. August 1994 über das energietechnische Prüfverfahren für Heim-Videorecorder",
+      "in_force": ""
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_6",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_14",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_4",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_4a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_2",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_13",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_11",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_33",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_75",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_31",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 6 Abs. 1 und 2 StromVG (ELI: cc/2007/418) haben feste Endverbraucher (Jahresverbrauch < 100 MWh) Anspruch auf Grundversorgung. Endverbraucher mit einem Verbrauch von mindestens 100 MWh haben gemäss Art. 13 Abs. 1 StromVG das Recht auf Netzzugang (Marktwahlrecht), gelten jedoch bei Verzicht auf diesen Netzzugang ebenfalls als Endverbraucher in der Grundversorgung (Art. 6 Abs. 1 StromVG i.V.m. Art. 2 Abs. 1 Bst. f StromVV). Nach Art. 6 Abs. 5bis StromVG darf der Netzbetreiber die Kosten für Elektrizität aus inländischen erneuerbaren Energien in die Tarife der Grundversorgung einrechnen, wobei die Gestehungskosten einer effizienten Produktion massgebend sind (Art. 4 Abs. 2 StromVV).\", \"untersatz\": \"Die Grossbäckerei weist einen jährlichen Stromverbrauch von 150 MWh auf. Damit überschreitet sie den Schwellenwert von 100 MWh für den Status als festen Endverbraucher gemäss Art. 6 Abs. 2 StromVG und besitzt ein Marktwahlrecht. Sofern die Bäckerei jedoch auf den freien Netzzugang verzichtet, wird sie gemäss Art. 2 Abs. 1 Bst. f StromVV rechtlich wie ein Endverbraucher in der Grundversorgung behandelt. In diesem Fall findet die Regelung von Art. 6 Abs. 5bis StromVG Anwendung, welche die Weiterverrechnung von Kosten für Solarstrom (inländische erneuerbare Energie) an diese Kundengruppe explizit gestattet.\", \"rechtsfolge\": \"Der Netzbetreiber ist berechtigt, die Kosten für den Solarstrom über die Grundversorgungstarife an die Grossbäckerei weiterzuverrechnen, sofern diese nicht von ihrem Marktwahlrecht Gebrauch gemacht hat. Die Verrechnung muss sich auf inländischen Strom beziehen und die spezifischen Kalkulationsvorschriften (Gestehungskosten/Beschaffungskosten unter Abzug von Förderungen) einhalten.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2007/418\", \"eid\": \"art_6\", \"text\": \"Netzbetreiber beliefern ihre festen Endverbraucher im Rahmen der Grundversorgung... Der Netzbetreiber kann Kosten für Elektrizität aus inländischen erneuerbaren Energien einrechnen.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2007/418\", \"eid\": \"art_13\", \"text\": \"Endverbraucher haben das Recht auf Netzzugang... für Endverbraucher mit einem Verbrauch von mindestens 100 MWh pro Verbrauchsstätte.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2008/226\", \"eid\": \"art_2\", \"text\": \"Als Endverbraucher mit Grundversorgung gelten... Endverbraucher nach Artikel 13 Absatz 1 StromVG, die auf den Netzzugang verzichten.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2008/226\", \"eid\": \"art_4\", \"text\": \"Die anrechenbaren Kosten der Elektrizitätsproduktion entsprechen den Gestehungskosten einer effizienten Produktion.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 11 Abs. 2 StromVV\", \"beschreibung\": \"Hat ein Endverbraucher mit Marktwahlrecht einmal den Netzzugang beansprucht, kann er nicht mehr in die Grundversorgung zurückkehren.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 4 Abs. 5 StromVV\", \"beschreibung\": \"Kosten für Anlagen, die bereits eine Einspeisevergütung (EVS) erhalten, dürfen nicht über die Grundversorgungstarife verrechnet werden.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 4a StromVV\", \"beschreibung\": \"Bei der Beschaffung von PV-Strom von Dritten ist oft ein Pauschalabzug von 20 % auf die Vergütungssätze vorzunehmen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "734.7"
+      },
+      "cached": false,
+      "result_chars": 822,
+      "duration_s": 4.25
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "730.0"
+      },
+      "cached": false,
+      "result_chars": 2219,
+      "duration_s": 0.91
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "734.71"
+      },
+      "cached": false,
+      "result_chars": 439,
+      "duration_s": 2.4
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 803,
+      "duration_s": 1.08
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2008/226"
+      },
+      "cached": false,
+      "result_chars": 761,
+      "duration_s": 0.62
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz 2016"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.18
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 3.19
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz vom 30. September 2016"
+      },
+      "cached": false,
+      "result_chars": 154,
+      "duration_s": 2.14
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung 2017"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.38
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "730.01"
+      },
+      "cached": false,
+      "result_chars": 2230,
+      "duration_s": 0.98
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 0.55
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.58
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2008/226"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 1.13
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.79
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/art_6"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_15"
+      },
+      "cached": false,
+      "result_chars": 551,
+      "duration_s": 0.2
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/art_6"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 20.06
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_15"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 16.08
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.78
+    },
+    {
+      "tool": "get_oc_details",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2024/679"
+      },
+      "cached": false,
+      "result_chars": 303,
+      "duration_s": 0.3
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 372,
+      "output_tokens": 247,
+      "total_tokens": 1273
+    },
+    "norm_finder": {
+      "input_tokens": 20356,
+      "output_tokens": 1423,
+      "total_tokens": 23019
+    },
+    "rule_extractor": {
+      "input_tokens": 38892,
+      "output_tokens": 2773,
+      "total_tokens": 48645
+    },
+    "context_agent": {
+      "input_tokens": 63329,
+      "output_tokens": 1373,
+      "total_tokens": 65923
+    },
+    "scope_agent": {
+      "input_tokens": 46488,
+      "output_tokens": 3952,
+      "total_tokens": 53412
+    },
+    "synthesizer": {
+      "input_tokens": 5573,
+      "output_tokens": 1079,
+      "total_tokens": 7929
+    },
+    "evaluator": {
+      "input_tokens": 1583,
+      "output_tokens": 61,
+      "total_tokens": 3120
+    }
+  }
+}

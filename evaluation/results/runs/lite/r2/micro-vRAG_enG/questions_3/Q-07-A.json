@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r2",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-07-A",
+  "level": "A",
+  "question": "Wie lange bekommen grosse Wasserkraftwerke noch eine finanzielle Unterstützung vom Bund?",
+  "timestamp": "2026-04-08T13:25:12.827351+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_38\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 19008,
+  "input_tokens": 18800,
+  "output_tokens": 208,
+  "total_duration_s": 2.574,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_38"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.2457
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_26",
+      "distance": 0.2534
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_38",
+      "distance": 0.2734
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5",
+      "distance": 0.2854
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_9",
+      "distance": 0.2925
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "distance": 0.2927
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_9/sec_2",
+      "distance": 0.296
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_14",
+      "distance": 0.2968
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_1",
+      "distance": 0.2996
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.3002
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) gilt für die finanzielle Unterstützung von Grosswasserkraftanlagen Folgendes:\n\n*   **Marktprämie:** Die Marktprämie für Elektrizität aus Grosswasserkraftanlagen (gemäss Art. 30 EnG) wird letztmals für das Jahr **2030** ausgerichtet (Art. 38 Abs. 2 EnG).\n*   **Investitionsbeiträge:** Für Investitionsbeiträge nach den Artikeln 26–27b werden spätestens ab dem 1. Januar **2036** keine neuen Verpflichtungen mehr eingegangen (Art. 38 Abs. 1 Bst. b Ziff. 2 EnG).\n\nBitte beachten Sie, dass für die Marktprämie zudem der Vorbehalt gilt, dass diese nur in Anspruch genommen werden kann, \"soweit die Mittel reichen\" (Art. 30 Abs. 1 EnG).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

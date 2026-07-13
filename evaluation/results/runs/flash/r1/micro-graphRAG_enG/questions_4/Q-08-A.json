@@ -1,0 +1,69 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-08-A",
+  "level": "A",
+  "question": "was passirt wenn man beim strom einspeisen betrugt?",
+  "timestamp": "2026-04-08T03:20:12.657574+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_70\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 8674,
+  "input_tokens": 8444,
+  "output_tokens": 230,
+  "total_duration_s": 8.917,
+  "total_tool_calls": 4,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_70"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_70"
+    }
+  ],
+  "answer": "Artikel: Art. 70\neId: art_70\nBegründung: Dieser Artikel regelt die Strafbestimmungen für Übertretungen des Energiegesetzes. Wer im Rahmen des Einspeisevergütungssystems (Art. 19) vorsätzlich unrichtige oder unvollständige Angaben macht (was als \"Betrug\" beim Einspeisen gewertet werden kann), wird mit einer Busse bis zu 100'000 Franken bestraft (Abs. 1 Bst. b). Bei fahrlässigem Handeln beträgt die Busse bis zu 20'000 Franken (Abs. 2).",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Strafbestimmungen",
+      "hits": 2
+    },
+    {
+      "tool": "get_section_articles",
+      "section_eid": "chap_13",
+      "articles": [
+        "art_70",
+        "art_71"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_70",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_70",
+      "articles": [
+        "art_70"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

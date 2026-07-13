@@ -1,0 +1,158 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-15-B",
+  "level": "B",
+  "question": "Welche beiden Hauptpflichten hat ein Lieferant, der Endverbraucherinnen und Endverbraucher beliefert, hinsichtlich Herkunftsnachweis/Kennzeichnung und Buchhaltung (Art. 9 Abs. 3)?",
+  "timestamp": "2026-04-09T02:12:04.532500+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.25,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_9\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 48291,
+  "input_tokens": 45194,
+  "output_tokens": 3097,
+  "total_duration_s": 78.6,
+  "total_tool_calls": 9,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_9"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_9",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Lieferanten, die Endverbraucherinnen und Endverbraucher mit Elektrizität beliefern, müssen gemäss Art. 9 Abs. 3 des Energiegesetzes vom 30. September 2016 (EnG) eine Elektrizitätsbuchhaltung führen (lit. a) und die Endverbraucherinnen und Endverbraucher über die Menge, die eingesetzten Energieträger sowie den Produktionsort der gelieferten Elektrizität informieren (lit. b).\", \"untersatz\": \"Ein Lieferant, der Elektrizität an Endverbraucher abgibt, erfüllt den Tatbestand des Art. 9 Abs. 3 EnG. Daraus leitet sich zwingend die Pflicht ab, durch eine systematische Buchführung die Herkunft und Zusammensetzung des gelieferten Stroms nachzuweisen sowie diese Informationen gegenüber den Endverbrauchern transparent zu machen.\", \"rechtsfolge\": \"Der Lieferant ist verpflichtet, die Elektrizitätsbuchhaltung ordnungsgemäss zu führen und die Stromkennzeichnung gegenüber den Endverbrauchern korrekt und vollständig vorzunehmen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_9\", \"text\": \"Art. 9 Abs. 3 EnG definiert die Buchhaltungs- und Kennzeichnungspflichten für Lieferanten.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 9 Abs. 2 EnG\", \"beschreibung\": \"Verbot des Handels oder der Übertragung von Herkunftsnachweisen für Elektrizität, die eine Einspeisevergütung erhält.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 9 Abs. 5 EnG\", \"beschreibung\": \"Ermächtigung des Bundesrates, Ausnahmen von der Kennzeichnungs- und Herkunftsnachweispflicht festzulegen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.47
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.38
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.72
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 2.36
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_9"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.34
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 17.77
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 371,
+      "output_tokens": 149,
+      "total_tokens": 520
+    },
+    "norm_finder": {
+      "input_tokens": 11677,
+      "output_tokens": 642,
+      "total_tokens": 12319
+    },
+    "rule_extractor": {
+      "input_tokens": 3995,
+      "output_tokens": 478,
+      "total_tokens": 4473
+    },
+    "context_agent": {
+      "input_tokens": 18559,
+      "output_tokens": 434,
+      "total_tokens": 18993
+    },
+    "scope_agent": {
+      "input_tokens": 7701,
+      "output_tokens": 814,
+      "total_tokens": 8515
+    },
+    "synthesizer": {
+      "input_tokens": 1901,
+      "output_tokens": 487,
+      "total_tokens": 2388
+    },
+    "evaluator": {
+      "input_tokens": 990,
+      "output_tokens": 93,
+      "total_tokens": 1083
+    }
+  }
+}

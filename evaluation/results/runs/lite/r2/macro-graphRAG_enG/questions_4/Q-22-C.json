@@ -1,0 +1,221 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r2",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-22-C",
+  "level": "C",
+  "question": "ist ein grosses windrad wichtiger als naturschutz?",
+  "timestamp": "2026-04-08T15:15:22.612977+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.25,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 77536,
+  "input_tokens": 72743,
+  "output_tokens": 4793,
+  "total_duration_s": 111.6,
+  "total_tool_calls": 25,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 12 Abs. 1 EnG ist die Nutzung und der Ausbau erneuerbarer Energien von nationalem Interesse. Art. 12 Abs. 3 EnG bestimmt, dass bei der Errichtung von Anlagen zur Nutzung erneuerbarer Energien von nationaler Bedeutung das nationale Interesse an der Realisierung des Projekts gleichrangig mit anderen nationalen Interessen, insbesondere dem Schutz von Natur und Landschaft, abzuwägen ist.\", \"untersatz\": \"Die Rechtsfrage, ob ein grosses Windrad wichtiger ist als der Naturschutz, unterliegt einer Interessenabwägung. Da Anlagen zur Nutzung erneuerbarer Energien von nationaler Bedeutung gemäss Gesetz ein nationales Interesse darstellen, stehen sie in der Abwägung auf der gleichen rechtlichen Stufe wie der Schutz von Natur und Landschaft nach dem NHG. Ein automatischer Vorrang des Naturschutzes oder der Windenergie besteht nicht; vielmehr ist im Einzelfall zu prüfen, ob die Voraussetzungen für die Realisierung unter Berücksichtigung der Schutzziele erfüllt sind.\", \"rechtsfolge\": \"Das nationale Interesse an der Realisierung eines grossen Windkraftprojekts ist bei behördlichen Entscheidungen als gleichrangig gegenüber entgegenstehenden nationalen Interessen des Natur- und Heimatschutzes zu behandeln, wobei im Einzelfall eine Abwägung unter Berücksichtigung der spezifischen Standortbedingungen erfolgen muss.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_12\", \"text\": \"Art. 12 EnG regelt die Interessenabwägung bei der Nutzung erneuerbarer Energien und definiert deren nationales Interesse sowie die Gleichrangigkeit.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 12 Abs. 2 EnG\", \"beschreibung\": \"Ausschluss von Anlagen in Biotopen von nationaler Bedeutung sowie in Wasser- und Zugvogelreservaten von internationaler und nationaler Bedeutung.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 12 Abs. 3 EnG\", \"beschreibung\": \"Bei Inventarobjekten nach NHG ist eine Abwägung vorzunehmen, die den Schutzinteressen des Inventars Rechnung trägt.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2007/235/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 1.03
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/1985/1049_1049_1049/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 1.18
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/1966/1637_1694_1679/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.94
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2007/235/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.5
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.52
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.38
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_12"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.12
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.64
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.56
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 337,
+      "output_tokens": 360,
+      "total_tokens": 697
+    },
+    "norm_finder": {
+      "input_tokens": 3196,
+      "output_tokens": 544,
+      "total_tokens": 3740
+    },
+    "rule_extractor": {
+      "input_tokens": 14164,
+      "output_tokens": 1241,
+      "total_tokens": 15405
+    },
+    "context_agent": {
+      "input_tokens": 31413,
+      "output_tokens": 749,
+      "total_tokens": 32162
+    },
+    "scope_agent": {
+      "input_tokens": 20201,
+      "output_tokens": 1246,
+      "total_tokens": 21447
+    },
+    "synthesizer": {
+      "input_tokens": 2403,
+      "output_tokens": 560,
+      "total_tokens": 2963
+    },
+    "evaluator": {
+      "input_tokens": 1029,
+      "output_tokens": 93,
+      "total_tokens": 1122
+    }
+  }
+}

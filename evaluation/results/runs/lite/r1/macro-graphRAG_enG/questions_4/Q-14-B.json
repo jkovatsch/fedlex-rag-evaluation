@@ -1,0 +1,165 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r1",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-14-B",
+  "level": "B",
+  "question": "wofür wird das geld vom stromzuschlag eigentlich ausgegben?",
+  "timestamp": "2026-04-08T10:03:09.167522+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6,
+  "precision_art": 0.2,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_35\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 44822,
+  "input_tokens": 40849,
+  "output_tokens": 3973,
+  "total_duration_s": 68.4,
+  "total_tool_calls": 10,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_36",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 35 Abs. 2 des Energiegesetzes vom 30. September 2016 (EnG) dient der Ertrag aus dem Netzzuschlag zur Finanzierung spezifischer gesetzlich definierter Massnahmen, darunter Einspeisevergütungen, Investitionsförderung, Marktprämien für Grosswasserkraft, wettbewerbliche Ausschreibungen, Geothermie-Förderung sowie Vollzugskosten.\", \"untersatz\": \"Die Verwendung der Mittel aus dem Netzzuschlagsfonds ist zweckgebunden. Die Einnahmen werden ausschliesslich für die in Art. 35 Abs. 2 lit. a bis j EnG abschliessend aufgeführten Zwecke eingesetzt. Die Mittelvergabe unterliegt dabei den in Art. 36 EnG festgelegten Begrenzungen, Höchstanteilen und Kontingentierungen, welche sicherstellen, dass die finanziellen Mittel ausbalanciert und gemäss den gesetzlichen Prioritäten für den Ausbau und die Förderung erneuerbarer Energien sowie die Versorgungssicherheit verwendet werden.\", \"rechtsfolge\": \"Der Netzzuschlag wird als zweckgebundene finanzielle Ressource ausschliesslich für die gesetzlich legitimierten Förderinstrumente und Vollzugsmassnahmen im Energiebereich verwendet, wobei die Ausgaben durch die in Art. 36 EnG definierten Höchstbeträge pro Kilowattstunde begrenzt sind.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_35\", \"text\": \"Art. 35 EnG: Erhebung und Verwendung des Netzzuschlags\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_36\", \"text\": \"Art. 36 EnG: Begrenzung für einzelne Verwendungen\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 35 Abs. 3 EnG\", \"beschreibung\": \"Maximale Höhe des Netzzuschlags von 2,3 Rappen pro Kilowattstunde.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 36 EnG\", \"beschreibung\": \"Spezifische Höchstanteile pro Kilowattstunde für einzelne Förderinstrumente und Möglichkeiten zur Kontingentierung und Wartelistenführung.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energierecht Stromzuschlag Netzzuschlag"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.51
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.52
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_35"
+      },
+      "cached": false,
+      "result_chars": 893,
+      "duration_s": 0.37
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_36"
+      },
+      "cached": false,
+      "result_chars": 407,
+      "duration_s": 0.31
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.19
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 343,
+      "output_tokens": 150,
+      "total_tokens": 493
+    },
+    "norm_finder": {
+      "input_tokens": 6446,
+      "output_tokens": 457,
+      "total_tokens": 6903
+    },
+    "rule_extractor": {
+      "input_tokens": 5945,
+      "output_tokens": 963,
+      "total_tokens": 6908
+    },
+    "context_agent": {
+      "input_tokens": 19225,
+      "output_tokens": 708,
+      "total_tokens": 19933
+    },
+    "scope_agent": {
+      "input_tokens": 5161,
+      "output_tokens": 978,
+      "total_tokens": 6139
+    },
+    "synthesizer": {
+      "input_tokens": 2630,
+      "output_tokens": 624,
+      "total_tokens": 3254
+    },
+    "evaluator": {
+      "input_tokens": 1099,
+      "output_tokens": 93,
+      "total_tokens": 1192
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r3",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-24-C",
+  "level": "C",
+  "question": "Welche finanzielle Konsequenz ergibt sich für einen Anlagenbetreiber, der sich für die Teilnahme am System der gleitenden Marktprämie entscheidet, nachdem er bereits einen Investitionsbeitrag in Anspruch genommen hatte?",
+  "timestamp": "2026-04-08T13:30:35.537660+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_29_b\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 12924,
+  "input_tokens": 12803,
+  "output_tokens": 121,
+  "total_duration_s": 1.959,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_29_b"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_29_b",
+      "distance": 0.1421
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.2668
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_75_a",
+      "distance": 0.2966
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_a",
+      "distance": 0.3013
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.3033
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_25",
+      "distance": 0.3073
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_c",
+      "distance": 0.3113
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.3149
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "distance": 0.3171
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5",
+      "distance": 0.3187
+    }
+  ],
+  "answer": "Wenn sich ein Anlagenbetreiber für die Teilnahme am System der gleitenden Marktprämie entscheidet, obwohl er bereits einen Investitionsbeitrag in Anspruch genommen hat, ergeben sich daraus gemäss **Art. 29b Abs. 2 EnG** folgende finanzielle Konsequenzen:\n\nDie bereits in Anspruch genommenen Investitionsbeiträge (gemäss Art. 24 EnG) stehen dem Netzzuschlagsfonds (gemäss Art. 37 EnG) zu. Das bedeutet, dass diese Beiträge an den Fonds zurückzuerstatten sind.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

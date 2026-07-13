@@ -1,0 +1,88 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-16-B",
+  "level": "B",
+  "question": "Unter welchen Voraussetzungen bekommt ein Unternehmen den bezahlten Stromzuschlag zurückerstattet?",
+  "timestamp": "2026-04-08T10:12:05.499418+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_40\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 50695,
+  "input_tokens": 50369,
+  "output_tokens": 326,
+  "total_duration_s": 13.397,
+  "total_tool_calls": 8,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_40"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_40"
+    }
+  ],
+  "answer": "Artikel: Art. 40\neId: art_40\nBegründung: Dieser Artikel legt die kumulativen Voraussetzungen für die Rückerstattung des Netzzuschlags (oft als Stromzuschlag bezeichnet) fest. Dazu gehören der Abschluss einer Zielvereinbarung zur Steigerung der Energieeffizienz, die regelmässige Berichterstattung, die Einreichung eines Gesuchs sowie ein Mindest-Rückerstattungsbetrag von 20'000 Franken. Die grundsätzliche Anspruchsberechtigung aufgrund der Stromintensität (Verhältnis der Elektrizitätskosten zur Bruttowertschöpfung) ist zudem in Art. 39 geregelt.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Stromzuschlag Rückerstattung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Stromzuschlag",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Netzzuschlag",
+      "hits": 58
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_39",
+      "articles": [
+        "art_39"
+      ]
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_40",
+      "articles": [
+        "art_40"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_39",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_40",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_41",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

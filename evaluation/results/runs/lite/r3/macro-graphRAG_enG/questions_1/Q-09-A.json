@@ -1,0 +1,192 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r3",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-09-A",
+  "level": "A",
+  "question": "Welche Endverbraucherinnen und Endverbraucher erhalten den bezahlten Netzzuschlag vollumfänglich zurückerstattet (Art. 39 Abs. 1)?",
+  "timestamp": "2026-04-08T15:59:09.406959+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6,
+  "precision_art": 0.2,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_39\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 72034,
+  "input_tokens": 68447,
+  "output_tokens": 3587,
+  "total_duration_s": 97.7,
+  "total_tool_calls": 14,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_39"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_39",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_40",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 39 Abs. 1 des Energiegesetzes (EnG) vom 30. September 2016 haben Endverbraucherinnen und Endverbraucher Anspruch auf Rückerstattung des Netzzuschlags, wenn ihre Elektrizitätskosten mindestens 10 Prozent ihrer Bruttowertschöpfung ausmachen.\", \"untersatz\": \"Die Rückerstattung setzt voraus, dass der Endverbraucher die Stromintensitätsvorgabe von 10 Prozent der Bruttowertschöpfung erfüllt. Zudem müssen gemäss Art. 40 EnG kumulativ eine Zielvereinbarung zur Energieeffizienzsteigerung vorliegen, Berichtspflichten erfüllt sein, ein fristgerechtes Gesuch gestellt werden und der Rückerstattungsbetrag mindestens 20 000 Franken betragen. Ausgeschlossen sind gemäss Art. 39 Abs. 3 EnG Endverbraucher, die überwiegend öffentlich-rechtliche Aufgaben wahrnehmen, sofern sie nicht als Grossforschungsanlagen von nationaler Bedeutung qualifizieren.\", \"rechtsfolge\": \"Bei Erfüllung aller Voraussetzungen gemäss Art. 39 und 40 EnG erfolgt die vollumfängliche Rückerstattung des bezahlten Netzzuschlags.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_39\", \"text\": \"Art. 39 EnG: Rückerstattung des Netzzuschlags für Endverbraucher mit hohen Stromkosten.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_40\", \"text\": \"Art. 40 EnG: Voraussetzungen für die Rückerstattung.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 40 EnG\", \"beschreibung\": \"Kumulative Voraussetzungen: Zielvereinbarung, Berichtspflicht, förmliches Gesuch und Mindestbetrag von 20 000 Franken.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 39 Abs. 3 EnG\", \"beschreibung\": \"Ausschluss für Endverbraucher mit überwiegenden öffentlich-rechtlichen Aufgaben, ausgenommen Grossforschungsanlagen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.71
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 2.54
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.41
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 4.01
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.52
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_39"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.18
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.71
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 22.22
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 363,
+      "output_tokens": 183,
+      "total_tokens": 546
+    },
+    "norm_finder": {
+      "input_tokens": 10961,
+      "output_tokens": 567,
+      "total_tokens": 11528
+    },
+    "rule_extractor": {
+      "input_tokens": 3761,
+      "output_tokens": 434,
+      "total_tokens": 4195
+    },
+    "context_agent": {
+      "input_tokens": 31018,
+      "output_tokens": 558,
+      "total_tokens": 31576
+    },
+    "scope_agent": {
+      "input_tokens": 19236,
+      "output_tokens": 1155,
+      "total_tokens": 20391
+    },
+    "synthesizer": {
+      "input_tokens": 2016,
+      "output_tokens": 597,
+      "total_tokens": 2613
+    },
+    "evaluator": {
+      "input_tokens": 1092,
+      "output_tokens": 93,
+      "total_tokens": 1185
+    }
+  }
+}

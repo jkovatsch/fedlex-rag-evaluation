@@ -1,0 +1,49 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r3",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-14-B",
+  "level": "B",
+  "question": "Welche fünf Verwendungszwecke (neben Vollzugskosten) des Netzzuschlags (Art. 35) sind gemäß Art. 35 Abs. 2 Bst. d, dter, e, h, hbis im 5., 5a. und 6. Kapitel des Gesetzes verankert?",
+  "timestamp": "2026-04-08T13:43:17.439478+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_35\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 3286,
+  "input_tokens": 3029,
+  "output_tokens": 257,
+  "total_duration_s": 5.594,
+  "total_tool_calls": 1,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "answer": "Artikel: Art. 35\neId: art_35\nBegründung: Gemäß Art. 35 Abs. 2 des Energiegesetzes werden mit dem Netzzuschlag folgende fünf Verwendungszwecke (neben den Vollzugskosten) finanziert, die den genannten Kapiteln entsprechen:\n\n*   **Art. 35 Abs. 2 Bst. d**: Investitionsbeiträge (5. Kapitel)\n*   **Art. 35 Abs. 2 Bst. dter**: Die gleitende Marktprämie (5a. Kapitel)\n*   **Art. 35 Abs. 2 Bst. e**: Die Marktprämie für Elektrizität aus Grosswasserkraftanlagen (6. Kapitel)\n*   **Art. 35 Abs. 2 Bst. h**: Die Entschädigung nach Artikel 34 (6. Kapitel)\n*   **Art. 35 Abs. 2 Bst. hbis**: Die Betriebskostenbeiträge nach Artikel 33a (6. Kapitel)",
+  "tool_log": [
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_35",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,51 @@
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP3
+  System:     macro-vRAG
+  Modell:     gemini-3-flash-preview (flash)
+  Datensatz:  cross_law (3 Fragen)
+  Run-ID:     macro-vRAG_cross_law_flash_r1
+════════════════════════════════════════════════════════════
+
+  [1/3] CL-S3-01: Haben Herr Müller und Frau Meier das Recht auf einen solchen... ⚠️ 12.1s 34,049tok  recall=0.67 (4/6 Normen)
+  [2/3] CL-S2-01: Darf Frau Müller bei der Einführung des ZEV die Teilnahme ve... ⚠️ 13.1s 35,833tok  recall=0.50 (1/2 Normen)
+  [3/3] CL-S2-02: Darf der Netzbetreiber die Kosten für diesen Solarstrom über... ✅ 13.4s 42,749tok  recall=1.00 (4/4 Normen)
+
+────────────────────────────────────────────────────────────
+  Normen:     9/12 gefunden (75%)
+  Ø Recall:   0.72
+  Vollst.:    1/3 Fragen alle Normen (33%)
+  Errors:     0/3
+  Ø Tokens:   37,544
+  Ø Latenz:   12.9s
+  Ergebnisse: ./evaluation/results/runs/flash/r1/macro-vRAG_cross_law/macro-vRAG
+  CSV:        ./evaluation/results/runs/all_results.csv
+────────────────────────────────────────────────────────────
+
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP3
+  System:     macro-vRAG
+  Modell:     gemini-3-flash-preview (flash)
+  Datensatz:  cross_law (3 Fragen)
+  Run-ID:     macro-vRAG_cross_law_flash_r2
+════════════════════════════════════════════════════════════
+
+  [1/3] CL-S3-01: Haben Herr Müller und Frau Meier das Recht auf einen solchen... ⚠️ 29.2s 34,071tok  recall=0.67 (4/6 Normen)
+  [2/3] CL-S2-01: Darf Frau Müller bei der Einführung des ZEV die Teilnahme ve... Traceback (most recent call last):
+  File "./evaluation/experiment/macro_vRAG/run_exp_cross_law.py", line 27, in <module>
+    main()
+    ~~~~^^
+  File "./evaluation/experiment/macro_vRAG/run_exp_cross_law.py", line 23, in main
+    run_experiment(system=SYSTEM, dataset="cross_law", model_key=args.model,
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                   run_id=run_id)
+                   ^^^^^^^^^^^^^^
+  File "./evaluation/experiment/run.py", line 667, in run_experiment
+    result = future.result(timeout=QUESTION_TIMEOUT_S)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/_base.py", line 451, in result
+    self._condition.wait(timeout)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/threading.py", line 363, in wait
+    gotit = waiter.acquire(True, timeout)
+KeyboardInterrupt

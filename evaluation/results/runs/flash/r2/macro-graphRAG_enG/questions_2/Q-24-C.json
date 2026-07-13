@@ -1,0 +1,37 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r2",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-24-C",
+  "level": "C",
+  "question": "Welche finanzielle Konsequenz ergibt sich für einen Anlagenbetreiber, der sich für die Teilnahme am System der gleitenden Marktprämie entscheidet, nachdem er bereits einen Investitionsbeitrag in Anspruch genommen hatte?",
+  "timestamp": "2026-04-08T15:07:31.115014+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 4,
+  "recall": 0.0,
+  "precision_law": 0.0,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "total_duration_s": 360.014,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 1,
+  "error_message": "TIMEOUT nach 360s",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_29_b"
+    }
+  ],
+  "sources": [],
+  "answer": "",
+  "traceback": "Traceback (most recent call last):\n  File \"./evaluation/experiment/run.py\", line 667, in run_experiment\n    result = future.result(timeout=QUESTION_TIMEOUT_S)\n  File \"/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/_base.py\", line 458, in result\n    raise TimeoutError()\nTimeoutError\n"
+}

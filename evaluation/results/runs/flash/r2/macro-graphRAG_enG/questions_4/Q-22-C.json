@@ -1,0 +1,392 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r2",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-22-C",
+  "level": "C",
+  "question": "ist ein grosses windrad wichtiger als naturschutz?",
+  "timestamp": "2026-04-08T15:11:13.180286+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.1538,
+  "precision_art": 0.1538,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 143713,
+  "input_tokens": 124074,
+  "output_tokens": 9398,
+  "total_duration_s": 222.1,
+  "total_tool_calls": 43,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "451",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679",
+      "heading": "Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz (NHG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "732.11",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2005/68",
+      "heading": "Kernenergieverordnung vom 10. Dezember 2004 (KEV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "Energieverordnung vom 1. November 2017 (EnV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/28",
+      "heading": "Energieverordnung vom 7. Dezember 1998 (EnV)",
+      "in_force": ""
+    },
+    {
+      "sr": "451.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1991/249_249_249",
+      "heading": "Verordnung vom 16. Januar 1991 über den Natur- und Heimatschutz (NHV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "451",
+      "eid": "art_6",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_9",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "art_12",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762/20250101",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "451",
+      "eid": "art_18a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Nach Art. 12 Abs. 2 EnG (Fassung vom 01.01.2025) ist die Nutzung erneuerbarer Energien von nationalem Interesse. Gemäss Art. 9 Abs. 2 EnV gilt eine Windenergieanlage als von nationalem Interesse, wenn sie eine mittlere erwartete Produktion von jährlich mindestens 20 GWh erreicht. Art. 12 Abs. 3bis EnG legt fest, dass das nationale Interesse an der Nutzung erneuerbarer Energien Interessen von kantonaler, regionaler oder lokaler Bedeutung grundsätzlich vorgeht. Gegenüber anderen Interessen von nationaler Bedeutung (z. B. Naturschutzobjekte nach Art. 5 NHG) besteht gemäss Art. 12 Abs. 3 EnG eine rechtliche Gleichrangigkeit. Davon ausgenommen sind Biotope von nationaler Bedeutung gemäss Art. 18a NHG, in denen gemäss Art. 12 Abs. 2bis EnG ein grundsätzliches Bauverbot besteht.\", \"untersatz\": \"Ein 'grosses Windrad' im Sinne der Fragestellung erfüllt bei einer Produktion von mindestens 20 GWh/Jahr die Kriterien für das nationale Interesse. In einer Interessenabwägung mit dem Naturschutz ist die Lage der Anlage entscheidend: Befindet sich der Standort in einer Zone von lediglich lokaler oder kantonaler Bedeutung, geniesst das Windrad aufgrund der gesetzlichen Priorisierung Vorrang. Bei Standorten in Schutzgebieten von nationaler Bedeutung (Bundesinventare) erfolgt eine Abwägung auf Augenhöhe (Gleichrangigkeit). Befindet sich der Standort jedoch in einem geschützten Biotop von nationaler Bedeutung (z. B. ein Hochmoor), greift das absolute Bauverbot des Energiegesetzes.\", \"rechtsfolge\": \"Ein grosses Windrad ist rechtlich wichtiger als der lokale oder kantonale Naturschutz. Gegenüber dem nationalen Naturschutz ist es grundsätzlich gleichrangig, wobei eine Einzelfallabwägung stattfindet. In spezifischen nationalen Biotopen ist der Naturschutz jedoch absolut vorrangig und das Windrad unzulässig.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762/20250101\", \"eid\": \"art_12\", \"text\": \"Nutzung erneuerbarer Energien ist von nationalem Interesse; Vorrang gegenüber kantonalen/lokalen Interessen.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/763\", \"eid\": \"art_9\", \"text\": \"Festlegung der Schwelle für nationales Interesse bei Windkraftanlagen auf 20 GWh pro Jahr.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679\", \"eid\": \"art_6\", \"text\": \"Schutz von Objekten in Bundesinventaren; Abweichen ist bei gleich- oder höherwertigen Interessen zulässig.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679\", \"eid\": \"art_18a\", \"text\": \"Schutz von Biotopen von nationaler Bedeutung als absolute Schranke gemäss EnG.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 12 Abs. 2bis EnG / Art. 18a NHG\", \"beschreibung\": \"Absolutes Bauverbot in Biotopen von nationaler Bedeutung und Wasser- und Zugvogelreservaten.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 9 Abs. 2 EnV\", \"beschreibung\": \"Anlagen unter 20 GWh/Jahr gelten nicht als von nationalem Interesse und geniessen keinen Vorrang.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 12 Abs. 3 EnG\", \"beschreibung\": \"Kein automatischer Vorrang gegenüber national geschützten Objekten (nur Gleichrangigkeit).\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 3.92
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Natur- und Heimatschutzgesetz"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 4.79
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 1.52
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "NHG"
+      },
+      "cached": false,
+      "result_chars": 189,
+      "duration_s": 5.6
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
+      },
+      "cached": false,
+      "result_chars": 822,
+      "duration_s": 1.64
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 2.62
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung"
+      },
+      "cached": false,
+      "result_chars": 474,
+      "duration_s": 3.45
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Verordnung über den Natur- und Heimatschutz"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.61
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "NHV"
+      },
+      "cached": false,
+      "result_chars": 189,
+      "duration_s": 1.82
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 0.51
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1991/249_249_249"
+      },
+      "cached": false,
+      "result_chars": 807,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 20563,
+      "duration_s": 0.25
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/20250101"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 1.27
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_12"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.38
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
+      },
+      "cached": true,
+      "result_chars": 822,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_12"
+      },
+      "cached": true,
+      "result_chars": 262,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_oc_details",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2024/679"
+      },
+      "cached": false,
+      "result_chars": 303,
+      "duration_s": 0.34
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/art_6"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/art_18a"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.4
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.35
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_12"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 22.97
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 9908,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
+      },
+      "cached": true,
+      "result_chars": 822,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 337,
+      "output_tokens": 210,
+      "total_tokens": 935
+    },
+    "norm_finder": {
+      "input_tokens": 22289,
+      "output_tokens": 1574,
+      "total_tokens": 25393
+    },
+    "rule_extractor": {
+      "input_tokens": 50214,
+      "output_tokens": 2100,
+      "total_tokens": 55060
+    },
+    "context_agent": {
+      "input_tokens": 26233,
+      "output_tokens": 1354,
+      "total_tokens": 28790
+    },
+    "scope_agent": {
+      "input_tokens": 19445,
+      "output_tokens": 3036,
+      "total_tokens": 24593
+    },
+    "synthesizer": {
+      "input_tokens": 4056,
+      "output_tokens": 1031,
+      "total_tokens": 6316
+    },
+    "evaluator": {
+      "input_tokens": 1500,
+      "output_tokens": 93,
+      "total_tokens": 2626
+    }
+  }
+}

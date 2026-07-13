@@ -1,0 +1,49 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r3",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-11-B",
+  "level": "B",
+  "question": "Nennen Sie die drei Hauptziele, die mit dem Energiegesetz gemäß Art. 1 Abs. 2 Bst. a-c verfolgt werden.",
+  "timestamp": "2026-04-08T08:20:23.765992+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_1\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 2372,
+  "input_tokens": 2253,
+  "output_tokens": 119,
+  "total_duration_s": 3.141,
+  "total_tool_calls": 1,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_1"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_1"
+    }
+  ],
+  "answer": "Artikel: Art. 1\neId: art_1\nBegründung: Art. 1 Abs. 2 Bst. a–c EnG nennt explizit die drei Hauptziele: die Sicherstellung einer wirtschaftlichen und umweltverträglichen Energiebereitstellung und -verteilung (a), die sparsame und effiziente Energienutzung (b) sowie den Übergang zu einer Energieversorgung auf Basis erneuerbarer Energien (c).",
+  "tool_log": [
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_1",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

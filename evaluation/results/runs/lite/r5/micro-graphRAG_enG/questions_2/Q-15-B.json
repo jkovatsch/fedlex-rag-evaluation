@@ -1,0 +1,93 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r5",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-15-B",
+  "level": "B",
+  "question": "Welche beiden Hauptpflichten hat ein Lieferant, der Endverbraucherinnen und Endverbraucher beliefert, hinsichtlich Herkunftsnachweis beziehungsweise Kennzeichnung und Buchhaltung?",
+  "timestamp": "2026-04-08T14:28:29.712302+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_9\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 464103,
+  "input_tokens": 463800,
+  "output_tokens": 303,
+  "total_duration_s": 16.367,
+  "total_tool_calls": 10,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_9"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_9"
+    }
+  ],
+  "answer": "Artikel: Art. 9\neId: art_9\nBegründung: Artikel 9 Absatz 3 legt fest, dass Lieferanten, die Endverbraucher beliefern, zwei Hauptpflichten haben: a) eine Elektrizitätsbuchhaltung zu führen und b) die Endverbraucher über die Herkunft der gelieferten Elektrizität zu informieren (Kennzeichnung).",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Lieferant Endverbraucher Herkunftsnachweis Kennzeichnung Buchhaltung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Lieferant Kennzeichnung Herkunftsnachweis",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Herkunftsnachweis Kennzeichnung Lieferant",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Kennzeichnung Elektrizität",
+      "hits": 0
+    },
+    {
+      "tool": "get_document_structure",
+      "total_nodes": 780
+    },
+    {
+      "tool": "search_text",
+      "query": "Lieferant Kennzeichnung Herkunftsnachweis Buchhaltung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Herkunftsnachweis Kennzeichnung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Elektrizitätskennzeichnung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Herkunftsnachweise",
+      "hits": 9
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_9",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

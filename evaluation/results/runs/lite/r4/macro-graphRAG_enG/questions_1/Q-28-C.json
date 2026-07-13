@@ -1,0 +1,222 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-28-C",
+  "level": "C",
+  "question": "Was ist der zentrale Unterschied zwischen der Förderung von Massnahmen zur Nutzung erneuerbarer Energien durch den Bund in Form von jährlichen Globalbeiträgen an die Kantone und Finanzhilfen an Einzelprojekte, und unter welchen Bedingungen werden in der Regel Finanzhilfen an Einzelprojekte gewährt?",
+  "timestamp": "2026-04-08T21:32:25.836314+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.75,
+  "precision_art": 0.125,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_51\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 78101,
+  "input_tokens": 72890,
+  "output_tokens": 5211,
+  "total_duration_s": 88.9,
+  "total_tool_calls": 20,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_51"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_27",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_28",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_51",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_52",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Art. 51 Abs. 1 EnG regelt die Grundsätze der Förderungsform, wonach die Förderung von Massnahmen zur Nutzung erneuerbarer Energien grundsätzlich durch Globalbeiträge an die Kantone erfolgt. Finanzhilfen an Einzelprojekte gemäss Art. 51 Abs. 1 EnG sind auf Ausnahmefälle beschränkt. Art. 52 Abs. 1 EnG bestimmt, dass Globalbeiträge an Kantone nur gewährt werden, wenn ein kantonales Förderprogramm vorliegt und die Beiträge den bewilligten Kredit nicht überschreiten.\", \"untersatz\": \"Die Subsumtion ergibt eine klare Differenzierung: Globalbeiträge dienen als Standardinstrument zur Unterstützung kantonaler Förderprogramme. Finanzhilfen an Einzelprojekte hingegen sind nach Art. 51 Abs. 1 lit. a und b EnG nur zulässig, wenn das Projekt von exemplarischer Bedeutung ist oder Teil eines Bundesprogramms zur Markteinführung neuer Technologien darstellt. Die Gewährung von Globalbeiträgen setzt zudem gemäss Art. 52 EnG zwingend ein kantonales Förderprogramm voraus.\", \"rechtsfolge\": \"Der Bund fördert Massnahmen primär durch jährliche Globalbeiträge an die Kantone. Einzelprojektförderungen sind auf gesetzlich definierte Ausnahmefälle mit Innovationscharakter oder Vorbildfunktion begrenzt.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_51\", \"text\": \"Grundsätze der Förderungsform; Ausnahmen für Einzelprojekte\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_52\", \"text\": \"Voraussetzungen für Globalbeiträge an die Kantone\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 51 Abs. 1 EnG\", \"beschreibung\": \"Beschränkung der Finanzhilfen auf Ausnahmefälle (exemplarische Bedeutung oder Teil eines Bundesprogramms).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 52 Abs. 1 EnG\", \"beschreibung\": \"Bindung der Globalbeiträge an existierende kantonale Förderprogramme und bewilligte Kreditrahmen.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 52 Abs. 3 EnG\", \"beschreibung\": \"Zweckbindung von 50 Prozent der Globalbeiträge für Massnahmen Privater.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 1.0
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 1.73
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.37
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.52
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.38
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_51"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.3
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_52"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.94
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 387,
+      "output_tokens": 219,
+      "total_tokens": 606
+    },
+    "norm_finder": {
+      "input_tokens": 9561,
+      "output_tokens": 499,
+      "total_tokens": 10060
+    },
+    "rule_extractor": {
+      "input_tokens": 22147,
+      "output_tokens": 1834,
+      "total_tokens": 23981
+    },
+    "context_agent": {
+      "input_tokens": 31748,
+      "output_tokens": 762,
+      "total_tokens": 32510
+    },
+    "scope_agent": {
+      "input_tokens": 4946,
+      "output_tokens": 1150,
+      "total_tokens": 6096
+    },
+    "synthesizer": {
+      "input_tokens": 2928,
+      "output_tokens": 654,
+      "total_tokens": 3582
+    },
+    "evaluator": {
+      "input_tokens": 1173,
+      "output_tokens": 93,
+      "total_tokens": 1266
+    }
+  }
+}

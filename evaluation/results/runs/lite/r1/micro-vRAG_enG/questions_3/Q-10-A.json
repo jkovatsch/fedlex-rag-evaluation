@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-10-A",
+  "level": "A",
+  "question": "Welche Stromproduzenten sind davon ausgenommen, dass der Netzbetreiber ihren Strom abnehmen muss?",
+  "timestamp": "2026-04-08T07:38:02.997910+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 16298,
+  "input_tokens": 15967,
+  "output_tokens": 331,
+  "total_duration_s": 2.784,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.2522
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "distance": 0.2621
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "distance": 0.2985
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.3099
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_39",
+      "distance": 0.3135
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.3158
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.317
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_20",
+      "distance": 0.3225
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "distance": 0.3322
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.3364
+    }
+  ],
+  "answer": "Basierend auf den zur Verfügung gestellten Gesetzestexten ergibt sich zur Abnahmepflicht der Netzbetreiber Folgendes:\n\nDie Pflicht zur Abnahme und Vergütung von Elektrizität durch den Netzbetreiber gilt gemäss **Art. 15 Abs. 2 EnG** nur für Anlagen, die folgende Kriterien erfüllen:\n*   Eine Leistung von höchstens 3 MW; oder\n*   eine jährliche Produktion (abzüglich eines allfälligen Eigenverbrauchs) von höchstens 5000 MWh.\n\n**Daraus folgt:** Produzenten, deren Anlagen diese Leistungsgrenze (über 3 MW) oder die jährliche Produktionsgrenze (über 5000 MWh) überschreiten, sind von der Abnahmepflicht des Netzbetreibers nach Art. 15 EnG ausgenommen.\n\nZudem ist die Abnahme- und Vergütungspflicht gemäss **Art. 15 Abs. 4 EnG** nicht anwendbar, solange die Produzenten:\n*   am Einspeisevergütungssystem nach Artikel 19 teilnehmen; oder\n*   Betriebskostenbeiträge nach Artikel 33a erhalten.\n\n*Hinweis: Die Bestimmungen zur Direktvermarktung (Art. 21 EnG) regeln den Verkauf der Elektrizität durch die Betreiber selbst am Markt, was ebenfalls eine Ausnahme von der Abnahmepflicht durch den Netzbetreiber im Sinne des Art. 15 EnG darstellt.*",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

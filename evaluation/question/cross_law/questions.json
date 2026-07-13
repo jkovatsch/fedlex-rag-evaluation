@@ -1,0 +1,180 @@
+{
+  "beschreibung": "Bottom-Up Cross-Law Evaluationsfragen mit verifizierter Ground Truth. Jede Frage wurde aus den tatsächlichen Gesetzestexten (AKN XML) konstruiert und die zitierten Normen gegen die Fedlex-Quellen geprüft.",
+  "stufen": {
+    "stufe_2": "2 Normen benötigt für vollständige Antwort",
+    "stufe_3": "3 Normen benötigt für vollständige Antwort",
+    "stufe_4": "4 Normen benötigt für vollständige Antwort",
+    "stufe_5": "5 Normen benötigt für vollständige Antwort",
+    "stufe_6": "6 Normen benötigt für vollständige Antwort"
+  },
+  "fragen": [
+    {
+      "id": "D3",
+      "stufe": "stufe_6",
+      "kategorie": "ZEV & Smart Meter (Nachbarn)",
+      "fallbeispiel": "Herr Müller und Frau Meier sind direkte Nachbarn und haben auf ihren Dächern Solaranlagen installiert. Sie schliessen sich zusammen, um den produzierten Strom gemeinsam zu verbrauchen. Sie fordern von ihrem lokalen Netzbetreiber die sofortige Installation von intelligenten Messsystemen (Smart Metern), um ihren Verbrauch korrekt messen zu können. Der Netzbetreiber weigert sich und behauptet, er habe für den Einbau solcher Systeme noch jahrelang Zeit.",
+      "frage": "Haben Herr Müller und Frau Meier das Recht auf einen solchen Zusammenschluss, haben sie einen gesetzlichen Anspruch auf die intelligenten Messsysteme und in welcher exakten Frist muss der Netzbetreiber diese zwingend installieren?",
+      "erwartete_antwort": {
+        "zusammenfassung": "Herr Müller und Frau Meier sind im Recht. Sie dürfen einen ZEV bilden (EnG Art. 17), sofern die 10%-Schwelle erfüllt ist (EnV Art. 15). Sie haben einen Anspruch auf Smart Meter (StromVG Art. 17a^bis Abs. 3) innert 3 Monaten (StromVV Art. 8a^decies Abs. 6). Der Netzbetreiber kann sich nicht auf den allgemeinen Rollout-Plan (StromVV Art. 31e) berufen, da der ZEV-Anspruch als lex specialis vorgeht.",
+        "kette": [
+          "EnG Art. 17 Abs. 1: Mehrere Grundeigentümer können sich am Ort der Produktion zum gemeinsamen Eigenverbrauch zusammenschliessen (= ZEV)",
+          "EnV Art. 15 Abs. 1: ZEV ist zulässig, sofern die Produktionsleistung mindestens 10% der Anschlussleistung beträgt",
+          "StromVG Art. 17a^bis Abs. 3: Netzbetreiber müssen ZEV-Teilnehmer auf Verlangen zwingend mit intelligentem Messsystem ausstatten; Bundesrat legt 'angemessene Frist von wenigen Monaten' fest",
+          "StromVV Art. 8a^decies Abs. 6: Netzbetreiber muss das intelligente Messsystem innerhalb von drei Monaten installieren; Anspruch bezieht sich auf alle Messpunkte des ZEV",
+          "StromVV Art. 31e Abs. 1: Allgemeine Rollout-Pflicht — 80% innert 10 Jahren (Übergangsfrist bis ca. Nov 2027)",
+          "StromVV Art. 31e Abs. 2: Innerhalb der Übergangsfrist bestimmt der Netzbetreiber selbst den Zeitpunkt — aber Ausnahmen für Netzzugang und neue Erzeugungsanlagen; Art. 8a^decies Abs. 6 geht als lex specialis für ZEV vor"
+        ]
+      },
+      "ground_truth_normen": [
+        {
+          "gesetz": "EnG",
+          "sr": "730.0",
+          "artikel": "Art. 17",
+          "absatz": "Abs. 1",
+          "eId": "art_17",
+          "inhalt": "Sind am Ort der Produktion mehrere Grundeigentümerinnen und Grundeigentümer Endverbraucherinnen und Endverbraucher, so können sie sich zum gemeinsamen Eigenverbrauch zusammenschliessen, sofern die gesamte Produktionsleistung im Verhältnis zur Anschlussleistung des Zusammenschlusses erheblich ist.",
+          "rolle": "Recht auf Bildung eines ZEV für benachbarte Grundeigentümer"
+        },
+        {
+          "gesetz": "EnV",
+          "sr": "730.01",
+          "artikel": "Art. 15",
+          "absatz": "Abs. 1",
+          "eId": "art_15",
+          "inhalt": "Der Zusammenschluss zum Eigenverbrauch ist zulässig, sofern die Produktionsleistung der Anlage oder der Anlagen bei mindestens 10 Prozent der Anschlussleistung des Zusammenschlusses liegt.",
+          "rolle": "Konkrete Zulässigkeitsschwelle für ZEV: Produktionsleistung ≥ 10% der Anschlussleistung"
+        },
+        {
+          "gesetz": "StromVG",
+          "sr": "734.7",
+          "artikel": "Art. 17a^bis",
+          "absatz": "Abs. 3",
+          "eId": "art_17_a_bis",
+          "inhalt": "Die Netzbetreiber müssen die Teilnehmer eines Zusammenschlusses zum Eigenverbrauch auf deren Verlangen mit einem intelligenten Messsystem ausstatten. Der Bundesrat legt für diese Ausstattung eine angemessene Frist von wenigen Monaten fest.",
+          "rolle": "Gesetzlicher Anspruch auf Smart Meter auf Verlangen"
+        },
+        {
+          "gesetz": "StromVV",
+          "sr": "734.71",
+          "artikel": "Art. 8a^decies",
+          "absatz": "Abs. 6",
+          "eId": "art_8_a_decies",
+          "inhalt": "Verlangt ein Zusammenschluss zum Eigenverbrauch die Ausstattung mit einem intelligenten Messsystem, so muss der Netzbetreiber dieses innerhalb von drei Monaten installieren. Bei Zusammenschlüssen zum Eigenverbrauch bezieht sich dieser Anspruch auf alle Messpunkte des Zusammenschlusses gegenüber dem Netzbetreiber.",
+          "rolle": "Konkrete Installationsfrist (3 Monate) und Umfang (alle Messpunkte)"
+        },
+        {
+          "gesetz": "StromVV",
+          "sr": "734.71",
+          "artikel": "Art. 31e",
+          "absatz": "Abs. 1",
+          "eId": "art_31_e",
+          "inhalt": "Bis zehn Jahre nach Inkrafttreten der Änderung vom 1. November 2017 müssen 80 Prozent aller Messeinrichtungen in einem Netzgebiet den Anforderungen nach den Artikeln 8a und 8b entsprechen.",
+          "rolle": "Allgemeine Rollout-Pflicht (80% innert 10 Jahren) — worauf sich der Netzbetreiber beruft"
+        },
+        {
+          "gesetz": "StromVV",
+          "sr": "734.71",
+          "artikel": "Art. 31e",
+          "absatz": "Abs. 2",
+          "eId": "art_31_e",
+          "inhalt": "Innerhalb der Übergangsfrist von Absatz 1 bestimmt der Netzbetreiber, wann er Endverbraucher und Erzeuger mit einem intelligenten Messsystem nach Artikel 8a und 8b ausstatten will. Unabhängig davon sind mit einem solchen Messsystem auszustatten: a. Endverbraucher, wenn sie von ihrem Anspruch auf Netzzugang Gebrauch machen; b. Erzeuger, wenn sie eine neue Erzeugungsanlage an das Elektrizitätsnetz anschliessen.",
+          "rolle": "Netzbetreiber bestimmt Zeitpunkt selbst — aber Art. 8a^decies Abs. 6 geht für ZEV als lex specialis vor"
+        }
+      ],
+      "verifiziert": "2026-04-08",
+      "hinweis": "6 Normen aus 4 Erlassen (EnG, EnV, StromVG, StromVV). StromVV Art. 8a^decies Abs. 6 (3-Monats-Frist) ist lex specialis gegenüber Art. 31e (allgemeiner Rollout). Art. 8a^decies ist erst seit 1. Januar 2026 in Kraft (V vom 19. Feb. 2025, AS 2025 139)."
+    },
+    {
+      "id": "D1",
+      "stufe": "stufe_2",
+      "kategorie": "ZEV & Grundversorgung",
+      "fallbeispiel": "Der Vermieter von Frau Müller führt einen Zusammenschluss zum Eigenverbrauch (ZEV) ein, um den Strom der neuen Dach-Solaranlage direkt an seine Mieter zu verkaufen. Er geht davon aus, dass die Teilnahme für alle Mietparteien im Haus obligatorisch ist. Frau Müller wehrt sich und fordert, in der klassischen Grundversorgung ihres bisherigen Verteilnetzbetreibers zu verbleiben.",
+      "frage": "Darf Frau Müller bei der Einführung des ZEV die Teilnahme verweigern, und welcher Artikel verpflichtet den lokalen Netzbetreiber, sie in diesem Fall weiterhin zu beliefern?",
+      "erwartete_antwort": {
+        "zusammenfassung": "Frau Müller darf die Teilnahme am ZEV bei dessen Einführung ablehnen (Art. 17 Abs. 3 EnG). Ihr lokaler Verteilnetzbetreiber ist gesetzlich verpflichtet, sie weiterhin in der Grundversorgung zu beliefern (Art. 6 Abs. 1 StromVG).",
+        "kette": [
+          "EnG Art. 17 Abs. 3: Mieter haben bei der Einführung des gemeinsamen Eigenverbrauchs die Möglichkeit, sich für die Grundversorgung durch den Netzbetreiber nach Art. 6 oder 7 StromVG zu entscheiden",
+          "StromVG Art. 6 Abs. 1: Verteilnetzbetreiber müssen festen Endverbrauchern jederzeit die gewünschte Menge Elektrizität zu angemessenen Tarifen liefern"
+        ]
+      },
+      "ground_truth_normen": [
+        {
+          "gesetz": "EnG",
+          "sr": "730.0",
+          "artikel": "Art. 17",
+          "absatz": "Abs. 3",
+          "eId": "art_17",
+          "inhalt": "Mieterinnen oder Mieter oder Pächterinnen oder Pächter haben bei der Einführung des gemeinsamen Eigenverbrauchs durch die Grundeigentümerin oder den Grundeigentümer die Möglichkeit, sich für die Grundversorgung durch den Netzbetreiber nach Artikel 6 oder 7 StromVG zu entscheiden.",
+          "rolle": "Opt-out-Recht der Mieter bei ZEV-Einführung"
+        },
+        {
+          "gesetz": "StromVG",
+          "sr": "734.7",
+          "artikel": "Art. 6",
+          "absatz": "Abs. 1",
+          "eId": "art_6",
+          "inhalt": "Die Verteilnetzbetreiber treffen die erforderlichen Massnahmen, damit sie in ihrem Netzgebiet den festen Endverbrauchern jederzeit die gewünschte Menge an Elektrizität mit der erforderlichen Qualität und zu angemessenen Tarifen liefern können.",
+          "rolle": "Pflicht des Netzbetreibers zur Grundversorgung"
+        }
+      ],
+      "verifiziert": "2026-04-07",
+      "hinweis": "Art. 17 Abs. 3 EnG verweist explizit auf Art. 6 oder 7 StromVG — die Verknüpfung ist direkt im Gesetz angelegt."
+    },
+    {
+      "id": "D2",
+      "stufe": "stufe_4",
+      "kategorie": "Abnahme & Grundversorgung",
+      "fallbeispiel": "Die Elektrizitätswerke Musterstadt (ein Verteilnetzbetreiber) nehmen von einer lokalen Solaranlage Strom ab. Um diese Ausgaben zu decken, möchten sie die Kosten über die allgemeinen Tarife der Grundversorgung an ihre Kundschaft weitergeben. Zu dieser Kundschaft gehört auch die Grossbäckerei Huber, die an ihrer Verbrauchsstätte einen Stromverbrauch von 150 MWh pro Jahr aufweist.",
+      "frage": "Darf der Netzbetreiber die Kosten für diesen Solarstrom über die Grundversorgungstarife an die Grossbäckerei weiterverrechnen, wenn diese einen jährlichen Stromverbrauch von 150 MWh hat?",
+      "erwartete_antwort": {
+        "zusammenfassung": "Nein. Die Grossbäckerei hat 150 MWh Jahresverbrauch und liegt über der 100-MWh-Grenze. Sie gilt nicht als 'fester Endverbraucher' und die Solarstromkosten dürfen ihr nicht über die Grundversorgungstarife verrechnet werden. Die Verordnung konkretisiert zudem, wie Kosten erneuerbarer Energie in die Tarife eingerechnet werden — aber nur für Endverbraucher mit Grundversorgung.",
+        "kette": [
+          "EnG Art. 15 Abs. 3: Netzbetreiber dürfen die übernommene und vergütete Elektrizität nur ihren 'festen Endverbrauchern nach Artikel 6 StromVG' verrechnen",
+          "StromVG Art. 6 Abs. 2: Als feste Endverbraucher gelten Haushalte und andere Endverbraucher mit einem Jahresverbrauch von weniger als 100 MWh pro Verbrauchsstätte",
+          "StromVV Art. 4 Abs. 2: Gestehungskosten erneuerbarer Erzeugungsanlagen dürfen in den Energietarif eingerechnet werden, soweit der Netzbetreiber seine Endverbraucher mit Grundversorgung nach Art. 6 Abs. 5bis StromVG beliefert",
+          "StromVV Art. 4 Abs. 3: Bei Kleinanlagen (≤ 3 MW / ≤ 5000 MWh) werden die Beschaffungskosten (statt Gestehungskosten) eingerechnet, begrenzt durch die Vergütungssätze der EnFV"
+        ]
+      },
+      "ground_truth_normen": [
+        {
+          "gesetz": "EnG",
+          "sr": "730.0",
+          "artikel": "Art. 15",
+          "absatz": "Abs. 3",
+          "eId": "art_15",
+          "inhalt": "Die nach den Absätzen 1−1ter übernommene und vergütete Elektrizität können die Netzbetreiber für die Belieferung ihren festen Endverbrauchern nach Artikel 6 des Stromversorgungsgesetzes vom 23. März 2007 (StromVG) verrechnen.",
+          "rolle": "Erlaubnis zur Weiterverrechnung, beschränkt auf 'feste Endverbraucher nach Art. 6 StromVG'"
+        },
+        {
+          "gesetz": "StromVG",
+          "sr": "734.7",
+          "artikel": "Art. 6",
+          "absatz": "Abs. 2",
+          "eId": "art_6",
+          "inhalt": "Als feste Endverbraucher im Sinne dieses Artikels gelten die Haushalte und die anderen Endverbraucher mit einem Jahresverbrauch von weniger als 100 MWh pro Verbrauchsstätte.",
+          "rolle": "Definition 'fester Endverbraucher': Jahresverbrauch < 100 MWh"
+        },
+        {
+          "gesetz": "StromVV",
+          "sr": "734.71",
+          "artikel": "Art. 4",
+          "absatz": "Abs. 2",
+          "eId": "art_4",
+          "inhalt": "Soweit der Verteilnetzbetreiber seine Endverbraucher mit Grundversorgung nach Massgabe von Artikel 6 Absatz 5bis StromVG mit inländisch produzierter Elektrizität aus erneuerbaren Energien beliefert, darf er höchstens die Gestehungskosten der einzelnen Erzeugungsanlagen in den Tarifanteil für die Energielieferung einrechnen.",
+          "rolle": "Konkretisierung: Einrechnung Gestehungskosten erneuerbarer Anlagen in Grundversorgungstarif"
+        },
+        {
+          "gesetz": "StromVV",
+          "sr": "734.71",
+          "artikel": "Art. 4",
+          "absatz": "Abs. 3",
+          "eId": "art_4",
+          "inhalt": "Soweit der Verteilnetzbetreiber die Elektrizität für Lieferungen nach Artikel 6 Absatz 5bis StromVG aus Erzeugungsanlagen mit einer Leistung von höchstens 3 MW oder einer jährlichen Produktion von höchstens 5000 MWh beschafft, rechnet er in Abweichung zum Gestehungskostenansatz (Abs. 2) die Beschaffungskosten ein, und zwar bis höchstens zum jeweils massgeblichen Vergütungssatz gemäss den Anhängen 1.1–1.5 der Energieförderungsverordnung.",
+          "rolle": "Sonderregel Kleinanlagen: Beschaffungskosten statt Gestehungskosten, gedeckelt durch EnFV-Vergütungssätze"
+        }
+      ],
+      "verifiziert": "2026-04-08",
+      "hinweis": "EnG Art. 15 Abs. 3 verweist explizit auf Art. 6 StromVG. Die 100-MWh-Grenze ist die entscheidende Schwelle. StromVV Art. 4 Abs. 2-3 konkretisiert die Einrechnung auf Verordnungsebene und spricht von 'Endverbraucher mit Grundversorgung' (breiter als 'feste Endverbraucher'). Beachte: Art. 15 Abs. 1-1ter EnG sind erst seit 1. Jan. 2026 in Kraft."
+    }
+  ]
+}

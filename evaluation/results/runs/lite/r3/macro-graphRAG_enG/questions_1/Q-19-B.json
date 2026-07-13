@@ -1,0 +1,255 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r3",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-19-B",
+  "level": "B",
+  "question": "Wie lautet die Formel für die Einspeiseprämie bei der Direktvermarktung von Elektrizität aus erneuerbaren Energien gemäß Art. 21 Abs. 4 und welche Konsequenz ergibt sich, wenn der Referenz-Marktpreis den Vergütungssatz übersteigt (Art. 21 Abs. 5)?",
+  "timestamp": "2026-04-08T16:20:17.644874+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.4,
+  "precision_art": 0.2,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_21\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 140884,
+  "input_tokens": 129659,
+  "output_tokens": 11225,
+  "total_duration_s": 172.4,
+  "total_tool_calls": 25,
+  "loops": 3,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_21"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.03",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "Verordnung vom 1. November 2017 über die Förderung der Produktion von Elektrizität aus erneuerbaren Energien (Energieförderungsverordnung, EnFV)",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 21 Abs. 4 des Energiegesetzes vom 30. September 2016 (EnG) entspricht die Einspeiseprämie der Differenz zwischen dem Vergütungssatz und dem Referenz-Marktpreis. Gemäss Art. 21 Abs. 5 EnG fliesst der Betrag, um den der Referenz-Marktpreis den Vergütungssatz übersteigt, in den Netzzuschlagsfonds.\", \"untersatz\": \"Bei der Direktvermarktung von Elektrizität aus erneuerbaren Energien wird der Vergütungssatz für die Anlage festgesetzt. Die Einspeiseprämie wird berechnet, indem der Referenz-Marktpreis vom Vergütungssatz abgezogen wird. Übersteigt der Referenz-Marktpreis den für die Anlage geltenden Vergütungssatz, entsteht ein Überschuss, der gemäss Gesetz nicht dem Anlagenbetreiber zusteht, sondern zugunsten des Netzzuschlagsfonds abzuführen ist.\", \"rechtsfolge\": \"Der Anlagenbetreiber erhält eine Einspeiseprämie, sofern der Vergütungssatz über dem Referenz-Marktpreis liegt. Übersteigt der Referenz-Marktpreis den Vergütungssatz, muss der Differenzbetrag an den Netzzuschlagsfonds abgeführt werden.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_21\", \"text\": \"Art. 21 EnG Direktvermarktung\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 21 Abs. 2 EnG\", \"beschreibung\": \"Der Bundesrat kann Ausnahmen von der Pflicht zur Direktvermarktung für bestimmte Anlagetypen vorsehen, insbesondere für kleine Anlagen.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 21 Abs. 4 EnG\", \"beschreibung\": \"Die Berechnungsformel setzt das Vorhandensein eines definierten Referenz-Marktpreises voraus.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.51
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.56
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_21"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.29
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.31
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.67
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieförderungsverordnung EnV SR 730.03"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 3.19
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.59
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieförderungsverordnung"
+      },
+      "cached": false,
+      "result_chars": 257,
+      "duration_s": 1.32
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/766"
+      },
+      "cached": false,
+      "result_chars": 851,
+      "duration_s": 0.63
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_21"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_21"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.4
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 1659,
+      "output_tokens": 829,
+      "total_tokens": 2488
+    },
+    "norm_finder": {
+      "input_tokens": 15588,
+      "output_tokens": 1438,
+      "total_tokens": 17026
+    },
+    "rule_extractor": {
+      "input_tokens": 11517,
+      "output_tokens": 1878,
+      "total_tokens": 13395
+    },
+    "context_agent": {
+      "input_tokens": 68473,
+      "output_tokens": 1833,
+      "total_tokens": 70306
+    },
+    "scope_agent": {
+      "input_tokens": 22254,
+      "output_tokens": 2662,
+      "total_tokens": 24916
+    },
+    "synthesizer": {
+      "input_tokens": 6940,
+      "output_tokens": 1623,
+      "total_tokens": 8563
+    },
+    "evaluator": {
+      "input_tokens": 3228,
+      "output_tokens": 962,
+      "total_tokens": 4190
+    }
+  }
+}

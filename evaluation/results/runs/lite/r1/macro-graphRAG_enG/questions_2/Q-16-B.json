@@ -1,0 +1,174 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r1",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-16-B",
+  "level": "B",
+  "question": "Welche vier Bedingungen müssen für die Rückerstattung des Netzzuschlags erfüllt sein?",
+  "timestamp": "2026-04-08T09:57:10.280378+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6,
+  "precision_art": 0.2,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_40\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 63812,
+  "input_tokens": 59865,
+  "output_tokens": 3947,
+  "total_duration_s": 79.1,
+  "total_tool_calls": 15,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_40"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_40",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_39",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 40 des Energiegesetzes vom 30. September 2016 (EnG) haben Endverbraucherinnen und Endverbraucher Anspruch auf Rückerstattung des Netzzuschlags, wenn sie: a. mit dem Bund eine Zielvereinbarung abgeschlossen haben, in der sie sich zur Steigerung der Energieeffizienz verpflichten; b. dem Bund regelmässig Bericht über die Umsetzung dieser Vereinbarung erstatten; c. für das entsprechende Geschäftsjahr ein Gesuch einreichen; und d. ein Rückerstattungsbetrag von mindestens 20 000 Franken im betreffenden Geschäftsjahr erreichen.\", \"untersatz\": \"Die Prüfung der Voraussetzungen erfordert kumulativ: 1. Den Nachweis einer wirksamen Zielvereinbarung mit dem Bund zur Steigerung der Energieeffizienz. 2. Die regelmässige Dokumentation der Umsetzung gegenüber dem Bund. 3. Die fristgerechte Einreichung eines förmlichen Gesuchs für das Geschäftsjahr. 4. Den rechnerischen Nachweis, dass der Anspruch auf Rückerstattung den Schwellenwert von 20 000 Franken übersteigt, basierend auf der Stromintensität gemäss Art. 39 EnG.\", \"rechtsfolge\": \"Bei Erfüllung aller vier kumulativen Tatbestandsmerkmale des Art. 40 EnG entsteht ein Rechtsanspruch auf Rückerstattung des Netzzuschlags durch den Bund.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_40\", \"text\": \"Voraussetzungen für die Rückerstattung des Netzzuschlags\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_39\", \"text\": \"Anspruchsberechtigung und Ausmass der Rückerstattung\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 39 Abs. 3 EnG\", \"beschreibung\": \"Ausschluss von Endverbrauchern, die überwiegend öffentlich-rechtliche Aufgaben wahrnehmen, sofern keine Ausnahme für Grossforschungsanlagen vorliegt.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 39 Abs. 1-2 EnG\", \"beschreibung\": \"Voraussetzung einer Mindeststromintensität (5% bzw. 10% der Bruttowertschöpfung) für die Anspruchsberechtigung.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.13
+    },
+    {
+      "tool": "explore_triples",
+      "arguments": {
+        "uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 85,
+      "duration_s": 0.13
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.62
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.52
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_40"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 17.48
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 346,
+      "output_tokens": 186,
+      "total_tokens": 532
+    },
+    "norm_finder": {
+      "input_tokens": 9402,
+      "output_tokens": 487,
+      "total_tokens": 9889
+    },
+    "rule_extractor": {
+      "input_tokens": 22839,
+      "output_tokens": 1055,
+      "total_tokens": 23894
+    },
+    "context_agent": {
+      "input_tokens": 18324,
+      "output_tokens": 427,
+      "total_tokens": 18751
+    },
+    "scope_agent": {
+      "input_tokens": 5846,
+      "output_tokens": 1056,
+      "total_tokens": 6902
+    },
+    "synthesizer": {
+      "input_tokens": 1988,
+      "output_tokens": 643,
+      "total_tokens": 2631
+    },
+    "evaluator": {
+      "input_tokens": 1120,
+      "output_tokens": 93,
+      "total_tokens": 1213
+    }
+  }
+}

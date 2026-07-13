@@ -1,0 +1,121 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r5",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-06-A",
+  "level": "A",
+  "question": "wie gross muss ein windrad sein damit man geld vom bund bekommt?",
+  "timestamp": "2026-04-08T10:40:05.478216+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_27_a\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 129619,
+  "input_tokens": 129241,
+  "output_tokens": 378,
+  "total_duration_s": 41.024,
+  "total_tool_calls": 14,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_27_a"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_27_a"
+    }
+  ],
+  "answer": "Artikel: Art. 27a\neId: art_27_a\nBegründung: Dieser Artikel regelt spezifisch den Investitionsbeitrag für Windenergieanlagen. In Absatz 1 wird festgelegt, dass neue Windenergieanlagen eine Leistung von mindestens 2 MW (Megawatt) aufweisen müssen, um Anspruch auf einen Investitionsbeitrag vom Bund zu haben.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Windenergie Förderung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Windkraft",
+      "hits": 12
+    },
+    {
+      "tool": "search_text",
+      "query": "Investitionsbeitrag Windkraft",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Investitionsbeitrag",
+      "hits": 46
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_27_a",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_19",
+      "articles": [
+        "art_19"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_19",
+      "found": true
+    },
+    {
+      "tool": "search_text",
+      "query": "gleitende Marktprämie",
+      "hits": 18
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_29_a",
+      "found": true
+    },
+    {
+      "tool": "search_text",
+      "query": "Kleinwind",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Leistung Wind",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Leistung Windenergie",
+      "hits": 0
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_71",
+      "articles": [
+        "art_71",
+        "art_71_a",
+        "art_71_b",
+        "art_71_c"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_71_c",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

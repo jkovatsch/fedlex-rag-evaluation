@@ -1,0 +1,604 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r3",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-21-C",
+  "level": "C",
+  "question": "muss die schweiz mer strom oder mer gesamtenergie einsparen bis 2050?",
+  "timestamp": "2026-04-08T17:22:34.237165+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.0952,
+  "precision_art": 0.0476,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_3\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 201884,
+  "input_tokens": 182429,
+  "output_tokens": 8232,
+  "total_duration_s": 219.5,
+  "total_tool_calls": 46,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_3"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.03",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "Verordnung vom 1. November 2017 über die Förderung der Produktion von Elektrizität aus erneuerbaren Energien (Energieförderungsverordnung, EnFV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1993/2463_2463_2463",
+      "heading": "Verordnung vom 7. Juli 1993 über das energietechnische Prüfverfahren für Wassererwärmer, Warmwasser- und Wärmespeicher",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2016/440",
+      "heading": "Verordnung des UVEK vom 1. Juli 2016 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2003/148",
+      "heading": "Verordnung vom 15. April 2003 über das energietechnische Prüfverfahren für Wassererwärmer, Warmwasser- und Wärmespeicher",
+      "in_force": ""
+    },
+    {
+      "sr": "0.730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734",
+      "heading": "Vertrag vom 17. Dezember 1994 über die Energiecharta (mit Anlagen, Beschlüssen und Schlussakte)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1992/397_397_397",
+      "heading": "Verordnung vom 22. Januar 1992 über eine sparsame und rationelle Energienutzung (Energienutzungsverordnung, ENV)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.010.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/764",
+      "heading": "Verordnung des UVEK vom 1. November 2017 über den Herkunftsnachweis und die Stromkennzeichnung (HKSV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2019/655",
+      "heading": "Verordnung des UVEK vom 7. November 2019 über Angaben zur Energieeffizienz neuer Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2011/472",
+      "heading": "Verordnung des UVEK vom 5. Juli 2011 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "732.11",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2005/68",
+      "heading": "Kernenergieverordnung vom 10. Dezember 2004 (KEV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "Energieverordnung vom 1. November 2017 (EnV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/28",
+      "heading": "Energieverordnung vom 7. Dezember 1998 (EnV)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_2",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_3",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "Stromversorgungsverordnung vom 14. März 2008 (StromVV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1972/734_742_666",
+      "heading": "Ordnungsbussengesetz vom 24. Juni 1970 (OBG)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1972/738_746_670",
+      "heading": "Verordnung vom 22. März 1972 über Ordnungsbussen im Strassenverkehr (OBV)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078",
+      "heading": "Ordnungsbussenverordnung (OBV) vom 4. März 1996",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1969/793_813_811",
+      "heading": "Bundesratsbeschluss vom 27. August 1969 über administrative Ausführungsbestimmungen zum Strassenverkehrsgesetz",
+      "in_force": ""
+    },
+    {
+      "sr": "741.013.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/352",
+      "heading": "Verordnung des ASTRA vom 22. Mai 2008 zur Strassenverkehrskontrollverordnung (VSKV-ASTRA)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1995/3991_3991_3991",
+      "heading": "Verordnung vom 19. Juni 1995 über Gebühren des Bundesamtes für Strassen (Gebührenverordnung ASTRA)",
+      "in_force": ""
+    },
+    {
+      "sr": "741.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1959/679_705_685",
+      "heading": "Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1975/1268_1268_1268",
+      "heading": "Bundesratsbeschluss vom 2. Juli 1975 über die Inkraftsetzung von geänderten Bestimmungen des Strassenverkehrsgesetzes",
+      "in_force": ""
+    },
+    {
+      "sr": "741.013",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/296",
+      "heading": "Verordnung vom 28. März 2007 über die Kontrolle des Strassenverkehrs (Strassenverkehrskontrollverordnung, SKV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2023/655",
+      "heading": "Bundesgesetz vom 30. September 2022 über die Ziele im Klimaschutz, die Innovation und die Stärkung der Energiesicherheit (KlG)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2024/772",
+      "heading": "Verordnung vom 27. November 2024 zum Bundesgesetz über die Ziele im Klimaschutz, die Innovation und die Stärkung der Energiesicherheit (Klimaschutz-Verordnung, KlV)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "art_3",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2023/655",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_1",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1970/1607_1613_1613",
+      "heading": "Verfügung des Eidgenössischen Finanz- und Zolldepartements vom 31. Dezember 1969 betreffend Festsetzung des Verzugszinses auf der Tabaksteuer",
+      "in_force": ""
+    },
+    {
+      "sr": "641.315",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/875",
+      "heading": "Verordnung des EFD vom 4. Dezember 2007 über die Verzugs- und Vergütungszinssätze auf der Tabak- und der Biersteuer",
+      "in_force": "Nicht mehr in Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2003/362",
+      "heading": "Verordnung vom 2. Juli 2003 über die Änderung des Steuertarifs für Zigaretten und Zigarettenpapier",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1969/1274_1286_1289",
+      "heading": "Verordnung vom 15. Dezember 1969 über die Tabakbesteuerung (Tabaksteuerverordnung)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/656",
+      "heading": "Verordnung vom 24. September 2004 über die Änderung der Steuertarife für Schnitttabak sowie für Zigaretten und Zigarettenpapier",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/192",
+      "heading": "Verordnung vom 5. März 2004 über den Tabakpräventionsfonds (TPFV)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1997/378_378_378",
+      "heading": "Verordnung vom 18. Dezember 1996 über die Änderung des Steuertarifs für Zigaretten",
+      "in_force": ""
+    },
+    {
+      "sr": "641.31",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1969/645_665_663",
+      "heading": "Bundesgesetz vom 21. März 1969 über die Tabakbesteuerung (Tabaksteuergesetz, TStG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2010/617",
+      "heading": "Verordnung vom 24. September 2010 über die Änderung des Steuertarifs für Zigaretten",
+      "in_force": ""
+    },
+    {
+      "sr": "641.311",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2009/677",
+      "heading": "Verordnung vom 14. Oktober 2009 über die Tabakbesteuerung (Tabaksteuerverordnung, TStV)",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 3 Abs. 1 des Energiegesetzes (EnG) ist der durchschnittliche Energieverbrauch pro Person und Jahr gegenüber dem Stand im Jahr 2000 bis zum Jahr 2050 um 53 Prozent zu senken. Demgegenüber legt Art. 3 Abs. 2 EnG fest, dass der durchschnittliche Elektrizitätsverbrauch pro Person und Jahr gegenüber dem Stand im Jahr 2000 bis zum Jahr 2050 um 5 Prozent zu senken ist. Diese Zielwerte sind als Richtwerte ausgestaltet, die vom Bund und den Kantonen anzustreben sind.\", \"untersatz\": \"Der Vergleich der gesetzlichen Zielvorgaben für das Jahr 2050 zeigt, dass das Einsparziel für den Gesamtenergieverbrauch (53 %) nominal um den Faktor 10,6 höher liegt als das Einsparziel für Elektrizität (5 %). Während der Gesamtenergieverbrauch durch Effizienzsteigerungen und den Verzicht auf fossile Brennstoffe massiv sinken soll, wird beim Strom ein geringeres Sparziel angesetzt, da durch die Dekarbonisierung (z. B. Umstieg auf Elektrofahrzeuge und Wärmepumpen) fossile Energieträger durch elektrischen Strom ersetzt werden (Substitutionseffekt). Die Messung erfolgt jeweils pro Person im Vergleich zum Basisjahr 2000.\", \"rechtsfolge\": \"Die Schweiz muss bis zum Jahr 2050 deutlich mehr Gesamtenergie (-53 %) als Elektrizität (-5 %) einsparen. Rechtlich gesehen ist die Senkung des Gesamtenergieverbrauchs das primäre Einsparziel, während der Elektrizitätsverbrauch aufgrund der angestrebten Elektrifizierung des Energiesystems eine Sonderstellung mit geringerer Sparquote einnimmt.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_3\", \"text\": \"Der durchschnittliche Energieverbrauch pro Person und Jahr ist gegenüber dem Stand im Jahr 2000 [...] bis zum Jahr 2050 um 53 Prozent zu senken.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_3\", \"text\": \"Der durchschnittliche Elektrizitätsverbrauch pro Person und Jahr ist gegenüber dem Stand im Jahr 2000 [...] bis zum Jahr 2050 um 5 Prozent zu senken.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2023/655\", \"eid\": \"art_3\", \"text\": \"Die Verminderungsziele müssen soweit möglich durch Emissionsverminderungen in der Schweiz erreicht werden.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 3 EnG\", \"beschreibung\": \"Die Verbrauchsziele sind Richtwerte ('anzustreben') und keine unmittelbar durchsetzbaren Pflichten für Einzelpersonen.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 3 Abs. 4 KlG\", \"beschreibung\": \"Massnahmen zur Erreichung der Klimaziele (und damit der Energieziele) müssen technisch möglich und wirtschaftlich tragbar sein.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 3 EnG\", \"beschreibung\": \"Relativierung durch Bevölkerungswachstum: Die Ziele beziehen sich auf den Pro-Kopf-Verbrauch, nicht auf den absoluten Gesamtverbrauch der Schweiz.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.53
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "730.0"
+      },
+      "cached": false,
+      "result_chars": 2219,
+      "duration_s": 0.86
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.59
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.62
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung"
+      },
+      "cached": false,
+      "result_chars": 474,
+      "duration_s": 1.47
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 0.53
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Klima- und Innovationsgesetz"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.37
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Klimaschutz- und Innovationsgesetz"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.25
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgung"
+      },
+      "cached": false,
+      "result_chars": 368,
+      "duration_s": 1.57
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Klimaschutz- und Innovationsgesetz"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "741.0"
+      },
+      "cached": false,
+      "result_chars": 1828,
+      "duration_s": 1.58
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiesicherheit"
+      },
+      "cached": false,
+      "result_chars": 504,
+      "duration_s": 1.36
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2023/655"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "sichere Stromversorgung mit erneuerbaren Energien"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.45
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 20563,
+      "duration_s": 0.2
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.45
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_3"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_2"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2023/655"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Klimaschutz- und Innovationsgesetz"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "641.3"
+      },
+      "cached": false,
+      "result_chars": 2141,
+      "duration_s": 2.38
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Bundesgesetz über die Ziele im Klimaschutz"
+      },
+      "cached": false,
+      "result_chars": 271,
+      "duration_s": 2.69
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 348,
+      "output_tokens": 166,
+      "total_tokens": 807
+    },
+    "norm_finder": {
+      "input_tokens": 14327,
+      "output_tokens": 886,
+      "total_tokens": 15808
+    },
+    "rule_extractor": {
+      "input_tokens": 92900,
+      "output_tokens": 2513,
+      "total_tokens": 99532
+    },
+    "context_agent": {
+      "input_tokens": 18168,
+      "output_tokens": 1012,
+      "total_tokens": 19856
+    },
+    "scope_agent": {
+      "input_tokens": 49749,
+      "output_tokens": 2575,
+      "total_tokens": 54957
+    },
+    "synthesizer": {
+      "input_tokens": 5587,
+      "output_tokens": 870,
+      "total_tokens": 7272
+    },
+    "evaluator": {
+      "input_tokens": 1350,
+      "output_tokens": 210,
+      "total_tokens": 3652
+    }
+  }
+}

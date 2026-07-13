@@ -1,0 +1,61 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r5",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-18-B",
+  "level": "B",
+  "question": "In welchen drei Ausnahmefällen dürfen trotz des grundsätzlichen Verbots neue Energieanlagen in geschützten Biotopen gebaut werden?",
+  "timestamp": "2026-04-08T10:37:15.504294+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 11885,
+  "input_tokens": 11679,
+  "output_tokens": 206,
+  "total_duration_s": 7.811,
+  "total_tool_calls": 3,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "answer": "Artikel: Art. 12\neId: art_12\nBegründung: Art. 12 Abs. 2bis EnG legt fest, dass neue Anlagen zur Nutzung erneuerbarer Energien in Biotopen von nationaler Bedeutung grundsätzlich ausgeschlossen sind. Er nennt jedoch explizit drei Ausnahmen: a. bestimmte Auengebiete (Gletschervorfelder oder alpine Schwemmebenen), die nach dem 1. Januar 2023 ins Inventar aufgenommen wurden, b. Schwall-Ausleitkraftwerke zur ökologischen Sanierung und c. Fälle, in denen lediglich die Restwasserstrecke im Schutzobjekt liegt.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Biotop",
+      "hits": 13
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_12",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_12",
+      "articles": [
+        "art_12"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

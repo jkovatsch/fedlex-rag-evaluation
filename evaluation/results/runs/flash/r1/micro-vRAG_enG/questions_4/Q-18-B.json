@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-18-B",
+  "level": "B",
+  "question": "wo darf man keine energie anlagen in naturschutzgebiten bauen?",
+  "timestamp": "2026-04-08T01:58:35.262792+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 24788,
+  "input_tokens": 23471,
+  "output_tokens": 582,
+  "total_duration_s": 8.693,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_2",
+      "distance": 0.2698
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_2",
+      "distance": 0.2745
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "distance": 0.2777
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_14",
+      "distance": 0.3018
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_8",
+      "distance": 0.3074
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_14_a",
+      "distance": 0.3098
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_71_a",
+      "distance": 0.3128
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_10",
+      "distance": 0.3139
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45_a",
+      "distance": 0.3171
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_1",
+      "distance": 0.3212
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) gelten für den Bau von Energieanlagen in Naturschutzgebieten folgende Bestimmungen:\n\n### 1. Genereller Ausschluss für neue Anlagen zur Nutzung erneuerbarer Energien\nGemäss **Art. 12 Abs. 2bis EnG** sind neue Anlagen zur Nutzung erneuerbarer Energien in folgenden Gebieten grundsätzlich ausgeschlossen:\n*   **Biotope von nationaler Bedeutung** (nach Art. 18a des Natur- und Heimatschutzgesetzes, NHG).\n*   **Wasser- und Zugvogelreservate** (nach Art. 11 des Jagdgesetzes).\n\n**Ausnahmen von diesem Ausschluss (Art. 12 Abs. 2bis Bst. a–c EnG):**\nEin Bau ist in diesen Gebieten dennoch möglich, wenn:\n*   es sich um Auengebiete handelt, die Gletschervorfelder oder alpine Schwemmebenen sind und erst nach dem 1. Januar 2023 in das Bundesinventar aufgenommen wurden;\n*   es sich um Schwall-Ausleitkraftwerke zur ökologischen Sanierung handelt, sofern wesentliche Beeinträchtigungen der Schutzziele beseitigt werden können;\n*   lediglich die Restwasserstrecke im Schutzobjekt zu liegen kommt.\n\n### 2. Spezifische Verbote für Photovoltaik-Grossanlagen\nFür Photovoltaik-Grossanlagen (gemäss den Übergangsbestimmungen) gilt ein erweitertes Bauverbot. Diese sind laut **Art. 71a Abs. 1 Bst. e EnG** in folgenden Gebieten ausgeschlossen:\n1.  **Moore und Moorlandschaften** (nach Art. 78 Abs. 5 der Bundesverfassung).\n2.  **Biotope von nationaler Bedeutung** (nach Art. 18a NHG).\n3.  **Wasser- und Zugvogelreservate** (nach Art. 11 des Jagdgesetzes).\n\n### 3. Abwägung in anderen Inventaren\nBefindet sich ein Vorhaben in einem Objekt, das in einem Inventar nach Art. 5 NHG aufgeführt ist (andere Objekte von nationaler Bedeutung), ist ein Bau nicht strikt verboten, aber es muss eine Interessenabwägung stattfinden. Dabei darf von der ungeschmälerten Erhaltung abgewichen werden (**Art. 12 Abs. 3bis EnG**). Bei Photovoltaik-Grossanlagen in solchen Gebieten bleibt jedoch die Pflicht zur grösstmöglichen Schonung sowie zu Wiederherstellungs- oder Ersatzmassnahmen bestehen (**Art. 71a Abs. 1 Bst. b EnG**).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

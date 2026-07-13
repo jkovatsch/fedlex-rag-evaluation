@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r4",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-25-C",
+  "level": "C",
+  "question": "was ist der unterschid zwischen strom abnahme pflicht und einspeise vergütung?",
+  "timestamp": "2026-04-08T13:40:00.890268+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 18471,
+  "input_tokens": 17701,
+  "output_tokens": 770,
+  "total_duration_s": 5.002,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.2559
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "distance": 0.258
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.27
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.2834
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.2934
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "distance": 0.2957
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.3025
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_1",
+      "distance": 0.3044
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_b",
+      "distance": 0.3071
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.3093
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) lassen sich die Unterschiede zwischen der Abnahmepflicht und dem Einspeisevergütungssystem wie folgt zusammenfassen:\n\n### 1. Abnahmepflicht (Art. 15 EnG)\n*   **Grundsatz:** Netzbetreiber sind verpflichtet, ihnen angebotene Elektrizität aus erneuerbaren Energien in ihrem Netzgebiet abzunehmen.\n*   **Vergütung:** Können sich Netzbetreiber und Produzent nicht einigen, erfolgt die Vergütung zu einem schweizweit harmonisierten Preis. Bei Elektrizität aus erneuerbaren Energien richtet sich dieser nach dem vierteljährlich gemittelten Marktpreis zum Zeitpunkt der Einspeisung (Art. 15 Abs. 1 und 1bis).\n*   **Anwendungsbereich:** Diese Pflicht gilt für Anlagen mit einer Leistung von höchstens 3 MW oder einer jährlichen Produktion von höchstens 5000 MWh (Art. 15 Abs. 2).\n*   **Ausschluss:** Diese Regelung ist nicht anwendbar, wenn der Produzent bereits am Einspeisevergütungssystem (Art. 19) teilnimmt oder Betriebskostenbeiträge (Art. 33a) erhält (Art. 15 Abs. 4).\n\n### 2. Einspeisevergütungssystem (Art. 19 ff. EnG)\n*   **Grundsatz:** Dies ist ein spezifisches Fördersystem für Betreiber von Neuanlagen (in Betrieb genommen nach dem 1. Januar 2013), die Elektrizität aus erneuerbaren Energien (Wasserkraft, Sonne, Wind, Geothermie, Biomasse) erzeugen (Art. 19).\n*   **Vergütung:** Die Vergütung erfolgt über eine **Direktvermarktung** (Art. 21). Der Betreiber verkauft die Elektrizität selbst am Markt. Die Einspeisevergütung setzt sich aus dem erzielten Markterlös und einer **Einspeiseprämie** zusammen. Die Prämie entspricht der Differenz zwischen dem (festgelegten) Vergütungssatz und dem Referenz-Marktpreis (Art. 21 Abs. 3 und 4).\n*   **Finanzierung:** Die Einspeiseprämien werden aus dem Netzzuschlagsfonds finanziert (Art. 35 Abs. 2 Bst. a).\n*   **Einschränkungen:** Die Teilnahme ist nur möglich, soweit die Mittel reichen (Art. 19 Abs. 2). Zudem gibt es für bestimmte Anlagetypen (z. B. kleine Photovoltaikanlagen unter 30 kW) Ausschlusskriterien (Art. 19 Abs. 4).\n\n### Zusammenfassender Vergleich\n*   **Rechtsnatur:** Die Abnahmepflicht nach Art. 15 ist eine allgemeine gesetzliche Verpflichtung für Netzbetreiber, Elektrizität zu Marktpreisen abzunehmen. Das Einspeisevergütungssystem ist ein **gefördertes Modell**, bei dem der Produzent zusätzlich zum Markterlös eine staatlich finanzierte Prämie erhält, um die Wirtschaftlichkeit der Anlage zu gewährleisten.\n*   **Preisbildung:** Während bei der Abnahmepflicht (Art. 15) der Marktpreis massgebend ist, basiert das Einspeisevergütungssystem auf einem Vergütungssatz, der sich an den Gestehungskosten von Referenzanlagen orientiert (Art. 22).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

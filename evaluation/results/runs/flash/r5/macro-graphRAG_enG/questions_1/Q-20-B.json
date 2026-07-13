@@ -1,0 +1,215 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-20-B",
+  "level": "B",
+  "question": "Unter welchen Voraussetzungen müssen die Kantone gemäß EnGArt. 45 Abs. 4 bei der Berechnung von Abständen eine durch Wärmedämmung oder Anlagen zur besseren Nutzung einheimischer erneuerbarer Energien verursachte Überschreitung von maximal 20 cm nicht mitzählen?",
+  "timestamp": "2026-04-08T19:12:40.732394+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.2857,
+  "precision_art": 0.1429,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_45\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 100799,
+  "input_tokens": 88631,
+  "output_tokens": 5585,
+  "total_duration_s": 128.2,
+  "total_tool_calls": 19,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_45"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "732.11",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2005/68",
+      "heading": "Kernenergieverordnung vom 10. Dezember 2004 (KEV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "Energieverordnung vom 1. November 2017 (EnV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/28",
+      "heading": "Energieverordnung vom 7. Dezember 1998 (EnV)",
+      "in_force": ""
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 45 Abs. 4 des Energiegesetzes (EnG) vom 30. September 2016 beachten die Kantone beim Erlass ihrer Vorschriften, dass bei beheizten Gebäuden, die mindestens den Minergie-Standard, den MuKEn-Standard (Mustervorschriften der Kantone im Energiebereich) oder einen vergleichbaren Baustandard erreichen, eine durch die Wärmedämmung oder durch Anlagen zur besseren Nutzung einheimischer erneuerbarer Energien verursachte Überschreitung der Gebäudehöhe, der Gebäudeabstände, der Grenz- und Gewässerabstände, der Strassen- oder Parkplatzabstände sowie der Baulinien um höchstens 20 cm bei deren Berechnung nicht mitgezählt wird.\", \"untersatz\": \"Die Anwendung dieser Privilegierung setzt voraus, dass (1) das Objekt ein beheiztes Gebäude ist, (2) ein hoher energetischer Standard (Minergie, MuKEn oder gleichwertig) eingehalten wird und (3) die Massüberschreitung kausal auf energetische Massnahmen (Wärmedämmung/erneuerbare Energien) zurückzuführen ist. Sofern die Überschreitung das quantitative Limit von 20 cm nicht übersteigt, müssen die Kantone dies in ihren bau- und energierechtlichen Berechnungen von Abständen und Höhen berücksichtigen.\", \"rechtsfolge\": \"Die rechtliche Konsequenz ist eine gesetzlich verankerte Nichtberücksichtigung (Privilegierung) baulicher Abweichungen: Die durch die genannten energetischen Massnahmen verursachten Überschreitungen (bis max. 20 cm) werden bei der Ermittlung der Gebäudehöhe, der diversen Abstände (Grenz-, Gewässer-, Strassen-, Parkplatz- und Gebäudeabstände) sowie der Baulinien rechnerisch ignoriert.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_45\", \"text\": \"Art. 45 Abs. 4 EnG regelt die Nichtzählung von bis zu 20 cm Überschreitung bei beheizten Gebäuden mit hohem Standard.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_45\", \"text\": \"Art. 45 Abs. 2 EnG verpflichtet die Kantone zur Berücksichtigung von Ortsbild-, Heimat- und Denkmalschutz.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 45 Abs. 4 EnG\", \"beschreibung\": \"Quantitative Schranke: Die Privilegierung ist auf maximal 20 cm beschränkt.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 45 Abs. 4 EnG\", \"beschreibung\": \"Qualitative Schranke: Gilt nur für beheizte Gebäude und bei Erreichen definierter Energiestandards (Minergie/MuKEn).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 45 Abs. 2 EnG\", \"beschreibung\": \"Interessenabwägung: Anliegen des Ortsbild-, Heimat- und Denkmalschutzes können die Anwendung im Einzelfall einschränken.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.66
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.59
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.65
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_45"
+      },
+      "cached": false,
+      "result_chars": 448,
+      "duration_s": 0.42
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.99
+    },
+    {
+      "tool": "get_drafts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 6072,
+      "duration_s": 0.48
+    },
+    {
+      "tool": "get_consultations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.75
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung"
+      },
+      "cached": false,
+      "result_chars": 474,
+      "duration_s": 1.5
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 0.58
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 388,
+      "output_tokens": 109,
+      "total_tokens": 907
+    },
+    "norm_finder": {
+      "input_tokens": 5381,
+      "output_tokens": 433,
+      "total_tokens": 6091
+    },
+    "rule_extractor": {
+      "input_tokens": 4191,
+      "output_tokens": 760,
+      "total_tokens": 5652
+    },
+    "context_agent": {
+      "input_tokens": 34883,
+      "output_tokens": 1009,
+      "total_tokens": 36529
+    },
+    "scope_agent": {
+      "input_tokens": 39066,
+      "output_tokens": 2361,
+      "total_tokens": 43632
+    },
+    "synthesizer": {
+      "input_tokens": 3382,
+      "output_tokens": 820,
+      "total_tokens": 5391
+    },
+    "evaluator": {
+      "input_tokens": 1340,
+      "output_tokens": 93,
+      "total_tokens": 2597
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-27-C",
+  "level": "C",
+  "question": "was passirt wenn man schon baut befor man die fördergelder genehmigt bekommt?",
+  "timestamp": "2026-04-08T10:19:19.044071+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_28\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 7837,
+  "input_tokens": 7652,
+  "output_tokens": 185,
+  "total_duration_s": 7.201,
+  "total_tool_calls": 4,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_28"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_28"
+    }
+  ],
+  "answer": "Artikel: Art. 28\neId: art_28\nBegründung: Dieser Artikel regelt den Baubeginn im Zusammenhang mit Investitionsbeiträgen. Gemäss Absatz 2 verliert man den Anspruch auf den Förderbeitrag, wenn man mit den Bauarbeiten beginnt, bevor eine Zusicherung des Bundesamts für Energie (BFE) oder eine ausdrückliche Bewilligung für einen vorzeitigen Baubeginn vorliegt.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Baubeginn",
+      "hits": 5
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_28",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_28",
+      "articles": [
+        "art_28"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_25",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

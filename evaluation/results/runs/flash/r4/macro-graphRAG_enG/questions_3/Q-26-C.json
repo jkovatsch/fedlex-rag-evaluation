@@ -1,0 +1,357 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-26-C",
+  "level": "C",
+  "question": "Können Mieter die bei einem Solarstrom-Zusammenschluss mitmachen später wieder zum normalen Stromanbieter zurückwechseln?",
+  "timestamp": "2026-04-08T19:48:31.421395+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.2353,
+  "precision_art": 0.0588,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_17\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 114684,
+  "input_tokens": 94300,
+  "output_tokens": 9718,
+  "total_duration_s": 166.3,
+  "total_tool_calls": 41,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "732.11",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2005/68",
+      "heading": "Kernenergieverordnung vom 10. Dezember 2004 (KEV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "Energieverordnung vom 1. November 2017 (EnV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/28",
+      "heading": "Energieverordnung vom 7. Dezember 1998 (EnV)",
+      "in_force": ""
+    },
+    {
+      "sr": "734.7",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "Stromversorgungsverordnung vom 14. März 2008 (StromVV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_18",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_14",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_15",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_16",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_6",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_13",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_18",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_73",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Die Teilnahme von Mietern an einem Zusammenschluss zum Eigenverbrauch (ZEV) richtet sich nach dem Energiegesetz (EnG) und der Energieverordnung (EnV). Gemäss Art. 17 Abs. 3 EnG können Mieter bei der Einführung eines ZEV wählen, ob sie daran teilnehmen oder weiterhin durch den lokalen Netzbetreiber in der Grundversorgung beliefert werden wollen. Ein nachträglicher Rücktritt aus einem bestehenden ZEV ist für Endverbraucher ohne Netzzugang (Haushalte) gemäss Art. 17 Abs. 3 Satz 2 EnG i.V.m. Art. 16 Abs. 5 lit. b EnV nur bei einer Pflichtverletzung des Vermieters zulässig. Endverbraucher mit Netzzugang (Grossverbraucher gemäss Art. 13 StromVG) können die Teilnahme hingegen zur Ausübung ihres Netzzugangs beenden (Art. 16 Abs. 5 lit. a EnV).\", \"untersatz\": \"Im vorliegenden Fall ist zu prüfen, ob die Mieter Haushalte (feste Endverbraucher) oder Grossverbraucher sind. Gewöhnliche Wohnungsmieter verfügen in der Regel nicht über einen freien Netzzugang, da ihr Verbrauch unter 100 MWh pro Jahr liegt. Für diese Gruppe ist ein Wechsel zurück zum normalen Stromanbieter nach dem initialen Entscheid gegen die Grundversorgung nur möglich, wenn der Grundeigentümer seine Pflichten gemäss Art. 16 EnV verletzt. Eine solche Pflichtverletzung liegt insbesondere vor, wenn die angemessene Versorgung nicht gewährleistet ist, die Abrechnung nicht korrekt erfolgt oder die Preisobergrenzen (Solarstrom darf nicht teurer sein als das externe Standardprodukt) missachtet werden. Grossverbraucher können hingegen jederzeit unter Einhaltung der Fristen austreten.\", \"rechtsfolge\": \"Ein späterer Wechsel zurück zum normalen Stromanbieter ist für Haushaltsmieter nicht voraussetzungslos möglich. Er erfordert eine nachweisbare Pflichtverletzung des Vermieters sowie eine schriftliche, begründete Kündigung unter Einhaltung einer Frist von drei Monaten. Ohne Pflichtverletzung bleiben die Mieter an den ZEV gebunden. Grossverbraucher können unter Einhaltung derselben Frist ohne Angabe einer Pflichtverletzung zum freien Markt wechseln.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_17\", \"text\": \"Regelt das Wahlrecht bei Einführung und die Einschränkung des nachträglichen Wechsels für den ZEV.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/763\", \"eid\": \"art_16\", \"text\": \"Präzisiert die Bedingungen für die Beendigung der Teilnahme und die Pflichten des Vermieters.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2007/418\", \"eid\": \"art_13\", \"text\": \"Definiert den Anspruch auf Netzzugang (Grossverbraucher).\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/763\", \"eid\": \"art_18\", \"text\": \"Regelt die Fristen für die Aufnahme in die Grundversorgung durch den Netzbetreiber.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 17 Abs. 3 EnG\", \"beschreibung\": \"Wahlrecht besteht primär nur zum Zeitpunkt der Einführung des ZEV.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 16 Abs. 6 EnV\", \"beschreibung\": \"Kündigung muss schriftlich, begründet und mit einer Frist von drei Monaten erfolgen.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 15 Abs. 1 EnV\", \"beschreibung\": \"Die Eigenproduktion muss mindestens 10 % der Anschlussleistung des ZEV betragen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.5
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung"
+      },
+      "cached": false,
+      "result_chars": 474,
+      "duration_s": 1.56
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 0.57
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsgesetz"
+      },
+      "cached": false,
+      "result_chars": 201,
+      "duration_s": 1.4
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsverordnung"
+      },
+      "cached": false,
+      "result_chars": 167,
+      "duration_s": 1.68
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 803,
+      "duration_s": 0.79
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2008/226"
+      },
+      "cached": false,
+      "result_chars": 761,
+      "duration_s": 0.57
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": true,
+      "result_chars": 751,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.5
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.41
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_17"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.13
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_18"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.13
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763/art_14"
+      },
+      "cached": false,
+      "result_chars": 298,
+      "duration_s": 0.35
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763/art_15"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763/art_16"
+      },
+      "cached": false,
+      "result_chars": 447,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_drafts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 6072,
+      "duration_s": 0.49
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 355,
+      "output_tokens": 210,
+      "total_tokens": 1040
+    },
+    "norm_finder": {
+      "input_tokens": 10828,
+      "output_tokens": 1669,
+      "total_tokens": 13111
+    },
+    "rule_extractor": {
+      "input_tokens": 12988,
+      "output_tokens": 1934,
+      "total_tokens": 17848
+    },
+    "context_agent": {
+      "input_tokens": 36227,
+      "output_tokens": 1462,
+      "total_tokens": 39078
+    },
+    "scope_agent": {
+      "input_tokens": 28295,
+      "output_tokens": 3289,
+      "total_tokens": 34262
+    },
+    "synthesizer": {
+      "input_tokens": 4110,
+      "output_tokens": 1011,
+      "total_tokens": 6274
+    },
+    "evaluator": {
+      "input_tokens": 1497,
+      "output_tokens": 143,
+      "total_tokens": 3071
+    }
+  }
+}

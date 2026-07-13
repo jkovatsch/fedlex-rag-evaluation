@@ -1,0 +1,210 @@
+{
+  "run_id": "macro-graphRAG_cross_law_lite_r5",
+  "experiment": "EXP3",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions.json",
+  "question_id": "D2",
+  "level": "D",
+  "question": "Darf der Netzbetreiber die Kosten für diesen Solarstrom über die Grundversorgungstarife an die Grossbäckerei weiterverrechnen, wenn diese einen jährlichen Stromverbrauch von 150 MWh hat?",
+  "timestamp": "2026-04-08T16:15:41.413822+00:00",
+  "hit": 0,
+  "candidate_match": 1,
+  "norm_distance": 4,
+  "recall": 0.25,
+  "precision_law": 1.0,
+  "precision_art": 0.5,
+  "matched_norms": "[{\"sr\": \"734.7\", \"eid\": \"art_6\"}]",
+  "expected_norms_count": 4,
+  "total_tokens": 73410,
+  "input_tokens": 68883,
+  "output_tokens": 4527,
+  "total_duration_s": 94.0,
+  "total_tool_calls": 24,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_6"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_4"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_4"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "734.7",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_6",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 6 Abs. 1 StromVG sind Netzbetreiber verpflichtet, feste Endverbraucher in ihrem Netzgebiet mit Elektrizität zu versorgen. Als feste Endverbraucher gelten gemäss Art. 6 Abs. 2 StromVG Endverbraucher mit einem Jahresverbrauch von weniger als 100 MWh pro Verbrauchsstätte.\", \"untersatz\": \"Die Grossbäckerei weist einen jährlichen Stromverbrauch von 150 MWh auf. Dieser Wert überschreitet die in Art. 6 Abs. 2 StromVG festgelegte gesetzliche Schwelle von 100 MWh pro Jahr. Somit gilt die Grossbäckerei nicht als fester Endverbraucher im Sinne des Stromversorgungsgesetzes und unterliegt nicht der Grundversorgung.\", \"rechtsfolge\": \"Da die Grossbäckerei nicht zur Grundversorgung gehört, darf der Netzbetreiber Kosten für Solarstrom nicht über die regulierten Grundversorgungstarife an diese weiterverrechnen. Die Grossbäckerei hat gemäss Art. 13 StromVG Anspruch auf Netzzugang und muss ihren Strombedarf eigenständig am Markt beschaffen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2007/418\", \"eid\": \"art_6\", \"text\": \"Definition des festen Endverbrauchers (Grenzwert 100 MWh) und Grundversorgungspflicht.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 6 Abs. 2 StromVG\", \"beschreibung\": \"Die Grundversorgungspflicht endet bei einem Jahresverbrauch von 100 MWh oder mehr pro Verbrauchsstätte.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 13 StromVG\", \"beschreibung\": \"Endverbraucher mit einem Verbrauch von 100 MWh oder mehr pro Jahr sind freie Endverbraucher mit Anspruch auf Netzzugang.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.68
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2008/226/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.82
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "StromVG"
+      },
+      "cached": false,
+      "result_chars": 201,
+      "duration_s": 1.48
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 803,
+      "duration_s": 0.59
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.71
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/art_6"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/art_13"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.35
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.61
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.42
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 372,
+      "output_tokens": 284,
+      "total_tokens": 656
+    },
+    "norm_finder": {
+      "input_tokens": 3154,
+      "output_tokens": 369,
+      "total_tokens": 3523
+    },
+    "rule_extractor": {
+      "input_tokens": 12648,
+      "output_tokens": 1165,
+      "total_tokens": 13813
+    },
+    "context_agent": {
+      "input_tokens": 30926,
+      "output_tokens": 941,
+      "total_tokens": 31867
+    },
+    "scope_agent": {
+      "input_tokens": 18352,
+      "output_tokens": 1184,
+      "total_tokens": 19536
+    },
+    "synthesizer": {
+      "input_tokens": 2436,
+      "output_tokens": 491,
+      "total_tokens": 2927
+    },
+    "evaluator": {
+      "input_tokens": 995,
+      "output_tokens": 93,
+      "total_tokens": 1088
+    }
+  }
+}

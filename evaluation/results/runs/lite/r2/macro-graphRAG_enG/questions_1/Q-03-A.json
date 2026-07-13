@@ -1,0 +1,149 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r2",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-03-A",
+  "level": "A",
+  "question": "Wie hoch soll die Nettoproduktion von Elektrizität aus Wasserkraft im Jahr 2050 gemäß Art. 2 Abs. 2 mindestens betragen?",
+  "timestamp": "2026-04-08T11:18:18.422201+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.25,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_2\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 40270,
+  "input_tokens": 37423,
+  "output_tokens": 2847,
+  "total_duration_s": 63.4,
+  "total_tool_calls": 8,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_2"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_2",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 2 Abs. 2 des Energiegesetzes vom 30. September 2016 (EnG) ist ein Ausbau anzustreben, mit dem die durchschnittliche inländische Produktion von Elektrizität aus Wasserkraft im Jahr 2035 mindestens 37 400 GWh beträgt. Bei Pumpspeicherkraftwerken wird dabei nur die Produktion aufgrund natürlicher Zuflüsse berücksichtigt.\", \"untersatz\": \"Die Rechtsfrage zielt auf den Zielwert für die Nettoproduktion aus Wasserkraft im Jahr 2050 ab. Eine Prüfung des Tatbestandsmerkmals des Zielzeitpunkts ergibt, dass Art. 2 Abs. 2 EnG den Richtwert explizit für das Jahr 2035 festlegt. Für das Jahr 2050 enthält die Norm keine gesetzliche Zielvorgabe.\", \"rechtsfolge\": \"Es existiert für das Jahr 2050 kein in Art. 2 Abs. 2 EnG festgelegter Zielwert für die Nettoproduktion von Elektrizität aus Wasserkraft. Der gesetzliche Richtwert beschränkt sich auf den Zeithorizont 2035.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_2\", \"text\": \"Art. 2 Abs. 2 EnG: Zielwerte für die Produktion aus Wasserkraft bis 2035.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 2 Abs. 2 EnG\", \"beschreibung\": \"Die Produktion von Pumpspeicherkraftwerken wird nur berücksichtigt, sofern sie auf natürlichen Zuflüssen beruht.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 2 Abs. 2 EnG\", \"beschreibung\": \"Gesetzliche Zielsetzung ist zeitlich auf das Jahr 2035 limitiert; keine Vorgabe für 2050.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.39
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.42
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.55
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_2"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.36
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.44
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 363,
+      "output_tokens": 147,
+      "total_tokens": 510
+    },
+    "norm_finder": {
+      "input_tokens": 6468,
+      "output_tokens": 389,
+      "total_tokens": 6857
+    },
+    "rule_extractor": {
+      "input_tokens": 3661,
+      "output_tokens": 474,
+      "total_tokens": 4135
+    },
+    "context_agent": {
+      "input_tokens": 18427,
+      "output_tokens": 464,
+      "total_tokens": 18891
+    },
+    "scope_agent": {
+      "input_tokens": 5626,
+      "output_tokens": 762,
+      "total_tokens": 6388
+    },
+    "synthesizer": {
+      "input_tokens": 1865,
+      "output_tokens": 518,
+      "total_tokens": 2383
+    },
+    "evaluator": {
+      "input_tokens": 1013,
+      "output_tokens": 93,
+      "total_tokens": 1106
+    }
+  }
+}

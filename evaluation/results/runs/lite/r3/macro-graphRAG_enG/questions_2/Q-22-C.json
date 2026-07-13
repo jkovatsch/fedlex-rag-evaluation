@@ -1,0 +1,334 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r3",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-22-C",
+  "level": "C",
+  "question": "Angenommen, ein Windkraftprojekt ist von nationalem Interesse. Wie ist dieses Interesse gegenüber anderen nationalen, kantonalen, regionalen oder lokalen Interessen in der Interessenabwägung zu gewichten?",
+  "timestamp": "2026-04-08T17:31:35.798567+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.1667,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 141742,
+  "input_tokens": 133021,
+  "output_tokens": 8721,
+  "total_duration_s": 167.1,
+  "total_tool_calls": 31,
+  "loops": 2,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1966/1646_1703_1688",
+      "heading": "Vollziehungsverordnung vom 27. Dezember 1966 zum Bundesgesetz über den Natur- und Heimatschutz",
+      "in_force": ""
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 12 Abs. 3 des Energiegesetzes (EnG) vom 30. September 2016 (SR 730.0) gilt das nationale Interesse an der Erstellung von Anlagen zur Nutzung erneuerbarer Energien von nationaler Bedeutung als gleichrangig mit anderen nationalen Interessen, insbesondere dem Natur- und Heimatschutz. Zudem darf bei der Interessenabwägung gemäss Art. 12 Abs. 3 Satz 2 EnG bei Inventarobjekten nach Art. 5 des Natur- und Heimatschutzgesetzes ein Abweichen von der ungeschmälerten Erhaltung in Erwägung gezogen werden.\", \"untersatz\": \"Die Subsumtion erfolgt in drei Schritten: Erstens muss das Windkraftprojekt als Anlage von nationaler Bedeutung gemäss der vom Bundesrat festgelegten erforderlichen Grösse und Bedeutung qualifiziert sein (Art. 12 Abs. 2 und 4 EnG). Zweitens ist bei der behördlichen Bewilligung die gesetzlich normierte Gleichrangigkeit des Energieinteresses gegenüber anderen nationalen Interessen (z. B. Natur- und Heimatschutz) zwingend zu berücksichtigen. Drittens sind bei Eingriffen in geschützte Objekte die spezifischen Abwägungskriterien anzuwenden, wobei das nationale Interesse an der Energiegewinnung heute ein hohes Gewicht in der Abwägung erfährt.\", \"rechtsfolge\": \"Bei Vorliegen der gesetzlichen Voraussetzungen (nationale Bedeutung und Einhaltung der Ausschlusskriterien) ist das Interesse an der Windkraftnutzung als gleichrangig gegenüber anderen nationalen Interessen zu behandeln. Die Behörde ist befugt, bei einer Kollision mit Schutzinteressen eine Abwägung vorzunehmen, die unter Umständen auch Eingriffe in Inventarobjekte zulässt.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_12\", \"text\": \"Bestimmungen zur Gewichtung von Anlagen zur Nutzung erneuerbarer Energien von nationaler Bedeutung.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 12 Abs. 2 EnG\", \"beschreibung\": \"Ausschluss von Anlagen in Biotopen von nationaler Bedeutung sowie in Wasser- und Zugvogelreservaten.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 12 Abs. 4 EnG\", \"beschreibung\": \"Anforderungen an Grösse und Bedeutung für die Privilegierung.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.79
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 2.03
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 3.95
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.66
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.95
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.39
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_12"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.18
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 17.45
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 3.44
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Natur- und Heimatschutzgesetz NHG SR 451"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 4.53
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Natur- und Heimatschutzgesetz"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 3.28
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Natur- und Heimatschutzgesetz SR 451"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.79
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Natur- und Heimatschutzgesetz"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "451.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.31
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Bundesgesetz über den Natur- und Heimatschutz"
+      },
+      "cached": false,
+      "result_chars": 217,
+      "duration_s": 2.19
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "explore_triples",
+      "arguments": {
+        "uri": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
+      },
+      "cached": false,
+      "result_chars": 8827,
+      "duration_s": 0.23
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_12"
+      },
+      "cached": true,
+      "result_chars": 262,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.44
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/art_6"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.14
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 964,
+      "output_tokens": 472,
+      "total_tokens": 1436
+    },
+    "norm_finder": {
+      "input_tokens": 27322,
+      "output_tokens": 1552,
+      "total_tokens": 28874
+    },
+    "rule_extractor": {
+      "input_tokens": 11671,
+      "output_tokens": 1799,
+      "total_tokens": 13470
+    },
+    "context_agent": {
+      "input_tokens": 76152,
+      "output_tokens": 1937,
+      "total_tokens": 78089
+    },
+    "scope_agent": {
+      "input_tokens": 9464,
+      "output_tokens": 1421,
+      "total_tokens": 10885
+    },
+    "synthesizer": {
+      "input_tokens": 5298,
+      "output_tokens": 1148,
+      "total_tokens": 6446
+    },
+    "evaluator": {
+      "input_tokens": 2150,
+      "output_tokens": 392,
+      "total_tokens": 2542
+    }
+  }
+}

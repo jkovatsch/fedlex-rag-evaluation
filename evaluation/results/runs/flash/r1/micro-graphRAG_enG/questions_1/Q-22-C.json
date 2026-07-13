@@ -1,0 +1,65 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-22-C",
+  "level": "C",
+  "question": "Angenommen, ein Windkraftprojekt ist von nationalem Interesse gemäß Art. 12 Abs. 2. Wie ist das nationale Interesse an der Realisierung dieses Vorhabens gegenüber anderen nationalen, kantonalen, regionalen oder lokalen Interessen in der Interessenabwägung zu gewichten (Art. 12 Abs. 3)?",
+  "timestamp": "2026-04-08T02:52:52.760350+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 85123,
+  "input_tokens": 84924,
+  "output_tokens": 199,
+  "total_duration_s": 9.649,
+  "total_tool_calls": 4,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "answer": "Artikel: Art. 12\neId: art_12\nBegründung: Gemäss Art. 12 Abs. 3 EnG ist das nationale Interesse an der Realisierung von Vorhaben, die unter Absatz 2 fallen (wie Windkraftanlagen ab einer bestimmten Grösse), bei der Interessenabwägung als gleichrangig mit anderen nationalen Interessen zu betrachten. Gegenüber entgegenstehenden Interessen von kantonaler, regionaler oder lokaler Bedeutung geht das nationale Interesse an der Realisierung des Vorhabens vor.",
+  "tool_log": [
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_12",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_12",
+      "articles": [
+        "art_12"
+      ]
+    },
+    {
+      "tool": "get_section_articles",
+      "section_eid": "chap_2/sec_4",
+      "articles": []
+    },
+    {
+      "tool": "get_document_structure",
+      "total_nodes": 780
+    }
+  ],
+  "usage_by_agent": {}
+}

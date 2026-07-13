@@ -1,0 +1,197 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-15-B",
+  "level": "B",
+  "question": "Was muss ein Stromversorger bezüglich Transparenz und Buchführung gegenüber seinen Kunden einhalten?",
+  "timestamp": "2026-04-09T05:02:09.065053+00:00",
+  "hit": 0,
+  "candidate_match": 1,
+  "norm_distance": 1,
+  "recall": 0.0,
+  "precision_law": 0.0,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 86686,
+  "input_tokens": 81459,
+  "output_tokens": 5227,
+  "total_duration_s": 95.2,
+  "total_tool_calls": 18,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_9"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "734.7",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "Stromversorgungsverordnung vom 14. März 2008 (StromVV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_11",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_12",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_13",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_8",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_9",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 11 Abs. 1 StromVG (SR 734.7) sind Netzbetreiber verpflichtet, eine Jahresrechnung sowie eine Kostenrechnung pro Netz zu erstellen und von übrigen Tätigkeitsbereichen zu entflechten. Art. 12 Abs. 1 und 2 StromVG verpflichtet Netzbetreiber zur Veröffentlichung von Tarifen, Jahresrechnungen und technischen Anforderungen sowie zur transparenten Rechnungsstellung gegenüber Endverbrauchern. Ergänzend legt Art. 8 StromVV (SR 734.71) die Anforderungen an diskriminierungsfreie Informationsprozesse und Messdatenbereitstellung fest.\", \"untersatz\": \"Stromversorger, die als Netzbetreiber fungieren, unterliegen einer doppelten Pflicht: Erstens der buchhalterischen Entflechtung und Vorlage der Kostenrechnung bei der ElCom. Zweitens müssen sie gegenüber Endverbrauchern Transparenz durch offene Tarifausweise und eine getrennte Rechnungsstellung von Netznutzung und Energielieferung sicherstellen. Prozesse im Messwesen müssen diskriminierungsfrei gestaltet sein, wobei der Netzbetreiber für die korrekte Trennung der Kostenpositionen (Abgaben, Zuschläge, Netznutzung) auf der Rechnung verantwortlich ist.\", \"rechtsfolge\": \"Die Netzbetreiber haben die Pflicht zur ordnungsgemässen Buchführung, zur jährlichen Berichterstattung an die ElCom sowie zur umfassenden Transparenz gegenüber den Endverbrauchern durch detaillierte und diskriminierungsfreie Rechnungsstellung und Informationsbereitstellung.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2007/418\", \"eid\": \"art_11\", \"text\": \"Pflicht zur Erstellung einer Jahres- und Kostenrechnung sowie Entflechtung.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2007/418\", \"eid\": \"art_12\", \"text\": \"Transparenzpflichten gegenüber Endverbrauchern und Rechnungsausweise.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2008/226\", \"eid\": \"art_8\", \"text\": \"Anforderungen an Messwesen und Informationsprozesse.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 4 Abs. 1 lit. c StromVG\", \"beschreibung\": \"Einschränkung des Endverbraucherbegriffs (Eigenbedarf von Kraftwerken und Speicherpumpen sind ausgenommen).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 12 Abs. 3 StromVG\", \"beschreibung\": \"Verbot der Kostenberechnung bei Lieferantenwechsel zum vertraglich vorgesehenen Kündigungstermin.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsgesetz"
+      },
+      "cached": false,
+      "result_chars": 201,
+      "duration_s": 1.47
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsverordnung"
+      },
+      "cached": false,
+      "result_chars": 167,
+      "duration_s": 1.35
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 803,
+      "duration_s": 0.51
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2008/226"
+      },
+      "cached": false,
+      "result_chars": 761,
+      "duration_s": 0.57
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.37
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2008/226"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.43
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.16
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2008/226"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 348,
+      "output_tokens": 186,
+      "total_tokens": 534
+    },
+    "norm_finder": {
+      "input_tokens": 5371,
+      "output_tokens": 553,
+      "total_tokens": 5924
+    },
+    "rule_extractor": {
+      "input_tokens": 4906,
+      "output_tokens": 1384,
+      "total_tokens": 6290
+    },
+    "context_agent": {
+      "input_tokens": 58489,
+      "output_tokens": 850,
+      "total_tokens": 59339
+    },
+    "scope_agent": {
+      "input_tokens": 8331,
+      "output_tokens": 1450,
+      "total_tokens": 9781
+    },
+    "synthesizer": {
+      "input_tokens": 2823,
+      "output_tokens": 711,
+      "total_tokens": 3534
+    },
+    "evaluator": {
+      "input_tokens": 1191,
+      "output_tokens": 93,
+      "total_tokens": 1284
+    }
+  }
+}

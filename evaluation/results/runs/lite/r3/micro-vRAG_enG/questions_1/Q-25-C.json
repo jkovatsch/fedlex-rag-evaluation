@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r3",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-25-C",
+  "level": "C",
+  "question": "Erläutern Sie den Unterschied zwischen der Abnahme- und Vergütungspflicht und der Teilnahme am Einspeisevergütungssystem in Bezug auf die Art der Vergütung.",
+  "timestamp": "2026-04-08T13:29:12.674419+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 13640,
+  "input_tokens": 12987,
+  "output_tokens": 653,
+  "total_duration_s": 4.528,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "distance": 0.2459
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.2492
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.2645
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "distance": 0.2672
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.2752
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.3028
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_b",
+      "distance": 0.3035
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_20",
+      "distance": 0.306
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.3071
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_e",
+      "distance": 0.3161
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) ergeben sich folgende Unterschiede in der Art der Vergütung zwischen der allgemeinen Abnahme- und Vergütungspflicht und dem Einspeisevergütungssystem:\n\n### 1. Abnahme- und Vergütungspflicht (Art. 15 EnG)\nDiese Pflicht gilt für Netzbetreiber gegenüber Produzenten von Elektrizität aus erneuerbaren Energien (bis 3 MW oder max. 5000 MWh/Jahr Produktion abzüglich Eigenverbrauch), sofern diese nicht am Einspeisevergütungssystem teilnehmen.\n\n*   **Art der Vergütung:** Die Vergütung richtet sich nach dem **vierteljährlich gemittelten Marktpreis** zum Zeitpunkt der Einspeisung (Art. 15 Abs. 1bis).\n*   **Besonderheit für kleine Anlagen:** Für Anlagen mit einer Leistung von weniger als 150 kW legt der Bundesrat **Minimalvergütungen** fest, die sich an der Amortisation von Referenzanlagen über ihre Lebensdauer orientieren (Art. 15 Abs. 1bis).\n\n### 2. Einspeisevergütungssystem (Art. 19 ff. EnG)\nDieses System ist ein spezifisches Förderinstrument für Neuanlagen (nach dem 1. Januar 2013 in Betrieb genommen), sofern die Mittel reichen und die Anlage bestimmte Kriterien erfüllt.\n\n*   **Art der Vergütung (Direktvermarktung):** Grundsätzlich verkaufen die Betreiber ihre Elektrizität selbst am Markt (Art. 21 Abs. 1). Die Vergütung setzt sich aus zwei Komponenten zusammen (Art. 21 Abs. 3):\n    1.  Dem am Markt erzielten Erlös (bzw. dem Referenz-Marktpreis bei kleinen Anlagen).\n    2.  Einer **Einspeiseprämie**, die sich aus der Differenz zwischen dem festgelegten Vergütungssatz und dem Referenz-Marktpreis ergibt (Art. 21 Abs. 4).\n*   **Vergütungssatz:** Dieser orientiert sich an den Gestehungskosten von Referenzanlagen (Art. 22 Abs. 1). Er bleibt während der gesamten Vergütungsdauer gleich (Art. 22 Abs. 2).\n*   **Marktpreis-Risiko:** Übersteigt der Referenz-Marktpreis den Vergütungssatz, so steht der übersteigende Teil dem Netzzuschlagsfonds zu (Art. 21 Abs. 5).\n\n**Zusammenfassend:** Während bei der allgemeinen Abnahme- und Vergütungspflicht der Marktpreis (bzw. eine Minimalvergütung für kleine Anlagen) die Basis bildet, basiert das Einspeisevergütungssystem auf einem festgelegten Vergütungssatz, der durch eine Einspeiseprämie (Differenz zum Marktpreis) sichergestellt wird, um die Gestehungskosten der Referenzanlagen zu decken.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

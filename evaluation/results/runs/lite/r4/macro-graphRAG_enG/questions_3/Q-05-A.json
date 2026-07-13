@@ -1,0 +1,183 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-05-A",
+  "level": "A",
+  "question": "Wann darf man den selbst produzierten Strom selber brauchen statt ins Netz einzuspeisen?",
+  "timestamp": "2026-04-08T23:04:03.904106+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6,
+  "precision_art": 0.2,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_16\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 63923,
+  "input_tokens": 59573,
+  "output_tokens": 4350,
+  "total_duration_s": 81.9,
+  "total_tool_calls": 14,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_16"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 16 Abs. 1 Energiegesetz (EnG) kann der Anlagenbetreiber oder die Anlagenbetreiberin die in der eigenen Anlage produzierte Energie am Ort der Produktion selber verbrauchen oder an Endverbraucherinnen und Endverbraucher am Ort der Produktion veräussern. Nach Art. 17 Abs. 1 EnG können sich mehrere Grundeigentümerinnen und Grundeigentümer oder Endverbraucherinnen und Endverbraucher am Ort der Produktion zum gemeinsamen Eigenverbrauch zusammenschliessen.\", \"untersatz\": \"Der Anlagenbetreiber darf den produzierten Strom selbst verbrauchen, sofern dieser Verbrauch am Ort der Produktion erfolgt. Handelt es sich um mehrere Parteien (z.B. in Gebäuden mit mehreren Nutzern), ist ein Zusammenschluss zum Eigenverbrauch (ZEV) gemäss Art. 17 EnG möglich, sofern die Beteiligten eine entsprechende Vereinbarung treffen. Dieses Recht besteht unabhängig von der Inanspruchnahme von Förderinstrumenten. Einschränkungen bestehen insofern, als Mieter oder Pächter gemäss Art. 17 Abs. 3 EnG das Recht haben, sich gegen den ZEV und für die Grundversorgung durch den Netzbetreiber zu entscheiden.\", \"rechtsfolge\": \"Die produzierte Energie darf vom Anlagenbetreiber selbst genutzt oder innerhalb des Zusammenschlusses (ZEV) am Ort der Produktion veräussert werden, ohne für diese Mengen das öffentliche Netz in Anspruch nehmen zu müssen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_16\", \"text\": \"Eigenverbrauch durch den Anlagenbetreiber am Ort der Produktion.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_17\", \"text\": \"Zusammenschluss zum Eigenverbrauch (ZEV) für Grundeigentümer und Endverbraucher.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 16 Abs. 1 EnG\", \"beschreibung\": \"Örtliche Bindung: Verbrauch oder Veräusserung nur am Ort der Produktion zulässig.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 17 Abs. 3 EnG\", \"beschreibung\": \"Wahlrecht der Mieter und Pächter: Recht auf Verbleib in der Grundversorgung durch den Netzbetreiber trotz ZEV.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 17 Abs. 4 EnG\", \"beschreibung\": \"Kostenüberwälzungsverbot: Kosten der Einführung eines ZEV dürfen nicht auf Mieter oder Pächter überwälzt werden.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 1.7
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.43
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.32
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_16"
+      },
+      "cached": false,
+      "result_chars": 407,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_17"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.55
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 346,
+      "output_tokens": 215,
+      "total_tokens": 561
+    },
+    "norm_finder": {
+      "input_tokens": 8065,
+      "output_tokens": 536,
+      "total_tokens": 8601
+    },
+    "rule_extractor": {
+      "input_tokens": 8169,
+      "output_tokens": 925,
+      "total_tokens": 9094
+    },
+    "context_agent": {
+      "input_tokens": 31501,
+      "output_tokens": 682,
+      "total_tokens": 32183
+    },
+    "scope_agent": {
+      "input_tokens": 7851,
+      "output_tokens": 1198,
+      "total_tokens": 9049
+    },
+    "synthesizer": {
+      "input_tokens": 2462,
+      "output_tokens": 701,
+      "total_tokens": 3163
+    },
+    "evaluator": {
+      "input_tokens": 1179,
+      "output_tokens": 93,
+      "total_tokens": 1272
+    }
+  }
+}

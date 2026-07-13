@@ -1,0 +1,233 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r1",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-30-C",
+  "level": "C",
+  "question": "wann muss man bei einem neubau keine solaranlage aufs dach machen obwol man eigentlich müsste?",
+  "timestamp": "2026-04-08T12:11:22.248144+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.7143,
+  "precision_art": 0.2857,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_45_a\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 147609,
+  "input_tokens": 129698,
+  "output_tokens": 8032,
+  "total_duration_s": 193.7,
+  "total_tool_calls": 30,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_45_a"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45_a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_75b",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 45a Abs. 1 EnG (SR 730.0) besteht für neue Gebäude mit einer anrechenbaren Gebäudefläche von mehr als 300 m2 grundsätzlich die Pflicht, eine Solaranlage (Photovoltaik oder Solarthermie) auf dem Dach oder an der Fassade zu installieren. Diese Pflicht entfällt jedoch unter den Voraussetzungen von Art. 45a Abs. 2 EnG (Widerspruch zu anderen Vorschriften, technische Unmöglichkeit oder wirtschaftliche Unverhältnismässigkeit) sowie unter Berücksichtigung der kantonalen Ausnahmeregelungen gemäss Art. 45a Abs. 4 EnG und der zeitlichen Geltung nach Art. 75b EnG.\", \"untersatz\": \"Die Pflicht zur Erstellung einer Solaranlage entfällt im konkreten Fall, wenn: (1) Die anrechenbare Gebäudefläche 300 m2 oder weniger beträgt (Art. 45a Abs. 1). (2) Die Installation gegen andere öffentlich-rechtliche Vorschriften wie den Denkmal-, Natur- oder Heimatschutz verstösst (Art. 45a Abs. 2 Bst. a). (3) Eine Installation technisch unmöglich ist, etwa aufgrund mangelnder Statik oder extremer Verschattung (Art. 45a Abs. 2 Bst. b). (4) Die Investitionskosten in einem wirtschaftlich unverhältnismässigen Verhältnis zum Nutzen stehen (Art. 45a Abs. 2 Bst. c). (5) Der Kanton bereits vor dem 1. Januar 2023 eigene Anforderungen zur Eigenstromerzeugung (z.B. MuKEn 2014) eingeführt hat, in welchem Fall die kantonalen Bestimmungen anstelle des Bundesrechts treten (Art. 45a Abs. 4). (6) Das Baugesuch bereits vor dem 1. Januar 2023 eingereicht wurde (Art. 75b).\", \"rechtsfolge\": \"Sofern einer der genannten Tatbestände (Flächenschwelle, technische/rechtliche Hürden, wirtschaftliche Unzumutbarkeit oder Vorrang kantonalen Rechts) erfüllt ist, besteht keine rechtliche Verpflichtung zur Installation einer Solaranlage auf dem Neubau.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_45a\", \"text\": \"Pflicht zur Nutzung der Sonnenenergie bei neuen Gebäuden ab 300 m2 und Ausnahmegründe.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_75b\", \"text\": \"Übergangsbestimmung: Pflicht gilt nicht für Baugesuche, die vor dem 1. Januar 2023 eingereicht wurden.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 45a Abs. 4 EnG\", \"beschreibung\": \"Kantonsvorbehalt: Kantone mit eigenen, gleichwertigen Regelungen (MuKEn) sind von der direkten Bundespflicht befreit.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 45a EnG (Befristung)\", \"beschreibung\": \"Die Bestimmung wurde als dringliches Bundesgesetz eingeführt und ist gemäss Fussnote vorerst bis zum 31. Dezember 2025 befristet.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 45a Abs. 1 Satz 2 EnG\", \"beschreibung\": \"Die Kantone können die Flächenschwelle von 300 m2 eigenständig herabsetzen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 2.59
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.52
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 3.0
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 20563,
+      "duration_s": 0.19
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 0.72
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 25382,
+      "duration_s": 0.2
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_45a"
+      },
+      "cached": false,
+      "result_chars": 748,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_45a"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 14.3
+    },
+    {
+      "tool": "get_oc_details",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2022/543"
+      },
+      "cached": false,
+      "result_chars": 303,
+      "duration_s": 0.32
+    },
+    {
+      "tool": "get_oc_details",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2024/679"
+      },
+      "cached": false,
+      "result_chars": 303,
+      "duration_s": 0.31
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.54
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 348,
+      "output_tokens": 153,
+      "total_tokens": 966
+    },
+    "norm_finder": {
+      "input_tokens": 40663,
+      "output_tokens": 973,
+      "total_tokens": 43110
+    },
+    "rule_extractor": {
+      "input_tokens": 47580,
+      "output_tokens": 2586,
+      "total_tokens": 52665
+    },
+    "context_agent": {
+      "input_tokens": 21115,
+      "output_tokens": 990,
+      "total_tokens": 23151
+    },
+    "scope_agent": {
+      "input_tokens": 14771,
+      "output_tokens": 2302,
+      "total_tokens": 19831
+    },
+    "synthesizer": {
+      "input_tokens": 3806,
+      "output_tokens": 935,
+      "total_tokens": 5714
+    },
+    "evaluator": {
+      "input_tokens": 1415,
+      "output_tokens": 93,
+      "total_tokens": 2172
+    }
+  }
+}

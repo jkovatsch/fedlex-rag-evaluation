@@ -1,0 +1,262 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-25-C",
+  "level": "C",
+  "question": "Erläutern Sie den Unterschied zwischen der Abnahme- und Vergütungspflicht und der Teilnahme am Einspeisevergütungssystem in Bezug auf die Art der Vergütung.",
+  "timestamp": "2026-04-08T21:23:54.330628+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6667,
+  "precision_art": 0.1667,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 131775,
+  "input_tokens": 121277,
+  "output_tokens": 10498,
+  "total_duration_s": 152.4,
+  "total_tool_calls": 28,
+  "loops": 2,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Die allgemeine Abnahme- und Vergütungspflicht ergibt sich aus Art. 15 des Energiegesetzes vom 30. September 2016 (EnG), während die Teilnahme am Einspeisevergütungssystem in Art. 19 EnG geregelt ist. Gemäss Art. 15 Abs. 4 EnG findet die Abnahmepflicht keine Anwendung, solange der Produzent am Einspeisevergütungssystem teilnimmt.\", \"untersatz\": \"Die beiden Systeme unterscheiden sich in ihrer Zielsetzung und Vergütungsbasis: Während Art. 15 EnG eine marktorientierte Vergütung (basierend auf vermiedenen Kosten oder Marktpreisen) für kleinere Anlagen vorsieht, dient das Einspeisevergütungssystem nach Art. 19 ff. EnG als Instrument zur Deckung der Gestehungskosten für spezifische erneuerbare Energien. Die Exklusivität gemäss Art. 15 Abs. 4 EnG stellt sicher, dass ein Anlagenbetreiber entweder der allgemeinen Abnahmepflicht unterliegt oder am Einspeisevergütungssystem teilnimmt, jedoch nicht beide Vergütungsarten kumulativ beziehen kann.\", \"rechtsfolge\": \"Die Teilnahme am Einspeisevergütungssystem schliesst die Anwendung der allgemeinen Abnahme- und Vergütungspflicht nach Art. 15 EnG aus. Die Vergütung richtet sich bei Teilnahme am EVS nach den spezifischen Fördermechanismen für erneuerbare Energien (Einspeisevergütung/Prämie), während sie bei Nicht-Teilnahme nach Art. 15 EnG durch den Netzbetreiber auf Basis vermiedener Kosten oder Marktpreise erfolgt.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_15\", \"text\": \"Abnahme- und Vergütungspflicht für Elektrizität aus erneuerbaren Energien.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_19\", \"text\": \"Teilnahme am Einspeisevergütungssystem.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 15 Abs. 4 EnG\", \"beschreibung\": \"Ausschluss der allgemeinen Abnahmepflicht bei Teilnahme am Einspeisevergütungssystem.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 15 Abs. 1 EnG\", \"beschreibung\": \"Leistungsschwellen für die allgemeine Abnahmepflicht (maximal 3 MW oder 5000 MWh/Jahr).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 19 Abs. 1 EnG\", \"beschreibung\": \"Beschränkung der Teilnahme am Einspeisevergütungssystem auf Neuanlagen ab 1. Januar 2013 und Verfügbarkeit von Mitteln.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.52
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 1.61
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.52
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.42
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.75
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_15"
+      },
+      "cached": false,
+      "result_chars": 551,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_19"
+      },
+      "cached": false,
+      "result_chars": 145,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.77
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.32
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 1070,
+      "output_tokens": 482,
+      "total_tokens": 1552
+    },
+    "norm_finder": {
+      "input_tokens": 17579,
+      "output_tokens": 1200,
+      "total_tokens": 18779
+    },
+    "rule_extractor": {
+      "input_tokens": 17836,
+      "output_tokens": 2798,
+      "total_tokens": 20634
+    },
+    "context_agent": {
+      "input_tokens": 64065,
+      "output_tokens": 1595,
+      "total_tokens": 65660
+    },
+    "scope_agent": {
+      "input_tokens": 11944,
+      "output_tokens": 2445,
+      "total_tokens": 14389
+    },
+    "synthesizer": {
+      "input_tokens": 6311,
+      "output_tokens": 1476,
+      "total_tokens": 7787
+    },
+    "evaluator": {
+      "input_tokens": 2472,
+      "output_tokens": 502,
+      "total_tokens": 2974
+    }
+  }
+}

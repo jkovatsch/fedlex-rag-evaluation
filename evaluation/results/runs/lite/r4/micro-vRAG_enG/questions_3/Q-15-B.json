@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r4",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-15-B",
+  "level": "B",
+  "question": "Was muss ein Stromversorger bezüglich Transparenz und Buchführung gegenüber seinen Kunden einhalten?",
+  "timestamp": "2026-04-08T13:37:45.398928+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_9\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 16708,
+  "input_tokens": 16383,
+  "output_tokens": 325,
+  "total_duration_s": 2.847,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_9"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_9",
+      "distance": 0.2874
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_1",
+      "distance": 0.3058
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_59",
+      "distance": 0.3309
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_57",
+      "distance": 0.3373
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_11",
+      "distance": 0.3548
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2",
+      "distance": 0.3599
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_18",
+      "distance": 0.3656
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_64",
+      "distance": 0.3675
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_46_b",
+      "distance": 0.3694
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_6",
+      "distance": 0.3708
+    }
+  ],
+  "answer": "Gemäss Art. 9 des Energiegesetzes (EnG) gelten für Unternehmen, die Endverbraucherinnen und Endverbraucher mit Elektrizität beliefern, folgende Pflichten bezüglich Transparenz und Buchführung:\n\n1.  **Elektrizitätsbuchhaltung:** Der Stromversorger muss eine Elektrizitätsbuchhaltung führen (Art. 9 Abs. 3 lit. a). In dieser sind insbesondere die Menge, die eingesetzten Energieträger und der Produktionsort der gelieferten Elektrizität auszuweisen (Art. 9 Abs. 4).\n2.  **Belegpflicht:** Die Angaben in der Elektrizitätsbuchhaltung müssen in geeigneter Form belegt werden, in der Regel durch Herkunftsnachweise (Art. 9 Abs. 4).\n3.  **Kennzeichnung (Information der Endverbraucher):** Der Stromversorger muss die Endverbraucherinnen und Endverbraucher über die Menge, die eingesetzten Energieträger und den Produktionsort der gelieferten Elektrizität informieren (Art. 9 Abs. 3 lit. b).\n\nZusätzlich kann der Bundesrat gemäss Art. 59 EnG die Unternehmen der Energiewirtschaft verpflichten, aus Gründen der Transparenz und Information der Endverbraucherinnen und -verbraucher bestimmte Daten (z. B. Stromverbrauch von Kundengruppen, Angebote im Bereich erneuerbarer Energien oder Massnahmen zur Förderung der Energieeffizienz) in anonymisierter Form zu veröffentlichen oder den zuständigen Bundesbehörden weiterzugeben.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

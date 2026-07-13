@@ -1,0 +1,76 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-09-A",
+  "level": "A",
+  "question": "welche firmen kriegen den netz zuschlag zurük?",
+  "timestamp": "2026-04-08T03:20:21.609766+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_39\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 41620,
+  "input_tokens": 41344,
+  "output_tokens": 276,
+  "total_duration_s": 12.113,
+  "total_tool_calls": 6,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_39"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_39"
+    }
+  ],
+  "answer": "Artikel: Art. 39\neId: art_39\nBegründung: Dieser Artikel regelt die Anspruchsberechtigung für die Rückerstattung des Netzzuschlags. Unternehmen (Endverbraucher) erhalten den Zuschlag vollumfänglich zurück, wenn ihre Elektrizitätskosten mindestens 10 % der Bruttowertschöpfung ausmachen, und teilweise, wenn diese Kosten zwischen 5 % und 10 % liegen. Zudem müssen die Voraussetzungen nach Art. 40 erfüllt sein (u. a. Zielvereinbarung zur Energieeffizienz und ein Rückerstattungsbetrag von mindestens 20'000 Franken).",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Netzzuschlag Rückerstattung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Netzzuschlag",
+      "hits": 58
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_39",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_39",
+      "articles": [
+        "art_39"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_40",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_42",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

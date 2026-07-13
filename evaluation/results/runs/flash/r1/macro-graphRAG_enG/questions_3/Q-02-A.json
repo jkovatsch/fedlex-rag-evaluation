@@ -1,0 +1,599 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r1",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-02-A",
+  "level": "A",
+  "question": "Wer hilft den Kantonen dabei, geeignete Standorte für erneuerbare Energien zu bestimmen?",
+  "timestamp": "2026-04-08T09:30:01.697952+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.1837,
+  "precision_art": 0.0204,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_11\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 213765,
+  "input_tokens": 189517,
+  "output_tokens": 13287,
+  "total_duration_s": 242.0,
+  "total_tool_calls": 66,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_11"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.03",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "Verordnung vom 1. November 2017 über die Förderung der Produktion von Elektrizität aus erneuerbaren Energien (Energieförderungsverordnung, EnFV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1993/2463_2463_2463",
+      "heading": "Verordnung vom 7. Juli 1993 über das energietechnische Prüfverfahren für Wassererwärmer, Warmwasser- und Wärmespeicher",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2016/440",
+      "heading": "Verordnung des UVEK vom 1. Juli 2016 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2003/148",
+      "heading": "Verordnung vom 15. April 2003 über das energietechnische Prüfverfahren für Wassererwärmer, Warmwasser- und Wärmespeicher",
+      "in_force": ""
+    },
+    {
+      "sr": "0.730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734",
+      "heading": "Vertrag vom 17. Dezember 1994 über die Energiecharta (mit Anlagen, Beschlüssen und Schlussakte)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1992/397_397_397",
+      "heading": "Verordnung vom 22. Januar 1992 über eine sparsame und rationelle Energienutzung (Energienutzungsverordnung, ENV)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.010.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/764",
+      "heading": "Verordnung des UVEK vom 1. November 2017 über den Herkunftsnachweis und die Stromkennzeichnung (HKSV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2019/655",
+      "heading": "Verordnung des UVEK vom 7. November 2019 über Angaben zur Energieeffizienz neuer Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2011/472",
+      "heading": "Verordnung des UVEK vom 5. Juli 2011 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "0.700.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2003/389",
+      "heading": "Übereinkommen vom 7. November 1991 zum Schutz der Alpen (Alpenkonvention) (mit Anhang) ",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1972/644_652_576",
+      "heading": "Bundesbeschluss vom 17. März 1972 über dringliche Massnahmen auf dem Gebiete der Raumplanung",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1975/1543_1543_1543",
+      "heading": "Verordnung vom 11. August 1975 über Beiträge an die Kosten der Raumplanung",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1989/1985_1985_1985",
+      "heading": "Verordnung vom 2. Oktober 1989 über die Raumplanung (RPV)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1988/405_405_405",
+      "heading": "Verordnung vom 24. Februar 1988 über die Sondermünzen «700 Jahre Schweizerische Eidgenossenschaft»",
+      "in_force": ""
+    },
+    {
+      "sr": "361.2",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/700",
+      "heading": "Verordnung vom 15. Oktober 2008 über das informatisierte Personennachweis, Aktennachweis- und Verwaltungssystem im Bundesamt für Polizei (IPAS-Verordnung)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1981/1410_1410_1410",
+      "heading": "Verordnung vom 26. August 1981 über die Raumplanung",
+      "in_force": ""
+    },
+    {
+      "sr": "0.975.269.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1998/2700_2700_2700",
+      "heading": "Abkommen vom 9. November 1995 zwischen der Schweizerischen Eidgenossenschaft und der Republik Slowenien über die Förderung und den gegenseitigen Schutz von Investitionen",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/51/596_608_700",
+      "heading": "Verfügung des eidgenössischen Volkswirtschaftsdepartements über die wöchentliche Ruhezeit des Personals der Gärtnereien ",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1978/1700_1700_1700",
+      "heading": "Verordnung vom 8. November 1978 über die Durchführung eines zeitlich und örtlich beschränkten Versuches mit Tempo 50 innerorts",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "700",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573",
+      "heading": "Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "732.11",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2005/68",
+      "heading": "Kernenergieverordnung vom 10. Dezember 2004 (KEV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "Energieverordnung vom 1. November 2017 (EnV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/28",
+      "heading": "Energieverordnung vom 7. Dezember 1998 (EnV)",
+      "in_force": ""
+    },
+    {
+      "sr": "700.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2000/310",
+      "heading": "Raumplanungsverordnung vom 28. Juni 2000 (RPV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1986/626_626_626",
+      "heading": "Verordnung vom 26. März 1986 über die Raumplanung",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1972/686_694_618",
+      "heading": "Vollziehungsverordnung vom 29. März 1972 zum Bundesbeschluss vom 29. März 1972 über dringliche Massnahmen auf dem Gebiete der Raumplanung",
+      "in_force": ""
+    },
+    {
+      "sr": "0.700.11",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2003/390",
+      "heading": "Protokoll vom 20. Dezember 1994 über den Beitritt des Fürstentums Monaco zum Übereinkommen zum Schutz der Alpen (Beitrittsprotokoll)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_10",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_4",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_48",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_49",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_50",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_51",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "700",
+      "eid": "art_8_b",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_47",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "700",
+      "eid": "art_12",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_11",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_11",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_73",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_72",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "700",
+      "eid": "art_8b",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_8",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_9",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_10",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "700.1",
+      "eid": "art_2",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2000/310",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 11 Abs. 1 des Energiegesetzes (EnG) unterstützt der Bund die Kantone bei der Erfüllung ihrer Aufgaben zur Nutzung erneuerbarer Energien. Nach Art. 11 Abs. 2 EnG erarbeitet er hierfür insbesondere methodische Grundlagen und stellt die Gesamtsicht, die Einheitlichkeit und die Koordination sicher. Ergänzend sieht Art. 47 Abs. 1 EnG vor, dass Bund und Kantone die Behörden und die Öffentlichkeit über die Möglichkeiten zur Nutzung erneuerbarer Energien informieren und beraten, wobei der Bund die kantonalen Bemühungen finanziell unterstützen kann (Art. 47 Abs. 2 EnG).\", \"untersatz\": \"Die Kantone sind gesetzlich verpflichtet, in ihren Richtplänen geeignete Gebiete für die Nutzung von Wind- und Wasserkraft sowie anderen erneuerbaren Energien festzulegen (Art. 10 Abs. 1 EnG i.V.m. Art. 8b RPG). In der Umsetzung dieser Planungspflicht greift die Unterstützung des Bundes: Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) ist beauftragt, die methodischen Leitlinien vorzugeben. Dies gewährleistet, dass die kantonalen Standortbestimmungen auf einheitlichen Kriterien beruhen und überkantonal koordiniert werden. Die Bundesstellen (insb. BFE und ARE) liefern hierzu die notwendigen Datengrundlagen und fachlichen Expertisen.\", \"rechtsfolge\": \"Die Kantone erhalten bei der Bestimmung geeigneter Standorte für erneuerbare Energien verbindliche methodische Hilfe und koordinative Unterstützung durch den Bund, namentlich durch das UVEK. Dies umfasst sowohl die Erarbeitung von Planungsgrundlagen als auch die Unterstützung bei der Informations- und Beratungstätigkeit.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_11\", \"text\": \"Der Bund unterstützt die Kantone bei der Erfüllung ihrer Aufgaben nach diesem Kapitel. Er erarbeitet methodische Grundlagen und stellt die Gesamtsicht, die Einheitlichkeit und die Koordination sicher.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_47\", \"text\": \"Bund und Kantone sorgen dafür, dass die Behörden und die Öffentlichkeit über die Möglichkeiten zur rationellen Verwendung von Energie [...] informiert und beraten werden.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_10\", \"text\": \"Die Kantone legen in ihrem Richtplan nach den Artikeln 6–12 des Raumplanungsgesetzes vom 22. Juni 1979 die geeigneten Gebiete und Gewässerstrecken für die Nutzung der Wasser- und der Windkraft fest.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573\", \"eid\": \"art_8b\", \"text\": \"Die Kantone legen im Richtplan die für die Nutzung erneuerbarer Energien geeigneten Gebiete und Gewässerstrecken fest.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 11 Abs. 1 EnG\", \"beschreibung\": \"Keine Planungsautonomie des Bundes: Die Standortfestlegung selbst bleibt in der alleinigen Kompetenz der Kantone.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 12 Abs. 2 EnG\", \"beschreibung\": \"Absolute Standortverbote in Biotopen von nationaler Bedeutung und Wasser- und Zugvogelreservaten.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 8 und 9 EnV\", \"beschreibung\": \"Besondere Privilegierung bei der Standortabwägung greift erst ab Erreichen bestimmter Schwellenwerte (nationale Bedeutung).\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "730.0"
+      },
+      "cached": false,
+      "result_chars": 2219,
+      "duration_s": 0.8
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "700"
+      },
+      "cached": false,
+      "result_chars": 2232,
+      "duration_s": 0.58
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.32
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Raumplanungsgesetz"
+      },
+      "cached": false,
+      "result_chars": 198,
+      "duration_s": 1.34
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.65
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
+      },
+      "cached": false,
+      "result_chars": 832,
+      "duration_s": 0.51
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung"
+      },
+      "cached": false,
+      "result_chars": 474,
+      "duration_s": 1.44
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "700.1"
+      },
+      "cached": false,
+      "result_chars": 1386,
+      "duration_s": 1.37
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 1.3
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2000/310"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 1.26
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
+      },
+      "cached": true,
+      "result_chars": 832,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_10"
+      },
+      "cached": false,
+      "result_chars": 406,
+      "duration_s": 0.41
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_11"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.13
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/art_8b"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.29
+    },
+    {
+      "tool": "get_drafts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 6072,
+      "duration_s": 0.48
+    },
+    {
+      "tool": "get_consultations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.66
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.88
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.31
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.47
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 347,
+      "output_tokens": 249,
+      "total_tokens": 1134
+    },
+    "norm_finder": {
+      "input_tokens": 16430,
+      "output_tokens": 1645,
+      "total_tokens": 19242
+    },
+    "rule_extractor": {
+      "input_tokens": 67606,
+      "output_tokens": 5493,
+      "total_tokens": 75759
+    },
+    "context_agent": {
+      "input_tokens": 52954,
+      "output_tokens": 1363,
+      "total_tokens": 55679
+    },
+    "scope_agent": {
+      "input_tokens": 44552,
+      "output_tokens": 3435,
+      "total_tokens": 50652
+    },
+    "synthesizer": {
+      "input_tokens": 6140,
+      "output_tokens": 1009,
+      "total_tokens": 8604
+    },
+    "evaluator": {
+      "input_tokens": 1488,
+      "output_tokens": 93,
+      "total_tokens": 2695
+    }
+  }
+}

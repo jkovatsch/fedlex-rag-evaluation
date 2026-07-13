@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r3",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-20-B",
+  "level": "B",
+  "question": "Wann müssen Kantone bei Gebäudeabständen eine Ausnahme machen für Wärmedämmung oder Solaranlagen?",
+  "timestamp": "2026-04-08T08:16:54.315977+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_45\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 22406,
+  "input_tokens": 21593,
+  "output_tokens": 296,
+  "total_duration_s": 7.159,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_45"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_45_a",
+      "distance": 0.1959
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45",
+      "distance": 0.2417
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_8",
+      "distance": 0.2536
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_14_a",
+      "distance": 0.2545
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_2",
+      "distance": 0.2556
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45_b",
+      "distance": 0.2682
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_10",
+      "distance": 0.2763
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2",
+      "distance": 0.2806
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_69",
+      "distance": 0.3004
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_71_a",
+      "distance": 0.3071
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG, SR 730.0) müssen die Kantone bei der Berechnung von Gebäudeabständen unter folgenden Bedingungen eine Ausnahme machen:\n\nGemäss **Art. 45 Abs. 4 EnG** wird eine Überschreitung von **maximal 20 cm** bei der Berechnung von Gebäudehöhe, Gebäude-, Grenz-, Gewässer-, Strassen- oder Parkplatzabständen sowie bei Baulinien nicht mitgezählt, wenn folgende Voraussetzungen erfüllt sind:\n\n1.  **Gebäudetyp:** Es muss sich um ein **beheiztes Gebäude** handeln.\n2.  **Baustandard:** Das Gebäude muss mindestens den **Minergiestandard**, den Standard der **Mustervorschriften der Kantone im Energiebereich (MuKEn)** oder einen vergleichbaren Baustandard erreichen.\n3.  **Ursache der Überschreitung:** Die Überschreitung muss verursacht sein durch:\n    *   die **Wärmedämmung** oder\n    *   **Anlagen zur besseren Nutzung einheimischer erneuerbarer Energien** (dazu gehören Solaranlagen).\n\nDie Kantone sind verpflichtet, dies beim Erlass ihrer Vorschriften über die Produktion erneuerbarer Energien und über die Energieeffizienz zu beachten (**Art. 45 Abs. 4 i.V.m. Abs. 3 Bst. d EnG**).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

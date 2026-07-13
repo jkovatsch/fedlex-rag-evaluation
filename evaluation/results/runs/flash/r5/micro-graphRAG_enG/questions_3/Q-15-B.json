@@ -1,0 +1,95 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r5",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-15-B",
+  "level": "B",
+  "question": "Was muss ein Stromversorger bezüglich Transparenz und Buchführung gegenüber seinen Kunden einhalten?",
+  "timestamp": "2026-04-08T10:36:33.391972+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_9\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 341356,
+  "input_tokens": 341054,
+  "output_tokens": 302,
+  "total_duration_s": 19.331,
+  "total_tool_calls": 10,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_9"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_9"
+    }
+  ],
+  "answer": "Artikel: Art. 9\neId: art_9\nBegründung: Dieser Artikel regelt explizit die Pflichten von Stromversorgern (Wer Endverbraucherinnen und Endverbraucher beliefert) in Bezug auf die Elektrizitätsbuchhaltung und die Kennzeichnung. Er schreibt vor, dass eine Elektrizitätsbuchhaltung geführt werden muss und die Kunden über die Menge, die eingesetzten Energieträger sowie den Produktionsort der gelieferten Elektrizität zu informieren sind (Transparenz durch Kennzeichnung).",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Transparenz",
+      "hits": 5
+    },
+    {
+      "tool": "search_text",
+      "query": "Buchführung",
+      "hits": 0
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_59",
+      "found": true
+    },
+    {
+      "tool": "search_text",
+      "query": "Rechnung",
+      "hits": 36
+    },
+    {
+      "tool": "get_document_structure",
+      "total_nodes": 780
+    },
+    {
+      "tool": "search_text",
+      "query": "Kosten Transparenz",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Abrechnung",
+      "hits": 16
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_5",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_9",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_9",
+      "articles": [
+        "art_9"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

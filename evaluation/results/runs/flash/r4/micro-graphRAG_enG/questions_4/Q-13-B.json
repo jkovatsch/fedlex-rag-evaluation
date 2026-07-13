@@ -1,0 +1,66 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-13-B",
+  "level": "B",
+  "question": "wie entscheidet man ob eine anlage groos genug ist für bevorzugte behandlung?",
+  "timestamp": "2026-04-08T10:16:54.100030+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 9116,
+  "input_tokens": 8920,
+  "output_tokens": 196,
+  "total_duration_s": 7.903,
+  "total_tool_calls": 4,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "answer": "Artikel: Art. 12\neId: art_12\nBegründung: Art. 12 EnG regelt das nationale Interesse an Anlagen zur Nutzung erneuerbarer Energien. Gemäss Absatz 2 sind Anlagen ab einer bestimmten Grösse und Bedeutung von nationalem Interesse, was ihnen bei der Interessenabwägung ein besonderes Gewicht verleiht. Die Kriterien für diese Einstufung (wie Leistung, Produktion oder Winterproduktion) werden gemäss den Absätzen 4 und 5 vom Bundesrat festgelegt.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "bevorzugte Behandlung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "nationale Bedeutung",
+      "hits": 0
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_12",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_12",
+      "articles": [
+        "art_12"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

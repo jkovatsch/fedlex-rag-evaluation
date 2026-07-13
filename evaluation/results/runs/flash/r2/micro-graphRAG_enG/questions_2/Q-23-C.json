@@ -1,0 +1,76 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r2",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-23-C",
+  "level": "C",
+  "question": "Interpretieren Sie die Regelung bezüglich der Kostenüberwälzung beim Zusammenschluss zum Eigenverbrauch auf Mieter und Pächter. Welcher Grundsatz soll damit geschützt werden?",
+  "timestamp": "2026-04-08T07:59:59.107677+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_17\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 22241,
+  "input_tokens": 21809,
+  "output_tokens": 432,
+  "total_duration_s": 19.092,
+  "total_tool_calls": 6,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "answer": "Die Regelung zur Kostenüberwälzung beim Zusammenschluss zum Eigenverbrauch (ZEV) findet sich in **Art. 17 Abs. 4 EnG**.\n\nDemnach müssen Grundeigentümerinnen und Grundeigentümer die Kosten, die mit der Einführung des gemeinsamen Eigenverbrauchs verbunden sind, selbst tragen (sofern diese nicht über das Netznutzungsentgelt gedeckt sind). Es ist ihnen ausdrücklich untersagt, diese Einführungskosten unmittelbar auf die Mieterinnen und Mieter oder Pächterinnen und Pächter zu überwälzen.\n\nDer damit geschützte Grundsatz ist der **Mieterschutz** (bzw. Pächterschutz). Konkret soll verhindert werden, dass Mieter durch die einseitige Entscheidung des Vermieters, einen ZEV zu bilden, finanziell schlechter gestellt werden als bei einer herkömmlichen Versorgung durch den Netzbetreiber. Die Mieter sollen vor den Investitions- und Initialisierungskosten des ZEV bewahrt werden, damit der Eigenverbrauch für sie kostenneutral oder vorteilhaft bleibt.\n\nArtikel: Art. 17\neId: art_17\nBegründung: Art. 17 Abs. 4 EnG legt fest, dass Grundeigentümer die Einführungskosten eines ZEV selbst tragen müssen und nicht auf Mieter/Pächter abwälzen dürfen, um deren finanzielle Interessen zu schützen.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Zusammenschluss zum Eigenverbrauch",
+      "hits": 7
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_17",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_17",
+      "articles": [
+        "art_17"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_18",
+      "found": true
+    },
+    {
+      "tool": "search_text",
+      "query": "Miet Pacht",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Mieter",
+      "hits": 13
+    }
+  ],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r5",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-30-C",
+  "level": "C",
+  "question": "Unter welchen drei Umständen können die Kantone Ausnahmen von der Pflicht zur Erstellung einer Solaranlage bei neuen Gebäuden mit mehr als 300 m² anrechenbarer Gebäudefläche vorsehen?",
+  "timestamp": "2026-04-08T13:43:09.194099+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_45_a\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 19157,
+  "input_tokens": 19048,
+  "output_tokens": 109,
+  "total_duration_s": 2.594,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_45_a"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_45_a",
+      "distance": 0.1271
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45_b",
+      "distance": 0.2487
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_8",
+      "distance": 0.2703
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_14_a",
+      "distance": 0.2752
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_2",
+      "distance": 0.2763
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45",
+      "distance": 0.2796
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_71_a",
+      "distance": 0.2796
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_10",
+      "distance": 0.2977
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2",
+      "distance": 0.304
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_a",
+      "distance": 0.3114
+    }
+  ],
+  "answer": "Gemäss **Art. 45a Abs. 2** des Energiegesetzes (EnG) können die Kantone Ausnahmen von der Pflicht zur Erstellung einer Solaranlage bei neuen Gebäuden mit einer anrechenbaren Gebäudefläche von mehr als 300 m² vorsehen, insbesondere wenn das Erstellen einer Solaranlage:\n\na. anderen öffentlich-rechtlichen Vorschriften widerspricht;\nb. technisch nicht möglich ist; oder\nc. wirtschaftlich unverhältnismässig ist.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r2",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-10-A",
+  "level": "A",
+  "question": "Für welche Anlagenkategorien gilt die Pflicht zur Abnahme und Vergütung von Elektrizität durch Netzbetreiber nicht?",
+  "timestamp": "2026-04-08T13:24:01.809538+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 21593,
+  "input_tokens": 21412,
+  "output_tokens": 181,
+  "total_duration_s": 2.13,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "distance": 0.226
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.2374
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.2492
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "distance": 0.2691
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_a",
+      "distance": 0.2729
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.2765
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.2785
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_39",
+      "distance": 0.2803
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.2858
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "distance": 0.2928
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) gilt die Pflicht zur Abnahme und Vergütung von Elektrizität durch Netzbetreiber gemäss **Art. 15 Abs. 2** nicht für Anlagen, die folgende Kriterien überschreiten:\n\n*   Eine Leistung von mehr als **3 MW**; oder\n*   Eine jährliche Produktion (abzüglich eines allfälligen Eigenverbrauchs) von mehr als **5000 MWh**.\n\nZudem ist die Abnahme- und Vergütungspflicht gemäss **Art. 15 Abs. 4** nicht anwendbar, solange die Produzenten:\n*   Am Einspeisevergütungssystem nach **Art. 19** teilnehmen; oder\n*   Betriebskostenbeiträge nach **Art. 33a** erhalten.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

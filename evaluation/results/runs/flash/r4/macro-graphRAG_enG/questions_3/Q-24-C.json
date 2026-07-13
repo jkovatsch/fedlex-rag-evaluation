@@ -1,0 +1,442 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-24-C",
+  "level": "C",
+  "question": "Was passiert finanziell wenn ein Kraftwerksbetreiber zuerst einen Investitionszuschuss bekommen hat und dann zur gleitenden Marktprämie wechselt?",
+  "timestamp": "2026-04-08T19:40:16.884726+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.4167,
+  "precision_art": 0.0417,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_29_b\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 309923,
+  "input_tokens": 281943,
+  "output_tokens": 13381,
+  "total_duration_s": 334.8,
+  "total_tool_calls": 79,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_29_b"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "732.11",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2005/68",
+      "heading": "Kernenergieverordnung vom 10. Dezember 2004 (KEV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "Energieverordnung vom 1. November 2017 (EnV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/28",
+      "heading": "Energieverordnung vom 7. Dezember 1998 (EnV)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.03",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "Verordnung vom 1. November 2017 über die Förderung der Produktion von Elektrizität aus erneuerbaren Energien (Energieförderungsverordnung, EnFV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_31",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_108_b",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_b",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_33_a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_33_b",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_a_octies",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_96_a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_8",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_69",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_67",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_b",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_b_bis",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_c",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_d",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_e",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 29b Abs. 1 EnG (SR 730.0) müssen sich Betreiber, die sowohl Anspruch auf eine gleitende Marktprämie als auch auf einen Investitionsbeitrag haben, für einen der beiden Ansprüche entscheiden. Art. 29b Abs. 2 EnG legt fest: 'Wird für eine Anlage eine gleitende Marktprämie beansprucht, so fallen bereits in Anspruch genommene Investitionsbeiträge nach den Artikeln 24–27 an den Netzzuschlagsfonds zurück.' Zudem bestimmt Art. 31 Abs. 1 EnFV (SR 730.03), dass während des Bezugs einer gleitenden Marktprämie kein Anspruch auf Projektierungsbeiträge, Einmalvergütungen oder Investitionsbeiträge besteht.\", \"untersatz\": \"Ein Kraftwerksbetreiber hat bereits einen Investitionszuschuss (Investitionsbeitrag) erhalten und beabsichtigt nun, in das System der gleitenden Marktprämie zu wechseln. Da das Gesetz ein explizites Kumulationsverbot vorsieht und den Vorrang einer der beiden Förderarten verlangt, löst der Bezug der Marktprämie die gesetzliche Rückabwicklung des zuvor gewährten Beitrags aus. Die Tatbestandsvoraussetzungen für die Rückerstattung nach Art. 29b Abs. 2 EnG sind erfüllt, sobald die gleitende Marktprämie für dieselbe Anlage beansprucht wird.\", \"rechtsfolge\": \"Der Betreiber muss den bereits erhaltenen Investitionszuschuss vollständig an den Netzzuschlagsfonds zurückerstatten. Ein paralleler Bezug beider Förderinstrumente ist rechtlich ausgeschlossen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_29_b\", \"text\": \"Wahlrecht zwischen Marktprämie und Investitionsbeitrag; Rückfall bereits bezogener Beiträge an den Netzzuschlagsfonds bei Beanspruchung der Marktprämie.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/766\", \"eid\": \"art_31\", \"text\": \"Ausschluss kumulativer Förderung: Kein Anspruch auf Investitionsbeiträge während des Bezugs der gleitenden Marktprämie.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/766\", \"eid\": \"art_108_b\", \"text\": \"Übergangsbestimmung: Mitteilungspflicht für den Wechsel zur gleitenden Marktprämie bis spätestens 1. Juni 2025.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 108b Abs. 2 EnFV\", \"beschreibung\": \"Ein Wechsel von einem zugesicherten Investitionsbeitrag zur gleitenden Marktprämie muss der Vollzugsstelle bis spätestens 1. Juni 2025 mitgeteilt werden.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 29a Abs. 3 EnG\", \"beschreibung\": \"Bestimmte Anlagentypen (z.B. Kehrichtverbrennungsanlagen, Klärgas) sind gänzlich vom Anspruch auf die gleitende Marktprämie ausgeschlossen.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 29d Abs. 2 EnG\", \"beschreibung\": \"Rückzahlungspflicht von Überschüssen an den Netzzuschlagsfonds, wenn der Referenz-Marktpreis den Vergütungssatz übersteigt.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.55
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung"
+      },
+      "cached": false,
+      "result_chars": 474,
+      "duration_s": 1.55
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieförderungsverordnung"
+      },
+      "cached": false,
+      "result_chars": 257,
+      "duration_s": 1.87
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.92
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 0.71
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/766"
+      },
+      "cached": false,
+      "result_chars": 851,
+      "duration_s": 0.56
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "gleitende Marktprämie"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.45
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 2.72
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.62
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/766"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "get_oc_details",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2024/679"
+      },
+      "cached": false,
+      "result_chars": 303,
+      "duration_s": 0.36
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_19"
+      },
+      "cached": false,
+      "result_chars": 145,
+      "duration_s": 0.64
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_33a"
+      },
+      "cached": false,
+      "result_chars": 145,
+      "duration_s": 0.35
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_33b"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.29
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_33a"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 14.96
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 20563,
+      "duration_s": 0.47
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_24"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 15.53
+    },
+    {
+      "tool": "get_drafts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 6072,
+      "duration_s": 0.84
+    },
+    {
+      "tool": "get_oc_details",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2024/679"
+      },
+      "cached": true,
+      "result_chars": 303,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "21.047"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.42
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_75c"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 1.3
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/766/art_46a"
+      },
+      "cached": false,
+      "result_chars": 498,
+      "duration_s": 0.2
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 359,
+      "output_tokens": 204,
+      "total_tokens": 1106
+    },
+    "norm_finder": {
+      "input_tokens": 15110,
+      "output_tokens": 1257,
+      "total_tokens": 17592
+    },
+    "rule_extractor": {
+      "input_tokens": 120335,
+      "output_tokens": 4119,
+      "total_tokens": 129287
+    },
+    "context_agent": {
+      "input_tokens": 56778,
+      "output_tokens": 1372,
+      "total_tokens": 60162
+    },
+    "scope_agent": {
+      "input_tokens": 84691,
+      "output_tokens": 5401,
+      "total_tokens": 93519
+    },
+    "synthesizer": {
+      "input_tokens": 3244,
+      "output_tokens": 935,
+      "total_tokens": 5291
+    },
+    "evaluator": {
+      "input_tokens": 1426,
+      "output_tokens": 93,
+      "total_tokens": 2966
+    }
+  }
+}

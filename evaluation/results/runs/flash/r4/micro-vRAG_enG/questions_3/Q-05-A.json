@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-05-A",
+  "level": "A",
+  "question": "Wann darf man den selbst produzierten Strom selber brauchen statt ins Netz einzuspeisen?",
+  "timestamp": "2026-04-08T09:35:56.009309+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_16\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 19644,
+  "input_tokens": 18423,
+  "output_tokens": 537,
+  "total_duration_s": 10.661,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_16"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "distance": 0.2304
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.2363
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_20",
+      "distance": 0.3045
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.3099
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "distance": 0.3201
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_18_a",
+      "distance": 0.3209
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.322
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "distance": 0.3305
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.3328
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "distance": 0.3429
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG, SR 730.0) gelten für den Eigenverbrauch von selbst produziertem Strom folgende Bestimmungen:\n\n**1. Grundsätzliches Recht auf Eigenverbrauch**\nBetreiber von Anlagen haben das Recht, die von ihnen produzierte Energie am Ort der Produktion ganz oder teilweise selbst zu verbrauchen (**Art. 16 Abs. 1 EnG**).\n\n**2. Veräusserung am Ort der Produktion**\nEs ist ebenfalls zulässig, die selbst produzierte Energie zum Verbrauch am Ort der Produktion an Dritte zu veräussern. Auch dies gilt rechtlich als Eigenverbrauch (**Art. 16 Abs. 1 EnG**).\n\n**3. Zusammenschluss zum Eigenverbrauch (ZEV)**\nMehrere Grundeigentümerinnen und Grundeigentümer können sich am Ort der Produktion zum gemeinsamen Eigenverbrauch zusammenschliessen, sofern die Produktionsleistung im Verhältnis zur Anschlussleistung erheblich ist (**Art. 17 Abs. 1 EnG**). In diesen Zusammenschluss können auch Mieterinnen und Mieter oder Pächterinnen und Pächter einbezogen werden (**Art. 17 Abs. 2 EnG**).\n\n**4. Eigenverbrauch trotz Förderungen**\nDas Recht auf Eigenverbrauch besteht auch dann, wenn die Anlage am Einspeisevergütungssystem (Art. 19) teilnimmt oder Investitionsbeiträge bzw. Betriebskostenbeiträge (Art. 33a) erhält (**Art. 16 Abs. 2 EnG**).\n\n**5. Verhältnis zur Einspeisung**\n*   **Abnahmepflicht:** Die Netzbetreiber sind verpflichtet, die ihnen angebotene Elektrizität abzunehmen, jedoch nur für die Menge, die nach Abzug eines allfälligen Eigenverbrauchs tatsächlich eingespeist wird (**Art. 15 Abs. 2 EnG**).\n*   **Teilweise Teilnahme:** Bei grossen Anlagen kann der Bundesrat vorsehen, dass Betreiber nur mit dem Teil der Elektrizität am Einspeisevergütungssystem teilnehmen können, den sie nicht selber verbrauchen (**Art. 20 Abs. 1 EnG**).\n\n**Zusammenfassend:** Man darf den Strom immer dann selber brauchen, wenn der Verbrauch am **Ort der Produktion** erfolgt. Dies kann durch den Anlagenbetreiber selbst, durch einen Zusammenschluss von Grundeigentümern oder durch die Belieferung von Mietern am selben Ort geschehen.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

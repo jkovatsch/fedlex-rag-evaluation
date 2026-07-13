@@ -1,0 +1,63 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r3",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-11-B",
+  "level": "B",
+  "question": "was sind die ziele vom energi gesetz? also was will man erreichen?",
+  "timestamp": "2026-04-08T13:58:52.634572+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_1\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 155062,
+  "input_tokens": 154905,
+  "output_tokens": 157,
+  "total_duration_s": 7.303,
+  "total_tool_calls": 4,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_1"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_1"
+    }
+  ],
+  "answer": "Artikel: Art. 1\neId: art_1\nBegründung: Artikel 1 des Energiegesetzes definiert den Zweck und die Ziele des Gesetzes. Er legt fest, dass das Gesetz zu einer sicheren, wirtschaftlichen und umweltverträglichen Energieversorgung beitragen soll, die sparsame Energienutzung fördert und den Übergang zu erneuerbaren Energien unterstützt.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Ziele Energiegesetz",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Zweck Energiegesetz",
+      "hits": 0
+    },
+    {
+      "tool": "get_document_structure",
+      "total_nodes": 780
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_1",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

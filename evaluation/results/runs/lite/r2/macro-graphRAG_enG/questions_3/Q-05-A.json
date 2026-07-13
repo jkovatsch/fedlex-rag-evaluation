@@ -1,0 +1,183 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r2",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-05-A",
+  "level": "A",
+  "question": "Wann darf man den selbst produzierten Strom selber brauchen statt ins Netz einzuspeisen?",
+  "timestamp": "2026-04-08T13:21:08.236901+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6,
+  "precision_art": 0.2,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_16\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 56429,
+  "input_tokens": 51608,
+  "output_tokens": 4821,
+  "total_duration_s": 88.2,
+  "total_tool_calls": 15,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_16"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 16 Abs. 1 Energiegesetz (EnG) vom 30. September 2016 dürfen Betreiber von Anlagen zur Stromproduktion die Energie am Ort der Produktion ganz oder teilweise selber verbrauchen oder zum Verbrauch veräussern. Art. 16 Abs. 2 EnG stellt klar, dass dies unabhängig von der Inanspruchnahme von Förderinstrumenten zulässig ist.\", \"untersatz\": \"Ein Anlagenbetreiber erfüllt die Voraussetzungen für den Eigenverbrauch, wenn er den produzierten Strom räumlich am Ort der Produktion konsumiert oder an Dritte am selben Ort veräussert. Die Regelung gilt für alle Anlagenbetreiber unabhängig davon, ob sie eine Einmalvergütung oder andere Förderbeiträge beziehen. Für den Fall, dass mehrere Endverbraucher (z.B. Mieter) am Ort der Produktion zu einem Zusammenschluss zum Eigenverbrauch (ZEV) gemäss Art. 17 EnG gebündelt werden, gelten spezifische regulatorische Rahmenbedingungen und Schutzrechte für Endverbraucher.\", \"rechtsfolge\": \"Der Anlagenbetreiber ist rechtlich befugt, den produzierten Strom für den Eigenbedarf zu nutzen oder diesen innerhalb des definierten Orts der Produktion an Dritte zu veräussern, anstatt ihn in das öffentliche Netz einzuspeisen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_16\", \"text\": \"Eigenverbrauch der produzierten Energie am Ort der Produktion\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_17\", \"text\": \"Zusammenschluss zum Eigenverbrauch (ZEV)\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 16 Abs. 1 EnG\", \"beschreibung\": \"Eigenverbrauch ist auf den 'Ort der Produktion' beschränkt.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 17 Abs. 3 EnG\", \"beschreibung\": \"Mieter und Pächter haben ein Wahlrecht und können sich gegen den ZEV entscheiden.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 17 Abs. 4 EnG\", \"beschreibung\": \"Kosten für die Einführung des ZEV dürfen nicht auf Mieter oder Pächter überwälzt werden.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.5
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 2.46
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.5
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 2.74
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_16"
+      },
+      "cached": false,
+      "result_chars": 407,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_17"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.33
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.42
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1992/397_397_397"
+      },
+      "cached": false,
+      "result_chars": 918,
+      "duration_s": 0.41
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 346,
+      "output_tokens": 179,
+      "total_tokens": 525
+    },
+    "norm_finder": {
+      "input_tokens": 11675,
+      "output_tokens": 864,
+      "total_tokens": 12539
+    },
+    "rule_extractor": {
+      "input_tokens": 6499,
+      "output_tokens": 766,
+      "total_tokens": 7265
+    },
+    "context_agent": {
+      "input_tokens": 19166,
+      "output_tokens": 719,
+      "total_tokens": 19885
+    },
+    "scope_agent": {
+      "input_tokens": 10307,
+      "output_tokens": 1563,
+      "total_tokens": 11870
+    },
+    "synthesizer": {
+      "input_tokens": 2500,
+      "output_tokens": 637,
+      "total_tokens": 3137
+    },
+    "evaluator": {
+      "input_tokens": 1115,
+      "output_tokens": 93,
+      "total_tokens": 1208
+    }
+  }
+}

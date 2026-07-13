@@ -1,0 +1,172 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r1",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-11-B",
+  "level": "B",
+  "question": "Was will die Schweiz mit ihrer Energiepolitik grundsätzlich erreichen?",
+  "timestamp": "2026-04-08T09:52:05.779511+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6667,
+  "precision_art": 0.1667,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_1\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 68350,
+  "input_tokens": 64399,
+  "output_tokens": 3951,
+  "total_duration_s": 76.8,
+  "total_tool_calls": 11,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_1"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_1",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_2",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_77",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 1 Abs. 1 des Energiegesetzes vom 30. September 2016 (EnG) strebt der Bund eine ausreichende, breit gefächerte, sichere, wirtschaftliche und umweltverträgliche Energieversorgung an. Art. 1 Abs. 2 EnG konkretisiert dies durch die Sicherstellung der Bereitstellung und Verteilung von Energie, die Förderung einer sparsamen und effizienten Energienutzung sowie die Transformation des Energiesystems hin zu erneuerbaren Energien.\", \"untersatz\": \"Die schweizerische Energiepolitik ordnet sich diesem normativen Rahmen unter. Die angestrebte Energieversorgung wird durch die tatbestandlichen Anforderungen (Ausreichend, Breit gefächert, Sicher, Wirtschaftlich, Umweltverträglich) definiert. Die Umsetzung erfolgt durch die Verpflichtung des Bundes, die Energiebereitstellung zu sichern (lit. a), Energieeffizienz zu fördern (lit. b) und den Ausbau einheimischer erneuerbarer Energien voranzutreiben (lit. c).\", \"rechtsfolge\": \"Die Rechtsfolge besteht in einer staatlich gelenkten Energiepolitik, die den Bund verpflichtet, durch gesetzliche Instrumente und Massnahmen die Versorgungssicherheit sowie eine nachhaltige Energienutzung und den Ausbau erneuerbarer Energien aktiv zu gestalten und zu fördern.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_1\", \"text\": \"Zweck des Energiegesetzes: Sicherstellung einer ausreichenden, breit gefächerten, sicheren, wirtschaftlichen und umweltverträglichen Energieversorgung.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_2\", \"text\": \"Festlegung von Richtwerten für den Ausbau erneuerbarer Energien als Orientierungsrahmen.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_77\", \"text\": \"Inkrafttreten des Energiegesetzes am 1. Januar 2018.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 2 EnG\", \"beschreibung\": \"Die Richtwerte für den Ausbau erneuerbarer Energien dienen als Orientierungsrahmen, nicht als absolut einklagbare Höchst- oder Mindestmengen.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 2 Abs. 2 EnG\", \"beschreibung\": \"Bei der Anrechnung der Wasserkraft auf die Richtwerte wird die Produktion aus hochgepumptem Wasser von derjenigen aus natürlichen Zuflüssen unterschieden.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.44
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.38
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.5
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_1"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.31
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.56
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 17.33
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 338,
+      "output_tokens": 150,
+      "total_tokens": 488
+    },
+    "norm_finder": {
+      "input_tokens": 6438,
+      "output_tokens": 491,
+      "total_tokens": 6929
+    },
+    "rule_extractor": {
+      "input_tokens": 3659,
+      "output_tokens": 526,
+      "total_tokens": 4185
+    },
+    "context_agent": {
+      "input_tokens": 31134,
+      "output_tokens": 642,
+      "total_tokens": 31776
+    },
+    "scope_agent": {
+      "input_tokens": 19255,
+      "output_tokens": 1345,
+      "total_tokens": 20600
+    },
+    "synthesizer": {
+      "input_tokens": 2401,
+      "output_tokens": 704,
+      "total_tokens": 3105
+    },
+    "evaluator": {
+      "input_tokens": 1174,
+      "output_tokens": 93,
+      "total_tokens": 1267
+    }
+  }
+}

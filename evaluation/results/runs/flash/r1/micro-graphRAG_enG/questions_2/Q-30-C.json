@@ -1,0 +1,84 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-30-C",
+  "level": "C",
+  "question": "Unter welchen drei Umständen können die Kantone Ausnahmen von der Pflicht zur Erstellung einer Solaranlage bei neuen Gebäuden mit mehr als 300 m² anrechenbarer Gebäudefläche vorsehen?",
+  "timestamp": "2026-04-08T03:12:01.440235+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_45_a\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 15321,
+  "input_tokens": 15023,
+  "output_tokens": 298,
+  "total_duration_s": 12.981,
+  "total_tool_calls": 8,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_45_a"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_45_a"
+    }
+  ],
+  "answer": "Artikel: Art. 45a\neId: art_45_a\nBegründung: Art. 45a Abs. 1 EnG legt die Pflicht zur Erstellung einer Solaranlage bei neuen Gebäuden mit mehr als 300 m² anrechenbarer Gebäudefläche fest. Abs. 2 desselben Artikels nennt die drei Umstände, unter denen die Kantone Ausnahmen vorsehen können: wenn die Erstellung anderen öffentlich-rechtlichen Vorschriften widerspricht (lit. a), technisch nicht möglich ist (lit. b) oder wirtschaftlich unverhältnismässig ist (lit. c).",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "300 m2",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Solaranlage neue Gebäude",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "anrechenbare Gebäudefläche",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Gebäude Solar",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Pflicht Solar",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Elektrizitätserzeugung Gebäude",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "300",
+      "hits": 13
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_45_a",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

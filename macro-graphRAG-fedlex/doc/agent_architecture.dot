@@ -1,0 +1,357 @@
+// ansV Fedlex – Multi-Agent Architektur v4
+// ==========================================
+// Juristischer Syllogismus + Interactions API Mapping + Extended Bridge
+// API: client.interactions.create() mit previous_interaction_id Chaining
+// Rendering: dot -Tpng doc/agent_architecture.dot -o doc/agent_architecture.png
+// Rendering: dot -Tsvg doc/agent_architecture.dot -o doc/agent_architecture.svg
+
+digraph agent_architecture {
+
+    // ─── GLOBAL ───
+    rankdir=TB
+    fontname="Helvetica"
+    fontsize=12
+    compound=true
+    newrank=true
+    nodesep=0.7
+    ranksep=0.9
+
+    node [fontname="Helvetica", fontsize=11, style="filled,rounded", shape=box]
+    edge [fontname="Helvetica", fontsize=9]
+
+    // ═══════════════════════════════════════════
+    // LAYER 0: USER INPUT
+    // ═══════════════════════════════════════════
+
+    user [
+        label="👤 User\nRechtsfrage"
+        shape=ellipse
+        fillcolor="#E8F5E9"
+        color="#388E3C"
+        penwidth=2
+    ]
+
+    // ═══════════════════════════════════════════
+    // LAYER 1: ORCHESTRATOR
+    // ═══════════════════════════════════════════
+
+    subgraph cluster_orchestrator {
+        label="Layer 1 – Steuerung"
+        style="dashed,rounded"
+        color="#1565C0"
+        fontcolor="#1565C0"
+        fontsize=13
+
+        orchestrator [
+            label="🎯 Orchestrator\n─────────────────\n• Nimmt User-Frage entgegen\n• Steuert sequenziellen Ablauf\n• Verwaltet Critique-State\n• Gibt finale Antwort zurück\n─────────────────\nAPI: Python-Steuerlogik\n• Verwaltet interaction.id-Kette\n• Setzt tools + system_instruction\n  pro Agent-Schritt (interaction-scoped)\n• store=true (Observability)"
+            fillcolor="#BBDEFB"
+            color="#1565C0"
+            penwidth=2
+        ]
+    }
+
+    // ═══════════════════════════════════════════
+    // LAYER 2: QUERY PLANNER (kein Executor)
+    // ═══════════════════════════════════════════
+
+    subgraph cluster_planner {
+        label="Layer 2 – Planung"
+        style="dashed,rounded"
+        color="#6A1B9A"
+        fontcolor="#6A1B9A"
+        fontsize=13
+
+        planner [
+            label="🧠 Query Planner\n─────────────────\n• Analysiert die Rechtsfrage\n• Identifiziert Rechtsgebiet(e)\n• Erstellt Recherche-Strategie\n• Im Re-Loop: empfängt Critique\n  und passt Strategie an\n─────────────────\nAPI: interactions.create()\n• thinking_level: high\n• response_format: JSON-Schema\n  {rechtsgebiet, suchbegriffe[],\n   eli_hints[], strategie}\n• previous_interaction_id:\n  von Orchestrator oder Evaluator"
+            fillcolor="#E1BEE7"
+            color="#6A1B9A"
+            penwidth=2
+        ]
+    }
+
+    // ═══════════════════════════════════════════
+    // LAYER 3: SYLLOGISMUS-AGENTEN (sequenziell)
+    // Obersatz → Untersatz → Schranken
+    // ═══════════════════════════════════════════
+
+    subgraph cluster_research {
+        label="Layer 3 – Juristische Recherche (sequenziell, autonom)"
+        style="dashed,rounded"
+        color="#E65100"
+        fontcolor="#E65100"
+        fontsize=13
+
+        // ─── Schritt A: Norm-Finder (JOLux) ───
+        subgraph cluster_step_a {
+            label="Schritt A: Normidentifikation"
+            style="filled,rounded"
+            fillcolor="#E3F2FD"
+            color="#1565C0"
+
+            norm_finder [
+                label="📊 Norm-Finder\n─────────────────\nTools: JOLux (autonom)\n─────────────────\n• search_law → ELI(s) finden\n• get_law_metadata → XML-URL\n• get_relations_tree → verwandte\n  Erlasse identifizieren\n• Output: ELI-Liste + XML-URLs\n─────────────────\nAPI: interactions.create()\n• thinking_level: low\n• tools: [JOLux × 12]\n• system_instruction: Norm-Finder\n• Multi-Turn Tool Loop\n  (function_call → function_result)"
+                fillcolor="#BBDEFB"
+                color="#1565C0"
+            ]
+        }
+
+        // ─── Schritt B: Norm-Leser (AKN) ───
+        subgraph cluster_step_b {
+            label="Schritt B: Tatbestand & Rechtsfolge"
+            style="filled,rounded"
+            fillcolor="#FFF3E0"
+            color="#E65100"
+
+            rule_extractor [
+                label="📄 Rule Extractor\n─────────────────\nTools: AKN + Extended Bridge\n─────────────────\n• get_article_text → Norm lesen\n• search_text → relevante Artikel\n• get_all_references → Querverweise\n• Ref-Following: Querverweis →\n  search_law → get_law_metadata\n  → get_article_text (autonom)\n• Output: Tatbestand + Rechtsfolge\n  mit eId-Quellenangaben\n─────────────────\nAPI: interactions.create()\n• thinking_level: high\n• tools: [AKN × 5, JOLux × 5]\n  Bridge: search_law, get_law_metadata,\n  get_citations, get_subdivisions,\n  get_article_history\n• system_instruction: Rule Extractor\n• previous_interaction_id:\n  von Norm-Finder (Kontext-Kette)"
+                fillcolor="#FFE0B2"
+                color="#E65100"
+            ]
+        }
+
+        // ─── Schritt C: Kontext (JOLux) ───
+        subgraph cluster_step_c {
+            label="Schritt C: Historischer Kontext"
+            style="filled,rounded"
+            fillcolor="#F3E5F5"
+            color="#6A1B9A"
+
+            context_agent [
+                label="📊 Context Agent\n─────────────────\nTools: JOLux (autonom)\n─────────────────\n• get_impacts → Änderungen\n• get_article_history → Revisionen\n• get_citations → Zitierungen\n• get_oc_details → AS-Einträge\n• Output: Geltungsstatus,\n  Änderungshistorie, Zitationen\n─────────────────\nAPI: interactions.create()\n• thinking_level: medium\n• tools: [JOLux × 12]\n• system_instruction: Context Agent\n• previous_interaction_id:\n  von Rule Extractor"
+                fillcolor="#E1BEE7"
+                color="#6A1B9A"
+            ]
+        }
+
+        // ─── Schritt D: Schranken ───
+        subgraph cluster_step_d {
+            label="Schritt D: Schranken & Ausnahmen"
+            style="filled,rounded"
+            fillcolor="#FBE9E7"
+            color="#BF360C"
+
+            scope_agent [
+                label="⚖️ Scope Agent\n─────────────────\nTools: AKN + Extended Bridge\n─────────────────\n• search_text → Ausnahmen,\n  Vorbehalte, Übergangsrecht\n• get_article_text → Schranken\n  im Wortlaut prüfen\n• Ref-Following: Verweis auf\n  Verordnung → search_law →\n  get_article_text (autonom)\n• Output: Einschränkungen,\n  Ausnahmen, Geltungsbereich\n─────────────────\nAPI: interactions.create()\n• thinking_level: high\n• tools: [AKN × 5, JOLux × 5]\n  Bridge: search_law, get_law_metadata,\n  get_citations, get_subdivisions,\n  get_article_history\n• system_instruction: Scope Agent\n• previous_interaction_id:\n  von Context Agent"
+                fillcolor="#FFCCBC"
+                color="#BF360C"
+            ]
+        }
+    }
+
+    // ═══════════════════════════════════════════
+    // LAYER 4: SYNTHESIZER
+    // ═══════════════════════════════════════════
+
+    subgraph cluster_synthesis {
+        label="Layer 4 – Synthese (Juristischer Syllogismus)"
+        style="dashed,rounded"
+        color="#00695C"
+        fontcolor="#00695C"
+        fontsize=13
+
+        synthesizer [
+            label="🔗 Synthesizer\n─────────────────\n• Obersatz: anwendbare Norm(en)\n• Untersatz: Subsumtion auf Frage\n• Rechtsfolge: Ergebnis\n• Schranken: Einschränkungen\n• Quellenangaben (ELI + eId)\n• Geltungsstatus (in Kraft / aufgehoben)\n─────────────────\nAPI: interactions.create()\n• thinking_level: high\n• response_format: JSON-Schema\n  {obersatz, untersatz,\n   rechtsfolge, schranken[],\n   quellen[{eli, eid, text}],\n   geltungsstatus}\n• previous_interaction_id:\n  von Scope Agent (gesamte Kette)\n• Kein Tool-Zugriff (nur Synthese)"
+            fillcolor="#B2DFDB"
+            color="#00695C"
+            penwidth=2
+        ]
+    }
+
+    // ═══════════════════════════════════════════
+    // LAYER 5: EVALUATOR (mit Critique-State)
+    // ═══════════════════════════════════════════
+
+    subgraph cluster_eval {
+        label="Layer 5 – Qualitätskontrolle"
+        style="dashed,rounded"
+        color="#BF360C"
+        fontcolor="#BF360C"
+        fontsize=13
+
+        evaluator [
+            label="✅ Evaluator\n─────────────────\n• Prüft: Alle Tatbestands-\n  merkmale adressiert?\n• Prüft: Schranken geprüft?\n• Prüft: Quellen verifizierbar?\n• Prüft: Geltungsstatus aktuell?\n• Output bei ↻: strukturierte\n  Critique + Handlungsanweisung\n─────────────────\nAPI: interactions.create()\n• thinking_level: high\n• response_format: JSON-Schema\n  {passed: bool, critique: str,\n   handlungsanweisung: str,\n   fehlende_aspekte: str[]}\n• previous_interaction_id:\n  von Synthesizer\n• Kein Tool-Zugriff (nur Bewertung)"
+            fillcolor="#FFCCBC"
+            color="#BF360C"
+            penwidth=2
+        ]
+    }
+
+    // ═══════════════════════════════════════════
+    // TOOL LAYER (Middleware: XML → Markdown)
+    // ═══════════════════════════════════════════
+
+    subgraph cluster_tools {
+        label="Tool Layer – Fedlex APIs (stateless, Middleware reduziert Token)"
+        style="filled,rounded"
+        fillcolor="#F5F5F5"
+        color="#616161"
+        fontcolor="#616161"
+        fontsize=13
+
+        jolux_tools [
+            label="JOLux Tools (12)\n─────────────────\nsearch_law | get_law_metadata\nget_impacts | get_article_history\nget_citations | get_subdivisions\nexplore_triples | get_relations_tree\nget_consultations | get_drafts\nget_oc_details | get_treaty_info"
+            shape=component
+            fillcolor="#E0E0E0"
+            color="#424242"
+        ]
+
+        middleware [
+            label="🔧 AKN Middleware\n─────────────────\n• XML → strukturiertes Markdown\n• Hollowing (Kinder-Platzhalter)\n• eId-Metadaten beibehalten\n• Token-Budget pro Antwort"
+            shape=component
+            fillcolor="#FFF9C4"
+            color="#F57F17"
+        ]
+
+        akn_tools [
+            label="AKN Tools (5)\n─────────────────\nget_document_structure\nget_article_text\nget_all_references\nsearch_text\nget_readable_document"
+            shape=component
+            fillcolor="#E0E0E0"
+            color="#424242"
+        ]
+
+        fedlex_api [
+            label="🌐 Fedlex\nSPARQL + Filestore"
+            shape=cylinder
+            fillcolor="#FFFFFF"
+            color="#424242"
+        ]
+    }
+
+    // ═══════════════════════════════════════════
+    // EDGES – Hauptfluss (sequenziell)
+    // ═══════════════════════════════════════════
+
+    user -> orchestrator [label="Rechtsfrage", penwidth=2, color="#388E3C"]
+
+    orchestrator -> planner [label="1. Frage +\nCritique (falls Re-Loop)\n[neue Interaction, kein prev_id]", penwidth=1.5]
+
+    // Planner → Agenten (sequenziell: JOLux first)
+    planner -> norm_finder [
+        label="2a. Recherche-Strategie\n(Rechtsgebiet, Suchbegriffe)\n[prev_id = planner.id]"
+        penwidth=1.5
+        color="#1565C0"
+    ]
+
+    norm_finder -> rule_extractor [
+        label="2b. ELI-Liste\n+ XML-URLs\n[prev_id = norm_finder.id]\n→ implicit caching"
+        penwidth=1.5
+        color="#E65100"
+    ]
+
+    rule_extractor -> context_agent [
+        label="2c. Relevante Artikel\n+ Querverweise\n[prev_id = rule_extractor.id]"
+        penwidth=1.5
+        color="#6A1B9A"
+    ]
+
+    context_agent -> scope_agent [
+        label="2d. Kontext\n+ offene Fragen\n[prev_id = context_agent.id]"
+        penwidth=1.5
+        color="#BF360C"
+    ]
+
+    // Alle Ergebnisse → Synthesizer
+    norm_finder -> synthesizer [label="Normen", style=dashed, color="#1565C0"]
+    rule_extractor -> synthesizer [label="Tatbestand\n+ Rechtsfolge", style=dashed, color="#E65100"]
+    context_agent -> synthesizer [label="Historie\n+ Zitationen", style=dashed, color="#6A1B9A"]
+    scope_agent -> synthesizer [label="Schranken\n+ Ausnahmen", style=dashed, color="#BF360C"]
+
+    // Synthesizer → Evaluator
+    synthesizer -> evaluator [label="3. Syllogismus-Entwurf\n+ Quellen\n[prev_id = synthesizer.id]", penwidth=1.5]
+
+    // Evaluator → Entscheidung
+    evaluator -> orchestrator [
+        label="✓ Fertig → Antwort"
+        color="#2E7D32"
+        penwidth=2
+        style=bold
+    ]
+
+    evaluator -> planner [
+        label="↻ Critique (max 3 Loops)\n─────────────────\nz.B. «Art. 14a ist aufgehoben,\nsuche Nachfolgenorm in SR 730.01»\n[neue Interaction, Critique als Input]\n[tools + system_instruction neu setzen]"
+        color="#BF360C"
+        style=dashed
+        penwidth=1.5
+        constraint=false
+    ]
+
+    // Finale Antwort
+    orchestrator -> user [
+        label="Strukturierte Antwort\n(Syllogismus + ELI + eId)"
+        penwidth=2
+        color="#1565C0"
+    ]
+
+    // ═══════════════════════════════════════════
+    // EDGES – Tool-Zugriff (Agenten autonom)
+    // ═══════════════════════════════════════════
+
+    // Norm-Finder: nur JOLux
+    norm_finder -> jolux_tools [style=dotted, color="#757575", label="search\nresolve"]
+
+    // Rule Extractor: AKN + Extended JOLux Bridge (5 Tools)
+    rule_extractor -> akn_tools [style=dotted, color="#757575", label="Artikel\nlesen"]
+    rule_extractor -> jolux_tools [style=dotted, color="#757575", label="Extended Bridge\nsearch, metadata,\ncitations, subdivisions,\narticle_history"]
+
+    // Context Agent: nur JOLux
+    context_agent -> jolux_tools [style=dotted, color="#757575", label="Impacts\nHistorie"]
+
+    // Scope Agent: AKN + Extended JOLux Bridge (5 Tools)
+    scope_agent -> akn_tools [style=dotted, color="#757575", label="Ausnahmen\nsuchen"]
+    scope_agent -> jolux_tools [style=dotted, color="#757575", label="Extended Bridge\nsearch, metadata,\ncitations, subdivisions,\narticle_history"]
+
+    // Middleware zwischen AKN-Tools und Agenten
+    akn_tools -> middleware [style=dotted, color="#F57F17", dir=back, label="XML"]
+    middleware -> akn_tools [style=invis] // Layout-Hilfe
+
+    // Tools → Fedlex
+    jolux_tools -> fedlex_api [style=dotted, color="#9E9E9E", label="SPARQL"]
+    akn_tools -> fedlex_api [style=dotted, color="#9E9E9E", label="XML\nFilestore"]
+
+    // ═══════════════════════════════════════════
+    // LEGENDE
+    // ═══════════════════════════════════════════
+
+    subgraph cluster_legend {
+        label="Legende"
+        style="rounded"
+        color="#BDBDBD"
+        fontsize=11
+
+        node [shape=plaintext, fillcolor=white, fontsize=10]
+
+        legend [label=<
+            <TABLE BORDER="0" CELLBORDER="0" CELLSPACING="4">
+            <TR><TD COLSPAN="2" ALIGN="LEFT"><B>Paradigma: Juristischer Syllogismus</B></TD></TR>
+            <TR><TD ALIGN="LEFT"><B>━━━</B></TD><TD ALIGN="LEFT">Datenfluss (sequenziell, JOLux → AKN)</TD></TR>
+            <TR><TD ALIGN="LEFT"><B>- - -</B></TD><TD ALIGN="LEFT">Ergebnis-Weitergabe an Synthesizer</TD></TR>
+            <TR><TD ALIGN="LEFT"><B>····</B></TD><TD ALIGN="LEFT">Autonomer Tool-Zugriff (Agenten rufen selbst)</TD></TR>
+            <TR><TD ALIGN="LEFT"><B>↻</B></TD><TD ALIGN="LEFT">Feedback mit Critique-State (max 3 Loops)</TD></TR>
+            <TR><TD COLSPAN="2" ALIGN="LEFT"> </TD></TR>
+            <TR><TD COLSPAN="2" ALIGN="LEFT"><B>Sequenz Layer 3:</B></TD></TR>
+            <TR><TD ALIGN="LEFT"><B>🔵 A</B></TD><TD ALIGN="LEFT">Norm-Finder (JOLux) → ELI + XML-URL</TD></TR>
+            <TR><TD ALIGN="LEFT"><B>🟠 B</B></TD><TD ALIGN="LEFT">Rule Extractor (AKN + Extended Bridge) → Tatbestand + Rechtsfolge</TD></TR>
+            <TR><TD ALIGN="LEFT"><B>🟣 C</B></TD><TD ALIGN="LEFT">Context Agent (JOLux) → Historie + Zitationen</TD></TR>
+            <TR><TD ALIGN="LEFT"><B>🔴 D</B></TD><TD ALIGN="LEFT">Scope Agent (AKN + Extended Bridge) → Schranken + Geltung</TD></TR>
+            <TR><TD COLSPAN="2" ALIGN="LEFT"> </TD></TR>
+            <TR><TD COLSPAN="2" ALIGN="LEFT"><B>🔧 AKN Middleware:</B> XML → Markdown (Token-Reduktion)</TD></TR>
+            <TR><TD COLSPAN="2" ALIGN="LEFT"><B>Agenten:</B> Autonom (eigene Tool-Calls, folgen Querverweisen)</TD></TR>
+            <TR><TD COLSPAN="2" ALIGN="LEFT"> </TD></TR>
+            <TR><TD COLSPAN="2" ALIGN="LEFT"><B>Extended Bridge (5 JOLux Tools für AKN-Agenten):</B></TD></TR>
+            <TR><TD ALIGN="LEFT"><B>1.</B></TD><TD ALIGN="LEFT">search_law → ELI finden bei Querverweisen</TD></TR>
+            <TR><TD ALIGN="LEFT"><B>2.</B></TD><TD ALIGN="LEFT">get_law_metadata → XML-URL + Metadaten resolven</TD></TR>
+            <TR><TD ALIGN="LEFT"><B>3.</B></TD><TD ALIGN="LEFT">get_citations → Formale Verweise zwischen Erlassen</TD></TR>
+            <TR><TD ALIGN="LEFT"><B>4.</B></TD><TD ALIGN="LEFT">get_subdivisions → Artikel-Liste neuer Erlasse</TD></TR>
+            <TR><TD ALIGN="LEFT"><B>5.</B></TD><TD ALIGN="LEFT">get_article_history → Prüfen ob Artikel noch gilt</TD></TR>
+            <TR><TD COLSPAN="2" ALIGN="LEFT"> </TD></TR>
+            <TR><TD COLSPAN="2" ALIGN="LEFT"><B>Interactions API Mapping:</B></TD></TR>
+            <TR><TD ALIGN="LEFT"><B>prev_id</B></TD><TD ALIGN="LEFT">previous_interaction_id → Server-seitiger Kontext</TD></TR>
+            <TR><TD ALIGN="LEFT"><B>Scoped</B></TD><TD ALIGN="LEFT">tools, system_instruction, thinking_level: pro Interaction</TD></TR>
+            <TR><TD ALIGN="LEFT"><B>JSON</B></TD><TD ALIGN="LEFT">response_format: Planner, Synthesizer, Evaluator</TD></TR>
+            <TR><TD ALIGN="LEFT"><B>Cache</B></TD><TD ALIGN="LEFT">Implicit Caching via prev_id-Kette (Kostenreduktion)</TD></TR>
+            <TR><TD ALIGN="LEFT"><B>Loop</B></TD><TD ALIGN="LEFT">Tool-Loop: function_call → function_result × N pro Agent</TD></TR>
+            <TR><TD ALIGN="LEFT"><B>Store</B></TD><TD ALIGN="LEFT">store=true (55d Retention, Observability)</TD></TR>
+            </TABLE>
+        >]
+    }
+}

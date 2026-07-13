@@ -1,0 +1,513 @@
+{
+  "run_id": "macro-vRAG_cross_law_flash_r4",
+  "experiment": "EXP3",
+  "system": "macro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions.json",
+  "question_id": "D2",
+  "level": "D",
+  "question": "Darf der Netzbetreiber die Kosten für diesen Solarstrom über die Grundversorgungstarife an die Grossbäckerei weiterverrechnen, wenn diese einen jährlichen Stromverbrauch von 150 MWh hat?",
+  "timestamp": "2026-04-08T09:32:59.670348+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.697,
+  "precision_art": 0.0909,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}, {\"sr\": \"734.7\", \"eid\": \"art_6\"}, {\"sr\": \"734.71\", \"eid\": \"art_4\"}, {\"sr\": \"734.71\", \"eid\": \"art_4\"}]",
+  "expected_norms_count": 4,
+  "total_tokens": 42953,
+  "input_tokens": 40841,
+  "output_tokens": 681,
+  "total_duration_s": 14.31,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_6"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_4"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_4"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "734.71",
+      "eid": "art_11",
+      "score": 66.36,
+      "n_hits": 22,
+      "mean_dist": 0.3215
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_13e",
+      "score": 66.36,
+      "n_hits": 22,
+      "mean_dist": 0.3215
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_13f",
+      "score": 66.36,
+      "n_hits": 22,
+      "mean_dist": 0.3215
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_15",
+      "score": 66.36,
+      "n_hits": 22,
+      "mean_dist": 0.3215
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_16",
+      "score": 66.36,
+      "n_hits": 22,
+      "mean_dist": 0.3215
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_17",
+      "score": 66.36,
+      "n_hits": 22,
+      "mean_dist": 0.3215
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_18",
+      "score": 66.36,
+      "n_hits": 22,
+      "mean_dist": 0.3215
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_18a",
+      "score": 66.36,
+      "n_hits": 22,
+      "mean_dist": 0.3215
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_18b",
+      "score": 66.36,
+      "n_hits": 22,
+      "mean_dist": 0.3215
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_18c",
+      "score": 66.36,
+      "n_hits": 22,
+      "mean_dist": 0.3215
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_18d",
+      "score": 66.36,
+      "n_hits": 22,
+      "mean_dist": 0.3215
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_18e",
+      "score": 66.36,
+      "n_hits": 22,
+      "mean_dist": 0.3215
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_18f",
+      "score": 66.36,
+      "n_hits": 22,
+      "mean_dist": 0.3215
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_18g",
+      "score": 66.36,
+      "n_hits": 22,
+      "mean_dist": 0.3215
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_19h",
+      "score": 66.36,
+      "n_hits": 22,
+      "mean_dist": 0.3215
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_25",
+      "score": 66.36,
+      "n_hits": 22,
+      "mean_dist": 0.3215
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_3",
+      "score": 66.36,
+      "n_hits": 22,
+      "mean_dist": 0.3215
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_4",
+      "score": 66.36,
+      "n_hits": 22,
+      "mean_dist": 0.3215
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_4d",
+      "score": 66.36,
+      "n_hits": 22,
+      "mean_dist": 0.3215
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_4f",
+      "score": 66.36,
+      "n_hits": 22,
+      "mean_dist": 0.3215
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_7",
+      "score": 66.36,
+      "n_hits": 22,
+      "mean_dist": 0.3215
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_7a",
+      "score": 66.36,
+      "n_hits": 22,
+      "mean_dist": 0.3215
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_12",
+      "score": 48.4,
+      "n_hits": 16,
+      "mean_dist": 0.3205
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_14",
+      "score": 48.4,
+      "n_hits": 16,
+      "mean_dist": 0.3205
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_14_bis",
+      "score": 48.4,
+      "n_hits": 16,
+      "mean_dist": 0.3205
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_14a",
+      "score": 48.4,
+      "n_hits": 16,
+      "mean_dist": 0.3205
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_15",
+      "score": 48.4,
+      "n_hits": 16,
+      "mean_dist": 0.3205
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_15a",
+      "score": 48.4,
+      "n_hits": 16,
+      "mean_dist": 0.3205
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_15b",
+      "score": 48.4,
+      "n_hits": 16,
+      "mean_dist": 0.3205
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_15c",
+      "score": 48.4,
+      "n_hits": 16,
+      "mean_dist": 0.3205
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_16",
+      "score": 48.4,
+      "n_hits": 16,
+      "mean_dist": 0.3205
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_17a",
+      "score": 48.4,
+      "n_hits": 16,
+      "mean_dist": 0.3205
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_17e",
+      "score": 48.4,
+      "n_hits": 16,
+      "mean_dist": 0.3205
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_4",
+      "score": 48.4,
+      "n_hits": 16,
+      "mean_dist": 0.3205
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_6/para_3",
+      "score": 48.4,
+      "n_hits": 16,
+      "mean_dist": 0.3205
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_6/para_4",
+      "score": 48.4,
+      "n_hits": 16,
+      "mean_dist": 0.3205
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_6/para_5_bis",
+      "score": 48.4,
+      "n_hits": 16,
+      "mean_dist": 0.3205
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_6/para_5_ter",
+      "score": 48.4,
+      "n_hits": 16,
+      "mean_dist": 0.3205
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_12",
+      "score": 30.01,
+      "n_hits": 10,
+      "mean_dist": 0.3232
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_14a",
+      "score": 30.01,
+      "n_hits": 10,
+      "mean_dist": 0.3232
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_15a",
+      "score": 30.01,
+      "n_hits": 10,
+      "mean_dist": 0.3232
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_15b",
+      "score": 30.01,
+      "n_hits": 10,
+      "mean_dist": 0.3232
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_15c",
+      "score": 30.01,
+      "n_hits": 10,
+      "mean_dist": 0.3232
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_17a",
+      "score": 30.01,
+      "n_hits": 10,
+      "mean_dist": 0.3232
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_17e",
+      "score": 30.01,
+      "n_hits": 10,
+      "mean_dist": 0.3232
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_20b",
+      "score": 30.01,
+      "n_hits": 10,
+      "mean_dist": 0.3232
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_3/para_1_dup3",
+      "score": 30.01,
+      "n_hits": 10,
+      "mean_dist": 0.3232
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_3/para_3_dup2",
+      "score": 30.01,
+      "n_hits": 10,
+      "mean_dist": 0.3232
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_10",
+      "score": 29.46,
+      "n_hits": 10,
+      "mean_dist": 0.3295
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_11",
+      "score": 29.46,
+      "n_hits": 10,
+      "mean_dist": 0.3295
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_12",
+      "score": 29.46,
+      "n_hits": 10,
+      "mean_dist": 0.3295
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_15",
+      "score": 29.46,
+      "n_hits": 10,
+      "mean_dist": 0.3295
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_16a",
+      "score": 29.46,
+      "n_hits": 10,
+      "mean_dist": 0.3295
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_16b",
+      "score": 29.46,
+      "n_hits": 10,
+      "mean_dist": 0.3295
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_18",
+      "score": 29.46,
+      "n_hits": 10,
+      "mean_dist": 0.3295
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_35",
+      "score": 29.46,
+      "n_hits": 10,
+      "mean_dist": 0.3295
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_44",
+      "score": 29.46,
+      "n_hits": 10,
+      "mean_dist": 0.3295
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_9e",
+      "score": 29.46,
+      "n_hits": 10,
+      "mean_dist": 0.3295
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "score": 23.73,
+      "n_hits": 8,
+      "mean_dist": 0.3272
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "score": 23.73,
+      "n_hits": 8,
+      "mean_dist": 0.3272
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_31",
+      "score": 23.73,
+      "n_hits": 8,
+      "mean_dist": 0.3272
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "score": 23.73,
+      "n_hits": 8,
+      "mean_dist": 0.3272
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_36",
+      "score": 23.73,
+      "n_hits": 8,
+      "mean_dist": 0.3272
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_39",
+      "score": 23.73,
+      "n_hits": 8,
+      "mean_dist": 0.3272
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_71a",
+      "score": 23.73,
+      "n_hits": 8,
+      "mean_dist": 0.3272
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "score": 23.73,
+      "n_hits": 8,
+      "mean_dist": 0.3272
+    }
+  ],
+  "answer": "Basierend auf den bereitgestellten Rechtstexten lässt sich die Frage wie folgt beantworten:\n\n**Ja, der Netzbetreiber darf diese Kosten unter bestimmten Voraussetzungen über die Grundversorgungstarife an die Grossbäckerei weiterverrechnen.**\n\nHier sind die massgeblichen rechtlichen Grundlagen:\n\n1.  **Status der Grossbäckerei (Netzzugang vs. Grundversorgung):**\n    *   Da die Grossbäckerei einen Jahresverbrauch von 150 MWh aufweist, überschreitet sie den Schwellenwert von 100 MWh. Sie hat damit gemäss **Art. 11 Abs. 2 StromVV (SR 734.71 – Netzzugang der Endverbraucher)** grundsätzlich einen Anspruch auf Netzzugang.\n    *   Macht die Bäckerei von diesem Anspruch jedoch keinen Gebrauch (was sie dem Netzbetreiber jeweils bis zum 31. Oktober mitteilen müsste), verbleibt sie in der Grundversorgung. In diesem Fall ist sie ein «fester Endverbraucher» im Sinne des Gesetzes.\n\n2.  **Anrechenbarkeit von Solarstromkosten in der Grundversorgung:**\n    *   Gemäss **Art. 15 Abs. 1 EnG (SR 730.0 – Abnahme- und Vergütungspflicht)** sind Netzbetreiber verpflichtet, die in ihrem Netzgebiet angebotene Elektrizität aus erneuerbaren Energien (wie Solarstrom) abzunehmen und zu vergüten.\n    *   **Art. 15 Abs. 3 EnG (SR 730.0)** hält explizit fest: «Die nach den Absätzen 1–1ter übernommene und vergütete Elektrizität können die Netzbetreiber für die Belieferung ihren festen Endverbrauchern nach Artikel 6 des Stromversorgungsgesetzes [...] (StromVG) verrechnen.»\n    *   Dies wird in **Art. 4 Abs. 3 Bst. a Ziff. 3 StromVV (SR 734.71 – Grundversorgungstarife)** bestätigt. Demnach gelten als anrechenbare Energiekosten für die Grundversorgungstarife unter anderem «die Vergütung nach Artikel 15 Absatz 1 des Energiegesetzes [...] (EnG), einschliesslich der allfälligen Vergütung des Herkunftsnachweises».\n\n3.  **Einschränkungen:**\n    *   Die Weiterverrechnung ist nur zulässig, solange die Bäckerei tatsächlich Elektrizität in der Grundversorgung bezieht. Sobald sie von ihrem Netzzugangsrecht Gebrauch macht und Elektrizität auf dem freien Markt bezieht, entfällt die Lieferpflicht des Netzbetreibers nach Art. 6 StromVG (**Art. 11 Abs. 2 StromVV**), und sie unterliegt nicht mehr dem Grundversorgungstarif.\n    *   Zudem dürfen gemäss **Art. 4 Abs. 4 StromVV** neu abgeschlossene Bezugsverträge nur so weit der Grundversorgung zugeordnet werden, wie sie für die Deckung des voraussichtlichen Verbrauchs in der Grundversorgung notwendig sind.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

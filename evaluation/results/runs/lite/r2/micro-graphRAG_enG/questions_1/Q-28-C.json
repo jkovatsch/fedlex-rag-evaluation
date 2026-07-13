@@ -1,0 +1,125 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r2",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-28-C",
+  "level": "C",
+  "question": "Was ist der zentrale Unterschied zwischen der Förderung von Massnahmen zur Nutzung erneuerbarer Energien durch den Bund in Form von jährlichen Globalbeiträgen an die Kantone und Finanzhilfen an Einzelprojekte, und unter welchen Bedingungen werden in der Regel Finanzhilfen an Einzelprojekte gewährt?",
+  "timestamp": "2026-04-08T13:24:20.318649+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_51\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 782260,
+  "input_tokens": 781839,
+  "output_tokens": 421,
+  "total_duration_s": 20.665,
+  "total_tool_calls": 13,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_51"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_51"
+    }
+  ],
+  "answer": "Artikel: Art. 51\neId: art_51\nBegründung: Der Artikel legt fest, dass der Bund Massnahmen zur Nutzung erneuerbarer Energien (gemäss Art. 47, 48 und 50) entweder durch jährliche Globalbeiträge an die Kantone oder durch Finanzhilfen an Einzelprojekte fördern kann. Finanzhilfen an Einzelprojekte zur Umsetzung der Massnahmen nach Artikel 50 werden dabei nur in Ausnahmefällen gewährt, insbesondere wenn das Projekt von exemplarischer Bedeutung ist oder der Markteinführung neuer Technologien dient.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Globalbeiträge Kantone Finanzhilfen Einzelprojekte erneuerbare Energien",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Finanzhilfen erneuerbare Energien",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Förderung erneuerbare Energien Bund Kantone",
+      "hits": 0
+    },
+    {
+      "tool": "get_document_structure",
+      "total_nodes": 780
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_29",
+      "found": true
+    },
+    {
+      "tool": "search_text",
+      "query": "Globalbeiträge Kantone erneuerbare Energien",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Finanzhilfen Kantone Globalbeiträge",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Förderung Massnahmen Kantone Bund",
+      "hits": 0
+    },
+    {
+      "tool": "get_section_articles",
+      "section_eid": "chap_11",
+      "articles": [
+        "art_55",
+        "art_56",
+        "art_57",
+        "art_58",
+        "art_59"
+      ]
+    },
+    {
+      "tool": "get_section_articles",
+      "section_eid": "chap_12",
+      "articles": [
+        "art_60",
+        "art_61",
+        "art_62",
+        "art_63",
+        "art_64",
+        "art_65",
+        "art_66",
+        "art_67",
+        "art_68",
+        "art_69"
+      ]
+    },
+    {
+      "tool": "search_text",
+      "query": "Finanzhilfen an Kantone",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Globalbeiträge",
+      "hits": 11
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_51",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

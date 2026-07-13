@@ -1,0 +1,536 @@
+{
+  "run_id": "macro-vRAG_enG_lite_r5",
+  "experiment": "EXP2",
+  "system": "macro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-25-C",
+  "level": "C",
+  "question": "Was ist der Unterschied zwischen der normalen Pflicht Strom abzunehmen und dem Einspeisevergütungssystem?",
+  "timestamp": "2026-04-08T13:48:29.897749+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.2394,
+  "precision_art": 0.0141,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 39785,
+  "input_tokens": 38922,
+  "output_tokens": 863,
+  "total_duration_s": 5.579,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.03",
+      "eid": "annex_1_2/lvl_u1/lvl_1",
+      "score": 77.2,
+      "n_hits": 26,
+      "mean_dist": 0.3268
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_1_2/lvl_u1/lvl_2",
+      "score": 77.2,
+      "n_hits": 26,
+      "mean_dist": 0.3268
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_1_2/lvl_u1/lvl_3",
+      "score": 77.2,
+      "n_hits": 26,
+      "mean_dist": 0.3268
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_1_2/lvl_u1/lvl_6",
+      "score": 77.2,
+      "n_hits": 26,
+      "mean_dist": 0.3268
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_2_1/lvl_u1/lvl_2",
+      "score": 77.2,
+      "n_hits": 26,
+      "mean_dist": 0.3268
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_104",
+      "score": 77.2,
+      "n_hits": 26,
+      "mean_dist": 0.3268
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_105",
+      "score": 77.2,
+      "n_hits": 26,
+      "mean_dist": 0.3268
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_12",
+      "score": 77.2,
+      "n_hits": 26,
+      "mean_dist": 0.3268
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_13",
+      "score": 77.2,
+      "n_hits": 26,
+      "mean_dist": 0.3268
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_14",
+      "score": 77.2,
+      "n_hits": 26,
+      "mean_dist": 0.3268
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_16",
+      "score": 77.2,
+      "n_hits": 26,
+      "mean_dist": 0.3268
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_22",
+      "score": 77.2,
+      "n_hits": 26,
+      "mean_dist": 0.3268
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_24",
+      "score": 77.2,
+      "n_hits": 26,
+      "mean_dist": 0.3268
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_25",
+      "score": 77.2,
+      "n_hits": 26,
+      "mean_dist": 0.3268
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_25b",
+      "score": 77.2,
+      "n_hits": 26,
+      "mean_dist": 0.3268
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_26",
+      "score": 77.2,
+      "n_hits": 26,
+      "mean_dist": 0.3268
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_27",
+      "score": 77.2,
+      "n_hits": 26,
+      "mean_dist": 0.3268
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30",
+      "score": 77.2,
+      "n_hits": 26,
+      "mean_dist": 0.3268
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_a_decies",
+      "score": 77.2,
+      "n_hits": 26,
+      "mean_dist": 0.3268
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_c_sexies",
+      "score": 77.2,
+      "n_hits": 26,
+      "mean_dist": 0.3268
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30c",
+      "score": 77.2,
+      "n_hits": 26,
+      "mean_dist": 0.3268
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_31",
+      "score": 77.2,
+      "n_hits": 26,
+      "mean_dist": 0.3268
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_38",
+      "score": 77.2,
+      "n_hits": 26,
+      "mean_dist": 0.3268
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_38a",
+      "score": 77.2,
+      "n_hits": 26,
+      "mean_dist": 0.3268
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_89",
+      "score": 77.2,
+      "n_hits": 26,
+      "mean_dist": 0.3268
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_91",
+      "score": 77.2,
+      "n_hits": 26,
+      "mean_dist": 0.3268
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "score": 51.73,
+      "n_hits": 17,
+      "mean_dist": 0.3186
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "score": 51.73,
+      "n_hits": 17,
+      "mean_dist": 0.3186
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_18a",
+      "score": 51.73,
+      "n_hits": 17,
+      "mean_dist": 0.3186
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "score": 51.73,
+      "n_hits": 17,
+      "mean_dist": 0.3186
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_20",
+      "score": 51.73,
+      "n_hits": 17,
+      "mean_dist": 0.3186
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "score": 51.73,
+      "n_hits": 17,
+      "mean_dist": 0.3186
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_22",
+      "score": 51.73,
+      "n_hits": 17,
+      "mean_dist": 0.3186
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29a",
+      "score": 51.73,
+      "n_hits": 17,
+      "mean_dist": 0.3186
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29b",
+      "score": 51.73,
+      "n_hits": 17,
+      "mean_dist": 0.3186
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29d",
+      "score": 51.73,
+      "n_hits": 17,
+      "mean_dist": 0.3186
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29e",
+      "score": 51.73,
+      "n_hits": 17,
+      "mean_dist": 0.3186
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_31",
+      "score": 51.73,
+      "n_hits": 17,
+      "mean_dist": 0.3186
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "score": 51.73,
+      "n_hits": 17,
+      "mean_dist": 0.3186
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_38",
+      "score": 51.73,
+      "n_hits": 17,
+      "mean_dist": 0.3186
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_63",
+      "score": 51.73,
+      "n_hits": 17,
+      "mean_dist": 0.3186
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_71a",
+      "score": 51.73,
+      "n_hits": 17,
+      "mean_dist": 0.3186
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "score": 51.73,
+      "n_hits": 17,
+      "mean_dist": 0.3186
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_15b",
+      "score": 33.06,
+      "n_hits": 11,
+      "mean_dist": 0.3227
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_18a",
+      "score": 33.06,
+      "n_hits": 11,
+      "mean_dist": 0.3227
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_29a",
+      "score": 33.06,
+      "n_hits": 11,
+      "mean_dist": 0.3227
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_29b",
+      "score": 33.06,
+      "n_hits": 11,
+      "mean_dist": 0.3227
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_29c",
+      "score": 33.06,
+      "n_hits": 11,
+      "mean_dist": 0.3227
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_29d",
+      "score": 33.06,
+      "n_hits": 11,
+      "mean_dist": 0.3227
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_29e",
+      "score": 33.06,
+      "n_hits": 11,
+      "mean_dist": 0.3227
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_3/para_1_dup3",
+      "score": 33.06,
+      "n_hits": 11,
+      "mean_dist": 0.3227
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_3/para_1bis_dup1",
+      "score": 33.06,
+      "n_hits": 11,
+      "mean_dist": 0.3227
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_3/para_3_dup2",
+      "score": 33.06,
+      "n_hits": 11,
+      "mean_dist": 0.3227
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_3/para_4_dup1",
+      "score": 33.06,
+      "n_hits": 11,
+      "mean_dist": 0.3227
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_13f",
+      "score": 32.6,
+      "n_hits": 11,
+      "mean_dist": 0.3274
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_18c",
+      "score": 32.6,
+      "n_hits": 11,
+      "mean_dist": 0.3274
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_18d",
+      "score": 32.6,
+      "n_hits": 11,
+      "mean_dist": 0.3274
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_18e",
+      "score": 32.6,
+      "n_hits": 11,
+      "mean_dist": 0.3274
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_18g",
+      "score": 32.6,
+      "n_hits": 11,
+      "mean_dist": 0.3274
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_2",
+      "score": 32.6,
+      "n_hits": 11,
+      "mean_dist": 0.3274
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_24",
+      "score": 32.6,
+      "n_hits": 11,
+      "mean_dist": 0.3274
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_25",
+      "score": 32.6,
+      "n_hits": 11,
+      "mean_dist": 0.3274
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_26",
+      "score": 32.6,
+      "n_hits": 11,
+      "mean_dist": 0.3274
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_31h",
+      "score": 32.6,
+      "n_hits": 11,
+      "mean_dist": 0.3274
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_4",
+      "score": 32.6,
+      "n_hits": 11,
+      "mean_dist": 0.3274
+    },
+    {
+      "sr": "AS 2024 679",
+      "eid": "lvl_I/lvl_2_p0",
+      "score": 17.87,
+      "n_hits": 6,
+      "mean_dist": 0.3257
+    },
+    {
+      "sr": "AS 2024 679",
+      "eid": "lvl_I/lvl_2_p1",
+      "score": 17.87,
+      "n_hits": 6,
+      "mean_dist": 0.3257
+    },
+    {
+      "sr": "AS 2024 679",
+      "eid": "lvl_I/lvl_2_p4",
+      "score": 17.87,
+      "n_hits": 6,
+      "mean_dist": 0.3257
+    },
+    {
+      "sr": "AS 2024 679",
+      "eid": "lvl_I_p1",
+      "score": 17.87,
+      "n_hits": 6,
+      "mean_dist": 0.3257
+    },
+    {
+      "sr": "AS 2024 679",
+      "eid": "lvl_I_p2",
+      "score": 17.87,
+      "n_hits": 6,
+      "mean_dist": 0.3257
+    },
+    {
+      "sr": "AS 2024 679",
+      "eid": "lvl_I_p3",
+      "score": 17.87,
+      "n_hits": 6,
+      "mean_dist": 0.3257
+    }
+  ],
+  "answer": "Der Unterschied zwischen der allgemeinen Abnahme- und Vergütungspflicht und dem Einspeisevergütungssystem (EVS) ergibt sich aus den Bestimmungen des Energiegesetzes (EnG) und der Energieförderungsverordnung (EnFV) wie folgt:\n\n### 1. Allgemeine Abnahme- und Vergütungspflicht (Art. 15 EnG)\n*   **Grundsatz:** Netzbetreiber sind verpflichtet, ihnen angebotene Elektrizität aus erneuerbaren Energien in ihrem Netzgebiet abzunehmen und zu einem schweizweit harmonisierten Preis zu vergüten, sofern keine Einigung mit dem Produzenten erzielt werden kann (Art. 15 Abs. 1 EnG).\n*   **Preisbildung:** Die Vergütung richtet sich nach dem vierteljährlich gemittelten Marktpreis zum Zeitpunkt der Einspeisung (Art. 15 Abs. 1bis EnG). Für Anlagen mit einer Leistung von weniger als 150 kW legt der Bundesrat Minimalvergütungen fest, die sich an der Amortisation von Referenzanlagen orientieren (Art. 15 Abs. 1bis EnG).\n*   **Anwendbarkeit:** Diese Pflicht gilt nur, solange die Produzenten **nicht** am Einspeisevergütungssystem (Art. 19 EnG) teilnehmen oder Betriebskostenbeiträge (Art. 33a EnG) erhalten (Art. 15 Abs. 4 EnG).\n\n### 2. Einspeisevergütungssystem (Art. 19 ff. EnG)\n*   **Zweck und Teilnahme:** Das EVS ist ein spezifisches Förderinstrument für Neuanlagen (Inbetriebnahme nach dem 1. Januar 2013), die Elektrizität aus erneuerbaren Energien (Wasserkraft, Sonne, Wind, Geothermie, Biomasse) erzeugen (Art. 19 Abs. 1 und 3 EnG).\n*   **Ausschluss:** Bestimmte Anlagen sind vom EVS ausgeschlossen, etwa Photovoltaikanlagen mit einer Leistung von weniger als 30 kW (Art. 19 Abs. 4 EnG).\n*   **Vergütung:**\n    *   Der Vergütungssatz orientiert sich an den Gestehungskosten von Referenzanlagen (Art. 22 Abs. 1 EnG).\n    *   Bei der **Direktvermarktung** setzt sich die Vergütung aus dem am Markt erzielten Erlös und einer Einspeiseprämie zusammen (Art. 21 Abs. 3 EnG).\n    *   Die Einspeiseprämie ist die Differenz zwischen dem (höheren) Vergütungssatz und dem (niedrigeren) Referenz-Marktpreis (Art. 21 Abs. 4 EnG).\n*   **Finanzierung:** Das EVS wird über den Netzzuschlag finanziert, der von den Netzbetreibern erhoben und in den Netzzuschlagsfonds eingezahlt wird (Art. 35 EnG).\n\n### Zusammenfassender Unterschied\nDer wesentliche Unterschied liegt in der **Art der Vergütung und der Förderintensität**:\n*   Die **allgemeine Abnahmepflicht** (Art. 15 EnG) ist eine grundlegende Marktregel, bei der die Vergütung primär am Marktpreis orientiert ist (mit Minimalvergütungen für kleine Anlagen).\n*   Das **Einspeisevergütungssystem** (Art. 19 ff. EnG) ist ein aktives Förderinstrument, das den Produzenten durch eine Einspeiseprämie (Differenz zwischen Gestehungskosten und Marktpreis) eine wirtschaftliche Absicherung bietet, die über den reinen Marktpreis hinausgeht. Zudem ist die Teilnahme am EVS an spezifische Voraussetzungen (z. B. Anlagentyp, Leistung, Verfügbarkeit von Mitteln) gebunden.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

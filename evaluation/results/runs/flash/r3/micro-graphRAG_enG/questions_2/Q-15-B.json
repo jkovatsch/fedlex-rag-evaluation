@@ -1,0 +1,71 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r3",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-15-B",
+  "level": "B",
+  "question": "Welche beiden Hauptpflichten hat ein Lieferant, der Endverbraucherinnen und Endverbraucher beliefert, hinsichtlich Herkunftsnachweis beziehungsweise Kennzeichnung und Buchhaltung?",
+  "timestamp": "2026-04-08T09:39:45.691960+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_9\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 13377,
+  "input_tokens": 13166,
+  "output_tokens": 211,
+  "total_duration_s": 5.264,
+  "total_tool_calls": 5,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_9"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_9"
+    }
+  ],
+  "answer": "Artikel: Art. 9\neId: art_9\nBegründung: Art. 9 Abs. 3 EnG legt fest, dass wer Endverbraucherinnen und Endverbraucher beliefert, zwei Hauptpflichten hat: Er muss erstens eine Elektrizitätsbuchhaltung führen (Buchst. a) und zweitens die Endverbraucherinnen und Endverbraucher über die Menge, die eingesetzten Energieträger und den Produktionsort der gelieferten Elektrizität informieren (Kennzeichnung, Buchst. b).",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Herkunftsnachweis",
+      "hits": 23
+    },
+    {
+      "tool": "search_text",
+      "query": "Kennzeichnung",
+      "hits": 11
+    },
+    {
+      "tool": "search_text",
+      "query": "Buchhaltung",
+      "hits": 11
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_9",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_9",
+      "articles": [
+        "art_9"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

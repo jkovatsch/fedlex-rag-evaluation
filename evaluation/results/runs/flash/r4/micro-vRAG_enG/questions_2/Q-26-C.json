@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-26-C",
+  "level": "C",
+  "question": "Unter welcher Bedingung können Mieter und Pächter zu einem späteren Zeitpunkt den Anspruch auf Grundversorgung durch den Netzbetreiber noch geltend machen, nachdem ein Zusammenschluss zum Eigenverbrauch (ZEV) eingeführt wurde?",
+  "timestamp": "2026-04-08T09:34:50.594752+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_17\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 13057,
+  "input_tokens": 12332,
+  "output_tokens": 186,
+  "total_duration_s": 5.688,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "distance": 0.2307
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_18",
+      "distance": 0.2755
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.3085
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_75",
+      "distance": 0.3184
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.3373
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_31",
+      "distance": 0.3425
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_73",
+      "distance": 0.3431
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_40",
+      "distance": 0.346
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_2",
+      "distance": 0.3487
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_14",
+      "distance": 0.3532
+    }
+  ],
+  "answer": "Gemäss den vorliegenden Gesetzestexten des Energiegesetzes (EnG) gilt für Mieter und Pächter folgende Regelung:\n\nMieterinnen oder Mieter sowie Pächterinnen oder Pächter können den Anspruch auf die Grundversorgung durch den Netzbetreiber zu einem späteren Zeitpunkt nur dann noch geltend machen, **wenn die Grundeigentümerin oder der Grundeigentümer den Pflichten nach Artikel 17 Absatz 2 EnG nicht nachkommt** (Art. 17 Abs. 3 EnG).\n\nZu diesen Pflichten nach **Art. 17 Abs. 2 EnG** gehört insbesondere:\n*   Die Verantwortung für die Versorgung der am Zusammenschluss Beteiligten.\n*   Die Einhaltung der sinngemäss geltenden Bestimmungen der Artikel 6 oder 7 des Stromversorgungsgesetzes (StromVG).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

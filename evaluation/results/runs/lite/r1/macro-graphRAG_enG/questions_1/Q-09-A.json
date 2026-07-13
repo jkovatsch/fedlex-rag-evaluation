@@ -1,0 +1,158 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r1",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-09-A",
+  "level": "A",
+  "question": "Welche Endverbraucherinnen und Endverbraucher erhalten den bezahlten Netzzuschlag vollumfänglich zurückerstattet (Art. 39 Abs. 1)?",
+  "timestamp": "2026-04-08T07:57:30.407058+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.25,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_39\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 52795,
+  "input_tokens": 49418,
+  "output_tokens": 3377,
+  "total_duration_s": 70.1,
+  "total_tool_calls": 10,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_39"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_39",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Art. 39 Abs. 1 des Energiegesetzes vom 30. September 2016 (EnG) bestimmt: Endverbraucherinnen und Endverbraucher, deren Elektrizitätskosten mindestens 10 Prozent ihrer Bruttowertschöpfung ausmachen, erhalten den bezahlten Netzzuschlag vollumfänglich zurückerstattet.\", \"untersatz\": \"Die vollumfängliche Rückerstattung setzt voraus, dass die Person oder das Unternehmen als Endverbraucherin oder Endverbraucher eingestuft ist und eine Stromintensität von mindestens 10 Prozent der Bruttowertschöpfung nachweist. Liegt dieser Wert vor, greift der Rückerstattungsanspruch, sofern keine Ausschlussgründe nach Art. 39 Abs. 3 EnG (z. B. Wahrnehmung öffentlicher Aufgaben) entgegenstehen.\", \"rechtsfolge\": \"Bei Erfüllung der genannten Kriterien besteht ein Anspruch auf die vollumfängliche Rückerstattung des geleisteten Netzzuschlags.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_39\", \"text\": \"Art. 39 EnG zur Rückerstattung des Netzzuschlags\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 39 Abs. 3 Satz 1 EnG\", \"beschreibung\": \"Ausschluss von Endverbrauchern, die überwiegend eine öffentlich-rechtliche Aufgabe wahrnehmen.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 39 Abs. 2 EnG\", \"beschreibung\": \"Bei einer Stromintensität zwischen 5 und unter 10 Prozent erfolgt nur eine teilweise Rückerstattung.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 39 Abs. 3 Satz 2 EnG\", \"beschreibung\": \"Ausnahmeregelung: Grossforschungsanlagen mit nationaler Bedeutung erhalten die Rückerstattung unabhängig von der Stromintensität.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.47
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.52
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.59
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_39"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.36
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_39"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 14.43
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.37
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 363,
+      "output_tokens": 127,
+      "total_tokens": 490
+    },
+    "norm_finder": {
+      "input_tokens": 6446,
+      "output_tokens": 429,
+      "total_tokens": 6875
+    },
+    "rule_extractor": {
+      "input_tokens": 3748,
+      "output_tokens": 488,
+      "total_tokens": 4236
+    },
+    "context_agent": {
+      "input_tokens": 18116,
+      "output_tokens": 748,
+      "total_tokens": 18864
+    },
+    "scope_agent": {
+      "input_tokens": 17551,
+      "output_tokens": 954,
+      "total_tokens": 18505
+    },
+    "synthesizer": {
+      "input_tokens": 2161,
+      "output_tokens": 538,
+      "total_tokens": 2699
+    },
+    "evaluator": {
+      "input_tokens": 1033,
+      "output_tokens": 93,
+      "total_tokens": 1126
+    }
+  }
+}

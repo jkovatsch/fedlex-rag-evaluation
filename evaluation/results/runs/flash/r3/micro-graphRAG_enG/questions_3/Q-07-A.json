@@ -1,0 +1,69 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r3",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-07-A",
+  "level": "A",
+  "question": "Wie lange bekommen grosse Wasserkraftwerke noch eine finanzielle Unterstützung vom Bund?",
+  "timestamp": "2026-04-08T09:43:30.741093+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_38\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 35631,
+  "input_tokens": 35377,
+  "output_tokens": 254,
+  "total_duration_s": 14.139,
+  "total_tool_calls": 5,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_38"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_38"
+    }
+  ],
+  "answer": "Artikel: Art. 38\neId: art_38\nBegründung: Gemäss Art. 38 Abs. 2 des Energiegesetzes (EnG) wird die Marktprämie für Elektrizität aus Grosswasserkraftanlagen (gemäss Art. 30 EnG) letztmals für das Jahr 2030 ausgerichtet. Für andere Förderinstrumente wie Investitionsbeiträge oder die gleitende Marktprämie (die auch für Wasserkraft gelten können) sieht Art. 38 Abs. 1 vor, dass neue Verpflichtungen längstens bis Ende 2035 eingegangen werden können.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Wasserkraft Marktprämie",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Marktprämie",
+      "hits": 52
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_38",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_29_a",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_26",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

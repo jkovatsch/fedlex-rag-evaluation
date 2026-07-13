@@ -1,0 +1,75 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-24-C",
+  "level": "C",
+  "question": "Was passiert finanziell wenn ein Kraftwerksbetreiber zuerst einen Investitionszuschuss bekommen hat und dann zur gleitenden Marktprämie wechselt?",
+  "timestamp": "2026-04-08T03:17:18.642140+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_29_b\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 19859,
+  "input_tokens": 19617,
+  "output_tokens": 242,
+  "total_duration_s": 12.919,
+  "total_tool_calls": 5,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_29_b"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_29b"
+    }
+  ],
+  "answer": "Artikel: Art. 29b\neId: art_29b\nBegründung: Gemäss Art. 29b Abs. 2 EnG stehen bereits in Anspruch genommene Investitionsbeiträge dem Netzzuschlagsfonds zu, wenn sich ein Betreiber für die Teilnahme am System der gleitenden Marktprämie entscheidet. Das bedeutet, dass zuvor erhaltene Investitionszuschüsse bei einem Wechsel in das System der gleitenden Marktprämie zurückerstattet werden müssen bzw. mit den neuen Zahlungen verrechnet werden.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "gleitende Marktprämie",
+      "hits": 18
+    },
+    {
+      "tool": "search_text",
+      "query": "Investitionsbeitrag gleitende Marktprämie",
+      "hits": 0
+    },
+    {
+      "tool": "get_section_articles",
+      "section_eid": "chap_5_a",
+      "articles": [
+        "art_29_a",
+        "art_29_b",
+        "art_29_c",
+        "art_29_d",
+        "art_29_e"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_29_b",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_29_e",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

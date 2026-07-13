@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-21-C",
+  "level": "C",
+  "question": "muss die schweiz mer strom oder mer gesamtenergie einsparen bis 2050?",
+  "timestamp": "2026-04-08T01:59:02.982630+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_3\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 14904,
+  "input_tokens": 14381,
+  "output_tokens": 214,
+  "total_duration_s": 4.788,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_3"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_1",
+      "distance": 0.2218
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_3",
+      "distance": 0.2349
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_46_a",
+      "distance": 0.237
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_8",
+      "distance": 0.2569
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_2",
+      "distance": 0.2696
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_50",
+      "distance": 0.2786
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_5",
+      "distance": 0.2806
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_46",
+      "distance": 0.2862
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_8",
+      "distance": 0.2915
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_46_b",
+      "distance": 0.2981
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) muss die Schweiz bis zum Jahr 2050 den **Gesamtenergieverbrauch** prozentual deutlich stärker senken als den Elektrizitätsverbrauch.\n\nDie massgebenden Verbrauchsziele sind in **Art. 3 EnG** festgelegt:\n\n*   **Gesamtenergieverbrauch:** Der durchschnittliche Energieverbrauch pro Person und Jahr ist gegenüber dem Stand im Jahr 2000 bis zum Jahr 2050 um **53 Prozent** zu senken (**Art. 3 Abs. 1 EnG**).\n*   **Elektrizitätsverbrauch:** Der durchschnittliche Elektrizitätsverbrauch pro Person und Jahr ist gegenüber dem Stand im Jahr 2000 bis zum Jahr 2050 um **5 Prozent** zu senken (**Art. 3 Abs. 2 EnG**).\n\nZusammenfassend ist das Einsparziel für die Gesamtenergie (53 %) wesentlich höher als das spezifische Ziel für Elektrizität (5 %).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

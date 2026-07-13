@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-06-A",
+  "level": "A",
+  "question": "Ab welcher Grösse werden Windräder vom Bund finanziell unterstützt?",
+  "timestamp": "2026-04-08T01:52:30.027192+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_27_a\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 19486,
+  "input_tokens": 18323,
+  "output_tokens": 279,
+  "total_duration_s": 8.303,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_27_a"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_27_a",
+      "distance": 0.2286
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_26",
+      "distance": 0.2807
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5",
+      "distance": 0.2813
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.2934
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_9/sec_2",
+      "distance": 0.2973
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_9",
+      "distance": 0.2978
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_53",
+      "distance": 0.3037
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_24",
+      "distance": 0.3084
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_50",
+      "distance": 0.3124
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "distance": 0.3148
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) werden Windenergieanlagen ab folgender Grösse finanziell unterstützt:\n\n*   **Investitionsbeiträge:** Für die Erstellung neuer Windenergieanlagen kann ein Investitionsbeitrag in Anspruch genommen werden, wenn die Anlage eine Leistung von **mindestens 2 MW** aufweist (**Art. 27a Abs. 1**).\n*   **Projektierungsbeiträge:** Auch für die Projektierung neuer Windenergieanlagen kann ein Beitrag beansprucht werden. Dieser wird später von einem allfälligen Investitionsbeitrag abgezogen (**Art. 27a Abs. 3**).\n\nIn den Bestimmungen zur **gleitenden Marktprämie** (**Art. 29a Abs. 1 Bst. d**) und zum **Einspeisevergütungssystem** (**Art. 19 Abs. 1 Bst. c**) werden Windenergieanlagen ebenfalls als förderfähig aufgeführt, wobei in den vorliegenden Textstellen für diese spezifischen Förderinstrumente keine explizite MW-Untergrenze genannt wird (im Gegensatz zu Photovoltaik- oder Wasserkraftanlagen). Die explizite Leistungsgrenze von **2 MW** findet sich jedoch klar in Bezug auf die Investitionsbeiträge gemäss **Art. 27a**.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,162 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-11-B",
+  "level": "B",
+  "question": "Nennen Sie die drei Hauptziele, die mit dem Energiegesetz gemäß Art. 1 Abs. 2 Bst. a-c verfolgt werden.",
+  "timestamp": "2026-04-09T02:04:03.520207+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.5,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_1\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 69018,
+  "input_tokens": 65859,
+  "output_tokens": 3159,
+  "total_duration_s": 84.2,
+  "total_tool_calls": 13,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_1"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_1",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_2",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Art. 1 Abs. 2 Bst. a–c des Energiegesetzes (EnG) vom 30. September 2016 (SR 730.0) legt die Hauptziele des Gesetzes fest: a. die Sicherstellung einer wirtschaftlichen und umweltverträglichen Bereitstellung und Verteilung der Energie; b. die sparsame und effiziente Energienutzung; c. den Übergang hin zu einer Energieversorgung, die stärker auf der Nutzung erneuerbarer Energien, insbesondere einheimischer erneuerbarer Energien, gründet.\", \"untersatz\": \"Die Rechtsfrage zielt auf die Identifikation der drei in Art. 1 Abs. 2 EnG kodifizierten Hauptziele ab. Die Anwendung der Norm auf diese Frage ergibt, dass der Gesetzgeber explizit die Sicherstellung der Energieversorgung (Bst. a), die Effizienzsteigerung (Bst. b) sowie die Förderung erneuerbarer Energien (Bst. c) als gesetzgeberische Zielsetzungen definiert hat.\", \"rechtsfolge\": \"Die genannten Ziele bilden den normativen Rahmen für die Auslegung und Anwendung des Energiegesetzes sowie die Ausrichtung der Energiepolitik des Bundes.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_1\", \"text\": \"Zweck des Gesetzes (Art. 1 Abs. 2 Bst. a-c)\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_2\", \"text\": \"Anwendungsbereich und Ausnahmen\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 2 EnG\", \"beschreibung\": \"Bereichsspezifische Regelungen und Ausnahmen bezüglich Richtwerten für erneuerbare Energien, insbesondere die differenzierte Behandlung der Wasserkraft.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.75
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.12
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.37
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.55
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.72
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_1"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.3
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 17.78
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.52
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 359,
+      "output_tokens": 163,
+      "total_tokens": 522
+    },
+    "norm_finder": {
+      "input_tokens": 9168,
+      "output_tokens": 497,
+      "total_tokens": 9665
+    },
+    "rule_extractor": {
+      "input_tokens": 3578,
+      "output_tokens": 456,
+      "total_tokens": 4034
+    },
+    "context_agent": {
+      "input_tokens": 30983,
+      "output_tokens": 520,
+      "total_tokens": 31503
+    },
+    "scope_agent": {
+      "input_tokens": 19144,
+      "output_tokens": 928,
+      "total_tokens": 20072
+    },
+    "synthesizer": {
+      "input_tokens": 1635,
+      "output_tokens": 502,
+      "total_tokens": 2137
+    },
+    "evaluator": {
+      "input_tokens": 992,
+      "output_tokens": 93,
+      "total_tokens": 1085
+    }
+  }
+}

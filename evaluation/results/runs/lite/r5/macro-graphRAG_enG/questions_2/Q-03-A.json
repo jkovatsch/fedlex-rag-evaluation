@@ -1,0 +1,185 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-03-A",
+  "level": "A",
+  "question": "Wie hoch soll die Nettoproduktion von Elektrizität aus Wasserkraft im Jahr 2050 mindestens betragen?",
+  "timestamp": "2026-04-09T03:02:09.280517+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.25,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_2\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 79916,
+  "input_tokens": 75882,
+  "output_tokens": 4034,
+  "total_duration_s": 91.0,
+  "total_tool_calls": 16,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_2"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_2",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Art. 2 Abs. 2 des Energiegesetzes vom 30. September 2016 (EnG) legt für die inländische Produktion von Elektrizität aus Wasserkraft einen Richtwert von mindestens 37 400 GWh pro Jahr für den Zeitpunkt 2035 fest.\", \"untersatz\": \"Die Rechtsfrage zielt auf den Zielwert für das Jahr 2050 ab. Die Prüfung der geltenden Norm (Art. 2 Abs. 2 EnG) ergibt, dass der Gesetzgeber explizite Zielvorgaben für die inländische Nettoproduktion von Elektrizität aus Wasserkraft lediglich bis zum Jahr 2035 definiert hat. Es existiert derzeit keine gesetzliche Bestimmung im Energiegesetz, die einen spezifischen Wert für das Jahr 2050 normiert.\", \"rechtsfolge\": \"Es kann aus dem aktuell geltenden Energiegesetz keine verbindliche Zielvorgabe für die Nettoproduktion von Elektrizität aus Wasserkraft für das Jahr 2050 abgeleitet werden. Die gesetzliche Zielsetzung endet mit den Vorgaben für das Jahr 2035.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_2\", \"text\": \"Art. 2 Abs. 2 EnG: Zielwerte für die inländische Produktion aus Wasserkraft (37 400 GWh für 2035).\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 2 Abs. 2 Satz 2 EnG\", \"beschreibung\": \"Bei der Anrechnung der Produktion aus Wasserkraft wird nur der Anteil aus natürlichen Zuflüssen berücksichtigt (Pumpspeicherwerke ausgenommen).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 2 Abs. 3 EnG\", \"beschreibung\": \"Der Bundesrat kann Zwischenrichtwerte festlegen, was die Zielvorgaben dynamisch gestaltet.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.51
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.71
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.62
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Mantelerlass Energiegesetz 2050"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.64
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Bundesgesetz über eine sichere Stromversorgung mit erneuerbaren Energien"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.54
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.34
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_2"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.27
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.44
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 354,
+      "output_tokens": 150,
+      "total_tokens": 504
+    },
+    "norm_finder": {
+      "input_tokens": 6459,
+      "output_tokens": 533,
+      "total_tokens": 6992
+    },
+    "rule_extractor": {
+      "input_tokens": 28646,
+      "output_tokens": 1227,
+      "total_tokens": 29873
+    },
+    "context_agent": {
+      "input_tokens": 31338,
+      "output_tokens": 613,
+      "total_tokens": 31951
+    },
+    "scope_agent": {
+      "input_tokens": 5870,
+      "output_tokens": 898,
+      "total_tokens": 6768
+    },
+    "synthesizer": {
+      "input_tokens": 2209,
+      "output_tokens": 520,
+      "total_tokens": 2729
+    },
+    "evaluator": {
+      "input_tokens": 1006,
+      "output_tokens": 93,
+      "total_tokens": 1099
+    }
+  }
+}

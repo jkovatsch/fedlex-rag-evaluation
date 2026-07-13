@@ -1,0 +1,337 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-03-A",
+  "level": "A",
+  "question": "wieviel wasserkraft strom soll die schweiz bis 2050 haben?",
+  "timestamp": "2026-04-08T20:07:32.972788+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.2222,
+  "precision_art": 0.0556,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_2\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 140516,
+  "input_tokens": 122742,
+  "output_tokens": 8280,
+  "total_duration_s": 189.0,
+  "total_tool_calls": 39,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_2"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_2",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_3",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "mod_u2",
+      "eli": "https://fedlex.data.admin.ch/eli/oc/2024/679",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "mod_u3",
+      "eli": "https://fedlex.data.admin.ch/eli/oc/2024/679",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_2_a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "814.20",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860",
+      "heading": "Bundesgesetz vom 24. Januar 1991 über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1972/950_958_1120",
+      "heading": "Bundesgesetz vom 8. Oktober 1971 über den Schutz der Gewässer gegen Verunreinigung (Gewässerschutzgesetz)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "mod_u94",
+      "eli": "https://fedlex.data.admin.ch/eli/oc/2024/679",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1966/1646_1703_1688",
+      "heading": "Vollziehungsverordnung vom 27. Dezember 1966 zum Bundesgesetz über den Natur- und Heimatschutz",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "mod_u4",
+      "eli": "https://fedlex.data.admin.ch/eli/oc/2024/679",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "mod_u5",
+      "eli": "https://fedlex.data.admin.ch/eli/oc/2024/679",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "mod_u6",
+      "eli": "https://fedlex.data.admin.ch/eli/oc/2024/679",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "mod_u7",
+      "eli": "https://fedlex.data.admin.ch/eli/oc/2024/679",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "mod_u12",
+      "eli": "https://fedlex.data.admin.ch/eli/oc/2024/679",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "annex_2/lvl_u1",
+      "eli": "https://fedlex.data.admin.ch/eli/oc/2024/679",
+      "heading": "",
+      "in_force": ""
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 2 Abs. 2 des Energiegesetzes (EnG) in der Fassung der Änderung vom 29. September 2023 (AS 2024 679) hat die durchschnittliche jährliche Nettoproduktion von Elektrizität aus Wasserkraft im Jahr 2050 mindestens 39'200 GWh (entspricht 39,2 TWh) zu betragen. Dabei ist gemäss derselben Bestimmung bei Pumpspeicherkraftwerken nur die Produktion aus natürlichen Zuflüssen anzurechnen.\", \"untersatz\": \"Die Schweiz verfolgt im Rahmen des Bundesgesetzes über eine sichere Stromversorgung mit erneuerbaren Energien («Mantelerlass») einen verbindlichen Ausbaupfad für die Wasserkraft. Da die Zielvorgabe von 39,2 TWh die Nettoproduktion aus natürlichen Zuflüssen adressiert, werden künstlich erzeugte Produktionsmengen durch Umwälzbetrieb (Pumpspeicherung) von der Zielerreichung ausgeschlossen. Zur Realisierung dieses Ziels werden prioritäre Projekte gemäss Anhang 2 EnG (15 strategische Speicherwasserkraftwerke) sowie Erleichterungen beim Biotopschutz in Gletschervorfeldern gesetzlich legitimiert.\", \"rechtsfolge\": \"Die rechtliche Zielvorgabe für die Wasserkraftproduktion in der Schweiz bis zum Jahr 2050 liegt bei mindestens 39,2 TWh. Dieser Wert ist ab dem 1. Januar 2025 gesetzlich verbindlich und löst entsprechende Planungs- und Förderpflichten des Bundes und der Kantone aus.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/oc/2024/679\", \"eid\": \"mod_u2\", \"text\": \"Die durchschnittliche jährliche Nettoproduktion von Elektrizität aus Wasserkraft muss im Jahr 2050 mindestens 39 200 GWh betragen.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/oc/2024/679\", \"eid\": \"annex_2/lvl_u1\", \"text\": \"Liste der 15 prioritären Vorhaben zur Erhöhung der Speicherkapazität für die Winterproduktion.\"}], \"geltungsstatus\": \"noch_nicht_in_kraft\", \"schranken\": [{\"norm\": \"Art. 2 Abs. 2 EnG\", \"beschreibung\": \"Ausschluss des Umwälzbetriebs bei Pumpspeicherkraftwerken von der Zielanrechnung.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 12 Abs. 2bis EnG\", \"beschreibung\": \"Grundsätzliches Verbot neuer Anlagen in Biotopen von nationaler Bedeutung, ausser in bestimmten Gletschervorfeldern.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 2a EnG\", \"beschreibung\": \"Zulässigkeit der befristeten Senkung von Restwassermengen zur Produktionssteigerung in Mangellagen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.58
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.7
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "sichere Stromversorgung mit erneuerbaren Energien"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.86
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 2.97
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2024/679"
+      },
+      "cached": false,
+      "result_chars": 830,
+      "duration_s": 0.62
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.48
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_2"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.2
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_3"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.21
+    },
+    {
+      "tool": "get_oc_details",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2024/679"
+      },
+      "cached": false,
+      "result_chars": 303,
+      "duration_s": 0.35
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2024/679"
+      },
+      "cached": false,
+      "result_chars": 4195,
+      "duration_s": 2.85
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_2"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 14.73
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Gewässerschutzgesetz"
+      },
+      "cached": false,
+      "result_chars": 442,
+      "duration_s": 1.52
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2024/679"
+      },
+      "cached": true,
+      "result_chars": 830,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Natur- und Heimatschutzgesetz"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.47
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Bundesgesetz über den Natur- und Heimatschutz"
+      },
+      "cached": false,
+      "result_chars": 217,
+      "duration_s": 1.69
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 344,
+      "output_tokens": 128,
+      "total_tokens": 913
+    },
+    "norm_finder": {
+      "input_tokens": 13425,
+      "output_tokens": 964,
+      "total_tokens": 15517
+    },
+    "rule_extractor": {
+      "input_tokens": 31368,
+      "output_tokens": 1557,
+      "total_tokens": 34610
+    },
+    "context_agent": {
+      "input_tokens": 30901,
+      "output_tokens": 1127,
+      "total_tokens": 33243
+    },
+    "scope_agent": {
+      "input_tokens": 41502,
+      "output_tokens": 3666,
+      "total_tokens": 47794
+    },
+    "synthesizer": {
+      "input_tokens": 3950,
+      "output_tokens": 777,
+      "total_tokens": 6134
+    },
+    "evaluator": {
+      "input_tokens": 1252,
+      "output_tokens": 61,
+      "total_tokens": 2305
+    }
+  }
+}

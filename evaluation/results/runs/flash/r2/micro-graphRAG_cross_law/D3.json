@@ -1,0 +1,163 @@
+{
+  "run_id": "micro-graphRAG_cross_law_flash_r2",
+  "experiment": "EXP4",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions.json",
+  "question_id": "D3",
+  "level": "D",
+  "question": "Haben Herr Müller und Frau Meier das Recht auf einen solchen Zusammenschluss, haben sie einen gesetzlichen Anspruch auf die intelligenten Messsysteme und in welcher exakten Frist muss der Netzbetreiber diese zwingend installieren?",
+  "timestamp": "2026-04-08T09:30:52.158432+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 4,
+  "recall": 0.0,
+  "precision_law": 0.0,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 6,
+  "total_tokens": 682427,
+  "input_tokens": 682030,
+  "output_tokens": 397,
+  "total_duration_s": 31.947,
+  "total_tool_calls": 20,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_15"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_17_a_bis"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_8_a_decies"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_31_e"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_31_e"
+    }
+  ],
+  "sources": [],
+  "answer": "⚠️ Max turns erreicht.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Zusammenschluss zum Eigenverbrauch",
+      "hits": 7
+    },
+    {
+      "tool": "search_text",
+      "query": "intelligente Messsysteme",
+      "hits": 0
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_17",
+      "articles": [
+        "art_17"
+      ]
+    },
+    {
+      "tool": "search_text",
+      "query": "Messsystem",
+      "hits": 0
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_17",
+      "found": true
+    },
+    {
+      "tool": "search_text",
+      "query": "Frist Messung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Frist Messsystem",
+      "hits": 0
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_18",
+      "found": true
+    },
+    {
+      "tool": "search_text",
+      "query": "intelligent",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Zähler",
+      "hits": 0
+    },
+    {
+      "tool": "get_document_structure",
+      "total_nodes": 780
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_17_a",
+      "articles": []
+    },
+    {
+      "tool": "search_text",
+      "query": "Frist",
+      "hits": 43
+    },
+    {
+      "tool": "search_text",
+      "query": "drei Monate",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "3 Monate",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Lokale Elektrizitätsgemeinschaft",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Messung",
+      "hits": 6
+    },
+    {
+      "tool": "search_text",
+      "query": "Netzbetreiber installieren",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Anspruch Messsystem",
+      "hits": 0
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_18",
+      "articles": [
+        "art_18",
+        "art_18_a"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

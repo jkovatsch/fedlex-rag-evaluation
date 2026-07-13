@@ -1,0 +1,192 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-03-A",
+  "level": "A",
+  "question": "Wie hoch soll die Nettoproduktion von Elektrizität aus Wasserkraft im Jahr 2050 mindestens betragen?",
+  "timestamp": "2026-04-08T21:44:51.200249+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6,
+  "precision_art": 0.2,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_2\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 75710,
+  "input_tokens": 71125,
+  "output_tokens": 4585,
+  "total_duration_s": 97.0,
+  "total_tool_calls": 18,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_2"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_9",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_2",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 9 Abs. 2 des Energiegesetzes (EnG, SR 730.0) in der geltenden Fassung (nach Revision durch den Mantelerlass) beträgt der Richtwert für die Nettoproduktion von Elektrizität aus Wasserkraft im Jahr 2050 mindestens 41 400 GWh.\", \"untersatz\": \"Die Rechtsfrage zielt auf den verbindlichen gesetzlichen Zielwert für die Wasserkraftproduktion im Jahr 2050 ab. Während das EnG in älteren Fassungen (Stand 2021) lediglich Richtwerte für 2035 (37 400 GWh gemäss Art. 2 Abs. 2 EnG) enthielt, hat der Gesetzgeber mit dem Mantelerlass die strategischen Ziele in Art. 9 EnG für das Jahr 2050 neu definiert und spezifisch für die Wasserkraft festgeschrieben.\", \"rechtsfolge\": \"Die jährliche Nettoproduktion von Elektrizität aus Wasserkraft muss bis zum Jahr 2050 einen Zielwert von mindestens 41 400 GWh erreichen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_9\", \"text\": \"Strategische Ziele für die Produktion von Elektrizität aus erneuerbaren Energien.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_2\", \"text\": \"Richtwert für die Produktion von Elektrizität aus Wasserkraft für das Jahr 2035.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 9 Abs. 2 EnG\", \"beschreibung\": \"Es handelt sich bei den Zielwerten um Richtwerte, die den notwendigen Ausbaupfad definieren, jedoch keine individuellen Leistungszusagen an Kraftwerksbetreiber darstellen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 1.11
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.33
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 395,
+      "duration_s": 2.73
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 3.84
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 3.48
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 714,
+      "duration_s": 0.85
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Bundesgesetz über eine sichere Stromversorgung mit erneuerbaren Energien"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.49
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Mantelerlass Strom"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.91
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.4
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 354,
+      "output_tokens": 177,
+      "total_tokens": 531
+    },
+    "norm_finder": {
+      "input_tokens": 10936,
+      "output_tokens": 615,
+      "total_tokens": 11551
+    },
+    "rule_extractor": {
+      "input_tokens": 30304,
+      "output_tokens": 1572,
+      "total_tokens": 31876
+    },
+    "context_agent": {
+      "input_tokens": 16737,
+      "output_tokens": 701,
+      "total_tokens": 17438
+    },
+    "scope_agent": {
+      "input_tokens": 9292,
+      "output_tokens": 913,
+      "total_tokens": 10205
+    },
+    "synthesizer": {
+      "input_tokens": 2502,
+      "output_tokens": 514,
+      "total_tokens": 3016
+    },
+    "evaluator": {
+      "input_tokens": 1000,
+      "output_tokens": 93,
+      "total_tokens": 1093
+    }
+  }
+}

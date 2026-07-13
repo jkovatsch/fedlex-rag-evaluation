@@ -1,0 +1,217 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-05-A",
+  "level": "A",
+  "question": "Was gilt im Rahmen des Energiegesetzes als Eigenverbrauch?",
+  "timestamp": "2026-04-08T21:48:33.709859+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6667,
+  "precision_art": 0.1667,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_16\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 61905,
+  "input_tokens": 56983,
+  "output_tokens": 4922,
+  "total_duration_s": 87.5,
+  "total_tool_calls": 17,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_16"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_18",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Nach Art. 16 des Energiegesetzes vom 30. September 2016 (EnG) umfasst der Eigenverbrauch die am Ort der Produktion selbst produzierte Energie, die durch den Anlagenbetreiber selbst verbraucht oder an Dritte am Ort der Produktion veräussert wird. Gemäss Art. 17 und 18 EnG können sich mehrere Endverbraucher am Ort der Produktion zu einem Zusammenschluss zum Eigenverbrauch (ZEV) zusammenschliessen.\", \"untersatz\": \"Der Eigenverbrauch liegt vor, wenn Energie am Ort der Produktion erzeugt und dort verbraucht wird. Dies gilt unabhängig davon, ob der Anlagenbetreiber Förderungen wie Investitionsbeiträge oder eine Einspeisevergütung bezieht. Beim ZEV nach Art. 17 EnG müssen mehrere Endverbraucher am selben Ort vorhanden sein, wobei die Produktionsleistung im Verhältnis zur Anschlussleistung erheblich sein muss. Die Beteiligten müssen eine Vereinbarung treffen, wobei Grundeigentümer den ZEV auch für Mieter oder Pächter vorsehen können.\", \"rechtsfolge\": \"Die produzierte Energie gilt als Eigenverbrauch. Im Falle eines ZEV werden die Beteiligten gegenüber dem Netzbetreiber wie ein einziger Endverbraucher behandelt, wofür ein gemeinsamer Messpunkt erforderlich ist.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_16\", \"text\": \"Definition des Eigenverbrauchs und dessen Umfang.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_17\", \"text\": \"Voraussetzungen für den Zusammenschluss zum Eigenverbrauch (ZEV).\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_18\", \"text\": \"Verhältnis des ZEV zum Netzbetreiber.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 17 Abs. 3 EnG\", \"beschreibung\": \"Mieter und Pächter haben ein Wahlrecht, ob sie am ZEV teilnehmen oder die Grundversorgung durch den Netzbetreiber beziehen wollen.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 17 Abs. 4 EnG\", \"beschreibung\": \"Kosten der Einführung des ZEV dürfen nicht auf Mieter oder Pächter überwälzt werden.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 17 Abs. 1 EnG\", \"beschreibung\": \"Die Produktionsleistung muss im Verhältnis zur Anschlussleistung am Messpunkt erheblich sein.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.73
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.25
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 389,
+      "duration_s": 2.25
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.18
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 2.47
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 1.2
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.64
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_16"
+      },
+      "cached": false,
+      "result_chars": 407,
+      "duration_s": 0.18
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_17"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.19
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_18"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.22
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 19.56
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 339,
+      "output_tokens": 211,
+      "total_tokens": 550
+    },
+    "norm_finder": {
+      "input_tokens": 10958,
+      "output_tokens": 619,
+      "total_tokens": 11577
+    },
+    "rule_extractor": {
+      "input_tokens": 4470,
+      "output_tokens": 1171,
+      "total_tokens": 5641
+    },
+    "context_agent": {
+      "input_tokens": 31852,
+      "output_tokens": 882,
+      "total_tokens": 32734
+    },
+    "scope_agent": {
+      "input_tokens": 5264,
+      "output_tokens": 1242,
+      "total_tokens": 6506
+    },
+    "synthesizer": {
+      "input_tokens": 2925,
+      "output_tokens": 704,
+      "total_tokens": 3629
+    },
+    "evaluator": {
+      "input_tokens": 1175,
+      "output_tokens": 93,
+      "total_tokens": 1268
+    }
+  }
+}

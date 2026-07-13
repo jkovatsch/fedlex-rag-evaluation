@@ -1,0 +1,110 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r2",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-10-A",
+  "level": "A",
+  "question": "wer muss seinen strom nicht an den netzbetreiber verkaufen?",
+  "timestamp": "2026-04-08T13:38:56.967713+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 854064,
+  "input_tokens": 853580,
+  "output_tokens": 484,
+  "total_duration_s": 26.101,
+  "total_tool_calls": 13,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "answer": "Artikel: Art. 15\neId: art_15\nBegründung: Art. 15 des Energiegesetzes (EnG) regelt die Abnahme- und Vergütungspflicht der Netzbetreiber für Elektrizität aus Anlagen (bis zu einer bestimmten Leistung oder Produktion). Produzenten, die ihren Strom nicht an den Netzbetreiber verkaufen müssen (bzw. deren Strom der Netzbetreiber nicht abnehmen muss), sind solche, deren Anlagen die in Art. 15 Abs. 2 genannten Grenzwerte (Leistung von höchstens 3 MW oder jährliche Produktion von höchstens 5000 MWh) überschreiten, oder solche, die am Einspeisevergütungssystem oder an anderen Förderprogrammen teilnehmen (Art. 15 Abs. 4). Zudem steht es Produzenten grundsätzlich frei, ihren Strom anderweitig zu vermarkten, sofern sie nicht auf die Abnahmepflicht des Netzbetreibers angewiesen sind.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Strom verkaufen Netzbetreiber Eigenverbrauch",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Eigenverbrauch Strom",
+      "hits": 0
+    },
+    {
+      "tool": "get_document_structure",
+      "total_nodes": 780
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_17",
+      "found": true
+    },
+    {
+      "tool": "search_text",
+      "query": "Einspeisevergütung Netzbetreiber Pflicht",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Anlagebetreiber Strom verkaufen Pflicht",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Einspeisung Strom Netzbetreiber",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Anschluss an das Netz",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Eigenverbrauch Strom produzieren",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Strom produzieren verkaufen",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Einspeisung",
+      "hits": 11
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_15",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_15",
+      "articles": [
+        "art_15"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

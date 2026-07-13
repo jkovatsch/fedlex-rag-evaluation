@@ -1,0 +1,114 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-15-B",
+  "level": "B",
+  "question": "was muss ein stromversorger seinen kunden sagen und aufschreiben?",
+  "timestamp": "2026-04-08T10:17:11.634990+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_9\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 61520,
+  "input_tokens": 61180,
+  "output_tokens": 340,
+  "total_duration_s": 15.092,
+  "total_tool_calls": 12,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_9"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_9"
+    }
+  ],
+  "answer": "Artikel: Art. 9\neId: art_9\nBegründung: Dieser Artikel regelt die Kennzeichnungspflicht für Stromlieferanten. Wer Endverbraucher mit Elektrizität beliefert, muss diese über die gelieferte Menge, die eingesetzten Energieträger (z. B. Solar, Wind, Kernkraft) und den Produktionsort informieren. Zudem muss der Versorger eine Elektrizitätsbuchhaltung führen, um diese Angaben belegen zu können.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Information Kunden",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Rechnung",
+      "hits": 36
+    },
+    {
+      "tool": "search_text",
+      "query": "Kennzeichnung",
+      "hits": 11
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_9",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_9",
+      "articles": [
+        "art_9"
+      ]
+    },
+    {
+      "tool": "get_section_articles",
+      "section_eid": "chap_2/sec_1",
+      "articles": [
+        "art_6",
+        "art_7",
+        "art_8",
+        "art_8_a",
+        "art_9"
+      ]
+    },
+    {
+      "tool": "search_text",
+      "query": "Abrechnung",
+      "hits": 16
+    },
+    {
+      "tool": "search_text",
+      "query": "Transparenz",
+      "hits": 5
+    },
+    {
+      "tool": "search_text",
+      "query": "Verbraucherinformation",
+      "hits": 0
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_59",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_9",
+      "articles": [
+        "art_9"
+      ]
+    },
+    {
+      "tool": "search_text",
+      "query": "Tarif",
+      "hits": 5
+    }
+  ],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,170 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-06-A",
+  "level": "A",
+  "question": "Welche Mindestleistung müssen neue Windenergieanlagen haben, um einen Investitionsbeitrag beanspruchen zu können?",
+  "timestamp": "2026-04-09T03:06:36.241087+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 3,
+  "recall": 0.0,
+  "precision_law": 0.1429,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 146464,
+  "input_tokens": 139296,
+  "output_tokens": 7168,
+  "total_duration_s": 123.7,
+  "total_tool_calls": 29,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_27_a"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_87_a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_2_4/lvl_u1/lvl_1",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_1_3/lvl_u1/lvl_1",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_87a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 87a der Energieförderungsverordnung (EnFV, SR 730.03) können für neue Windenergieanlagen Investitionsbeiträge gewährt werden. Eine Windenergieanlage ist dabei gemäss Anhang 1.3 Ziffer 1 EnFV als technische Einheit bestehend aus Rotor, Konversionseinrichtung, Turm, Fundament und Netzanschluss definiert.\", \"untersatz\": \"Die Prüfung der Rechtsfrage ergibt, dass weder das Energiegesetz (EnG, SR 730.0) noch die Energieförderungsverordnung (EnFV, SR 730.03) eine absolute Mindestleistung in Kilowatt (kW) oder Megawatt (MW) für die Förderfähigkeit festlegen. Die Förderbarkeit knüpft an die Eigenschaft als 'neue Anlage' (Anhang 1.3 Ziff. 1 EnFV) und die Einhaltung der verfahrensrechtlichen Bestimmungen gemäss Art. 28 EnG (Zusicherung vor Baubeginn) an, nicht jedoch an einen Schwellenwert der installierten Leistung.\", \"rechtsfolge\": \"Da keine explizite Mindestleistung vorgeschrieben ist, ist eine Windenergieanlage bei Erfüllung der übrigen gesetzlichen Voraussetzungen (insbesondere Neuanlage, formgerechtes Gesuch, Zusicherung vor Baubeginn) grundsätzlich investitionsbeitragsberechtigt, sofern Mittel aus dem Netzzuschlagsfonds zur Verfügung stehen und die Kriterien gemäss Art. 87a EnFV erfüllt sind.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/766\", \"eid\": \"art_87a\", \"text\": \"Festlegung des Investitionsbeitrags für Windenergieanlagen.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/766\", \"eid\": \"annex_1_3/lvl_u1/lvl_1\", \"text\": \"Definition der Windenergieanlage als Einheit aus Rotor, Konversionseinrichtung, Turm, Fundament und Netzanschluss.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 28 EnG\", \"beschreibung\": \"Zwingende Zusicherung des Investitionsbeitrags durch das BFE vor Beginn der Arbeiten (Bau, Erweiterung, Erneuerung).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 3 EnFV\", \"beschreibung\": \"Förderung nur für Neuanlagen (erstmalige Erstellung oder kompletter Ersatz einer bestehenden Anlage).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Netzzuschlagsfonds (Art. 35 ff. EnG)\", \"beschreibung\": \"Die Auszahlung steht unter dem Vorbehalt der verfügbaren Mittel im Netzzuschlagsfonds.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.47
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.42
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.52
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 2.65
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/766"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.75
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 351,
+      "output_tokens": 152,
+      "total_tokens": 503
+    },
+    "norm_finder": {
+      "input_tokens": 11658,
+      "output_tokens": 688,
+      "total_tokens": 12346
+    },
+    "rule_extractor": {
+      "input_tokens": 90625,
+      "output_tokens": 3434,
+      "total_tokens": 94059
+    },
+    "context_agent": {
+      "input_tokens": 16604,
+      "output_tokens": 720,
+      "total_tokens": 17324
+    },
+    "scope_agent": {
+      "input_tokens": 16132,
+      "output_tokens": 1285,
+      "total_tokens": 17417
+    },
+    "synthesizer": {
+      "input_tokens": 2715,
+      "output_tokens": 796,
+      "total_tokens": 3511
+    },
+    "evaluator": {
+      "input_tokens": 1211,
+      "output_tokens": 93,
+      "total_tokens": 1304
+    }
+  }
+}

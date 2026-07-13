@@ -1,0 +1,242 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r1",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-13-B",
+  "level": "B",
+  "question": "Welche Kriterien (mindestens drei) berücksichtigt der Bundesrat bei der Festlegung der erforderlichen Grösse und Bedeutung von Anlagen nach Art. 12 Abs. 4 (Art. 12 Abs. 5)?",
+  "timestamp": "2026-04-08T08:05:43.041107+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.2857,
+  "precision_art": 0.1429,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 104072,
+  "input_tokens": 97126,
+  "output_tokens": 6946,
+  "total_duration_s": 125.9,
+  "total_tool_calls": 17,
+  "loops": 2,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "732.11",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2005/68",
+      "heading": "Kernenergieverordnung vom 10. Dezember 2004 (KEV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "Energieverordnung vom 1. November 2017 (EnV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/28",
+      "heading": "Energieverordnung vom 7. Dezember 1998 (EnV)",
+      "in_force": ""
+    }
+  ],
+  "answer": "{\"obersatz\": \"Art. 12 Abs. 4 und 5 des Energiegesetzes vom 30. September 2016 (EnG) legt fest, dass der Bundesrat die erforderliche Grösse und Bedeutung von Wasser- und Windkraftanlagen bestimmt und dabei unter anderem die Leistung, die Produktion, die Fähigkeit zur zeitlich flexiblen Produktion sowie die Fähigkeit zur marktorientierten Produktion berücksichtigt.\", \"untersatz\": \"Der Bundesrat ist bei der Konkretisierung der Anlagengrössen und -bedeutungen gesetzlich verpflichtet, die in Art. 12 Abs. 5 EnG enumerativ genannten qualitativen und quantitativen Kriterien zur Anwendung zu bringen. Dies umfasst insbesondere die technologischen Leistungsmerkmale (Leistung, Produktion) sowie deren systemische Systemdienstleistungskompetenz (Flexibilität und Marktorientierung).\", \"rechtsfolge\": \"Der Bundesrat hat bei der Festlegung von Grösse und Bedeutung von Anlagen zwingend die Kriterien gemäss Art. 12 Abs. 5 EnG als Bewertungsrahmen heranzuziehen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_12\", \"text\": \"Festlegung der Grösse und Bedeutung von Anlagen sowie massgebende Kriterien (Leistung, Produktion, Flexibilität, Marktorientierung).\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 12 Abs. 2 EnG\", \"beschreibung\": \"Ausschluss von Anlagen in Schutzgebieten (Biotope von nationaler Bedeutung, Wasser- und Zugvogelreservate).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 12 Abs. 4 EnG\", \"beschreibung\": \"Technologische Einschränkung: Verbindlich für Wasser- und Windkraft, fakultativ für andere Technologien und Pumpspeicher.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energierecht EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.41
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.45
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.53
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 3.35
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.36
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_12"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.29
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.14
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung"
+      },
+      "cached": false,
+      "result_chars": 474,
+      "duration_s": 1.66
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 0.69
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_12"
+      },
+      "cached": true,
+      "result_chars": 262,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 1067,
+      "output_tokens": 359,
+      "total_tokens": 1426
+    },
+    "norm_finder": {
+      "input_tokens": 17369,
+      "output_tokens": 1137,
+      "total_tokens": 18506
+    },
+    "rule_extractor": {
+      "input_tokens": 8118,
+      "output_tokens": 1186,
+      "total_tokens": 9304
+    },
+    "context_agent": {
+      "input_tokens": 54720,
+      "output_tokens": 1214,
+      "total_tokens": 55934
+    },
+    "scope_agent": {
+      "input_tokens": 9142,
+      "output_tokens": 1634,
+      "total_tokens": 10776
+    },
+    "synthesizer": {
+      "input_tokens": 4770,
+      "output_tokens": 928,
+      "total_tokens": 5698
+    },
+    "evaluator": {
+      "input_tokens": 1940,
+      "output_tokens": 488,
+      "total_tokens": 2428
+    }
+  }
+}

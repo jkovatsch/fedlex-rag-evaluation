@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-28-C",
+  "level": "C",
+  "question": "Was ist der zentrale Unterschied zwischen der Förderung von Massnahmen zur Nutzung erneuerbarer Energien durch den Bund in Form von jährlichen Globalbeiträgen an die Kantone und Finanzhilfen an Einzelprojekte, und unter welchen Bedingungen werden in der Regel Finanzhilfen an Einzelprojekte gewährt?",
+  "timestamp": "2026-04-08T07:36:24.361451+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_51\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 19058,
+  "input_tokens": 18392,
+  "output_tokens": 666,
+  "total_duration_s": 4.888,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_51"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_9/sec_2",
+      "distance": 0.1595
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_51",
+      "distance": 0.1717
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_53",
+      "distance": 0.2168
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_9",
+      "distance": 0.2303
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_52",
+      "distance": 0.2337
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_24",
+      "distance": 0.2541
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5",
+      "distance": 0.2599
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_50_a",
+      "distance": 0.2748
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_49",
+      "distance": 0.2802
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29",
+      "distance": 0.2802
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) lassen sich die Unterschiede und Bedingungen wie folgt zusammenfassen:\n\n### 1. Zentraler Unterschied zwischen Globalbeiträgen und Finanzhilfen\nDer Hauptunterschied liegt in der **Adressatenschaft** und der **Struktur der Förderung**:\n\n*   **Globalbeiträge (Art. 51 Abs. 1, Art. 52 EnG):** Diese werden an die **Kantone** ausgerichtet. Voraussetzung ist, dass der Kanton über ein eigenes Förderprogramm im jeweiligen Bereich verfügt. Die Höhe der Beiträge bemisst sich nach der Wirksamkeit des kantonalen Programms und der Höhe des kantonalen Kredits. Sie dürfen den bewilligten kantonalen Kredit nicht überschreiten.\n*   **Finanzhilfen an Einzelprojekte (Art. 51 Abs. 1, Art. 53 EnG):** Diese werden direkt an die **Projektträger** (Einzelprojekte) gewährt. Sie werden in der Regel als nicht rückzahlbare Geldleistungen erbracht und sind auf einen bestimmten Prozentsatz der anrechenbaren Kosten begrenzt (in der Regel 40 %, ausnahmsweise bis 60 %; bei Pilotanlagen nach Art. 49 Abs. 2 bis 50 % bzw. 70 %).\n\n### 2. Bedingungen für Finanzhilfen an Einzelprojekte\nFür die Umsetzung der Massnahmen nach **Artikel 50** (Energie- und Abwärmenutzung) gewährt der Bund Finanzhilfen an Einzelprojekte nur in **Ausnahmefällen** (Art. 51 Abs. 1). Dies ist insbesondere dann der Fall, wenn:\n\n*   **a.** das Einzelprojekt von **exemplarischer Bedeutung** ist; oder\n*   **b.** das Einzelprojekt Teil eines **Programms des Bundes** ist, mit dem die Markteinführung neuer Technologien gefördert werden soll.\n\n**Allgemeine Voraussetzungen für Finanzhilfen (Art. 53 EnG):**\n*   **Keine Rückwirkung:** Eine rückwirkende Unterstützung ist ausgeschlossen (Art. 53 Abs. 1).\n*   **Betriebsbeiträge:** Diese werden nur ausnahmsweise gewährt (Art. 53 Abs. 1).\n*   **Anrechenbare Kosten:** Bei Massnahmen nach Artikel 50 gelten als anrechenbare Kosten die **Mehrinvestitionen** gegenüber den Kosten für konventionelle Techniken (Art. 53 Abs. 3 Bst. b).\n*   **Gewinn:** Wird mit einem geförderten Projekt ein erheblicher Gewinn erwirtschaftet, kann der Bund die Finanzhilfe ganz oder teilweise zurückfordern (Art. 53 Abs. 4).\n\n*Hinweis: Für die Förderung von Forschung, Entwicklung und Demonstration (Art. 49) sowie für Investitionsbeiträge für Anlagen zur Erzeugung von Elektrizität aus erneuerbaren Energien (Kapitel 5) gelten spezifische Bestimmungen, die in den entsprechenden Artikeln (z. B. Art. 24 ff. EnG) geregelt sind.*",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

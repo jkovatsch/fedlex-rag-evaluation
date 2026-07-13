@@ -1,0 +1,231 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-25-C",
+  "level": "C",
+  "question": "Erläutern Sie den Unterschied zwischen der Abnahme- und Vergütungspflicht und der Teilnahme am Einspeisevergütungssystem in Bezug auf die Art der Vergütung.",
+  "timestamp": "2026-04-09T02:42:25.930505+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.25,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 86717,
+  "input_tokens": 80761,
+  "output_tokens": 5956,
+  "total_duration_s": 102.9,
+  "total_tool_calls": 20,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_8",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "art_15",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2017-762-20210101-de-xml-1.xml",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "art_19",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2017-762-20210101-de-xml-1.xml/art_19",
+      "heading": "",
+      "in_force": ""
+    }
+  ],
+  "answer": "{\"obersatz\": \"Die Abnahme- und Vergütungspflicht für Elektrizität aus erneuerbaren Energien oder fossil befeuerten Wärme-Kraft-Kopplungsanlagen regelt Art. 15 des Energiegesetzes vom 30. September 2016 (EnG), während die Teilnahme am Einspeisevergütungssystem (EVS) in Art. 19 ff. EnG verankert ist.\", \"untersatz\": \"Die Vergütungsmechanismen unterscheiden sich systematisch: Art. 15 EnG sieht eine Vergütung vor, die sich an markt- bzw. kostengebundenen Kriterien orientiert (vermeidbare Kosten des Netzbetreibers, Marktpreis oder Zukaufspreis). Demgegenüber basiert die Vergütung im EVS gemäss Art. 19 EnG auf einem staatlich gesteuerten System, welches die Wirtschaftlichkeit unabhängig vom lokalen Marktpreis sichern soll. Rechtlich schliessen sich beide Modelle gegenseitig aus: Gemäss Art. 15 Abs. 4 EnG ist die Abnahme- und Vergütungspflicht nicht anwendbar, solange der Produzent am Einspeisevergütungssystem nach Art. 19 EnG teilnimmt.\", \"rechtsfolge\": \"Produzenten müssen sich zwischen der marktorientierten Abnahme- und Vergütungspflicht nach Art. 15 EnG und dem staatlich geförderten Einspeisevergütungssystem nach Art. 19 EnG entscheiden, da eine Kumulation für dieselbe Anlage systematisch ausgeschlossen ist.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_15\", \"text\": \"Abnahme- und Vergütungspflicht für Elektrizität aus erneuerbaren Energien\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_19\", \"text\": \"Einspeisevergütungssystem für Anlagen zur Erzeugung von Strom aus erneuerbaren Energien\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 15 Abs. 4 EnG\", \"beschreibung\": \"Ausschluss der Abnahme- und Vergütungspflicht bei Teilnahme am EVS.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 19 Abs. 4 EnG\", \"beschreibung\": \"Ausschluss bestimmter Anlagentypen und Technologien vom Einspeisevergütungssystem.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 15 Abs. 2 EnG\", \"beschreibung\": \"Leistungs- und Produktionsgrenzen für die Abnahme- und Vergütungspflicht.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.56
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 1.46
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.36
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.32
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.55
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.4
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_15"
+      },
+      "cached": false,
+      "result_chars": 551,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_19"
+      },
+      "cached": false,
+      "result_chars": 145,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.06
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 366,
+      "output_tokens": 246,
+      "total_tokens": 612
+    },
+    "norm_finder": {
+      "input_tokens": 9228,
+      "output_tokens": 525,
+      "total_tokens": 9753
+    },
+    "rule_extractor": {
+      "input_tokens": 21511,
+      "output_tokens": 1681,
+      "total_tokens": 23192
+    },
+    "context_agent": {
+      "input_tokens": 32098,
+      "output_tokens": 938,
+      "total_tokens": 33036
+    },
+    "scope_agent": {
+      "input_tokens": 12507,
+      "output_tokens": 1763,
+      "total_tokens": 14270
+    },
+    "synthesizer": {
+      "input_tokens": 3843,
+      "output_tokens": 710,
+      "total_tokens": 4553
+    },
+    "evaluator": {
+      "input_tokens": 1208,
+      "output_tokens": 93,
+      "total_tokens": 1301
+    }
+  }
+}

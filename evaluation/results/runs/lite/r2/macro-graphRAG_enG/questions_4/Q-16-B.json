@@ -1,0 +1,178 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r2",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-16-B",
+  "level": "B",
+  "question": "wann bekommt eine firma den strom zuschlag zurück erstatet?",
+  "timestamp": "2026-04-08T14:56:27.007192+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6667,
+  "precision_art": 0.3333,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_40\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 91088,
+  "input_tokens": 85768,
+  "output_tokens": 5320,
+  "total_duration_s": 105.2,
+  "total_tool_calls": 19,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_40"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "734.7",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_39",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_40",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 39 Energiegesetz (EnG) haben Endverbraucherinnen und Endverbraucher Anspruch auf Rückerstattung des Netzzuschlags, sofern ihre Elektrizitätskosten einen bestimmten Anteil der Bruttowertschöpfung erreichen. Gemäss Art. 40 EnG ist der Anspruch zudem an das Bestehen einer Zielvereinbarung zur Energieeffizienzsteigerung, eine Berichtspflicht, die Einreichung eines Gesuchs sowie eine Mindestbetragsschwelle gebunden.\", \"untersatz\": \"Die Rückerstattung des Netzzuschlags setzt voraus, dass die Elektrizitätskosten mindestens 5 Prozent der Bruttowertschöpfung ausmachen (Art. 39 Abs. 2 EnG). Zudem muss die Firma eine Zielvereinbarung mit dem Bund gemäss Art. 40 lit. a EnG eingehen, über deren Umsetzung berichten (Art. 40 lit. b EnG), ein Gesuch stellen (Art. 40 lit. c EnG) und eine Mindestrückerstattung von 20'000 Franken erreichen (Art. 40 lit. d EnG). Firmen mit überwiegend öffentlich-rechtlichem Auftrag sind gemäss Art. 39 Abs. 3 EnG von der Rückerstattung ausgeschlossen, sofern sie nicht als spezifische Grossforschungsanlage gelten.\", \"rechtsfolge\": \"Bei Vorliegen sämtlicher kumulativer Voraussetzungen gemäss Art. 39 und 40 EnG erfolgt eine vollumfängliche (ab 10 % Stromintensität) oder teilweise (zwischen 5 % und 10 % Stromintensität) Rückerstattung des Netzzuschlags.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_39\", \"text\": \"Anspruchsberechtigte und Ausschluss bei öffentlich-rechtlichen Aufgaben\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_40\", \"text\": \"Voraussetzungen für die Rückerstattung (Zielvereinbarung, Gesuch, Mindestbetrag)\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 39 Abs. 3 EnG\", \"beschreibung\": \"Ausschluss von Endverbrauchern, die überwiegend eine öffentlich-rechtliche Aufgabe wahrnehmen, ausser bei spezifischen Grossforschungsanlagen.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 40 lit. d EnG\", \"beschreibung\": \"Mindestbetrag der Rückerstattung von 20'000 Franken pro Geschäftsjahr.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.68
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": false,
+      "result_chars": 389,
+      "duration_s": 2.13
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsgesetz"
+      },
+      "cached": false,
+      "result_chars": 201,
+      "duration_s": 1.47
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 803,
+      "duration_s": 0.55
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 10969,
+      "duration_s": 3.07
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.52
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_39"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.13
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_40"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 17.33
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 341,
+      "output_tokens": 230,
+      "total_tokens": 571
+    },
+    "norm_finder": {
+      "input_tokens": 13605,
+      "output_tokens": 787,
+      "total_tokens": 14392
+    },
+    "rule_extractor": {
+      "input_tokens": 16493,
+      "output_tokens": 1634,
+      "total_tokens": 18127
+    },
+    "context_agent": {
+      "input_tokens": 31590,
+      "output_tokens": 830,
+      "total_tokens": 32420
+    },
+    "scope_agent": {
+      "input_tokens": 20050,
+      "output_tokens": 1064,
+      "total_tokens": 21114
+    },
+    "synthesizer": {
+      "input_tokens": 2534,
+      "output_tokens": 682,
+      "total_tokens": 3216
+    },
+    "evaluator": {
+      "input_tokens": 1155,
+      "output_tokens": 93,
+      "total_tokens": 1248
+    }
+  }
+}

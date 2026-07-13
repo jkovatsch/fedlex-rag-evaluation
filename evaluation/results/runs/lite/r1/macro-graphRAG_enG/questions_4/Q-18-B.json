@@ -1,0 +1,332 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r1",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-18-B",
+  "level": "B",
+  "question": "wo darf man keine energie anlagen in naturschutzgebiten bauen?",
+  "timestamp": "2026-04-08T10:16:51.926569+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.2857,
+  "precision_art": 0.2857,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 184549,
+  "input_tokens": 170305,
+  "output_tokens": 14244,
+  "total_duration_s": 250.4,
+  "total_tool_calls": 46,
+  "loops": 3,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "700",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573",
+      "heading": "Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "art_12",
+      "eli": "https://fedlex.admin.ch/eli/cc/2017/762/de",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "922.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1988/506_506_506",
+      "heading": "Bundesgesetz vom 20. Juni 1986 über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz, JSG)",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 12 Abs. 2 des Energiegesetzes vom 30. September 2016 (EnG) dürfen neue Anlagen zur Nutzung erneuerbarer Energien nicht in Biotopen von nationaler Bedeutung gemäss Art. 18a des Bundesgesetzes über den Natur- und Heimatschutz sowie in Wasser- und Zugvogelreservaten gemäss Art. 11 des Jagdgesetzes errichtet werden.\", \"untersatz\": \"Die Subsumtion ergibt, dass für alle neuen Projekte zur energetischen Nutzung erneuerbarer Quellen ein striktes Bauverbot innerhalb der definierten Schutzgebiete (Biotope nationaler Bedeutung und Wasser- und Zugvogelreservate) besteht. Dieses Verbot findet unmittelbare Anwendung auf die Errichtung neuer Infrastrukturen in diesen räumlich abgegrenzten Schutzzonen.\", \"rechtsfolge\": \"Die Errichtung neuer Anlagen zur Nutzung erneuerbarer Energien ist in den genannten Schutzgebieten untersagt.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_12\", \"text\": \"Ausschluss der Errichtung neuer Anlagen zur Nutzung erneuerbarer Energien in Biotopen von nationaler Bedeutung sowie Wasser- und Zugvogelreservaten.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 12 Abs. 3 EnG\", \"beschreibung\": \"Ausserhalb der strikten Ausschlussgebiete (gemäss Abs. 2) ist bei der Bewilligung von Anlagen von nationalem Interesse die Interessenabwägung als gleichrangig gegenüber anderen nationalen Interessen durchzuführen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.73
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/1966/1637_1697_1698/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.64
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Raumplanungsgesetz RPG SR 700"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.42
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Raumplanungsgesetz"
+      },
+      "cached": false,
+      "result_chars": 198,
+      "duration_s": 1.56
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
+      },
+      "cached": false,
+      "result_chars": 832,
+      "duration_s": 0.57
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_12"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.49
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 15.85
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 2.61
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 2.37
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.53
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_12"
+      },
+      "cached": true,
+      "result_chars": 262,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.82
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
+      },
+      "cached": false,
+      "result_chars": 822,
+      "duration_s": 0.93
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1988/685_685_685"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.77
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Jagdgesetz SR 922.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.63
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Jagdgesetz"
+      },
+      "cached": false,
+      "result_chars": 231,
+      "duration_s": 1.79
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1988/506_506_506"
+      },
+      "cached": false,
+      "result_chars": 857,
+      "duration_s": 0.85
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_12"
+      },
+      "cached": true,
+      "result_chars": 262,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.57
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_12"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 15.34
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 1563,
+      "output_tokens": 843,
+      "total_tokens": 2406
+    },
+    "norm_finder": {
+      "input_tokens": 24811,
+      "output_tokens": 2158,
+      "total_tokens": 26969
+    },
+    "rule_extractor": {
+      "input_tokens": 73033,
+      "output_tokens": 3898,
+      "total_tokens": 76931
+    },
+    "context_agent": {
+      "input_tokens": 39856,
+      "output_tokens": 2094,
+      "total_tokens": 41950
+    },
+    "scope_agent": {
+      "input_tokens": 20928,
+      "output_tokens": 2716,
+      "total_tokens": 23644
+    },
+    "synthesizer": {
+      "input_tokens": 7204,
+      "output_tokens": 1564,
+      "total_tokens": 8768
+    },
+    "evaluator": {
+      "input_tokens": 2910,
+      "output_tokens": 971,
+      "total_tokens": 3881
+    }
+  }
+}

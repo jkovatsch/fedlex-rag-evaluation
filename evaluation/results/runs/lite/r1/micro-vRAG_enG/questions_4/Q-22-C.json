@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-22-C",
+  "level": "C",
+  "question": "ist ein grosses windrad wichtiger als naturschutz?",
+  "timestamp": "2026-04-08T07:42:47.570147+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 20649,
+  "input_tokens": 20160,
+  "output_tokens": 489,
+  "total_duration_s": 4.346,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "distance": 0.317
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_2",
+      "distance": 0.3397
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2",
+      "distance": 0.3499
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_27_a",
+      "distance": 0.3609
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_13",
+      "distance": 0.3635
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_14_b",
+      "distance": 0.3644
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_14_a",
+      "distance": 0.3685
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_10",
+      "distance": 0.3732
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_14",
+      "distance": 0.3785
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_71_c",
+      "distance": 0.383
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) lässt sich die Frage wie folgt beantworten:\n\nDie Nutzung erneuerbarer Energien, wozu auch Windkraftanlagen zählen, ist von **nationalem Interesse** (Art. 12 Abs. 1 EnG).\n\nFür die Abwägung zwischen dem Interesse an einer Windkraftanlage und anderen Interessen gilt gemäss **Art. 12 Abs. 3 EnG**:\n\n*   **Gleichrangigkeit:** Wenn eine Behörde über die Bewilligung einer Anlage von nationalem Interesse entscheidet, ist dieses Interesse bei der Interessenabwägung als **gleichrangig** mit anderen nationalen Interessen zu betrachten.\n*   **Vorrang:** Das nationale Interesse an der Realisierung solcher Anlagen geht entgegenstehenden Interessen von **kantonaler, regionaler oder lokaler Bedeutung vor**.\n\n**Einschränkungen durch den Naturschutz:**\nObwohl das nationale Interesse an der Windkraft hoch gewichtet wird, gibt es gesetzliche Ausschlusskriterien:\n*   In **Biotopen von nationaler Bedeutung** (nach Art. 18a NHG) und in **Wasser- und Zugvogelreservaten** (nach Art. 11 des Jagdgesetzes) sind neue Anlagen zur Nutzung erneuerbarer Energien grundsätzlich **ausgeschlossen** (Art. 12 Abs. 2bis EnG).\n*   Von diesem Ausschluss gibt es jedoch spezifische Ausnahmen, etwa für bestimmte Auengebiete (Gletschervorfelder oder alpine Schwemmebenen) oder in Fällen, in denen lediglich die Restwasserstrecke im Schutzobjekt liegt (Art. 12 Abs. 2bis lit. a und c EnG).\n\nZudem müssen die Kantone bei der Festlegung von Gebieten für Windkraftanlagen die Interessen des Landschaft- und Biotopschutzes sowie der Walderhaltung berücksichtigen (Art. 10 Abs. 1ter EnG).\n\n**Fazit:** Ein Windrad von nationalem Interesse ist nicht pauschal \"wichtiger\" als der Naturschutz. Es besteht ein gesetzlich verankerter Vorrang gegenüber kantonalen, regionalen oder lokalen Interessen, jedoch sind in bestimmten Schutzgebieten von nationaler Bedeutung neue Anlagen grundsätzlich ausgeschlossen, sofern keine der gesetzlich definierten Ausnahmen greift.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

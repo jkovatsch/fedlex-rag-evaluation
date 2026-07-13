@@ -1,0 +1,49 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r3",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-23-C",
+  "level": "C",
+  "question": "Interpretieren Sie die Regelung in Art. 17 Abs. 4 bezüglich der Kostenüberwälzung beim Zusammenschluss zum Eigenverbrauch auf Mieter und Pächter. Welcher Grundsatz soll damit geschützt werden?",
+  "timestamp": "2026-04-08T13:43:45.002187+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_17\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 3041,
+  "input_tokens": 2827,
+  "output_tokens": 214,
+  "total_duration_s": 2.917,
+  "total_tool_calls": 1,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "answer": "Artikel: Art. 17\neId: art_17\nBegründung: Art. 17 Abs. 4 EnG legt explizit fest, dass Grundeigentümer die Kosten für die Einführung eines Zusammenschlusses zum Eigenverbrauch (ZEV) selbst tragen müssen, sofern diese nicht durch das Netznutzungsentgelt gedeckt sind. Das Verbot der unmittelbaren Überwälzung dieser Kosten auf Mieter oder Pächter dient dem Schutz der Mieterinnen und Mieter vor einseitigen, nicht durch den Stromverbrauch gerechtfertigten Kostenbelastungen durch den Vermieter. Es soll sichergestellt werden, dass die Entscheidung für einen ZEV nicht zu einer versteckten Mietzinserhöhung führt und die Wahlfreiheit der Mieter (die sich gemäss Abs. 3 für die Grundversorgung entscheiden können) nicht durch finanzielle Nachteile untergraben wird.",
+  "tool_log": [
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_17",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

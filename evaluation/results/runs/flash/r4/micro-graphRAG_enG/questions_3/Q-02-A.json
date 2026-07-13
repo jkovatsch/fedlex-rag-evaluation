@@ -1,0 +1,101 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-02-A",
+  "level": "A",
+  "question": "Wer hilft den Kantonen dabei, geeignete Standorte für erneuerbare Energien zu bestimmen?",
+  "timestamp": "2026-04-08T10:09:19.711923+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_11\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 53096,
+  "input_tokens": 52737,
+  "output_tokens": 359,
+  "total_duration_s": 17.697,
+  "total_tool_calls": 11,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_11"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_11"
+    }
+  ],
+  "answer": "Artikel: Art. 11\neId: art_11\nBegründung: Gemäss Art. 11 Abs. 1 EnG erarbeitet der Bund zur Unterstützung der Kantone methodische Grundlagen und stellt die Gesamtsicht, Einheitlichkeit und Koordination sicher. Diese Grundlagen werden laut Abs. 2 durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) erarbeitet. Dies dient den Kantonen als Hilfe bei der in Art. 10 EnG vorgeschriebenen Festlegung von geeigneten Gebieten für die Nutzung erneuerbarer Energien in ihren Richtplänen.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Standorte Kantone",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Standorte",
+      "hits": 7
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_10",
+      "found": true
+    },
+    {
+      "tool": "search_text",
+      "query": "Bund Kantone Grundlagen",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Grundlagen",
+      "hits": 10
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_11",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_11",
+      "articles": [
+        "art_11"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_12",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_13",
+      "found": true
+    },
+    {
+      "tool": "search_text",
+      "query": "Vollzugshilfe",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Unterstützung",
+      "hits": 18
+    }
+  ],
+  "usage_by_agent": {}
+}

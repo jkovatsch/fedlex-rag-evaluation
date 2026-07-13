@@ -1,0 +1,215 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-05-A",
+  "level": "A",
+  "question": "Wann darf man den selbst produzierten Strom selber brauchen statt ins Netz einzuspeisen?",
+  "timestamp": "2026-04-09T04:08:49.070514+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.4286,
+  "precision_art": 0.1429,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_16\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 81922,
+  "input_tokens": 77238,
+  "output_tokens": 4684,
+  "total_duration_s": 100.1,
+  "total_tool_calls": 18,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_16"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "Stromversorgungsverordnung vom 14. März 2008 (StromVV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_14",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 16 Abs. 1 des Energiegesetzes vom 30. September 2016 (EnG) dürfen Betreiberinnen und Betreiber von Anlagen zur Produktion von Elektrizität aus erneuerbaren Energien die produzierte Elektrizität am Ort der Produktion selbst verbrauchen oder an Dritte zur Nutzung am Ort der Produktion veräussern (Eigenverbrauch). Dies gilt gemäss Art. 16 Abs. 2 EnG auch für Betreiberinnen und Betreiber von Anlagen, die an einem Einspeisevergütungssystem teilnehmen oder Fördergelder erhalten.\", \"untersatz\": \"Die Berechtigung zum Eigenverbrauch setzt voraus, dass der Stromproduzent die Betreibereigenschaft einer Anlage innehat. Der Verbrauch oder die Veräusserung an Dritte muss zwingend am Ort der Produktion erfolgen. Sollten mehrere Endverbraucher an einem Ort der Produktion beteiligt sein, sind die Bestimmungen zum Zusammenschluss zum Eigenverbrauch (ZEV) gemäss Art. 17 EnG zu beachten, welche die operative Umsetzung und die Rechte der betroffenen Parteien regeln.\", \"rechtsfolge\": \"Der Anlagenbetreiber ist berechtigt, den produzierten Strom direkt zu nutzen oder lokal zu vermarkten, ohne diesen zwingend in das öffentliche Netz einspeisen zu müssen. Dies stellt den Eigenverbrauch dar, welcher ungeachtet etwaiger Förderbeiträge in Anspruch genommen werden kann.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_16\", \"text\": \"Regelung zur Zulässigkeit und Definition des Eigenverbrauchs.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_17\", \"text\": \"Regelung zum Zusammenschluss zum Eigenverbrauch (ZEV).\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 17 EnG\", \"beschreibung\": \"Bei mehreren Endverbrauchern am gleichen Ort der Produktion ist ein Zusammenschluss zum Eigenverbrauch (ZEV) erforderlich.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 17 Abs. 3 EnG\", \"beschreibung\": \"Mieter und Pächter haben das Recht, sich gegen den ZEV zu entscheiden und bei der Grundversorgung durch den Netzbetreiber zu verbleiben.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 17 Abs. 4 EnG\", \"beschreibung\": \"Verbot der Kostenüberwälzung für die ZEV-Einführung auf Mieter oder Pächter, sofern diese nicht netzseitig gedeckt sind.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.77
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 1.33
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.74
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.39
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.62
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 2.67
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_16"
+      },
+      "cached": false,
+      "result_chars": 407,
+      "duration_s": 0.26
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.75
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.49
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsverordnung"
+      },
+      "cached": false,
+      "result_chars": 167,
+      "duration_s": 1.35
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 346,
+      "output_tokens": 218,
+      "total_tokens": 564
+    },
+    "norm_finder": {
+      "input_tokens": 14723,
+      "output_tokens": 668,
+      "total_tokens": 15391
+    },
+    "rule_extractor": {
+      "input_tokens": 6221,
+      "output_tokens": 826,
+      "total_tokens": 7047
+    },
+    "context_agent": {
+      "input_tokens": 30977,
+      "output_tokens": 606,
+      "total_tokens": 31583
+    },
+    "scope_agent": {
+      "input_tokens": 21302,
+      "output_tokens": 1582,
+      "total_tokens": 22884
+    },
+    "synthesizer": {
+      "input_tokens": 2500,
+      "output_tokens": 691,
+      "total_tokens": 3191
+    },
+    "evaluator": {
+      "input_tokens": 1169,
+      "output_tokens": 93,
+      "total_tokens": 1262
+    }
+  }
+}

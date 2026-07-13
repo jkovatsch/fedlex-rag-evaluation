@@ -1,0 +1,183 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r2",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-04-A",
+  "level": "A",
+  "question": "Welchen maximalen Betrag darf der Netzzuschlag pro Kilowattstunde (kWh) gemäß Art. 35 Abs. 3 betragen?",
+  "timestamp": "2026-04-08T11:19:24.104220+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 4,
+  "recall": 0.0,
+  "precision_law": 0.0,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 46232,
+  "input_tokens": 42244,
+  "output_tokens": 3988,
+  "total_duration_s": 101.9,
+  "total_tool_calls": 22,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "sources": [],
+  "answer": "{\"obersatz\": \"Art. 35 Abs. 3 des Energiegesetzes vom 30. September 2016 (EnG, SR 730.0) legt fest, dass der Netzzuschlag zur Finanzierung der Förderinstrumente höchstens 2,3 Rappen pro Kilowattstunde betragen darf.\", \"untersatz\": \"Der Netzzuschlag ist als Finanzierungsinstrument für die Förderung erneuerbarer Energien konzipiert. Der Gesetzgeber hat in Art. 35 Abs. 3 EnG eine absolute Obergrenze festgesetzt, um die finanzielle Belastung der Endverbraucher zu begrenzen. Die Prüfung der gesetzlichen Bestimmung ergibt, dass dieser Wert von 2,3 Rp./kWh als fixierte Maximalgrenze für die jährliche Festsetzung durch den Bundesrat dient.\", \"rechtsfolge\": \"Der Netzzuschlag darf den gesetzlichen Höchstwert von 2,3 Rappen pro Kilowattstunde nicht überschreiten.\", \"quellen\": [{\"eli\": \"https://www.fedlex.admin.ch/eli/cc/2017/762/de\", \"eid\": \"art_35\", \"text\": \"Festlegung des maximalen Netzzuschlags auf 2,3 Rappen pro Kilowattstunde.\"}, {\"eli\": \"https://www.fedlex.admin.ch/eli/cc/2017/762/de\", \"eid\": \"art_36\", \"text\": \"Regelungen zur Rückerstattung des Netzzuschlags für Grossverbraucher.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 36 EnG\", \"beschreibung\": \"Ausnahmen und Rückerstattungsmöglichkeiten für Grossverbraucher, die Vereinbarungen zur Verbesserung der Energieeffizienz treffen.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 35 Abs. 2 EnG\", \"beschreibung\": \"Die tatsächliche Höhe wird jährlich durch den Bundesrat unterhalb der Obergrenze festgelegt.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 1.43
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de/art_35"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.18
+    },
+    {
+      "tool": "explore_triples",
+      "arguments": {
+        "uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 723,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.77
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.45
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de/art_35"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 15.4
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "explore_triples",
+      "arguments": {
+        "uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de/art_35"
+      },
+      "cached": false,
+      "result_chars": 97,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 361,
+      "output_tokens": 177,
+      "total_tokens": 538
+    },
+    "norm_finder": {
+      "input_tokens": 7648,
+      "output_tokens": 372,
+      "total_tokens": 8020
+    },
+    "rule_extractor": {
+      "input_tokens": 12897,
+      "output_tokens": 1000,
+      "total_tokens": 13897
+    },
+    "context_agent": {
+      "input_tokens": 6883,
+      "output_tokens": 801,
+      "total_tokens": 7684
+    },
+    "scope_agent": {
+      "input_tokens": 11539,
+      "output_tokens": 1012,
+      "total_tokens": 12551
+    },
+    "synthesizer": {
+      "input_tokens": 1890,
+      "output_tokens": 533,
+      "total_tokens": 2423
+    },
+    "evaluator": {
+      "input_tokens": 1026,
+      "output_tokens": 93,
+      "total_tokens": 1119
+    }
+  }
+}

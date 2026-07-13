@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-27-C",
+  "level": "C",
+  "question": "Erklären Sie die Regelung zur Abgrenzung von Projekten bei der Förderung erneuerbarer Energien. Welche Konsequenz droht einem Investor, der mit dem Bau beginnt, bevor die zuständige Behörde die Zusicherung erteilt hat, und welcher Vorgang ist zur Vermeidung dieses Risikos vorgesehen?",
+  "timestamp": "2026-04-08T09:31:11.233465+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_28\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 18114,
+  "input_tokens": 16871,
+  "output_tokens": 601,
+  "total_duration_s": 9.737,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_28"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_28",
+      "distance": 0.2278
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_24",
+      "distance": 0.3004
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5",
+      "distance": 0.3048
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_14",
+      "distance": 0.3159
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_25_a",
+      "distance": 0.3269
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_a",
+      "distance": 0.3273
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_9/sec_2",
+      "distance": 0.3274
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "distance": 0.3284
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_2",
+      "distance": 0.3301
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_53",
+      "distance": 0.3315
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG, SR 730.0) gestaltet sich die Regelung zum Baubeginn und die damit verbundenen Konsequenzen wie folgt:\n\n### 1. Grundregel zum Baubeginn\nWer einen Investitionsbeitrag für Wasserkraft-, Biomasse-, Windenergie- oder Geothermieanlagen (nach Art. 26–27b EnG) beanspruchen will, darf mit den Bau-, Erweiterungs- oder Erneuerungsarbeiten erst beginnen, nachdem das Bundesamt für Energie (BFE) eine **Zusicherung** abgegeben hat (**Art. 28 Abs. 1 EnG**).\n\nFür Photovoltaikanlagen kann der Bundesrat diese Regelung ab einer bestimmten Leistung ebenfalls für anwendbar erklären (**Art. 28 Abs. 3 EnG**).\n\n### 2. Drohende Konsequenz bei vorzeitigem Baubeginn\nDie Konsequenz für einen Investor, der ohne die erforderliche Zusicherung mit den Arbeiten beginnt, ist der vollständige **Verlust des Anspruchs** auf den Investitionsbeitrag (**Art. 28 Abs. 2 EnG**).\n\nZudem hält das Gesetz für Finanzhilfen an Einzelprojekte (in den Bereichen Information, Beratung, Aus- und Weiterbildung sowie Energie- und Abwärmenutzung) generell fest, dass eine **rückwirkende Unterstützung ausgeschlossen** ist (**Art. 53 Abs. 1 EnG**).\n\n### 3. Vorgang zur Vermeidung des Risikos\nUm das Risiko eines Förderverlusts bei einem notwendigen frühen Projektstart zu vermeiden, sieht das Gesetz folgenden Vorgang vor:\n\n*   **Bewilligung eines früheren Baubeginns:** Das BFE kann auf Antrag einen früheren Baubeginn bewilligen, noch bevor die definitive Zusicherung des Beitrags vorliegt (**Art. 28 Abs. 1 zweiter Satz EnG**). \n\nNur wer entweder über die Zusicherung oder über diese spezifische Bewilligung eines früheren Baubeginns verfügt, wahrt seinen Anspruch auf den Investitionsbeitrag (**Art. 28 Abs. 2 EnG**).\n\n### 4. Besonderheit bei Projektierungsleistungen\nEine Ausnahme bezüglich der zeitlichen Abgrenzung besteht für reine Projektierungsleistungen bei Wasserkraft-, Windenergie- und Geothermieanlagen. Hier können Beiträge für Leistungen in Anspruch genommen werden, die ab dem 3. April 2020 vorgenommen wurden (**Art. 24 Abs. 2 EnG**). Diese Projektierungsbeiträge werden jedoch an spätere Investitionsbeiträge angerechnet (**Art. 26 Abs. 3bis, Art. 27a Abs. 3, Art. 27b Abs. 3 EnG**).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

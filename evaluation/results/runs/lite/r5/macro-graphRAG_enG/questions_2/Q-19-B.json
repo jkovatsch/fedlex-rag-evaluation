@@ -1,0 +1,174 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-19-B",
+  "level": "B",
+  "question": "Wie lautet die Formel für die Einspeiseprämie bei der Direktvermarktung von Elektrizität aus erneuerbaren Energien und welche Konsequenz ergibt sich, wenn der Referenz-Marktpreis den Vergütungssatz übersteigt?",
+  "timestamp": "2026-04-09T03:36:31.325649+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 4,
+  "recall": 0.0,
+  "precision_law": 0.0,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 45347,
+  "input_tokens": 40279,
+  "output_tokens": 5068,
+  "total_duration_s": 107.9,
+  "total_tool_calls": 23,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_21"
+    }
+  ],
+  "sources": [],
+  "answer": "{\"obersatz\": \"Nach Art. 19 Abs. 2 des Energiegesetzes (EnG, SR 730.0) entspricht die gleitende Marktprämie für Elektrizität aus erneuerbaren Energien der Differenz zwischen dem für die jeweilige Anlage festgesetzten Vergütungssatz und dem Referenz-Marktpreis.\", \"untersatz\": \"Die Subsumtion erfolgt durch Anwendung der Formel 'Marktprämie = Vergütungssatz - Referenz-Marktpreis'. Erreicht oder übersteigt der Referenz-Marktpreis den festgesetzten Vergütungssatz, resultiert daraus mathematisch eine Differenz von null oder kleiner null. Da die Norm die Marktprämie als Ausgleichsinstrument für die Gestehungskosten definiert, entfällt bei einer positiven Marktdifferenz (Marktpreis > Vergütungssatz) die Anspruchsvoraussetzung für eine staatliche Zuwendung, ohne dass eine Rückzahlungspflicht für den Produzenten entsteht.\", \"rechtsfolge\": \"Bei einem Referenz-Marktpreis, der den Vergütungssatz übersteigt, besteht kein Anspruch auf Auszahlung einer Marktprämie für den entsprechenden Zeitraum. Der Anlagenbetreiber behält den am Markt erzielten Verkaufserlös, erhält jedoch keine ergänzende Förderung aus dem Netzzuschlagsfonds.\", \"quellen\": [{\"eli\": \"https://www.fedlex.admin.ch/eli/cc/2017/762/de\", \"eid\": \"art_19\", \"text\": \"Regelung der gleitenden Marktprämie (Art. 19 EnG)\"}, {\"eli\": \"https://www.fedlex.admin.ch/eli/cc/2017/763/de\", \"eid\": \"art_12\", \"text\": \"Spezifizierung der Berechnungsmethodik (EnFV)\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 19 EnG\", \"beschreibung\": \"Anspruchsbeschränkung auf die gesetzliche Förderdauer sowie Deckelung der Förderung auf die Gestehungskosten (keine Negativ-Prämie/Rückzahlungspflicht).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Methodische Schranke (EnFV)\", \"beschreibung\": \"Verwendung des Referenz-Marktpreises anstelle des individuellen Verkaufspreises; das unternehmerische Risiko des tatsächlichen Verkaufspreises verbleibt beim Produzenten.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.59
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/763/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.62
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.33
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.admin.ch/eli/cc/2017/762/art_19"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 14.47
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/763/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.24
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.admin.ch/eli/cc/2017/763/art_12"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 383,
+      "output_tokens": 251,
+      "total_tokens": 634
+    },
+    "norm_finder": {
+      "input_tokens": 3136,
+      "output_tokens": 582,
+      "total_tokens": 3718
+    },
+    "rule_extractor": {
+      "input_tokens": 14579,
+      "output_tokens": 1254,
+      "total_tokens": 15833
+    },
+    "context_agent": {
+      "input_tokens": 4441,
+      "output_tokens": 961,
+      "total_tokens": 5402
+    },
+    "scope_agent": {
+      "input_tokens": 13974,
+      "output_tokens": 1296,
+      "total_tokens": 15270
+    },
+    "synthesizer": {
+      "input_tokens": 2620,
+      "output_tokens": 631,
+      "total_tokens": 3251
+    },
+    "evaluator": {
+      "input_tokens": 1146,
+      "output_tokens": 93,
+      "total_tokens": 1239
+    }
+  }
+}

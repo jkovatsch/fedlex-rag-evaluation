@@ -1,0 +1,347 @@
+{
+  "run_id": "macro-vRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-22-C",
+  "level": "C",
+  "question": "Angenommen, ein Windkraftprojekt ist von nationalem Interesse gemäß Art. 12 Abs. 2. Wie ist das nationale Interesse an der Realisierung dieses Vorhabens gegenüber anderen nationalen, kantonalen, regionalen oder lokalen Interessen in der Interessenabwägung zu gewichten (Art. 12 Abs. 3)?",
+  "timestamp": "2026-04-08T13:37:44.336598+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.1591,
+  "precision_art": 0.0227,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 26374,
+  "input_tokens": 26229,
+  "output_tokens": 145,
+  "total_duration_s": 2.456,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_1/lvl_1.1_p0",
+      "score": 41.0,
+      "n_hits": 14,
+      "mean_dist": 0.3314
+    },
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_1/lvl_1.1_p1",
+      "score": 41.0,
+      "n_hits": 14,
+      "mean_dist": 0.3314
+    },
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_1/lvl_1.2",
+      "score": 41.0,
+      "n_hits": 14,
+      "mean_dist": 0.3314
+    },
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_1/lvl_1.3",
+      "score": 41.0,
+      "n_hits": 14,
+      "mean_dist": 0.3314
+    },
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_1/lvl_1.4",
+      "score": 41.0,
+      "n_hits": 14,
+      "mean_dist": 0.3314
+    },
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_2_p0",
+      "score": 41.0,
+      "n_hits": 14,
+      "mean_dist": 0.3314
+    },
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_2_p1",
+      "score": 41.0,
+      "n_hits": 14,
+      "mean_dist": 0.3314
+    },
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_3/lvl_3.1_p0",
+      "score": 41.0,
+      "n_hits": 14,
+      "mean_dist": 0.3314
+    },
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_3/lvl_3.1_p1",
+      "score": 41.0,
+      "n_hits": 14,
+      "mean_dist": 0.3314
+    },
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_3/lvl_3.2",
+      "score": 41.0,
+      "n_hits": 14,
+      "mean_dist": 0.3314
+    },
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_4/lvl_4.1",
+      "score": 41.0,
+      "n_hits": 14,
+      "mean_dist": 0.3314
+    },
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_4/lvl_4.2",
+      "score": 41.0,
+      "n_hits": 14,
+      "mean_dist": 0.3314
+    },
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_5/lvl_5.1",
+      "score": 41.0,
+      "n_hits": 14,
+      "mean_dist": 0.3314
+    },
+    {
+      "sr": "FF 2023 344",
+      "eid": "lvl_5/lvl_5.2",
+      "score": 41.0,
+      "n_hits": 14,
+      "mean_dist": 0.3314
+    },
+    {
+      "sr": "FF 2023 1602",
+      "eid": "lvl_2/lvl_2.3",
+      "score": 32.59,
+      "n_hits": 11,
+      "mean_dist": 0.3276
+    },
+    {
+      "sr": "FF 2023 1602",
+      "eid": "lvl_4/lvl_4.1_p0",
+      "score": 32.59,
+      "n_hits": 11,
+      "mean_dist": 0.3276
+    },
+    {
+      "sr": "FF 2023 1602",
+      "eid": "lvl_5/lvl_5.1_p0",
+      "score": 32.59,
+      "n_hits": 11,
+      "mean_dist": 0.3276
+    },
+    {
+      "sr": "FF 2023 1602",
+      "eid": "lvl_5/lvl_5.1_p1",
+      "score": 32.59,
+      "n_hits": 11,
+      "mean_dist": 0.3276
+    },
+    {
+      "sr": "FF 2023 1602",
+      "eid": "lvl_5/lvl_5.1_p2",
+      "score": 32.59,
+      "n_hits": 11,
+      "mean_dist": 0.3276
+    },
+    {
+      "sr": "FF 2023 1602",
+      "eid": "lvl_5/lvl_5.1_p3",
+      "score": 32.59,
+      "n_hits": 11,
+      "mean_dist": 0.3276
+    },
+    {
+      "sr": "FF 2023 1602",
+      "eid": "lvl_5/lvl_5.2",
+      "score": 32.59,
+      "n_hits": 11,
+      "mean_dist": 0.3276
+    },
+    {
+      "sr": "FF 2023 1602",
+      "eid": "lvl_6/lvl_6.2",
+      "score": 32.59,
+      "n_hits": 11,
+      "mean_dist": 0.3276
+    },
+    {
+      "sr": "FF 2023 1602",
+      "eid": "lvl_6/lvl_6.3",
+      "score": 32.59,
+      "n_hits": 11,
+      "mean_dist": 0.3276
+    },
+    {
+      "sr": "FF 2023 1602",
+      "eid": "lvl_7/lvl_7.1",
+      "score": 32.59,
+      "n_hits": 11,
+      "mean_dist": 0.3276
+    },
+    {
+      "sr": "FF 2023 1602",
+      "eid": "lvl_7/lvl_7.5",
+      "score": 32.59,
+      "n_hits": 11,
+      "mean_dist": 0.3276
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_10",
+      "score": 21.91,
+      "n_hits": 7,
+      "mean_dist": 0.3095
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "score": 21.91,
+      "n_hits": 7,
+      "mean_dist": 0.3095
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_13",
+      "score": 21.91,
+      "n_hits": 7,
+      "mean_dist": 0.3095
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_14a",
+      "score": 21.91,
+      "n_hits": 7,
+      "mean_dist": 0.3095
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_14b",
+      "score": 21.91,
+      "n_hits": 7,
+      "mean_dist": 0.3095
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_14c",
+      "score": 21.91,
+      "n_hits": 7,
+      "mean_dist": 0.3095
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_71c",
+      "score": 21.91,
+      "n_hits": 7,
+      "mean_dist": 0.3095
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_3/para_1_dup1",
+      "score": 20.76,
+      "n_hits": 7,
+      "mean_dist": 0.3272
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_3/para_1_dup2",
+      "score": 20.76,
+      "n_hits": 7,
+      "mean_dist": 0.3272
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_3/para_1ter",
+      "score": 20.76,
+      "n_hits": 7,
+      "mean_dist": 0.3272
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_3/para_2_dup1",
+      "score": 20.76,
+      "n_hits": 7,
+      "mean_dist": 0.3272
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_3/para_3",
+      "score": 20.76,
+      "n_hits": 7,
+      "mean_dist": 0.3272
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_3/para_3_dup1",
+      "score": 20.76,
+      "n_hits": 7,
+      "mean_dist": 0.3272
+    },
+    {
+      "sr": "BBl 2023 2301",
+      "eid": "art_5a",
+      "score": 20.76,
+      "n_hits": 7,
+      "mean_dist": 0.3272
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_7b",
+      "score": 14.61,
+      "n_hits": 5,
+      "mean_dist": 0.3323
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_8",
+      "score": 14.61,
+      "n_hits": 5,
+      "mean_dist": 0.3323
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_9",
+      "score": 14.61,
+      "n_hits": 5,
+      "mean_dist": 0.3323
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_9a",
+      "score": 14.61,
+      "n_hits": 5,
+      "mean_dist": 0.3323
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_9i",
+      "score": 14.61,
+      "n_hits": 5,
+      "mean_dist": 0.3323
+    }
+  ],
+  "answer": "Gemäss **Art. 12 Abs. 3 des Energiegesetzes (EnG, SR 730.0)** ist bei der Interessenabwägung über die Bewilligung des Baus, der Erweiterung oder der Erneuerung einer Anlage von nationalem Interesse das nationale Interesse an der Realisierung dieser Vorhaben wie folgt zu gewichten:\n\n*   **Gegenüber anderen nationalen Interessen:** Das nationale Interesse an der Realisierung des Vorhabens ist als **gleichrangig** zu betrachten.\n*   **Gegenüber kantonalen, regionalen oder lokalen Interessen:** Das nationale Interesse an der Realisierung des Vorhabens **geht diesen entgegenstehenden Interessen vor**.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

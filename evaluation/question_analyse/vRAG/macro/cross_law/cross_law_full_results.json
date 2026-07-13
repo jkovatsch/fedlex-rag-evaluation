@@ -1,0 +1,668 @@
+{
+  "mode": "Retrieval + Answer",
+  "total_questions": 4,
+  "total_norms": 10,
+  "norms_in_top100": 10,
+  "norms_in_top_docs": 7,
+  "norms_in_answer": 9,
+  "results": [
+    {
+      "id": "D3",
+      "stufe": "stufe_3",
+      "kategorie": "ZEV & Smart Meter (Nachbarn)",
+      "frage": "Haben Herr Müller und Frau Meier das Recht auf einen solchen Zusammenschluss, haben sie einen gesetzlichen Anspruch auf die intelligenten Messsysteme und in welcher exakten Frist muss der Netzbetreiber diese zwingend installieren?",
+      "norm_results": [
+        {
+          "gesetz": "EnG",
+          "sr": "730.0",
+          "artikel": "Art. 17",
+          "eId": "art_17",
+          "rolle": "Recht auf Bildung eines ZEV für benachbarte Grundeigentümer",
+          "best_rank": 34,
+          "best_similarity": 0.653226,
+          "n_chunks_in_db": 1,
+          "in_top_100": true,
+          "in_top_docs": false,
+          "in_sources": false,
+          "in_answer_text": true,
+          "found_in_answer": true
+        },
+        {
+          "gesetz": "StromVG",
+          "sr": "734.7",
+          "artikel": "Art. 17a^bis",
+          "eId": "art_17_a_bis",
+          "rolle": "Gesetzlicher Anspruch auf Smart Meter auf Verlangen",
+          "best_rank": 3,
+          "best_similarity": 0.724843,
+          "n_chunks_in_db": 1,
+          "in_top_100": true,
+          "in_top_docs": true,
+          "in_sources": true,
+          "in_answer_text": true,
+          "found_in_answer": true
+        },
+        {
+          "gesetz": "StromVV",
+          "sr": "734.71",
+          "artikel": "Art. 8a^decies",
+          "eId": "art_8_a_decies",
+          "rolle": "Konkrete Installationsfrist (3 Monate) und Umfang (alle Messpunkte)",
+          "best_rank": 1,
+          "best_similarity": 0.749793,
+          "n_chunks_in_db": 6,
+          "in_top_100": true,
+          "in_top_docs": true,
+          "in_sources": true,
+          "in_answer_text": true,
+          "found_in_answer": true
+        }
+      ],
+      "n_expected": 3,
+      "retrieval_recall_top100": 1.0,
+      "retrieval_recall_top_docs": 0.6666666666666666,
+      "n_in_top100": 3,
+      "n_in_top_docs": 2,
+      "answer_recall": 1.0,
+      "n_in_answer": 3,
+      "all_found_answer": true,
+      "top_docs": [
+        {
+          "sr_number": "734.71",
+          "score": 78.89,
+          "n_hits": 27,
+          "eids": [
+            "art_19c",
+            "art_8_a_decies/para_4",
+            "art_19d",
+            "art_3",
+            "art_9_10"
+          ]
+        },
+        {
+          "sr_number": "941.251",
+          "score": 59.54,
+          "n_hits": 22,
+          "eids": [
+            "art_6",
+            "annex_2/lvl_u1/lvl_F/lvl_4",
+            "art_3",
+            "annex_2/lvl_u1/lvl_F/lvl_2",
+            "art_4"
+          ]
+        },
+        {
+          "sr_number": "734.7",
+          "score": 32.47,
+          "n_hits": 12,
+          "eids": [
+            "art_9c",
+            "art_17b",
+            "art_17a",
+            "art_17f",
+            "art_17d"
+          ]
+        },
+        {
+          "sr_number": "BBl 2023 2301",
+          "score": 22.05,
+          "n_hits": 8,
+          "eids": [
+            "art_17a",
+            "art_17f",
+            "art_3/para_1_dup5",
+            "art_17d",
+            "art_17c"
+          ]
+        },
+        {
+          "sr_number": "AS 2025 139",
+          "score": 19.79,
+          "n_hits": 7,
+          "eids": [
+            "lvl_I_p5",
+            "lvl_I_p6",
+            "lvl_I_p3",
+            "lvl_I_p4",
+            "lvl_I_p0"
+          ]
+        }
+      ],
+      "retrieval_analysis_s": 0.64,
+      "server_timing": {
+        "retrieval_s": 0.339,
+        "generation_s": 14.638,
+        "total_s": 14.978
+      },
+      "server_sources": [
+        {
+          "collection": "cc",
+          "sr_number": "734.71",
+          "title": "Stromversorgungsverordnung vom 14. März 2008 (StromVV)",
+          "score": 78.89,
+          "n_hits": 27,
+          "mean_dist": 0.3322
+        },
+        {
+          "collection": "cc",
+          "sr_number": "941.251",
+          "title": "Consolidation: 941.251 - 2018-01-01",
+          "score": 59.54,
+          "n_hits": 22,
+          "mean_dist": 0.3595
+        },
+        {
+          "collection": "cc",
+          "sr_number": "734.7",
+          "title": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+          "score": 32.47,
+          "n_hits": 12,
+          "mean_dist": 0.3596
+        },
+        {
+          "collection": "fga",
+          "sr_number": "BBl 2023 2301",
+          "title": "Bundesgesetz über eine sichere Stromversorgung mit erneuerbaren Energien (Änderung des Energiegesetzes und des Stromversorgungsgesetzes)",
+          "score": 22.05,
+          "n_hits": 8,
+          "mean_dist": 0.3528
+        },
+        {
+          "collection": "oc",
+          "sr_number": "AS 2025 139",
+          "title": "Stromversorgungsverordnung (StromVV)",
+          "score": 19.79,
+          "n_hits": 7,
+          "mean_dist": 0.3437
+        }
+      ],
+      "answer": "Basierend auf den vorliegenden Rechtstexten kann die Frage wie folgt beantwortet werden:\n\n**1. Recht auf einen Zusammenschluss:**\n\nHerr Müller und Frau Meier haben das Recht, sich zu einer lokalen Elektrizitätsgemeinschaft (LEG) zusammenzuschliessen, sofern die gesetzlichen Voraussetzungen erfüllt sind. Gemäss Art. 17d Abs. 1 des Bundesgesetzes über die Stromversorgung (StromVG, SR 734.7) können sich Endverbraucher, Erzeuger von Elektrizität aus erneuerbaren Energien und Speicherbetreiber zu einer lokalen Elektrizitätsgemeinschaft zusammenschliessen.\n\nDie Voraussetzungen für einen solchen Zusammenschluss sind (Art. 17d Abs. 2 StromVG und Art. 19e StromVV, SR 734.71):\n*   Die Teilnehmer müssen im gleichen Netzgebiet, auf der gleichen Netzebene und örtlich nahe beieinander am Elektrizitätsnetz angeschlossen sein (Art. 17d Abs. 2 Bst. a StromVG; Art. 19e Abs. 3 StromVV). Die geografische Ausdehnung kann maximal das Gebiet einer Gemeinde umfassen (Art. 17d Abs. 3 StromVG).\n*   Alle Teilnehmer müssen mit einem intelligenten Messsystem ausgestattet sein (Art. 17d Abs. 2 Bst. b StromVG).\n*   Die Gemeinschaft muss gemeinsam eine Mindestgrösse an Elektrizitätserzeugung im Verhältnis zur Anschlussleistung aufweisen. Konkret muss die Leistung der in der Gemeinschaft eingesetzten Erzeugungsanlagen mindestens 5 Prozent der Anschlussleistung aller teilnehmenden Endverbraucher betragen (Art. 17d Abs. 2 Bst. c StromVG; Art. 19e Abs. 1 StromVV).\n*   Endverbraucher dürfen pro Verbrauchsstätte nur an einer lokalen Elektrizitätsgemeinschaft teilnehmen (Art. 19e Abs. 4 StromVV).\n\n**2. Anspruch auf intelligente Messsysteme:**\n\nJa, Herr Müller und Frau Meier haben einen gesetzlichen Anspruch auf intelligente Messsysteme, sofern sie Teilnehmer eines Zusammenschlusses zum Eigenverbrauch oder einer lokalen Elektrizitätsgemeinschaft sind und dies verlangen.\n\nGemäss Art. 17abis Abs. 3 StromVG (SR 734.7) müssen die Netzbetreiber die Teilnehmer eines Zusammenschlusses zum Eigenverbrauch oder für eine lokale Elektrizitätsgemeinschaft sowie Speicherbetreiber auf deren Verlangen mit einem intelligenten Messsystem ausstatten. Dieser Anspruch wird in Art. 8adecies Abs. 6 der Stromversorgungsverordnung (StromVV, SR 734.71) bestätigt.\n\n**3. Frist für die Installation der intelligenten Messsysteme:**\n\nDer Netzbetreiber muss die intelligenten Messsysteme innerhalb einer exakten Frist von **drei Monaten** installieren.\n\nDies ist in Art. 8adecies Abs. 6 StromVV (SR 734.71) festgelegt: \"Verlangt ein Zusammenschluss zum Eigenverbrauch, eine lokale Elektrizitätsgemeinschaft oder ein Speicherbetreiber die Ausstattung mit einem intelligenten Messsystem, so muss der Netzbetreiber dieses innerhalb von drei Monaten installieren.\" Bei Zusammenschlüssen zum Eigenverbrauch bezieht sich dieser Anspruch auf alle Messpunkte des Zusammenschlusses gegenüber dem Netzbetreiber."
+    },
+    {
+      "id": "CL-S3-02",
+      "stufe": "stufe_3",
+      "kategorie": "ZEV & Smart Meter (Vermieter/Mieter)",
+      "frage": "Wie heisst diese Gemeinschaft rechtlich, hat Herr Müller einen gesetzlichen Anspruch auf das Messsystem und wie lange hat der Netzbetreiber maximal Zeit für die Installation?",
+      "norm_results": [
+        {
+          "gesetz": "EnG",
+          "sr": "730.0",
+          "artikel": "Art. 17",
+          "eId": "art_17",
+          "rolle": "Definition des ZEV für Vermieter und Mieter/Pächter",
+          "best_rank": 26,
+          "best_similarity": 0.661277,
+          "n_chunks_in_db": 1,
+          "in_top_100": true,
+          "in_top_docs": false,
+          "in_sources": false,
+          "in_answer_text": true,
+          "found_in_answer": true
+        },
+        {
+          "gesetz": "StromVG",
+          "sr": "734.7",
+          "artikel": "Art. 17a^bis",
+          "eId": "art_17_a_bis",
+          "rolle": "Gesetzlicher Anspruch auf Smart Meter auf Verlangen",
+          "best_rank": 4,
+          "best_similarity": 0.698959,
+          "n_chunks_in_db": 1,
+          "in_top_100": true,
+          "in_top_docs": true,
+          "in_sources": true,
+          "in_answer_text": true,
+          "found_in_answer": true
+        },
+        {
+          "gesetz": "StromVV",
+          "sr": "734.71",
+          "artikel": "Art. 8a^decies",
+          "eId": "art_8_a_decies",
+          "rolle": "Konkrete Installationsfrist (3 Monate)",
+          "best_rank": 1,
+          "best_similarity": 0.747469,
+          "n_chunks_in_db": 6,
+          "in_top_100": true,
+          "in_top_docs": true,
+          "in_sources": true,
+          "in_answer_text": false,
+          "found_in_answer": false
+        }
+      ],
+      "n_expected": 3,
+      "retrieval_recall_top100": 1.0,
+      "retrieval_recall_top_docs": 0.6666666666666666,
+      "n_in_top100": 3,
+      "n_in_top_docs": 2,
+      "answer_recall": 0.6666666666666666,
+      "n_in_answer": 2,
+      "all_found_answer": false,
+      "top_docs": [
+        {
+          "sr_number": "734.71",
+          "score": 84.86,
+          "n_hits": 30,
+          "eids": [
+            "art_19c",
+            "art_8_a_decies/para_4",
+            "art_3",
+            "art_8_a_undecies",
+            "art_19g"
+          ]
+        },
+        {
+          "sr_number": "941.251",
+          "score": 37.79,
+          "n_hits": 14,
+          "eids": [
+            "art_2",
+            "annex_2/lvl_u1/lvl_E/lvl_3",
+            "art_7",
+            "art_15",
+            "annex_2/lvl_u1/lvl_A"
+          ]
+        },
+        {
+          "sr_number": "730.01",
+          "score": 25.13,
+          "n_hits": 9,
+          "eids": [
+            "art_51g",
+            "art_16b",
+            "art_6",
+            "art_51e",
+            "art_16a"
+          ]
+        },
+        {
+          "sr_number": "734.7",
+          "score": 25.12,
+          "n_hits": 9,
+          "eids": [
+            "art_9c",
+            "art_17a",
+            "art_17f",
+            "art_17d",
+            "art_6/para_6"
+          ]
+        },
+        {
+          "sr_number": "BBl 2023 2301",
+          "score": 19.86,
+          "n_hits": 7,
+          "eids": [
+            "art_17a",
+            "art_3/para_1_dup6",
+            "art_17f",
+            "art_3/para_1_dup5",
+            "art_17d"
+          ]
+        }
+      ],
+      "retrieval_analysis_s": 0.58,
+      "server_timing": {
+        "retrieval_s": 0.297,
+        "generation_s": 11.859,
+        "total_s": 12.156
+      },
+      "server_sources": [
+        {
+          "collection": "cc",
+          "sr_number": "734.71",
+          "title": "Stromversorgungsverordnung vom 14. März 2008 (StromVV)",
+          "score": 84.86,
+          "n_hits": 30,
+          "mean_dist": 0.3435
+        },
+        {
+          "collection": "cc",
+          "sr_number": "941.251",
+          "title": "Consolidation: 941.251 - 2018-01-01",
+          "score": 37.79,
+          "n_hits": 14,
+          "mean_dist": 0.3605
+        },
+        {
+          "collection": "cc",
+          "sr_number": "730.01",
+          "title": "Energieverordnung vom 1. November 2017 (EnV)",
+          "score": 25.13,
+          "n_hits": 9,
+          "mean_dist": 0.3481
+        },
+        {
+          "collection": "cc",
+          "sr_number": "734.7",
+          "title": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+          "score": 25.12,
+          "n_hits": 9,
+          "mean_dist": 0.3483
+        },
+        {
+          "collection": "fga",
+          "sr_number": "BBl 2023 2301",
+          "title": "Bundesgesetz über eine sichere Stromversorgung mit erneuerbaren Energien (Änderung des Energiegesetzes und des Stromversorgungsgesetzes)",
+          "score": 19.86,
+          "n_hits": 7,
+          "mean_dist": 0.3425
+        }
+      ],
+      "answer": "Basierend auf den vorliegenden Rechtstexten kann die Frage wie folgt beantwortet werden:\n\n1.  **Wie heisst diese Gemeinschaft rechtlich?**\n    Die Rechtstexte nennen zwei Formen von Gemeinschaften, die für den Eigenverbrauch oder den lokalen Austausch von Elektrizität gebildet werden können:\n    *   Ein **Zusammenschluss zum Eigenverbrauch** (ZEV), wie er beispielsweise in Art. 16 der Energieverordnung (SR 730.01) oder Art. 11 Abs. 2bis der Stromversorgungsverordnung (SR 734.71) erwähnt wird.\n    *   Eine **lokale Elektrizitätsgemeinschaft**, deren Bildung und Voraussetzungen in Art. 17d des Stromversorgungsgesetzes (SR 734.7) und Art. 19e der Stromversorgungsverordnung (SR 734.71) geregelt sind.\n\n2.  **Hat Herr Müller einen gesetzlichen Anspruch auf das Messsystem?**\n    Ja, Herr Müller hat als Teilnehmer eines Zusammenschlusses zum Eigenverbrauch oder einer lokalen Elektrizitätsgemeinschaft einen gesetzlichen Anspruch darauf, mit einem intelligenten Messsystem ausgestattet zu werden, sofern er dies verlangt.\n    Dies ergibt sich aus Art. 17abis Abs. 3 des Stromversorgungsgesetzes (SR 734.7), wonach Netzbetreiber die Teilnehmer eines Zusammenschlusses zum Eigenverbrauch oder einer lokalen Elektrizitätsgemeinschaft auf deren Verlangen mit einem intelligenten Messsystem ausstatten müssen. Diese Pflicht wird in der Stromversorgungsverordnung (SR 734.71) unter Ziffer [6] (ehemals Art. 8asexies Abs. 9) bekräftigt.\n\n3.  **Wie lange hat der Netzbetreiber maximal Zeit für die Installation?**\n    Der Netzbetreiber muss das intelligente Messsystem innerhalb von **drei Monaten** installieren, wenn ein Zusammenschluss zum Eigenverbrauch, eine lokale Elektrizitätsgemeinschaft oder ein Speicherbetreiber die Ausstattung verlangt.\n    Dies ist in der Stromversorgungsverordnung (SR 734.71) unter Ziffer [6] (ehemals Art. 8asexies Abs. 9) festgelegt."
+    },
+    {
+      "id": "D1",
+      "stufe": "stufe_2",
+      "kategorie": "ZEV & Grundversorgung",
+      "frage": "Darf Frau Müller bei der Einführung des ZEV die Teilnahme verweigern, und welcher Artikel verpflichtet den lokalen Netzbetreiber, sie in diesem Fall weiterhin zu beliefern?",
+      "norm_results": [
+        {
+          "gesetz": "EnG",
+          "sr": "730.0",
+          "artikel": "Art. 17",
+          "eId": "art_17",
+          "rolle": "Opt-out-Recht der Mieter bei ZEV-Einführung",
+          "best_rank": 66,
+          "best_similarity": 0.654468,
+          "n_chunks_in_db": 1,
+          "in_top_100": true,
+          "in_top_docs": false,
+          "in_sources": false,
+          "in_answer_text": true,
+          "found_in_answer": true
+        },
+        {
+          "gesetz": "StromVG",
+          "sr": "734.7",
+          "artikel": "Art. 6",
+          "eId": "art_6",
+          "rolle": "Pflicht des Netzbetreibers zur Grundversorgung",
+          "best_rank": 5,
+          "best_similarity": 0.68138,
+          "n_chunks_in_db": 10,
+          "in_top_100": true,
+          "in_top_docs": true,
+          "in_sources": true,
+          "in_answer_text": true,
+          "found_in_answer": true
+        }
+      ],
+      "n_expected": 2,
+      "retrieval_recall_top100": 1.0,
+      "retrieval_recall_top_docs": 0.5,
+      "n_in_top100": 2,
+      "n_in_top_docs": 1,
+      "answer_recall": 1.0,
+      "n_in_answer": 2,
+      "all_found_answer": true,
+      "top_docs": [
+        {
+          "sr_number": "734.71",
+          "score": 82.9,
+          "n_hits": 29,
+          "eids": [
+            "art_19c",
+            "art_18g",
+            "art_31f",
+            "art_4a",
+            "art_19d"
+          ]
+        },
+        {
+          "sr_number": "734.7",
+          "score": 42.88,
+          "n_hits": 15,
+          "eids": [
+            "art_33c",
+            "art_17d",
+            "art_6/para_6",
+            "art_17c",
+            "art_6/para_5_ter"
+          ]
+        },
+        {
+          "sr_number": "730.01",
+          "score": 26.22,
+          "n_hits": 9,
+          "eids": [
+            "art_11",
+            "art_80",
+            "art_51c",
+            "art_2",
+            "art_80b"
+          ]
+        },
+        {
+          "sr_number": "BBl 2023 2301",
+          "score": 22.6,
+          "n_hits": 8,
+          "eids": [
+            "art_3/para_quater",
+            "art_33c",
+            "art_3/para_1_dup6",
+            "art_17d",
+            "art_3/para_3_dup2"
+          ]
+        },
+        {
+          "sr_number": "AS 2024 679",
+          "score": 20.25,
+          "n_hits": 7,
+          "eids": [
+            "lvl_I/lvl_2_p4",
+            "lvl_I_p4",
+            "lvl_I/lvl_2_p5",
+            "lvl_I/lvl_2_p9",
+            "lvl_I/lvl_2_p6"
+          ]
+        }
+      ],
+      "retrieval_analysis_s": 0.92,
+      "server_timing": {
+        "retrieval_s": 0.275,
+        "generation_s": 17.046,
+        "total_s": 17.321
+      },
+      "server_sources": [
+        {
+          "collection": "cc",
+          "sr_number": "734.71",
+          "title": "Stromversorgungsverordnung vom 14. März 2008 (StromVV)",
+          "score": 82.9,
+          "n_hits": 29,
+          "mean_dist": 0.3398
+        },
+        {
+          "collection": "cc",
+          "sr_number": "734.7",
+          "title": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+          "score": 42.88,
+          "n_hits": 15,
+          "mean_dist": 0.3398
+        },
+        {
+          "collection": "cc",
+          "sr_number": "730.01",
+          "title": "Energieverordnung vom 1. November 2017 (EnV)",
+          "score": 26.22,
+          "n_hits": 9,
+          "mean_dist": 0.3333
+        },
+        {
+          "collection": "fga",
+          "sr_number": "BBl 2023 2301",
+          "title": "Bundesgesetz über eine sichere Stromversorgung mit erneuerbaren Energien (Änderung des Energiegesetzes und des Stromversorgungsgesetzes)",
+          "score": 22.6,
+          "n_hits": 8,
+          "mean_dist": 0.344
+        },
+        {
+          "collection": "oc",
+          "sr_number": "AS 2024 679",
+          "title": "Bundesgesetz über eine sichere Stromversorgung mit erneuerbaren Energien (Änderung des Energiegesetzes und des Stromversorgungsgesetzes)",
+          "score": 20.25,
+          "n_hits": 7,
+          "mean_dist": 0.3356
+        }
+      ],
+      "answer": "Basierend auf den vorliegenden Rechtstexten lässt sich die Frage wie folgt beantworten:\n\n1.  **Darf Frau Müller bei der Einführung des ZEV die Teilnahme verweigern?**\n    Die vorliegenden Rechtstexte enthalten keine explizite Bestimmung, die es Frau Müller als Endverbraucherin erlaubt, die Teilnahme an einem Zusammenschluss zum Eigenverbrauch (ZEV) bei dessen *Einführung* direkt zu verweigern.\n\n    Allerdings regelt Art. 16 Abs. 2 der Energieverordnung (EnV, SR 730.01) die Bedingungen, unter denen Mieterinnen und Mieter sowie Pächterinnen und Pächter ihre Teilnahme an einem Zusammenschluss zum Eigenverbrauch *beenden* können. Dies ist möglich, wenn:\n    *   sie Anspruch auf Netzzugang nach Artikel 17 Absatz 3 EnG haben und diesen für sich geltend machen wollen (Art. 16 Abs. 2 Bst. a EnV, SR 730.01). Der Artikel 17 Absatz 3 EnG ist im vorliegenden Kontext nicht enthalten.\n    *   die Grundeigentümerin oder der Grundeigentümer entweder keine angemessene Versorgung mit Elektrizität gewährleisten kann oder die Vorgaben nach Artikel 16a und 16b EnV nicht einhält (Art. 16 Abs. 2 Bst. b EnV, SR 730.01). Die Artikel 16a und 16b EnV sind im vorliegenden Kontext nicht enthalten.\n\n    Die Beendigung der Teilnahme muss der Grundeigentümerin oder dem Grundeigentümer drei Monate im Voraus schriftlich und begründet mitgeteilt werden (Art. 16 Abs. 3 EnV, SR 730.01).\n\n2.  **Welcher Artikel verpflichtet den lokalen Netzbetreiber, sie in diesem Fall weiterhin zu beliefern?**\n    Wenn Frau Müller ihre Teilnahme am Zusammenschluss zum Eigenverbrauch beendet, ist der Netzbetreiber gemäss **Art. 18 Abs. 2 EnV (SR 730.01)** verpflichtet, sie innert drei Monaten in die Grundversorgung nach Artikel 6 oder 7 des Stromversorgungsgesetzes (StromVG, SR 734.7) aufzunehmen.\n\n    Die Lieferpflicht des Verteilnetzbetreibers in der Grundversorgung ist in **Art. 6 Abs. 1 StromVG (SR 734.7)** verankert. Dieser besagt, dass die Verteilnetzbetreiber die erforderlichen Massnahmen treffen müssen, damit sie in ihrem Netzgebiet den festen Endverbrauchern und den Endverbrauchern, die auf den Netzzugang verzichten, jederzeit die gewünschte Menge an Elektrizität mit der erforderlichen Qualität und zu angemessenen Tarifen liefern können."
+    },
+    {
+      "id": "D2",
+      "stufe": "stufe_2",
+      "kategorie": "Abnahme & Grundversorgung",
+      "frage": "Darf der Netzbetreiber die Kosten für diesen Solarstrom über die Grundversorgungstarife an die Grossbäckerei weiterverrechnen, wenn diese einen jährlichen Stromverbrauch von 150 MWh hat?",
+      "norm_results": [
+        {
+          "gesetz": "EnG",
+          "sr": "730.0",
+          "artikel": "Art. 15",
+          "eId": "art_15",
+          "rolle": "Erlaubnis zur Weiterverrechnung, beschränkt auf 'feste Endverbraucher nach Art. 6 StromVG'",
+          "best_rank": 8,
+          "best_similarity": 0.706173,
+          "n_chunks_in_db": 1,
+          "in_top_100": true,
+          "in_top_docs": true,
+          "in_sources": true,
+          "in_answer_text": true,
+          "found_in_answer": true
+        },
+        {
+          "gesetz": "StromVG",
+          "sr": "734.7",
+          "artikel": "Art. 6",
+          "eId": "art_6",
+          "rolle": "Definition 'fester Endverbraucher': Jahresverbrauch < 100 MWh",
+          "best_rank": 6,
+          "best_similarity": 0.707245,
+          "n_chunks_in_db": 10,
+          "in_top_100": true,
+          "in_top_docs": true,
+          "in_sources": true,
+          "in_answer_text": true,
+          "found_in_answer": true
+        }
+      ],
+      "n_expected": 2,
+      "retrieval_recall_top100": 1.0,
+      "retrieval_recall_top_docs": 1.0,
+      "n_in_top100": 2,
+      "n_in_top_docs": 2,
+      "answer_recall": 1.0,
+      "n_in_answer": 2,
+      "all_found_answer": true,
+      "top_docs": [
+        {
+          "sr_number": "734.71",
+          "score": 66.36,
+          "n_hits": 22,
+          "eids": [
+            "art_18g",
+            "art_3",
+            "art_17",
+            "art_4",
+            "art_18"
+          ]
+        },
+        {
+          "sr_number": "734.7",
+          "score": 48.4,
+          "n_hits": 16,
+          "eids": [
+            "art_14",
+            "art_6/para_3",
+            "art_17a",
+            "art_14a",
+            "art_14_bis"
+          ]
+        },
+        {
+          "sr_number": "BBl 2023 2301",
+          "score": 30.01,
+          "n_hits": 10,
+          "eids": [
+            "art_17a",
+            "art_20b",
+            "art_14a",
+            "art_15a",
+            "art_3/para_3_dup2"
+          ]
+        },
+        {
+          "sr_number": "730.01",
+          "score": 29.46,
+          "n_hits": 10,
+          "eids": [
+            "art_11",
+            "art_16b",
+            "art_15",
+            "art_16a",
+            "art_9e"
+          ]
+        },
+        {
+          "sr_number": "730.0",
+          "score": 23.73,
+          "n_hits": 8,
+          "eids": [
+            "art_39",
+            "art_72",
+            "art_15",
+            "art_36",
+            "art_35"
+          ]
+        }
+      ],
+      "retrieval_analysis_s": 0.67,
+      "server_timing": {
+        "retrieval_s": 0.358,
+        "generation_s": 9.413,
+        "total_s": 9.771
+      },
+      "server_sources": [
+        {
+          "collection": "cc",
+          "sr_number": "734.71",
+          "title": "Stromversorgungsverordnung vom 14. März 2008 (StromVV)",
+          "score": 66.36,
+          "n_hits": 22,
+          "mean_dist": 0.3215
+        },
+        {
+          "collection": "cc",
+          "sr_number": "734.7",
+          "title": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+          "score": 48.4,
+          "n_hits": 16,
+          "mean_dist": 0.3205
+        },
+        {
+          "collection": "fga",
+          "sr_number": "BBl 2023 2301",
+          "title": "Bundesgesetz über eine sichere Stromversorgung mit erneuerbaren Energien (Änderung des Energiegesetzes und des Stromversorgungsgesetzes)",
+          "score": 30.01,
+          "n_hits": 10,
+          "mean_dist": 0.3232
+        },
+        {
+          "collection": "cc",
+          "sr_number": "730.01",
+          "title": "Energieverordnung vom 1. November 2017 (EnV)",
+          "score": 29.46,
+          "n_hits": 10,
+          "mean_dist": 0.3295
+        },
+        {
+          "collection": "cc",
+          "sr_number": "730.0",
+          "title": "Energiegesetz vom 30. September 2016 (EnG)",
+          "score": 23.73,
+          "n_hits": 8,
+          "mean_dist": 0.3272
+        }
+      ],
+      "answer": "Ja, der Netzbetreiber darf die Kosten für den Solarstrom über die Grundversorgungstarife an die Grossbäckerei weiterverrechnen, sofern die Grossbäckerei als fester Endverbraucher in der Grundversorgung beliefert wird.\n\nBegründung:\n1.  **Abnahme- und Vergütungspflicht des Netzbetreibers:** Netzbetreiber haben die ihnen angebotene Elektrizität (einschliesslich Solarstrom) in ihrem Netzgebiet abzunehmen und zu vergüten, wenn sie sich mit dem Produzenten über die Vergütung nicht einigen können, zu einem schweizweit harmonisierten Preis (Art. 15 Abs. 1 EnG).\n2.  **Verrechnung an feste Endverbraucher:** Die nach Art. 15 Abs. 1 EnG übernommene und vergütete Elektrizität können die Netzbetreiber für die Belieferung ihrer festen Endverbraucher nach Artikel 6 des Stromversorgungsgesetzes (StromVG) verrechnen (Art. 15 Abs. 3 EnG).\n3.  **Status der Grossbäckerei:** Ein Endverbraucher mit einem Jahresverbrauch von mindestens 100 MWh, wie die Grossbäckerei mit 150 MWh, hat zwar Anspruch auf Netzzugang (Art. 11 Abs. 2 StromVV). Wenn dieser Anspruch jedoch nicht geltend gemacht wird, wird der Endverbraucher in der Grundversorgung beliefert und gilt als \"fester Endverbraucher\".\n4.  **Grundversorgungstarife:** Die Verteilnetzbetreiber müssen die Grundversorgungstarife pro Kalenderjahr festlegen (Art. 4 Abs. 1 StromVV). Das Entgelt für die in der Grundversorgung gelieferte Elektrizität darf die anrechenbaren Energiekosten nicht übersteigen (Art. 4 Abs. 2 StromVV). Zu diesen anrechenbaren Energiekosten gehört unter anderem die Vergütung nach Artikel 15 EnG (Art. 4 Abs. 3 lit. a Ziff. 3 StromVV)."
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-27-C",
+  "level": "C",
+  "question": "Erklären Sie die Regelung zur Abgrenzung von Projekten bei der Förderung erneuerbarer Energien. Welche Konsequenz droht einem Investor, der mit dem Bau beginnt, bevor die zuständige Behörde die Zusicherung erteilt hat, und welcher Vorgang ist zur Vermeidung dieses Risikos vorgesehen?",
+  "timestamp": "2026-04-08T03:11:14.685682+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 4,
+  "recall": 0.0,
+  "precision_law": 0.0,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 78600,
+  "input_tokens": 78172,
+  "output_tokens": 428,
+  "total_duration_s": 26.048,
+  "total_tool_calls": 20,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_28"
+    }
+  ],
+  "sources": [],
+  "answer": "⚠️ Max turns erreicht.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Abgrenzung",
+      "hits": 5
+    },
+    {
+      "tool": "search_text",
+      "query": "Baubeginn",
+      "hits": 5
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_28",
+      "articles": [
+        "art_28"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_28",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_27",
+      "articles": [
+        "art_27",
+        "art_27_a",
+        "art_27_b"
+      ]
+    },
+    {
+      "tool": "search_text",
+      "query": "Abgrenzung von Projekten",
+      "hits": 0
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_25",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_25",
+      "articles": [
+        "art_25",
+        "art_25_a"
+      ]
+    },
+    {
+      "tool": "search_text",
+      "query": "Zusicherung",
+      "hits": 5
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_24",
+      "articles": [
+        "art_24"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_24_a",
+      "found": false
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_24",
+      "found": true
+    },
+    {
+      "tool": "search_text",
+      "query": "Abgrenzung Anlage",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Abgrenzung",
+      "hits": 5
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_30",
+      "found": true
+    },
+    {
+      "tool": "search_text",
+      "query": "Projekt Zusicherung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Projekt Baubeginn",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Abgrenzung Förderung",
+      "hits": 0
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_26",
+      "found": true
+    },
+    {
+      "tool": "search_text",
+      "query": "Abgrenzung",
+      "hits": 5
+    }
+  ],
+  "usage_by_agent": {}
+}

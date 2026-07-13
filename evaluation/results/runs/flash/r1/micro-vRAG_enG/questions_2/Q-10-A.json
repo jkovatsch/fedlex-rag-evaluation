@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-10-A",
+  "level": "A",
+  "question": "Für welche Anlagenkategorien gilt die Pflicht zur Abnahme und Vergütung von Elektrizität durch Netzbetreiber nicht?",
+  "timestamp": "2026-04-08T01:40:38.400296+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 23359,
+  "input_tokens": 21412,
+  "output_tokens": 514,
+  "total_duration_s": 11.546,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "distance": 0.226
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.2374
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.2492
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "distance": 0.2691
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_a",
+      "distance": 0.2729
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.2765
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.2785
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_39",
+      "distance": 0.2803
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.2858
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "distance": 0.2928
+    }
+  ],
+  "answer": "Basierend auf den bereitgestellten Gesetzestexten des Energiegesetzes (EnG) gilt die Abnahme- und Vergütungspflicht für Elektrizität durch Netzbetreiber in folgenden Fällen **nicht**:\n\n1.  **Überschreitung der Leistungs- oder Produktionsgrenzen (Art. 15 Abs. 2):**\n    Die Pflicht gilt nur für Anlagen, die bestimmte Grenzwerte unterschreiten. Sie gilt folglich nicht für:\n    *   Anlagen mit einer Leistung von **mehr als 3 MW**.\n    *   Anlagen mit einer jährlichen Produktion von **mehr als 5000 MWh** (wobei ein allfälliger Eigenverbrauch von der Produktion abgezogen wird).\n\n2.  **Teilnahme am Einspeisevergütungssystem (Art. 15 Abs. 4 i.V.m. Art. 19):**\n    Die Abnahme- und Vergütungspflicht nach Art. 15 Abs. 1–3 ist nicht anwendbar, solange die Produzenten am **Einspeisevergütungssystem nach Artikel 19** teilnehmen.\n\n3.  **Erhalt von Betriebskostenbeiträgen (Art. 15 Abs. 4 i.V.m. Art. 33a):**\n    Die Pflicht ist ebenfalls nicht anwendbar, solange die Produzenten **Betriebskostenbeiträge nach Artikel 33a** (speziell für Biomasseanlagen) erhalten.\n\n4.  **Eigenverbrauch (Art. 16 Abs. 1):**\n    Für den Teil der Energie, den die Betreiber am Ort der Produktion **selbst verbrauchen** oder zum Verbrauch am Ort der Produktion veräussern, besteht logischerweise keine Abnahmepflicht durch den Netzbetreiber, da diese Energie nicht in das Netz eingespeist wird.\n\n5.  **Direktvermarktung (Art. 21 Abs. 1):**\n    Sofern Produzenten (insbesondere im Einspeisevergütungssystem) ihre Elektrizität **selber am Markt verkaufen**, entfällt die standardmässige Abnahme durch den Netzbetreiber zum harmonisierten Preis, da die Vergütung stattdessen über den Markterlös und eine Einspeiseprämie erfolgt (Art. 21 Abs. 3).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

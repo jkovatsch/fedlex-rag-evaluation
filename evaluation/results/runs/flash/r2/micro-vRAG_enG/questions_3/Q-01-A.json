@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r2",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-01-A",
+  "level": "A",
+  "question": "Warum gibt es eigentlich ein Energiegesetz in der Schweiz?",
+  "timestamp": "2026-04-08T07:58:23.665988+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_1\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 20922,
+  "input_tokens": 19976,
+  "output_tokens": 433,
+  "total_duration_s": 8.001,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_1"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_1",
+      "distance": 0.217
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_1",
+      "distance": 0.225
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_1",
+      "distance": 0.2341
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_8",
+      "distance": 0.2371
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2",
+      "distance": 0.2445
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_6",
+      "distance": 0.2528
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_9/sec_1",
+      "distance": 0.2579
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_9",
+      "distance": 0.2584
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_8",
+      "distance": 0.2691
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_46_a",
+      "distance": 0.2767
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG, SR 730.0) lässt sich der Zweck und damit der Grund für die Existenz dieses Gesetzes wie folgt beantworten:\n\nDas Energiegesetz verfolgt gemäss **Art. 1 Abs. 1 EnG** das übergeordnete Ziel, zu einer ausreichenden, breit gefächerten, sicheren, wirtschaftlichen und umweltverträglichen Energieversorgung beizutragen.\n\nKonkret bezweckt das Gesetz gemäss **Art. 1 Abs. 2 EnG**:\n*   die Sicherstellung einer wirtschaftlichen und umweltverträglichen Bereitstellung und Verteilung der Energie (**Lit. a**);\n*   die sparsame und effiziente Energienutzung (**Lit. b**);\n*   den Übergang hin zu einer Energieversorgung, die stärker auf der Nutzung erneuerbarer Energien, insbesondere einheimischer erneuerbarer Energien, gründet (**Lit. c**).\n\nZur Erreichung dieser Zwecke legt das Gesetz zudem verbindliche Zielwerte fest:\n*   **Ausbauziele für Elektrizität aus erneuerbaren Energien:** Die Produktion soll massiv gesteigert werden (z. B. auf mindestens 35 000 GWh bis zum Jahr 2035, ausgenommen Wasserkraft) (**Art. 2 Abs. 1 EnG**).\n*   **Verbrauchsziele:** Der durchschnittliche Energieverbrauch pro Person und Jahr soll gegenüber dem Stand im Jahr 2000 bis 2035 um 43 % und bis 2050 um 53 % gesenkt werden (**Art. 3 Abs. 1 EnG**).\n\nZusammenfassend dient das Gesetz als rechtliche Grundlage, um die Energieeffizienz zu steigern, den Ausbau einheimischer erneuerbarer Energien voranzutreiben und so die Versorgungssicherheit der Schweiz langfristig und nachhaltig zu gewährleisten (**Art. 7** und **Art. 8 EnG**).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

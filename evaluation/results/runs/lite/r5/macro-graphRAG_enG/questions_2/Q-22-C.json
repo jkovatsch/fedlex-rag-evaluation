@@ -1,0 +1,176 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-22-C",
+  "level": "C",
+  "question": "Angenommen, ein Windkraftprojekt ist von nationalem Interesse. Wie ist dieses Interesse gegenüber anderen nationalen, kantonalen, regionalen oder lokalen Interessen in der Interessenabwägung zu gewichten?",
+  "timestamp": "2026-04-09T03:43:31.370246+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.25,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 75047,
+  "input_tokens": 70559,
+  "output_tokens": 4488,
+  "total_duration_s": 93.1,
+  "total_tool_calls": 14,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Artikel 12 Absatz 3 des Energiegesetzes (EnG) vom 30. September 2016 (Stand am 1. Januar 2025) ist bei der behördlichen Interessenabwägung für den Bau, die Erweiterung oder die Erneuerung von Anlagen zur Nutzung erneuerbarer Energien, welche von nationalem Interesse sind, das nationale Interesse an der Realisierung des Vorhabens als gleichrangig mit anderen nationalen Interessen zu betrachten.\", \"untersatz\": \"Die Subsumtion erfolgt in drei Schritten: Erstens muss das Windkraftprojekt als Anlage zur Nutzung erneuerbarer Energien von nationalem Interesse gemäss den Festlegungen des Bundesrates qualifiziert sein (Art. 12 Abs. 4 EnG). Zweitens darf das Vorhaben nicht in Gebieten liegen, die nach Artikel 12 Absatz 2 EnG als Ausschlusskriterien definiert sind (insbesondere Biotope von nationaler Bedeutung gemäss Art. 18a NHG oder Wasser- und Zugvogelreservate gemäss Art. 11 JSG). Drittens ist im Rahmen des behördlichen Entscheidungsverfahrens das nationale Interesse an der Realisierung des Vorhabens im Abwägungsprozess als gleichwertig gegenüber anderen nationalen Interessen zu gewichten.\", \"rechtsfolge\": \"Das nationale Interesse an der Realisierung des Windkraftprojekts ist als gleichrangig gegenüber anderen nationalen Interessen in der behördlichen Abwägung zu berücksichtigen. Im Falle von Inventarobjekten nach Artikel 5 NHG darf zudem von der ungeschmälerten Erhaltung abgewichen werden, sofern die gesetzlichen Voraussetzungen für die Interessenabwägung erfüllt sind.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_12\", \"text\": \"Regelung der Interessenabwägung für Anlagen zur Nutzung erneuerbarer Energien von nationalem Interesse.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 12 Abs. 2 EnG\", \"beschreibung\": \"Ausschluss der Interessenabwägung zugunsten von Anlagen in Biotopen von nationaler Bedeutung (Art. 18a NHG) sowie in Wasser- und Zugvogelreservaten (Art. 11 JSG).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 12 Abs. 4 EnG\", \"beschreibung\": \"Die Einstufung als Anlage von nationalem Interesse setzt eine entsprechende Festlegung durch den Bundesrat bezüglich Grösse und Bedeutung voraus.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.55
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.23
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 1.64
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.43
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 1.84
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_12"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.18
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.48
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 14.91
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 369,
+      "output_tokens": 216,
+      "total_tokens": 585
+    },
+    "norm_finder": {
+      "input_tokens": 9574,
+      "output_tokens": 510,
+      "total_tokens": 10084
+    },
+    "rule_extractor": {
+      "input_tokens": 20650,
+      "output_tokens": 1374,
+      "total_tokens": 22024
+    },
+    "context_agent": {
+      "input_tokens": 31447,
+      "output_tokens": 804,
+      "total_tokens": 32251
+    },
+    "scope_agent": {
+      "input_tokens": 4654,
+      "output_tokens": 852,
+      "total_tokens": 5506
+    },
+    "synthesizer": {
+      "input_tokens": 2725,
+      "output_tokens": 639,
+      "total_tokens": 3364
+    },
+    "evaluator": {
+      "input_tokens": 1140,
+      "output_tokens": 93,
+      "total_tokens": 1233
+    }
+  }
+}

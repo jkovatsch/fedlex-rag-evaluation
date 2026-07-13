@@ -1,0 +1,505 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-22-C",
+  "level": "C",
+  "question": "ist ein grosses windrad wichtiger als naturschutz?",
+  "timestamp": "2026-04-08T19:24:08.152280+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.0909,
+  "precision_art": 0.0303,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 160140,
+  "input_tokens": 140714,
+  "output_tokens": 9056,
+  "total_duration_s": 217.7,
+  "total_tool_calls": 40,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.03",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "Verordnung vom 1. November 2017 über die Förderung der Produktion von Elektrizität aus erneuerbaren Energien (Energieförderungsverordnung, EnFV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1993/2463_2463_2463",
+      "heading": "Verordnung vom 7. Juli 1993 über das energietechnische Prüfverfahren für Wassererwärmer, Warmwasser- und Wärmespeicher",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2016/440",
+      "heading": "Verordnung des UVEK vom 1. Juli 2016 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2003/148",
+      "heading": "Verordnung vom 15. April 2003 über das energietechnische Prüfverfahren für Wassererwärmer, Warmwasser- und Wärmespeicher",
+      "in_force": ""
+    },
+    {
+      "sr": "0.730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734",
+      "heading": "Vertrag vom 17. Dezember 1994 über die Energiecharta (mit Anlagen, Beschlüssen und Schlussakte)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1992/397_397_397",
+      "heading": "Verordnung vom 22. Januar 1992 über eine sparsame und rationelle Energienutzung (Energienutzungsverordnung, ENV)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.010.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/764",
+      "heading": "Verordnung des UVEK vom 1. November 2017 über den Herkunftsnachweis und die Stromkennzeichnung (HKSV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2019/655",
+      "heading": "Verordnung des UVEK vom 7. November 2019 über Angaben zur Energieeffizienz neuer Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2011/472",
+      "heading": "Verordnung des UVEK vom 5. Juli 2011 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1960/433_465_451",
+      "heading": "Verordnung vom 29. April 1960 über die Untersuchung der Rheinschiffe auf der Rheinstrecke zwischen Basel und Rheinfelden",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1966/1413_1463_1451",
+      "heading": "Bundesratsbeschluss vom 4. November 1966 betreffend die Ausführung des Madrider Abkommens über die internationale Registrierung von Fabrik- oder Handelsmarke",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1959/1976_2038_2062",
+      "heading": "Erklärung vom 31. Oktober 1958 zwischen der Schweiz und Chile. Erklärung",
+      "in_force": ""
+    },
+    {
+      "sr": "0.451.41",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223",
+      "heading": "Übereinkommen vom 23. November 1972 zum Schutz des Kultur- und Naturgutes der Welt",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "0.632.296.451",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1985/945_945_945",
+      "heading": "Verhandlungen vom 31. Juli 1979 über den Beitritt der Republik der Philippinen im Rahmen der Multilateralen Handelsverhandlungen (mit Briefwechsel und Anhängen)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "0.451.431",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/44",
+      "heading": "Protokoll von Cartagena vom 29. Januar 2000 über die biologische Sicherheit zum Übereinkommen über die biologische Vielfalt (mit Anlagen)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "0.451.3",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2013/329",
+      "heading": "Landschaftsübereinkommen des Europarates vom 20. Oktober 2000",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "0.946.292.451",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/17/70_51_55",
+      "heading": "Handelsvertrag vom 31. Oktober 1897 zwischen der Schweiz und Chile",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1965/451_455_449",
+      "heading": "Bundesratsbeschluss vom 14. Juni 1965 über den Finanzausgleich mit den Kantonsanteilen an den Wehrsteuereingängen 1964 und 1965",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1992/989_989_989",
+      "heading": "Protokoll vom 21. Dezember 1990 zwischen der Schweiz und Finnland über den Zutritt für schweizerischen Käse zum finnischen Markt",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1966/1646_1703_1688",
+      "heading": "Vollziehungsverordnung vom 27. Dezember 1966 zum Bundesgesetz über den Natur- und Heimatschutz",
+      "in_force": ""
+    },
+    {
+      "sr": "451",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679",
+      "heading": "Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz (NHG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "732.11",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2005/68",
+      "heading": "Kernenergieverordnung vom 10. Dezember 2004 (KEV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "Energieverordnung vom 1. November 2017 (EnV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/28",
+      "heading": "Energieverordnung vom 7. Dezember 1998 (EnV)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_13",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "451",
+      "eid": "art_6",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "451",
+      "eid": "art_7",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_9",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "451",
+      "eid": "art_18_a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 12 Abs. 2 EnG ist die Nutzung erneuerbarer Energien von nationalem Interesse. Für Windkraftanlagen wird dieses nationale Interesse in Art. 9 Abs. 2 EnV ab einer erwarteten Produktion von mindestens 20 GWh pro Jahr konkretisiert. Nach Art. 12 Abs. 3 EnG i.V.m. Art. 6 Abs. 2 NHG gilt dieses nationale Energieinteresse bei der Interessenabwägung als grundsätzlich gleichrangig mit Naturschutzinteressen von nationaler Bedeutung.\", \"untersatz\": \"Ein grosses Windrad, das die Produktionsschwelle von 20 GWh erreicht, geniesst den Status des nationalen Interesses. Damit ist es rechtlich nicht mehr dem allgemeinen Gebot der ungeschmälerten Erhaltung von Landschaften unterworfen, sondern muss gegen Naturschutzinteressen abgewogen werden. Eine Ausnahme besteht gemäss Art. 12 Abs. 2 Satz 2 EnG für Biotope von nationaler Bedeutung nach Art. 18a NHG sowie für Wasser- und Zugvogelreservate: In diesen Zonen ist die Errichtung neuer Anlagen gesetzlich ausgeschlossen, wodurch der Naturschutz hier einen absoluten Vorrang behält.\", \"rechtsfolge\": \"Ein grosses Windrad ist rechtlich nicht pauschal 'wichtiger' als der Naturschutz, aber es ist ihm bei Erreichen der Schwellenwerte gleichgestellt. In der Interessenabwägung kann das Energieinteresse den Vorrang erhalten, ausser in gesetzlich definierten absoluten Schutzzonen (Biotopen), wo der Naturschutz weiterhin überwiegt.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_12\", \"text\": \"Die Nutzung erneuerbarer Energien liegt im nationalen Interesse. In Biotopen von nationaler Bedeutung ist der Bau neuer Anlagen ausgeschlossen.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679\", \"eid\": \"art_6\", \"text\": \"Die ungeschmälerte Erhaltung darf bei der Interessenabwägung gegenüber gleichwertigen Interessen von nationaler Bedeutung zurücktreten.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/763\", \"eid\": \"art_9\", \"text\": \"Ein nationales Interesse an einer Windkraftanlage besteht bei einer erwarteten Produktion von mindestens 20 GWh pro Jahr.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679\", \"eid\": \"art_18_a\", \"text\": \"Schutz von Biotopen von nationaler Bedeutung.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 12 Abs. 2 EnG / Art. 18a NHG\", \"beschreibung\": \"Absolutes Bauverbot in Biotopen von nationaler Bedeutung und Wasser- und Zugvogelreservaten.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 9 Abs. 2 EnV\", \"beschreibung\": \"Schwellenwert von 20 GWh jährlicher Produktion für das Vorliegen eines nationalen Interesses bei Windkraft.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 7 NHG\", \"beschreibung\": \"Pflicht zur Einholung eines Gutachtens einer Fachkommission bei erheblichen Beeinträchtigungen von Bundesinventaren.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "730.0"
+      },
+      "cached": false,
+      "result_chars": 2219,
+      "duration_s": 0.74
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "451"
+      },
+      "cached": false,
+      "result_chars": 2343,
+      "duration_s": 0.22
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.5
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Natur- und Heimatschutzgesetz"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.55
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Bundesgesetz über den Natur- und Heimatschutz"
+      },
+      "cached": false,
+      "result_chars": 217,
+      "duration_s": 1.85
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "NHG"
+      },
+      "cached": false,
+      "result_chars": 189,
+      "duration_s": 1.81
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.75
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
+      },
+      "cached": false,
+      "result_chars": 822,
+      "duration_s": 0.56
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.42
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung"
+      },
+      "cached": false,
+      "result_chars": 474,
+      "duration_s": 1.42
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 2.54
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
+      },
+      "cached": true,
+      "result_chars": 822,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 0.66
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
+      },
+      "cached": true,
+      "result_chars": 822,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_12"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/art_6"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.31
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_12"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 16.08
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/art_6"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 29.54
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 337,
+      "output_tokens": 230,
+      "total_tokens": 1151
+    },
+    "norm_finder": {
+      "input_tokens": 33877,
+      "output_tokens": 1412,
+      "total_tokens": 36753
+    },
+    "rule_extractor": {
+      "input_tokens": 23849,
+      "output_tokens": 2126,
+      "total_tokens": 28614
+    },
+    "context_agent": {
+      "input_tokens": 34978,
+      "output_tokens": 1177,
+      "total_tokens": 37347
+    },
+    "scope_agent": {
+      "input_tokens": 40876,
+      "output_tokens": 3064,
+      "total_tokens": 46537
+    },
+    "synthesizer": {
+      "input_tokens": 5411,
+      "output_tokens": 917,
+      "total_tokens": 7379
+    },
+    "evaluator": {
+      "input_tokens": 1386,
+      "output_tokens": 130,
+      "total_tokens": 2359
+    }
+  }
+}

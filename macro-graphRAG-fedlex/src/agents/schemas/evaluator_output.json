@@ -1,0 +1,34 @@
+{
+  "type": "object",
+  "description": "Output des Evaluators: Qualitätsbewertung des Syllogismus",
+  "properties": {
+    "passed": {
+      "type": "boolean",
+      "description": "true = Syllogismus ist vollständig und korrekt, false = Nachbesserung nötig"
+    },
+    "critique": {
+      "type": "string",
+      "description": "Strukturierte Kritik: Was fehlt oder ist falsch (leer bei passed=true)"
+    },
+    "handlungsanweisung": {
+      "type": "string",
+      "description": "Konkrete Anweisung für den nächsten Durchlauf (z.B. 'Suche Nachfolgenorm in SR 730.01')"
+    },
+    "fehlende_aspekte": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "Liste fehlender Aspekte (z.B. 'Übergangsrecht nicht geprüft', 'Schranken fehlen')"
+    },
+    "bewertung": {
+      "type": "object",
+      "properties": {
+        "tatbestand_vollstaendig": {"type": "boolean", "description": "Alle Tatbestandsmerkmale adressiert?"},
+        "schranken_geprueft": {"type": "boolean", "description": "Schranken und Ausnahmen geprüft?"},
+        "quellen_verifizierbar": {"type": "boolean", "description": "Alle Quellen mit ELI + eId angegeben?"},
+        "geltung_aktuell": {"type": "boolean", "description": "Geltungsstatus korrekt und aktuell?"}
+      },
+      "required": ["tatbestand_vollstaendig", "schranken_geprueft", "quellen_verifizierbar", "geltung_aktuell"]
+    }
+  },
+  "required": ["passed", "bewertung"]
+}

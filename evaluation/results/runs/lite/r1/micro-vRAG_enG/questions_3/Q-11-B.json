@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-11-B",
+  "level": "B",
+  "question": "Was will die Schweiz mit ihrer Energiepolitik grundsätzlich erreichen?",
+  "timestamp": "2026-04-08T07:38:05.808106+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_1\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 13789,
+  "input_tokens": 13282,
+  "output_tokens": 507,
+  "total_duration_s": 2.926,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_1"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_1",
+      "distance": 0.2258
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_1",
+      "distance": 0.2333
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_8",
+      "distance": 0.2513
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_7",
+      "distance": 0.2667
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_1",
+      "distance": 0.2756
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_46_a",
+      "distance": 0.2783
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_8",
+      "distance": 0.2821
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_5",
+      "distance": 0.2839
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_6",
+      "distance": 0.2888
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2",
+      "distance": 0.2916
+    }
+  ],
+  "answer": "Die Schweiz verfolgt mit dem Energiegesetz (EnG) gemäss **Art. 1** folgende grundlegende Zwecke und Ziele:\n\n**1. Zweck (Art. 1 Abs. 1 und 2):**\nDas Gesetz soll zu einer ausreichenden, breit gefächerten, sicheren, wirtschaftlichen und umweltverträglichen Energieversorgung beitragen. Dabei bezweckt es insbesondere:\n*   Die Sicherstellung einer wirtschaftlichen und umweltverträglichen Bereitstellung und Verteilung der Energie.\n*   Die Förderung einer sparsamen und effizienten Energienutzung.\n*   Den Übergang zu einer Energieversorgung, die stärker auf erneuerbaren Energien (insbesondere einheimischen) basiert.\n\n**2. Konkrete Ziele (Art. 2 und Art. 3):**\n*   **Ausbau erneuerbarer Energien:** Die Produktion von Elektrizität aus erneuerbaren Energien (exkl. Wasserkraft) soll bis 2035 mindestens 35 000 GWh und bis 2050 mindestens 45 000 GWh betragen. Für die Wasserkraft gelten Zielwerte von mindestens 37 900 GWh (2035) bzw. 39 200 GWh (2050) (**Art. 2 Abs. 1 und 2**).\n*   **Verbrauchssenkung:** Der durchschnittliche Energieverbrauch pro Person und Jahr soll gegenüber dem Stand von 2000 bis 2035 um 43 Prozent und bis 2050 um 53 Prozent gesenkt werden. Beim Elektrizitätsverbrauch pro Person und Jahr sind Senkungen von 13 Prozent (bis 2035) bzw. 5 Prozent (bis 2050) gegenüber dem Stand von 2000 vorgesehen (**Art. 3**).\n\n**3. Grundsätze der Umsetzung (Art. 5):**\nMassnahmen und Vorgaben müssen technisch und betrieblich möglich sowie wirtschaftlich tragbar sein. Zudem gilt der Grundsatz, dass Energie möglichst sparsam und effizient zu verwenden ist, der Gesamtenergieverbrauch zunehmend aus kosteneffizienten erneuerbaren Energien gedeckt werden soll und die Kosten der Energienutzung möglichst nach dem Verursacherprinzip zu tragen sind.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

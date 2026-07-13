@@ -1,0 +1,72 @@
+{
+  "beschreibung": "Gruppierung der 13 beantworteten Cross-Law-Fragen nach gemeinsamen Gesetzen für effiziente LLM-Verifikation. Ziel: Pro Prompt-Batch möglichst wenige verschiedene Gesetze laden.",
+  "total_fragen": 13,
+  "total_gesetze": 18,
+  "vorgeschlagene_batches": [
+    {
+      "batch": 1,
+      "label": "ZEV-Komplex (EnG + EnV + OR)",
+      "fragen": ["CL-ZEV-03", "CL-ZEV-04", "CL-ZEV-05"],
+      "benoetigte_gesetze": ["EnG", "EnV", "OR"],
+      "total_normen": 19,
+      "begruendung": "Maximale Überlappung: alle 3 teilen EnG+EnV+OR. Kompakter Kontext."
+    },
+    {
+      "batch": 2,
+      "label": "ZEV-Mietrecht (EnG + EnV + VMWG + StromVG)",
+      "fragen": ["CL-ZEV-01", "CL-ZEV-02"],
+      "benoetigte_gesetze": ["EnG", "EnV", "OR", "VMWG", "StromVG"],
+      "total_normen": 13,
+      "begruendung": "Beide teilen EnG+EnV+VMWG. OR nur bei ZEV-01, StromVG nur bei ZEV-02."
+    },
+    {
+      "batch": 3,
+      "label": "Netz-Komplex (StromVG + StromVV + VwVG)",
+      "fragen": ["CL-NETZ-02", "CL-NETZ-04", "CL-NETZ-05"],
+      "benoetigte_gesetze": ["StromVG", "StromVV", "VwVG", "EleG", "NIV", "EnG"],
+      "total_normen": 24,
+      "begruendung": "NETZ-02 und NETZ-04 teilen StromVG+StromVV. NETZ-05 hat StromVV + EleG/NIV."
+    },
+    {
+      "batch": 4,
+      "label": "Förderung (EnFV + EnG + SuG + VwVG)",
+      "fragen": ["CL-FOERD-01", "CL-PV-05"],
+      "benoetigte_gesetze": ["EnFV", "EnG", "SuG", "VwVG"],
+      "total_normen": 20,
+      "begruendung": "Beide teilen EnFV. PV-05 bringt SuG+VwVG dazu."
+    },
+    {
+      "batch": 5,
+      "label": "Isolierte Themen",
+      "fragen": ["CL-EMOB-02", "CL-EMOB-05", "CL-PV-01"],
+      "benoetigte_gesetze": ["ZGB", "KlG", "GSchG", "GSchV", "RPG", "RPV", "NHG"],
+      "total_normen": 28,
+      "begruendung": "Keine Überschneidung untereinander. 3 separate Gesetzes-Cluster, aber jedes für sich klein. Zusammen trotzdem machbar weil die Gesetze kompakt sind."
+    }
+  ],
+  "gesetze_pro_frage": {
+    "CL-EMOB-02": ["KlG", "ZGB"],
+    "CL-EMOB-05": ["GSchG", "GSchV"],
+    "CL-FOERD-01": ["EnFV", "EnG"],
+    "CL-NETZ-02": ["StromVG", "StromVV"],
+    "CL-NETZ-04": ["StromVG", "StromVV", "VwVG"],
+    "CL-NETZ-05": ["EleG", "EnG", "NIV", "StromVV"],
+    "CL-PV-01": ["NHG", "RPG", "RPV"],
+    "CL-PV-05": ["EnFV", "SuG", "VwVG"],
+    "CL-ZEV-01": ["EnG", "EnV", "OR", "VMWG"],
+    "CL-ZEV-02": ["EnG", "EnV", "StromVG", "VMWG"],
+    "CL-ZEV-03": ["EnG", "EnV"],
+    "CL-ZEV-04": ["EnG", "EnV", "OR"],
+    "CL-ZEV-05": ["EnG", "EnV", "OR"]
+  },
+  "paarweise_ueberlappung": [
+    {"a": "CL-ZEV-01", "b": "CL-ZEV-02", "gemeinsam": ["EnG", "EnV", "VMWG"]},
+    {"a": "CL-ZEV-01", "b": "CL-ZEV-04", "gemeinsam": ["EnG", "EnV", "OR"]},
+    {"a": "CL-ZEV-01", "b": "CL-ZEV-05", "gemeinsam": ["EnG", "EnV", "OR"]},
+    {"a": "CL-ZEV-04", "b": "CL-ZEV-05", "gemeinsam": ["EnG", "EnV", "OR"]},
+    {"a": "CL-NETZ-02", "b": "CL-NETZ-04", "gemeinsam": ["StromVG", "StromVV"]},
+    {"a": "CL-ZEV-03", "b": "CL-ZEV-04", "gemeinsam": ["EnG", "EnV"]},
+    {"a": "CL-ZEV-03", "b": "CL-ZEV-05", "gemeinsam": ["EnG", "EnV"]},
+    {"a": "CL-FOERD-01", "b": "CL-PV-05", "gemeinsam": ["EnFV"]}
+  ]
+}

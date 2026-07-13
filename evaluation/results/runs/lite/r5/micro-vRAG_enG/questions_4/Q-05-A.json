@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r5",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-05-A",
+  "level": "A",
+  "question": "darf ich meinen eignen solarstrom selber verbrauchen?",
+  "timestamp": "2026-04-08T13:44:47.596069+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_16\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 16097,
+  "input_tokens": 15981,
+  "output_tokens": 116,
+  "total_duration_s": 2.432,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_16"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "distance": 0.2388
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.2618
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.327
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "distance": 0.3276
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_20",
+      "distance": 0.3344
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.3415
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_25",
+      "distance": 0.3436
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45_b",
+      "distance": 0.3459
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_18_a",
+      "distance": 0.3475
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_8",
+      "distance": 0.352
+    }
+  ],
+  "answer": "Ja, Sie dürfen Ihren selbst produzierten Solarstrom selber verbrauchen.\n\nGemäss **Art. 16 Abs. 1 EnG** dürfen Betreiber von Anlagen die selbst produzierte Energie am Ort der Produktion ganz oder teilweise selber verbrauchen. Dies gilt als Eigenverbrauch.\n\nZudem hält **Art. 16 Abs. 2 EnG** fest, dass dieses Recht auch dann besteht, wenn Sie für Ihre Anlage am Einspeisevergütungssystem teilnehmen oder Investitions- bzw. Betriebskostenbeiträge in Anspruch nehmen.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

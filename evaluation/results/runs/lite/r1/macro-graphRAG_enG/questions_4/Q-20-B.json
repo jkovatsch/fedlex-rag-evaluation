@@ -1,0 +1,142 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r1",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-20-B",
+  "level": "B",
+  "question": "müssen kantone eine ausname machen bei gebäude abständen wegen wärmedämung?",
+  "timestamp": "2026-04-08T10:26:11.252788+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 1,
+  "recall": 0.0,
+  "precision_law": 0.0,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 71858,
+  "input_tokens": 67278,
+  "output_tokens": 4580,
+  "total_duration_s": 70.7,
+  "total_tool_calls": 10,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_45"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "700",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573",
+      "heading": "Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "700",
+      "eid": "art_23",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "700",
+      "eid": "art_24_c",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 23 des Bundesgesetzes über die Raumplanung (RPG) regelt das kantonale Recht die Ausnahmen innerhalb der Bauzonen. Für Bauten ausserhalb der Bauzonen bestimmt Art. 24c RPG die Bedingungen für energetische Sanierungen.\", \"untersatz\": \"Die Frage, ob Kantone eine Ausnahme bei Grenzabständen für Wärmedämmungen vorsehen müssen, ist eine Frage der Ausgestaltung der Bauvorschriften. Da das Bundesrecht (RPG) in Art. 23 die Zuständigkeit für Ausnahmen innerhalb der Bauzonen explizit an die Kantone überträgt, existiert keine bundesrechtliche Norm, welche die Kantone zu einer solchen Ausnahme verpflichtet. Ausserhalb der Bauzonen erlaubt Art. 24c Abs. 4 RPG energetische Sanierungen, sofern diese notwendig sind, wobei die kantonalen Ausführungsbestimmungen den Rahmen innerhalb der raumplanerischen Zielsetzungen bilden.\", \"rechtsfolge\": \"Es besteht keine bundesrechtliche Verpflichtung für Kantone, pauschale Ausnahmen von Grenzabständen für Wärmedämmungen zu gewähren. Die Entscheidung darüber liegt in der gesetzgeberischen Kompetenz der Kantone im Rahmen ihres kantonalen Bau- und Planungsrechts.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573\", \"eid\": \"art_23\", \"text\": \"Ausnahmen innerhalb der Bauzonen regelt das kantonale Recht.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573\", \"eid\": \"art_24_c\", \"text\": \"Regelungen zu energetischen Sanierungen bei zonenwidrigen Bauten ausserhalb der Bauzonen.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 23 RPG\", \"beschreibung\": \"Die kantonale Regelungsbefugnis unterliegt den raumplanerischen Grundsätzen des Bundesrechts.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 24c Abs. 5 RPG\", \"beschreibung\": \"Energetische Sanierungen ausserhalb der Bauzonen müssen mit den wichtigen Anliegen der Raumplanung vereinbar sein.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Raumplanungsgesetz"
+      },
+      "cached": false,
+      "result_chars": 198,
+      "duration_s": 1.51
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
+      },
+      "cached": false,
+      "result_chars": 832,
+      "duration_s": 0.77
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/art_23"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.19
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.08
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 346,
+      "output_tokens": 181,
+      "total_tokens": 527
+    },
+    "norm_finder": {
+      "input_tokens": 4975,
+      "output_tokens": 745,
+      "total_tokens": 5720
+    },
+    "rule_extractor": {
+      "input_tokens": 15590,
+      "output_tokens": 954,
+      "total_tokens": 16544
+    },
+    "context_agent": {
+      "input_tokens": 34000,
+      "output_tokens": 668,
+      "total_tokens": 34668
+    },
+    "scope_agent": {
+      "input_tokens": 8725,
+      "output_tokens": 1328,
+      "total_tokens": 10053
+    },
+    "synthesizer": {
+      "input_tokens": 2553,
+      "output_tokens": 611,
+      "total_tokens": 3164
+    },
+    "evaluator": {
+      "input_tokens": 1089,
+      "output_tokens": 93,
+      "total_tokens": 1182
+    }
+  }
+}

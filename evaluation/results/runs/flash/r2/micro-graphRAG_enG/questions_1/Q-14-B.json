@@ -1,0 +1,53 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r2",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-14-B",
+  "level": "B",
+  "question": "Welche fünf Verwendungszwecke (neben Vollzugskosten) des Netzzuschlags (Art. 35) sind gemäß Art. 35 Abs. 2 Bst. d, dter, e, h, hbis im 5., 5a. und 6. Kapitel des Gesetzes verankert?",
+  "timestamp": "2026-04-08T07:53:57.968571+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_35\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 81319,
+  "input_tokens": 80900,
+  "output_tokens": 419,
+  "total_duration_s": 15.669,
+  "total_tool_calls": 2,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "answer": "Gemäß **Art. 35 Abs. 2** des Energiegesetzes (EnG) werden mit dem Netzzuschlag neben den Vollzugskosten die folgenden fünf Verwendungszwecke finanziert, die in den Kapiteln 5, 5a und 6 detailliert geregelt sind:\n\n1.  **Investitionsbeiträge** (Bst. d, verankert im 5. Kapitel, Art. 24–29);\n2.  **Gleitende Marktprämie** (Bst. dter, verankert im 5a. Kapitel, Art. 29a–29e);\n3.  **Marktprämie für Elektrizität aus Grosswasserkraftanlagen** (Bst. e, verankert im 6. Kapitel, Art. 30);\n4.  **Entschädigung** (Bst. h, verankert im 6. Kapitel, Art. 34);\n5.  **Betriebskostenbeiträge** (Bst. hbis, verankert im 6. Kapitel, Art. 33a).\n\nArtikel: Art. 35\neId: art_35\nBegründung: Art. 35 Abs. 2 EnG legt die Verwendung der Mittel aus dem Netzzuschlagsfonds fest. Die genannten Buchstaben (d, dter, e, h, hbis) verweisen direkt auf die Förderinstrumente und Entschädigungsregelungen, die in den Kapiteln 5 (Investitionsbeiträge), 5a (Gleitende Marktprämie) und 6 (Marktprämie Grosswasserkraft, Betriebskostenbeiträge und Entschädigungen) des Gesetzes ausgeführt werden.",
+  "tool_log": [
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_35",
+      "found": true
+    },
+    {
+      "tool": "get_document_structure",
+      "total_nodes": 780
+    }
+  ],
+  "usage_by_agent": {}
+}

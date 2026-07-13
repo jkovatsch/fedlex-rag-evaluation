@@ -1,0 +1,61 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-21-C",
+  "level": "C",
+  "question": "Vergleichen Sie die Verbrauchsziele für den durchschnittlichen Energieverbrauch und den durchschnittlichen Elektrizitätsverbrauch pro Person bis zum Jahr 2050 im Vergleich zum Jahr 2000. Welche Schlussfolgerung kann hinsichtlich der relativen Sparsamkeit in den beiden Bereichen gezogen werden?",
+  "timestamp": "2026-04-08T03:09:59.554818+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_3\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 4582,
+  "input_tokens": 4335,
+  "output_tokens": 247,
+  "total_duration_s": 7.724,
+  "total_tool_calls": 3,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_3"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_3"
+    }
+  ],
+  "answer": "Artikel: Art. 3\neId: art_3\nBegründung: Art. 3 EnG legt die Verbrauchsziele pro Person gegenüber dem Stand im Jahr 2000 fest. Bis zum Jahr 2050 soll der durchschnittliche Energieverbrauch um 53 % gesenkt werden (Abs. 1), während der durchschnittliche Elektrizitätsverbrauch lediglich um 5 % gesenkt werden soll (Abs. 2). Daraus lässt sich schliessen, dass die Sparbemühungen beim allgemeinen Energieverbrauch (z. B. durch Effizienzsteigerung und Ersatz fossiler Energieträger) deutlich massiver ausfallen müssen als beim Strom, da Letzterer im Zuge der Dekarbonisierung (z. B. Elektromobilität, Wärmepumpen) eine zentralere Rolle einnimmt und somit weniger stark reduziert wird.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Verbrauchsziele",
+      "hits": 3
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_3",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_3",
+      "articles": [
+        "art_3"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

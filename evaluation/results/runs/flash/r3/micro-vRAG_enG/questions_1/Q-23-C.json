@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r3",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-23-C",
+  "level": "C",
+  "question": "Interpretieren Sie die Regelung in Art. 17 Abs. 4 bezüglich der Kostenüberwälzung beim Zusammenschluss zum Eigenverbrauch auf Mieter und Pächter. Welcher Grundsatz soll damit geschützt werden?",
+  "timestamp": "2026-04-08T08:09:17.383953+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_17\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 20036,
+  "input_tokens": 18643,
+  "output_tokens": 549,
+  "total_duration_s": 8.942,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "distance": 0.1892
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_18",
+      "distance": 0.275
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.3134
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_5",
+      "distance": 0.3151
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "distance": 0.3436
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_1",
+      "distance": 0.3476
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_1",
+      "distance": 0.3513
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.3574
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_75",
+      "distance": 0.36
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2",
+      "distance": 0.3602
+    }
+  ],
+  "answer": "Basierend auf den vorliegenden Gesetzestexten des Energiegesetzes (EnG) lässt sich die Regelung in Art. 17 Abs. 4 wie folgt interpretieren:\n\n### 1. Inhalt der Regelung (Art. 17 Abs. 4 EnG)\nDie Grundeigentümerinnen und Grundeigentümer sind verpflichtet, die Kosten, die mit der **Einführung** des gemeinsamen Eigenverbrauchs (Zusammenschluss zum Eigenverbrauch, ZEV) verbunden sind, selbst zu tragen. \n*   **Kostenumfang:** Dies betrifft alle Kosten, die nicht bereits durch das Netznutzungsentgelt nach Art. 14 StromVG gedeckt sind.\n*   **Überwälzungsverbot:** Es besteht ein explizites Verbot, diese Initial- bzw. Einführungskosten **unmittelbar** auf die Mieterinnen und Mieter oder Pächterinnen und Pächter zu übertragen.\n\n### 2. Geschützter Grundsatz\nMit dieser Bestimmung sollen primär folgende Grundsätze geschützt werden:\n\n*   **Prävention von Missbräuchen (Art. 18 Abs. 2 Bst. a EnG):** Der Gesetzgeber will verhindern, dass Mieter und Pächter durch die Einführung eines ZEV finanziell schlechter gestellt werden oder für Investitionen aufkommen müssen, die im Verantwortungsbereich und im Eigentum der Vermieterschaft liegen.\n*   **Wahlfreiheit und Schutz der schwächeren Partei (Art. 17 Abs. 3 EnG):** Da Mieter bei der Einführung eines ZEV zwar ein einmaliges Wahlrecht für die Grundversorgung haben, aber grundsätzlich in das System eingebunden werden können, stellt das Überwälzungsverbot sicher, dass ihnen keine ungebührlichen Kosten für eine Infrastruktur auferlegt werden, für deren Bereitstellung die Grundeigentümer verantwortlich sind (Art. 17 Abs. 2 EnG).\n*   **Verantwortungsprinzip (Art. 17 Abs. 2 EnG):** Da die Grundeigentümer für die Versorgung der am Zusammenschluss Beteiligten verantwortlich sind, tragen sie konsequenterweise auch das finanzielle Risiko und die Kosten der Systemumstellung.\n\nZusammenfassend dient die Regelung dem **Mieterschutz**, indem sie sicherstellt, dass die Investitionskosten für die Realisierung des Eigenverbrauchsmodells beim Anlagebetreiber bzw. Grundeigentümer verbleiben und nicht als versteckte Kosten auf die Mietparteien abgewälzt werden.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

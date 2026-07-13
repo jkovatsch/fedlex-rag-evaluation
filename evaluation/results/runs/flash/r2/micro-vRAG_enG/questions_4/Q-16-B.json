@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r2",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-16-B",
+  "level": "B",
+  "question": "wann bekommt eine firma den strom zuschlag zurück erstatet?",
+  "timestamp": "2026-04-08T08:04:46.271643+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_40\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 14942,
+  "input_tokens": 13524,
+  "output_tokens": 676,
+  "total_duration_s": 9.404,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_40"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_2",
+      "distance": 0.2563
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.2743
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_39",
+      "distance": 0.2768
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_40",
+      "distance": 0.2863
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_75",
+      "distance": 0.321
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.3215
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_1",
+      "distance": 0.3233
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.3262
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "distance": 0.3299
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_42",
+      "distance": 0.3405
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG, SR 730.0) erhält eine Firma (Endverbraucherin) den bezahlten Netzzuschlag unter folgenden Bedingungen zurückerstattet:\n\n### 1. Anspruchsberechtigung nach Stromintensität (Art. 39)\nDer Anspruch und das Ausmass der Rückerstattung hängen vom Verhältnis der Elektrizitätskosten zur Bruttowertschöpfung ab:\n*   **Vollständige Rückerstattung:** Wenn die Elektrizitätskosten mindestens **10 Prozent** der Bruttowertschöpfung ausmachen (Art. 39 Abs. 1).\n*   **Teilweise Rückerstattung:** Wenn die Elektrizitätskosten mindestens **5 Prozent, aber weniger als 10 Prozent** der Bruttowertschöpfung ausmachen. Der Betrag richtet sich nach dem genauen Verhältnis zwischen Kosten und Wertschöpfung (Art. 39 Abs. 2).\n\n**Ausschluss:** Endverbraucher, die überwiegend gesetzlich oder vertraglich übertragene **öffentlich-rechtliche Aufgaben** wahrnehmen, haben grundsätzlich keinen Anspruch (Art. 39 Abs. 3).\n\n### 2. Formelle und materielle Voraussetzungen (Art. 40)\nDie Rückerstattung erfolgt nur, wenn sämtliche folgenden Bedingungen erfüllt sind:\n*   **Zielvereinbarung:** Die Firma muss eine Zielvereinbarung mit dem Bund zur Steigerung der Energieeffizienz abgeschlossen haben (Art. 40 Bst. a). Diese muss spätestens in dem Geschäftsjahr abgeschlossen worden sein, für das die Rückerstattung beantragt wird (Art. 41 Abs. 1).\n*   **Berichterstattung:** Es muss regelmässig Bericht über die Fortschritte an den Bund erstattet werden (Art. 40 Bst. b).\n*   **Gesuchstellung:** Für das betreffende Geschäftsjahr muss ein Gesuch eingereicht werden (Art. 40 Bst. c).\n*   **Mindestbetrag:** Der Rückerstattungsbetrag muss im betreffenden Geschäftsjahr mindestens **20 000 Franken** betragen (Art. 40 Bst. d).\n\n### 3. Einhaltung der Zielvereinbarung (Art. 41)\nDer Anspruch entfällt, wenn die in der Zielvereinbarung eingegangenen Verpflichtungen nicht vollständig eingehalten werden. Unberechtigt erhaltene Beträge müssen zurückbezahlt werden (Art. 41 Abs. 3).\n\n### 4. Härtefälle (Art. 42)\nIn Härtefällen kann der Bundesrat eine teilweise Rückerstattung auch für Firmen vorsehen, welche die Kriterien von Art. 39 nicht erfüllen, sofern deren Wettbewerbsfähigkeit durch den Netzzuschlag erheblich beeinträchtigt würde.\n\n### 5. Übergangsbestimmung (Art. 75)\nFür Firmen, die bereits eine Zielvereinbarung nach altem Recht eingegangen sind, entfällt die Pflicht, mindestens 20 Prozent des Rückerstattungsbetrages für Energieeffizienzmassnahmen einzusetzen.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

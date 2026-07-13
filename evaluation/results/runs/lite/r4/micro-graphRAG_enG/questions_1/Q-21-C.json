@@ -1,0 +1,49 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r4",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-21-C",
+  "level": "C",
+  "question": "Vergleichen Sie die Verbrauchsziele für den durchschnittlichen Energieverbrauch und den durchschnittlichen Elektrizitätsverbrauch pro Person bis zum Jahr 2050 im Vergleich zum Jahr 2000 (Art. 3). Welche Schlussfolgerung kann hinsichtlich der relativen Sparsamkeit in den beiden Bereichen gezogen werden?",
+  "timestamp": "2026-04-08T14:03:21.654905+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_3\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 2534,
+  "input_tokens": 2337,
+  "output_tokens": 197,
+  "total_duration_s": 2.823,
+  "total_tool_calls": 1,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_3"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_3"
+    }
+  ],
+  "answer": "Artikel: Art. 3\neId: art_3\nBegründung: Art. 3 Abs. 1 legt für den durchschnittlichen Energieverbrauch pro Person bis 2050 eine Senkung um 53 % gegenüber dem Jahr 2000 fest. Art. 3 Abs. 2 legt für den durchschnittlichen Elektrizitätsverbrauch pro Person bis 2050 eine Senkung um lediglich 5 % gegenüber dem Jahr 2000 fest. Daraus lässt sich schlussfolgern, dass die angestrebte relative Sparsamkeit beim allgemeinen Energieverbrauch deutlich höher angesetzt ist als beim Elektrizitätsverbrauch, was auf die zunehmende Elektrifizierung (z. B. Wärmepumpen, Elektromobilität) zurückzuführen ist, die den Strombedarf trotz Effizienzsteigerungen stützt.",
+  "tool_log": [
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_3",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

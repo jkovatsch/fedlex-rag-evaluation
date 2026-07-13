@@ -1,0 +1,69 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r2",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-16-B",
+  "level": "B",
+  "question": "Welche vier Bedingungen müssen für die Rückerstattung des Netzzuschlags erfüllt sein?",
+  "timestamp": "2026-04-08T13:28:00.248624+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_40\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 17318,
+  "input_tokens": 17069,
+  "output_tokens": 249,
+  "total_duration_s": 6.504,
+  "total_tool_calls": 5,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_40"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_40"
+    }
+  ],
+  "answer": "Artikel: Art. 40\neId: art_40\nBegründung: Artikel 40 des Energiegesetzes (EnG) legt die vier spezifischen Voraussetzungen fest, die für eine Rückerstattung des Netzzuschlags erfüllt sein müssen:\n1. Abschluss einer Zielvereinbarung mit dem Bund zur Steigerung der Energieeffizienz.\n2. Regelmässige Berichterstattung an den Bund.\n3. Einreichung eines Gesuchs für das betreffende Geschäftsjahr.\n4. Erreichen eines Mindestrückerstattungsbetrags von 20'000 Franken im betreffenden Geschäftsjahr.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Rückerstattung Netzzuschlag Bedingungen",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Netzzuschlag Rückerstattung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Rückerstattung",
+      "hits": 32
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_39",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_40",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

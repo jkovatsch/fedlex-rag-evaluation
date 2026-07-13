@@ -1,0 +1,224 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r1",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-10-A",
+  "level": "A",
+  "question": "wer muss seinen strom nicht an den netzbetreiber verkaufen?",
+  "timestamp": "2026-04-08T09:54:15.394999+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 1,
+  "recall": 0.0,
+  "precision_law": 0.4286,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 62687,
+  "input_tokens": 57921,
+  "output_tokens": 4766,
+  "total_duration_s": 83.8,
+  "total_tool_calls": 18,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "734.7",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_7",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Art. 16 Abs. 1 des Energiegesetzes (EnG) vom 30. September 2016 (SR 730.0) besagt: Betreiberinnen und Betreiber von Anlagen zur Produktion von Elektrizität aus erneuerbaren Energien dürfen die produzierte Energie am Ort der Produktion ganz oder teilweise selbst verbrauchen. Sie können die Energie am Ort der Produktion zudem veräussern oder in einem Zusammenschluss zum Eigenverbrauch nach Art. 17 verwenden.\", \"untersatz\": \"Die Rechtsfrage betrifft die Verpflichtung von Anlagenbetreibern zur Einspeisung (Verkauf) von Strom an den Netzbetreiber. Da Art. 16 Abs. 1 EnG Anlagenbetreibern das explizite Recht einräumt, die Energie selbst zu verbrauchen oder innerhalb eines Zusammenschlusses (ZEV) gemäss Art. 17 EnG zu nutzen, besteht keine gesetzliche Pflicht, den Strom zwingend an den Netzbetreiber zu verkaufen. Der Eigenverbrauch ist als vorrangige Nutzungsoption gesetzlich statuiert.\", \"rechtsfolge\": \"Anlagenbetreiber sind nicht verpflichtet, produzierten Strom an den Netzbetreiber zu verkaufen, sofern sie von ihrem gesetzlichen Recht auf Eigenverbrauch oder der Teilnahme an einem Zusammenschluss zum Eigenverbrauch Gebrauch machen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_16\", \"text\": \"Regelung zum Eigenverbrauch von Energieanlagen.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_17\", \"text\": \"Zusammenschluss zum Eigenverbrauch (ZEV).\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 16 EnG\", \"beschreibung\": \"Recht auf Eigenverbrauch limitiert die Einspeisungspflicht; der Strom wird primär selbst verbraucht oder innerhalb eines ZEV genutzt.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 22 StromVG\", \"beschreibung\": \"Einspeisungen unterliegen den regulatorischen Rahmenbedingungen für Netznutzungsentgelte und Tarife.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.56
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.51
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 389,
+      "duration_s": 1.99
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsgesetz"
+      },
+      "cached": false,
+      "result_chars": 201,
+      "duration_s": 1.63
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.42
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 803,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.88
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.5
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_16"
+      },
+      "cached": false,
+      "result_chars": 407,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_17"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.27
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.61
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 340,
+      "output_tokens": 262,
+      "total_tokens": 602
+    },
+    "norm_finder": {
+      "input_tokens": 10000,
+      "output_tokens": 754,
+      "total_tokens": 10754
+    },
+    "rule_extractor": {
+      "input_tokens": 4381,
+      "output_tokens": 1052,
+      "total_tokens": 5433
+    },
+    "context_agent": {
+      "input_tokens": 31723,
+      "output_tokens": 765,
+      "total_tokens": 32488
+    },
+    "scope_agent": {
+      "input_tokens": 7739,
+      "output_tokens": 1249,
+      "total_tokens": 8988
+    },
+    "synthesizer": {
+      "input_tokens": 2675,
+      "output_tokens": 591,
+      "total_tokens": 3266
+    },
+    "evaluator": {
+      "input_tokens": 1063,
+      "output_tokens": 93,
+      "total_tokens": 1156
+    }
+  }
+}

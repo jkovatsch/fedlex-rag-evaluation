@@ -1,0 +1,426 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r2",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-27-C",
+  "level": "C",
+  "question": "Was passiert wenn jemand mit dem Bau einer Energieanlage anfängt bevor er die offizielle Genehmigung für die Fördergelder hat?",
+  "timestamp": "2026-04-08T15:43:25.666959+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.0435,
+  "precision_art": 0.0435,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_28\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 229788,
+  "input_tokens": 207313,
+  "output_tokens": 10435,
+  "total_duration_s": 255.9,
+  "total_tool_calls": 47,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_28"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.03",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "Verordnung vom 1. November 2017 über die Förderung der Produktion von Elektrizität aus erneuerbaren Energien (Energieförderungsverordnung, EnFV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1993/2463_2463_2463",
+      "heading": "Verordnung vom 7. Juli 1993 über das energietechnische Prüfverfahren für Wassererwärmer, Warmwasser- und Wärmespeicher",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2016/440",
+      "heading": "Verordnung des UVEK vom 1. Juli 2016 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2003/148",
+      "heading": "Verordnung vom 15. April 2003 über das energietechnische Prüfverfahren für Wassererwärmer, Warmwasser- und Wärmespeicher",
+      "in_force": ""
+    },
+    {
+      "sr": "0.730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734",
+      "heading": "Vertrag vom 17. Dezember 1994 über die Energiecharta (mit Anlagen, Beschlüssen und Schlussakte)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1992/397_397_397",
+      "heading": "Verordnung vom 22. Januar 1992 über eine sparsame und rationelle Energienutzung (Energienutzungsverordnung, ENV)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.010.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/764",
+      "heading": "Verordnung des UVEK vom 1. November 2017 über den Herkunftsnachweis und die Stromkennzeichnung (HKSV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2019/655",
+      "heading": "Verordnung des UVEK vom 7. November 2019 über Angaben zur Energieeffizienz neuer Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2011/472",
+      "heading": "Verordnung des UVEK vom 5. Juli 2011 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.014.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2016/168",
+      "heading": "Verordnung des UVEK vom 11. März 2016 über die Berechnung der anrechenbaren Kosten von betrieblichen Sanierungsmassnahmen bei Wasserkraftwerken (VKSWk)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "Energieverordnung vom 1. November 2017 (EnV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1994/2133_2133_2133",
+      "heading": "Verordnung vom 29. August 1994 über das energietechnische Prüfverfahren für Drucker",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1994/2140_2140_2140",
+      "heading": "Verordnung vom 29. August 1994 über das energietechnische Prüfverfahren für Heim-Videorecorder",
+      "in_force": ""
+    },
+    {
+      "sr": "616.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1991/857_857_857",
+      "heading": "Bundesgesetz vom 5. Oktober 1990 über Finanzhilfen und Abgeltungen (Subventionsgesetz, SuG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_32",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_28",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_33",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "616.1",
+      "eid": "art_26",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1991/857_857_857",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_44",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_35",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_43",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_57",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Nach dem allgemeinen Subventionsrecht des Bundes werden Finanzhilfen nur gewährt, wenn der Gesuchsteller mit dem Vorhaben erst nach der Zusicherung der Finanzhilfe beginnt (Art. 26 Abs. 1 SuG). Spezifisch für Energieanlagen im Bereich der erneuerbaren Energien (insb. Wasserkraft und Biomasse) darf mit dem Bau oder der Erneuerung erst begonnen werden, wenn eine Zusicherung für einen Investitionsbeitrag vorliegt (Art. 28 Abs. 1 EnG). Für Massnahmen in kantonalen Programmen ist zudem zwingend, dass das Fördergesuch vor dem Baubeginn eingereicht wird (Art. 57 Abs. 1 EnV).\", \"untersatz\": \"Ein vorzeitiger Baubeginn liegt vor, wenn ein Gesuchsteller mit den Bauarbeiten beginnt oder grössere Anschaffungen tätigt, bevor eine rechtskräftige Zusicherung der Behörde oder eine spezifische Bewilligung für den vorzeitigen Baubeginn vorliegt. Sofern keine Ausnahmebewilligung nach Art. 32 EnFV bzw. Art. 26 Abs. 2 SuG erteilt wurde und es sich nicht um eine systemisch befreite Anlage handelt, erfüllt der Beginn der Bauarbeiten vor der offiziellen Genehmigung den Tatbestand der Verletzung der Subventionsvoraussetzungen.\", \"rechtsfolge\": \"Die Rechtsfolge eines unbewilligten vorzeitigen Baubeginns ist gemäss Art. 26 Abs. 3 SuG und Art. 28 Abs. 2 EnG der Ausschluss von der Förderung bzw. das Erlöschen des Anspruchs auf Finanzhilfen. Auch bei einer Bewilligung des vorzeitigen Baubeginns nach Art. 32 EnFV besteht kein Rechtsanspruch auf den Beitrag; das finanzielle Risiko verbleibt bis zur definitiven Zusicherung vollständig beim Bauherrn.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/1991/857_857_857\", \"eid\": \"art_26\", \"text\": \"Finanzhilfen werden nur gewährt, wenn der Gesuchsteller das Vorhaben nicht vor der Zusicherung der Finanzhilfe begonnen hat.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_28\", \"text\": \"Mit dem Bau, der Erweiterung oder der Erneuerung der Anlage darf erst nach der Zusicherung des Investitionsbeitrags begonnen werden.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/766\", \"eid\": \"art_32\", \"text\": \"Das BFE kann in begründeten Fällen den Beginn der Bauarbeiten vor der Zusicherung des Investitionsbeitrags bewilligen.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/763\", \"eid\": \"art_57\", \"text\": \"Der Bund gewährt Globalbeiträge an kantonale Programme nur für Massnahmen, für die das Gesuch vor Baubeginn eingereicht worden ist.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 32 EnFV / Art. 26 Abs. 2 SuG\", \"beschreibung\": \"Ausnahmebewilligung für vorzeitigen Baubeginn bei drohenden schwerwiegenden Nachteilen möglich.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 28 Abs. 1 EnG\", \"beschreibung\": \"Die Bewilligung des vorzeitigen Baubeginns begründet keinen Anspruch auf den Beitrag selbst.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 57 Abs. 1 EnV\", \"beschreibung\": \"Strikte Einreichungsfrist vor Baubeginn für kantonale Gebäudeprogramme ohne explizite Rückwirkungsoption.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "730.0"
+      },
+      "cached": false,
+      "result_chars": 2219,
+      "duration_s": 2.07
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "730.01"
+      },
+      "cached": false,
+      "result_chars": 2230,
+      "duration_s": 1.8
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz 2016"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.51
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Subventionsgesetz"
+      },
+      "cached": false,
+      "result_chars": 211,
+      "duration_s": 1.61
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.77
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 0.59
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/766"
+      },
+      "cached": false,
+      "result_chars": 851,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1991/857_857_857"
+      },
+      "cached": false,
+      "result_chars": 837,
+      "duration_s": 0.72
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 2.89
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": true,
+      "result_chars": 751,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/766"
+      },
+      "cached": true,
+      "result_chars": 851,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1991/857_857_857"
+      },
+      "cached": true,
+      "result_chars": 837,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/766"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.63
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1991/857_857_857"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.42
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_28"
+      },
+      "cached": false,
+      "result_chars": 145,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/1991/857_857_857/art_26"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_oc_details",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2024/679"
+      },
+      "cached": false,
+      "result_chars": 303,
+      "duration_s": 0.26
+    },
+    {
+      "tool": "get_oc_details",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/oc/2022/729"
+      },
+      "cached": false,
+      "result_chars": 303,
+      "duration_s": 0.27
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.59
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 354,
+      "output_tokens": 216,
+      "total_tokens": 969
+    },
+    "norm_finder": {
+      "input_tokens": 16780,
+      "output_tokens": 1471,
+      "total_tokens": 19983
+    },
+    "rule_extractor": {
+      "input_tokens": 82060,
+      "output_tokens": 3664,
+      "total_tokens": 89740
+    },
+    "context_agent": {
+      "input_tokens": 64974,
+      "output_tokens": 1412,
+      "total_tokens": 68128
+    },
+    "scope_agent": {
+      "input_tokens": 36587,
+      "output_tokens": 2581,
+      "total_tokens": 40710
+    },
+    "synthesizer": {
+      "input_tokens": 5074,
+      "output_tokens": 998,
+      "total_tokens": 7698
+    },
+    "evaluator": {
+      "input_tokens": 1484,
+      "output_tokens": 93,
+      "total_tokens": 2560
+    }
+  }
+}

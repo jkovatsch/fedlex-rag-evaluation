@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-29-C",
+  "level": "C",
+  "question": "Analysieren Sie die Regelungen zur Marktprämie für Grosswasserkraftanlagen: Wer ist Anspruchsberechtigter der Marktprämie, wenn das Risiko nicht gedeckter Gestehungskosten vertraglich von den Betreibern auf die Eigner und von diesen weiter auf Elektrizitätsversorgungsunternehmen übertragen wurde?",
+  "timestamp": "2026-04-08T09:35:17.978264+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_30\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 14683,
+  "input_tokens": 13608,
+  "output_tokens": 455,
+  "total_duration_s": 8.989,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_30"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "distance": 0.1585
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.2174
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.2592
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_31",
+      "distance": 0.2615
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_a",
+      "distance": 0.2726
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.274
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_d",
+      "distance": 0.2874
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.2894
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_b",
+      "distance": 0.2948
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_73",
+      "distance": 0.2992
+    }
+  ],
+  "answer": "Basierend auf den Bestimmungen des Energiegesetzes (EnG, SR 730.0) ergibt sich für die Marktprämie für Elektrizität aus Grosswasserkraftanlagen folgende Regelung zur Anspruchsberechtigung bei einer Risikoübertragung:\n\n**Anspruchsberechtigter**\nIn der von Ihnen beschriebenen Konstellation sind die **Elektrizitätsversorgungsunternehmen** anspruchsberechtigt (Art. 30 Abs. 2 Satz 2 EnG).\n\n**Begründung und Voraussetzungen**\nDie Anspruchsberechtigung folgt gemäss Art. 30 Abs. 2 EnG dem Risiko der nicht gedeckten Gestehungskosten:\n\n1.  **Grundsatz:** Primär sind die Betreiber von Grosswasserkraftanlagen (Leistung > 10 MW) anspruchsberechtigt (Art. 30 Abs. 1 EnG).\n2.  **Übertragung auf Eigner:** Tragen nicht die Betreiber, sondern deren Eigner das Risiko der nicht gedeckten Gestehungskosten, steht diesen die Marktprämie zu, sofern die Betreiber diese Risikotragung bestätigen (Art. 30 Abs. 2 Satz 1 EnG).\n3.  **Übertragung auf Elektrizitätsversorgungsunternehmen:** Tragen wiederum nicht die Eigner, sondern Elektrizitätsversorgungsunternehmen das Risiko, weil sie vertraglich zum Bezug der Elektrizität zu Gestehungskosten oder ähnlichen Konditionen verpflichtet sind, so steht die Marktprämie diesen Unternehmen zu (Art. 30 Abs. 2 Satz 2 EnG).\n\n**Formelle Voraussetzung**\nDamit die Elektrizitätsversorgungsunternehmen die Marktprämie anstelle der Eigner in Anspruch nehmen können, müssen die **Eigner diese Risikotragung bestätigen** (Art. 30 Abs. 2 Satz 2 EnG). Zudem müssen die Berechtigten das Gesuch für sämtliche zur Marktprämie berechtigende Elektrizität in ihrem Portfolio stellen (Art. 30 Abs. 3 EnG).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

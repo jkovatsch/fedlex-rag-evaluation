@@ -1,0 +1,459 @@
+{
+  "run_id": "macro-vRAG_enG_lite_r3",
+  "experiment": "EXP2",
+  "system": "macro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-04-A",
+  "level": "A",
+  "question": "Welchen maximalen Betrag darf der Netzzuschlag pro Kilowattstunde (kWh) gemäß Art. 35 Abs. 3 betragen?",
+  "timestamp": "2026-04-08T13:29:47.205715+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.1333,
+  "precision_art": 0.0167,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_35\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 37587,
+  "input_tokens": 37532,
+  "output_tokens": 55,
+  "total_duration_s": 3.716,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "734.71",
+      "eid": "art_11",
+      "score": 66.33,
+      "n_hits": 22,
+      "mean_dist": 0.3217
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_13_a_bis",
+      "score": 66.33,
+      "n_hits": 22,
+      "mean_dist": 0.3217
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_13b",
+      "score": 66.33,
+      "n_hits": 22,
+      "mean_dist": 0.3217
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_13c",
+      "score": 66.33,
+      "n_hits": 22,
+      "mean_dist": 0.3217
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_13d",
+      "score": 66.33,
+      "n_hits": 22,
+      "mean_dist": 0.3217
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_13e",
+      "score": 66.33,
+      "n_hits": 22,
+      "mean_dist": 0.3217
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_15",
+      "score": 66.33,
+      "n_hits": 22,
+      "mean_dist": 0.3217
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_16",
+      "score": 66.33,
+      "n_hits": 22,
+      "mean_dist": 0.3217
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_17",
+      "score": 66.33,
+      "n_hits": 22,
+      "mean_dist": 0.3217
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_18",
+      "score": 66.33,
+      "n_hits": 22,
+      "mean_dist": 0.3217
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_18a",
+      "score": 66.33,
+      "n_hits": 22,
+      "mean_dist": 0.3217
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_18b",
+      "score": 66.33,
+      "n_hits": 22,
+      "mean_dist": 0.3217
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_18c",
+      "score": 66.33,
+      "n_hits": 22,
+      "mean_dist": 0.3217
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_18d",
+      "score": 66.33,
+      "n_hits": 22,
+      "mean_dist": 0.3217
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_18e",
+      "score": 66.33,
+      "n_hits": 22,
+      "mean_dist": 0.3217
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_19",
+      "score": 66.33,
+      "n_hits": 22,
+      "mean_dist": 0.3217
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_19h",
+      "score": 66.33,
+      "n_hits": 22,
+      "mean_dist": 0.3217
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_21",
+      "score": 66.33,
+      "n_hits": 22,
+      "mean_dist": 0.3217
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_4",
+      "score": 66.33,
+      "n_hits": 22,
+      "mean_dist": 0.3217
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_4d",
+      "score": 66.33,
+      "n_hits": 22,
+      "mean_dist": 0.3217
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_4f",
+      "score": 66.33,
+      "n_hits": 22,
+      "mean_dist": 0.3217
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_8_a_duodecies",
+      "score": 66.33,
+      "n_hits": 22,
+      "mean_dist": 0.3217
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_12",
+      "score": 42.25,
+      "n_hits": 14,
+      "mean_dist": 0.3214
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_14",
+      "score": 42.25,
+      "n_hits": 14,
+      "mean_dist": 0.3214
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_14_bis",
+      "score": 42.25,
+      "n_hits": 14,
+      "mean_dist": 0.3214
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_14a",
+      "score": 42.25,
+      "n_hits": 14,
+      "mean_dist": 0.3214
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_15",
+      "score": 42.25,
+      "n_hits": 14,
+      "mean_dist": 0.3214
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_15a",
+      "score": 42.25,
+      "n_hits": 14,
+      "mean_dist": 0.3214
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_15b",
+      "score": 42.25,
+      "n_hits": 14,
+      "mean_dist": 0.3214
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_15c",
+      "score": 42.25,
+      "n_hits": 14,
+      "mean_dist": 0.3214
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_16",
+      "score": 42.25,
+      "n_hits": 14,
+      "mean_dist": 0.3214
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_17",
+      "score": 42.25,
+      "n_hits": 14,
+      "mean_dist": 0.3214
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_17e",
+      "score": 42.25,
+      "n_hits": 14,
+      "mean_dist": 0.3214
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_6/para_3",
+      "score": 42.25,
+      "n_hits": 14,
+      "mean_dist": 0.3214
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_6/para_4",
+      "score": 42.25,
+      "n_hits": 14,
+      "mean_dist": 0.3214
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_6/para_5_ter",
+      "score": 42.25,
+      "n_hits": 14,
+      "mean_dist": 0.3214
+    },
+    {
+      "sr": "730.01",
+      "eid": "annex_6/lvl_u1/lvl_1",
+      "score": 34.08,
+      "n_hits": 11,
+      "mean_dist": 0.3128
+    },
+    {
+      "sr": "730.01",
+      "eid": "annex_6/lvl_u1/lvl_2",
+      "score": 34.08,
+      "n_hits": 11,
+      "mean_dist": 0.3128
+    },
+    {
+      "sr": "730.01",
+      "eid": "annex_6a/lvl_u1/lvl_1/lvl_1_4/lvl_1_4_2",
+      "score": 34.08,
+      "n_hits": 11,
+      "mean_dist": 0.3128
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_12",
+      "score": 34.08,
+      "n_hits": 11,
+      "mean_dist": 0.3128
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_16a",
+      "score": 34.08,
+      "n_hits": 11,
+      "mean_dist": 0.3128
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_16b",
+      "score": 34.08,
+      "n_hits": 11,
+      "mean_dist": 0.3128
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_35",
+      "score": 34.08,
+      "n_hits": 11,
+      "mean_dist": 0.3128
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_36",
+      "score": 34.08,
+      "n_hits": 11,
+      "mean_dist": 0.3128
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_37",
+      "score": 34.08,
+      "n_hits": 11,
+      "mean_dist": 0.3128
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_42",
+      "score": 34.08,
+      "n_hits": 11,
+      "mean_dist": 0.3128
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_44",
+      "score": 34.08,
+      "n_hits": 11,
+      "mean_dist": 0.3128
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "score": 25.63,
+      "n_hits": 8,
+      "mean_dist": 0.3021
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "score": 25.63,
+      "n_hits": 8,
+      "mean_dist": 0.3021
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_36",
+      "score": 25.63,
+      "n_hits": 8,
+      "mean_dist": 0.3021
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_37",
+      "score": 25.63,
+      "n_hits": 8,
+      "mean_dist": 0.3021
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_37a",
+      "score": 25.63,
+      "n_hits": 8,
+      "mean_dist": 0.3021
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_39",
+      "score": 25.63,
+      "n_hits": 8,
+      "mean_dist": 0.3021
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_40",
+      "score": 25.63,
+      "n_hits": 8,
+      "mean_dist": 0.3021
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "score": 25.63,
+      "n_hits": 8,
+      "mean_dist": 0.3021
+    },
+    {
+      "sr": "AS 2025 139",
+      "eid": "lvl_I_p0",
+      "score": 15.3,
+      "n_hits": 5,
+      "mean_dist": 0.3169
+    },
+    {
+      "sr": "AS 2025 139",
+      "eid": "lvl_I_p1",
+      "score": 15.3,
+      "n_hits": 5,
+      "mean_dist": 0.3169
+    },
+    {
+      "sr": "AS 2025 139",
+      "eid": "lvl_I_p2",
+      "score": 15.3,
+      "n_hits": 5,
+      "mean_dist": 0.3169
+    },
+    {
+      "sr": "AS 2025 139",
+      "eid": "lvl_I_p3",
+      "score": 15.3,
+      "n_hits": 5,
+      "mean_dist": 0.3169
+    },
+    {
+      "sr": "AS 2025 139",
+      "eid": "lvl_I_p5",
+      "score": 15.3,
+      "n_hits": 5,
+      "mean_dist": 0.3169
+    }
+  ],
+  "answer": "Gemäss Art. 35 Abs. 3 des Energiegesetzes vom 30. September 2016 (EnG, SR 730.0) beträgt der Netzzuschlag höchstens 2,3 Rappen/kWh.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

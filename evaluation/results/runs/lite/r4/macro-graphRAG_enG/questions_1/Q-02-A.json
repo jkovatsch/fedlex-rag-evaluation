@@ -1,0 +1,149 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-02-A",
+  "level": "A",
+  "question": "Welche Behörde erstellt die methodischen Grundlagen zur Unterstützung der Kantone bei der Festlegung von Gebieten für erneuerbare Energien (Art. 11 Abs. 2)?",
+  "timestamp": "2026-04-08T20:34:15.319049+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.25,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_11\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 55213,
+  "input_tokens": 51917,
+  "output_tokens": 3296,
+  "total_duration_s": 62.1,
+  "total_tool_calls": 11,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_11"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_11",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 11 Abs. 2 des Energiegesetzes vom 30. September 2016 (EnG) erarbeitet das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) die methodischen Grundlagen zur Unterstützung der Kantone bei der Festlegung von Gebieten für erneuerbare Energien; dabei bezieht es die anderen betroffenen Departemente angemessen in den Prozess ein.\", \"untersatz\": \"Die Rechtsfrage betrifft die behördliche Zuständigkeit für die Erarbeitung von methodischen Grundlagen zur Unterstützung der Kantone. Da Art. 11 Abs. 2 EnG explizit das UVEK als die verantwortliche Behörde für diese Aufgabe benennt, ist diese gesetzliche Anforderung auf den vorliegenden Sachverhalt direkt anwendbar.\", \"rechtsfolge\": \"Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) ist verpflichtet, die methodischen Grundlagen zur Unterstützung der Kantone bei der Festlegung von Gebieten für erneuerbare Energien zu erstellen, wobei eine koordinative Einbeziehung anderer betroffener Departemente zwingend erforderlich ist.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_11\", \"text\": \"Art. 11 Abs. 2 EnG: Zuständigkeit des UVEK zur Erarbeitung methodischer Grundlagen\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 11 Abs. 2 EnG\", \"beschreibung\": \"Verfahrensvorgabe: Verpflichtung zur angemessenen Einbeziehung anderer betroffener Departemente.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.45
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.44
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.59
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_11"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.27
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.7
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 364,
+      "output_tokens": 151,
+      "total_tokens": 515
+    },
+    "norm_finder": {
+      "input_tokens": 6463,
+      "output_tokens": 459,
+      "total_tokens": 6922
+    },
+    "rule_extractor": {
+      "input_tokens": 3614,
+      "output_tokens": 471,
+      "total_tokens": 4085
+    },
+    "context_agent": {
+      "input_tokens": 18115,
+      "output_tokens": 612,
+      "total_tokens": 18727
+    },
+    "scope_agent": {
+      "input_tokens": 20538,
+      "output_tokens": 1075,
+      "total_tokens": 21613
+    },
+    "synthesizer": {
+      "input_tokens": 1892,
+      "output_tokens": 435,
+      "total_tokens": 2327
+    },
+    "evaluator": {
+      "input_tokens": 931,
+      "output_tokens": 93,
+      "total_tokens": 1024
+    }
+  }
+}

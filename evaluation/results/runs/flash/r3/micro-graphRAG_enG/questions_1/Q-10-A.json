@@ -1,0 +1,85 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r3",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-10-A",
+  "level": "A",
+  "question": "Für welche Anlagenkategorien gilt die Pflicht zur Abnahme und Vergütung von Elektrizität durch Netzbetreiber gemäß Art. 15 Abs. 2 nicht?",
+  "timestamp": "2026-04-08T10:43:34.361738+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 133816,
+  "input_tokens": 133291,
+  "output_tokens": 525,
+  "total_duration_s": 74.565,
+  "total_tool_calls": 8,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "answer": "Die Pflicht zur Abnahme und Vergütung von Elektrizität durch Netzbetreiber gilt gemäß **Art. 15 Abs. 2 EnG** (in der Fassung des Mantelerlasses, gültig ab 1. Januar 2026) nicht für Anlagen, welche die folgenden Schwellenwerte überschreiten:\n\n*   **Leistung:** Die Anlage hat eine Leistung von **mehr als 3 MW**.\n*   **Produktion:** Die jährliche Produktion (abzüglich eines allfälligen Eigenverbrauchs) beträgt **mehr als 5000 MWh**.\n\nDie Pflicht entfällt nur dann, wenn **beide** Kriterien überschritten werden (da die Pflicht bereits gilt, wenn *entweder* die Leistung *oder* die Produktion innerhalb der Grenzwerte liegt).\n\nZudem gilt die Pflicht gemäß der aktuell noch in Kraft stehenden Fassung (und implizit durch die Vergütungsregeln in Abs. 1^bis und 1^ter der neuen Fassung) nicht für **fossile Anlagen**, mit Ausnahme von **Wärme-Kraft-Kopplungsanlagen (WKK)**.\n\nArtikel: Art. 15\neId: art_15\nBegründung: Art. 15 Abs. 2 EnG beschränkt die Abnahme- und Vergütungspflicht auf Anlagen bis zu einer Leistung von 3 MW oder einer jährlichen Produktion von 5000 MWh. Anlagen oberhalb dieser Grenzwerte sind von der Pflicht ausgenommen. Zudem sind fossile Anlagen (ausser WKK) aufgrund fehlender Vergütungsregeln in den Absätzen 1bis und 1ter faktisch von der harmonisierten Vergütungspflicht ausgeschlossen.",
+  "tool_log": [
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_15",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_15",
+      "articles": [
+        "art_15"
+      ]
+    },
+    {
+      "tool": "search_text",
+      "query": "Abnahme- und Vergütungspflicht",
+      "hits": 3
+    },
+    {
+      "tool": "search_text",
+      "query": "fossile",
+      "hits": 16
+    },
+    {
+      "tool": "search_text",
+      "query": "fossilen Anlagen",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "WKK-Anlagen",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "fossilen",
+      "hits": 0
+    },
+    {
+      "tool": "get_document_structure",
+      "total_nodes": 780
+    }
+  ],
+  "usage_by_agent": {}
+}

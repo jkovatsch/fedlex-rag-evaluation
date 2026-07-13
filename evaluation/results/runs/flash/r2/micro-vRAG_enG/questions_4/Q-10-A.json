@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r2",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-10-A",
+  "level": "A",
+  "question": "wer muss seinen strom nicht an den netzbetreiber verkaufen?",
+  "timestamp": "2026-04-08T08:03:44.616131+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 16499,
+  "input_tokens": 15150,
+  "output_tokens": 506,
+  "total_duration_s": 9.85,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.2606
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.2852
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "distance": 0.2919
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "distance": 0.2952
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.31
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.3179
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_18_a",
+      "distance": 0.3228
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_39",
+      "distance": 0.3322
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.3336
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_d",
+      "distance": 0.3354
+    }
+  ],
+  "answer": "Basierend auf den vorliegenden Texten des Energiegesetzes (EnG) müssen folgende Personen oder Einheiten ihren Strom nicht (oder nicht vollständig) an den Netzbetreiber verkaufen:\n\n1.  **Eigenverbraucher**: Betreiber von Anlagen dürfen die selbst produzierte Energie am Ort der Produktion ganz oder teilweise selber verbrauchen oder zum Verbrauch am Ort der Produktion veräussern (**Art. 16 Abs. 1**). Dies gilt auch für Teilnehmer am Einspeisevergütungssystem oder Empfänger von Investitionsbeiträgen (**Art. 16 Abs. 2**).\n2.  **Zusammenschlüsse zum Eigenverbrauch (ZEV)**: Mehrere Grundeigentümer können sich am Ort der Produktion zum gemeinsamen Eigenverbrauch zusammenschliessen (**Art. 17 Abs. 1**). In diesem Fall werden sie gegenüber dem Netzbetreiber hinsichtlich des Elektrizitätsbezugs wie ein einziger Endverbraucher behandelt (**Art. 18 Abs. 1**), was impliziert, dass der intern verbrauchte Strom nicht eingespeist werden muss.\n3.  **Direktvermarkter**: Betreiber, die am Einspeisevergütungssystem oder am System der gleitenden Marktprämie teilnehmen, verkaufen ihre Elektrizität grundsätzlich selber am Markt (**Art. 21 Abs. 1** und **Art. 29d Abs. 1**). Sie speisen den Strom also nicht zur fixen Vergütung beim Netzbetreiber ein, sondern vermarkten ihn eigenständig.\n4.  **Der Bund**: Der Bund darf Elektrizität, die er zur Deckung des Bedarfs seiner Verwaltungseinheiten produziert und nicht selbst verwenden kann, zu Marktpreisen verkaufen (**Art. 18a Abs. 1**).\n5.  **Anlagen ausserhalb der Abnahmepflicht**: Die Pflicht des Netzbetreibers zur Abnahme und Vergütung gilt nur für Anlagen mit einer Leistung von höchstens 3 MW oder einer jährlichen Produktion (abzüglich Eigenverbrauch) von höchstens 5000 MWh (**Art. 15 Abs. 2**). Produzenten, die diese Grenzen überschreiten, fallen nicht unter die obligatorische Abnahme durch den Netzbetreiber zu harmonisierten Preisen und müssen ihren Strom anderweitig (z. B. am Markt) absetzen.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

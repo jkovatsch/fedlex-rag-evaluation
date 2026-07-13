@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r2",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-24-C",
+  "level": "C",
+  "question": "Was passiert finanziell wenn ein Kraftwerksbetreiber zuerst einen Investitionszuschuss bekommen hat und dann zur gleitenden Marktprämie wechselt?",
+  "timestamp": "2026-04-08T08:01:35.794090+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_29_b\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 17329,
+  "input_tokens": 16775,
+  "output_tokens": 246,
+  "total_duration_s": 5.574,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_29_b"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_29_b",
+      "distance": 0.2086
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.2797
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.2885
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.2997
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "distance": 0.3019
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_75_a",
+      "distance": 0.3136
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_d",
+      "distance": 0.3142
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_a",
+      "distance": 0.3146
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.3166
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_c",
+      "distance": 0.3185
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) gilt für diesen Fall folgende Regelung:\n\nWenn ein Betreiber sich für den Wechsel zum System der gleitenden Marktprämie entscheidet, nachdem er bereits einen Investitionsbeitrag in Anspruch genommen hat, müssen die erhaltenen Fördergelder zurückerstattet werden.\n\nGemäss **Art. 29b Abs. 2 EnG** stehen die bereits in Anspruch genommenen Investitionsbeiträge (nach Art. 24 EnG) dem **Netzzuschlagsfonds** (Art. 37 EnG) zu, sofern sich der Betreiber für die Teilnahme am System der gleitenden Marktprämie entscheidet.\n\nZusammenfassend:\n*   **Wahlrecht:** Betreiber, die Anspruch auf beide Förderinstrumente haben, können wählen (**Art. 29b Abs. 1 EnG**).\n*   **Finanzielle Konsequenz:** Bei der Wahl der gleitenden Marktprämie fliessen die bereits erhaltenen Investitionsbeiträge zurück in den Netzzuschlagsfonds (**Art. 29b Abs. 2 EnG**).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

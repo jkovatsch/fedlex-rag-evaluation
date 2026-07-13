@@ -1,0 +1,79 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r5",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-23-C",
+  "level": "C",
+  "question": "wie werden mieter geschüzt wenn der vermieter solar baut und sie dafür zahlen müssen?",
+  "timestamp": "2026-04-08T10:58:50.896999+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_17\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 19092,
+  "input_tokens": 18839,
+  "output_tokens": 253,
+  "total_duration_s": 7.893,
+  "total_tool_calls": 6,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "answer": "Artikel: Art. 17\neId: art_17\nBegründung: Dieser Artikel regelt den Zusammenschluss zum Eigenverbrauch (ZEV). Er schützt Mieterinnen und Mieter in zwei wesentlichen Punkten: Erstens haben sie bei der Einführung eines ZEV das Recht, sich gegen die Teilnahme und für die Grundversorgung durch den lokalen Netzbetreiber zu entscheiden (Abs. 3). Zweitens müssen die Grundeigentümer die Kosten für die Einführung des ZEV selbst tragen und dürfen diese nicht unmittelbar auf die Mieter überwälzen (Abs. 4).",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Mieter",
+      "hits": 13
+    },
+    {
+      "tool": "search_text",
+      "query": "Eigenverbrauch",
+      "hits": 25
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_17",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_18",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_17",
+      "articles": [
+        "art_17"
+      ]
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_18",
+      "articles": [
+        "art_18",
+        "art_18_a"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

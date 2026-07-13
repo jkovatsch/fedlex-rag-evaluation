@@ -1,0 +1,236 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r2",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-17-B",
+  "level": "B",
+  "question": "Welche Anlagekategorien sind gemäß Art. 19 Abs. 4 vom Einspeisevergütungssystem ausgeschlossen (mindestens drei Beispiele)?",
+  "timestamp": "2026-04-08T13:52:09.584637+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.1,
+  "precision_art": 0.2,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_19\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 155511,
+  "input_tokens": 137092,
+  "output_tokens": 7913,
+  "total_duration_s": 199.6,
+  "total_tool_calls": 30,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_19"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "732.11",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2005/68",
+      "heading": "Kernenergieverordnung vom 10. Dezember 2004 (KEV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "Energieverordnung vom 1. November 2017 (EnV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/28",
+      "heading": "Energieverordnung vom 7. Dezember 1998 (EnV)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_19",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_46",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_35",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "art_19",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762/20210101",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "art_72",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762/20210101",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "art_38",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762/20210101",
+      "heading": "",
+      "in_force": ""
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 19 Abs. 4 des Energiegesetzes (EnG) sind bestimmte Kategorien von Anlagenbetreibern explizit vom Einspeisevergütungssystem ausgeschlossen. Der Gesetzestext legt fest, dass kein Anspruch auf Teilnahme besteht, wenn: (a) Wasserkraftanlagen eine Leistung von weniger als 1 MW oder mehr als 10 MW aufweisen; (b) Photovoltaikanlagen eine Leistung von weniger als 30 kW haben; (c) es sich um Kehrichtverbrennungsanlagen für Siedlungsabfälle handelt; (d) es sich um Schlammverbrennungs-, Klärgas- oder Deponiegasanlagen handelt; oder (e) die Anlage teilweise fossile Brenn- oder Treibstoffe nutzt.\", \"untersatz\": \"Die Rechtsfrage verlangt die Benennung von mindestens drei Beispielen für ausgeschlossene Anlagekategorien. Basierend auf Art. 19 Abs. 4 EnG lassen sich folgende Kategorien subsumieren: 1. Kleine Photovoltaikanlagen mit einer installierten Leistung unter 30 kW (Bst. b). 2. Grosse Wasserkraftanlagen mit einer Leistung über 10 MW sowie Kleinstwasserkraftanlagen unter 1 MW (Bst. a). 3. Anlagen zur Entsorgung von Siedlungsabfällen (Kehrichtverbrennungsanlagen) sowie spezifische Biogasanlagen wie Klärgas- oder Deponiegasanlagen (Bst. c und d).\", \"rechtsfolge\": \"Betreiber von Anlagen, die unter die genannten Kategorien fallen, haben keinen rechtlichen Anspruch auf Aufnahme in das Einspeisevergütungssystem. Für bestimmte Kategorien (insbesondere Photovoltaik unter 30 kW) sieht das Gesetz stattdessen alternative Fördermassnahmen wie die Einmalvergütung vor.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762/20210101\", \"eid\": \"art_19\", \"text\": \"Art. 19 Abs. 4 EnG: Vom Einspeisevergütungssystem ausgeschlossen sind Betreiber von: a. Wasserkraftanlagen < 1 MW oder > 10 MW; b. Photovoltaikanlagen < 30 kW; c. Kehrichtverbrennungsanlagen; d. Schlammverbrennungs-, Klärgas- oder Deponiegasanlagen.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762/20210101\", \"eid\": \"art_38\", \"text\": \"Art. 38 Abs. 1 EnG: Neue Verpflichtungen für das Einspeisevergütungssystem können nur bis zum 31. Dezember 2022 eingegangen werden.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 19 Abs. 5 EnG\", \"beschreibung\": \"Ausnahme für Wasserkraftanlagen unter 1 MW, sofern sie mit Trinkwasserversorgungs- oder Abwasseranlagen verbunden sind.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 72 Abs. 2 EnG\", \"beschreibung\": \"Besitzstandswahrung für Anlagenbetreiber, denen bereits vor dem 1.1.2018 eine Vergütung zugesichert wurde.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 38 Abs. 1 EnG\", \"beschreibung\": \"Befristung: Das Einspeisevergütungssystem ist für Neuanmeldungen seit Ende 2022 grundsätzlich geschlossen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.55
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung EnV 730.01"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.23
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung"
+      },
+      "cached": false,
+      "result_chars": 474,
+      "duration_s": 2.91
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 0.68
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_19"
+      },
+      "cached": false,
+      "result_chars": 145,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.12
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.87
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": true,
+      "result_chars": 751,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763/art_19"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.19
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 359,
+      "output_tokens": 184,
+      "total_tokens": 1062
+    },
+    "norm_finder": {
+      "input_tokens": 9508,
+      "output_tokens": 872,
+      "total_tokens": 10919
+    },
+    "rule_extractor": {
+      "input_tokens": 59273,
+      "output_tokens": 2491,
+      "total_tokens": 65443
+    },
+    "context_agent": {
+      "input_tokens": 35260,
+      "output_tokens": 1177,
+      "total_tokens": 37535
+    },
+    "scope_agent": {
+      "input_tokens": 27731,
+      "output_tokens": 2189,
+      "total_tokens": 31977
+    },
+    "synthesizer": {
+      "input_tokens": 3563,
+      "output_tokens": 907,
+      "total_tokens": 5663
+    },
+    "evaluator": {
+      "input_tokens": 1398,
+      "output_tokens": 93,
+      "total_tokens": 2912
+    }
+  }
+}

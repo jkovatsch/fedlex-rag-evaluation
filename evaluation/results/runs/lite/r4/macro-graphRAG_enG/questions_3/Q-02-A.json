@@ -1,0 +1,238 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-02-A",
+  "level": "A",
+  "question": "Wer hilft den Kantonen dabei, geeignete Standorte für erneuerbare Energien zu bestimmen?",
+  "timestamp": "2026-04-08T22:55:19.866937+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6667,
+  "precision_art": 0.1111,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_11\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 124777,
+  "input_tokens": 115068,
+  "output_tokens": 9709,
+  "total_duration_s": 185.6,
+  "total_tool_calls": 31,
+  "loops": 2,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_11"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_10",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_47",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "700",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573",
+      "heading": "Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_11",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 11 Abs. 1 des Energiegesetzes (EnG) vom 30. September 2016 unterstützt der Bund die Kantone bei der Erfüllung ihrer raumplanerischen Aufgaben, insbesondere bei der Festlegung von Gebieten für erneuerbare Energien in den Richtplänen, indem er methodische Grundlagen erarbeitet und für die notwendige Koordination sorgt. Nach Art. 11 Abs. 2 EnG ist das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) für die Erarbeitung dieser methodischen Grundlagen zuständig und bezieht dabei andere betroffene Departemente ein.\", \"untersatz\": \"Die Kantone sind nach Art. 10 EnG dazu verpflichtet, in ihren Richtplänen geeignete Standorte für die Nutzung erneuerbarer Energien festzulegen. Um diese Aufgabe zu erfüllen, bedürfen sie einer methodischen Unterstützung durch den Bund. Die Zuständigkeit des UVEK leitet sich direkt aus der gesetzlichen Auftragserteilung zur Koordination und Bereitstellung methodischer Grundlagen gemäss Art. 11 EnG ab, womit der Bund die Kantone bei der Standortbestimmung systematisch unterstützt.\", \"rechtsfolge\": \"Das UVEK ist gesetzlich verpflichtet, den Kantonen die erforderlichen methodischen Grundlagen für die Bestimmung geeigneter Standorte für erneuerbare Energien zur Verfügung zu stellen und eine bundesweite Koordination sicherzustellen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_11\", \"text\": \"Aufgaben des Bundes bei der raumplanerischen Unterstützung der Kantone.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_10\", \"text\": \"Pflicht der Kantone zur Festlegung von Gebieten für erneuerbare Energien.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 12 EnG\", \"beschreibung\": \"Einschränkung durch Ausschlussgebiete (z.B. Biotope von nationaler Bedeutung), in denen Anlagen zur Nutzung erneuerbarer Energien grundsätzlich ausgeschlossen sind.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.41
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.42
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.74
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_10"
+      },
+      "cached": false,
+      "result_chars": 406,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_47"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.56
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Raumplanungsgesetz"
+      },
+      "cached": false,
+      "result_chars": 198,
+      "duration_s": 1.44
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.33
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_11"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_11"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 14.73
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 932,
+      "output_tokens": 371,
+      "total_tokens": 1303
+    },
+    "norm_finder": {
+      "input_tokens": 9880,
+      "output_tokens": 828,
+      "total_tokens": 10708
+    },
+    "rule_extractor": {
+      "input_tokens": 33222,
+      "output_tokens": 2827,
+      "total_tokens": 36049
+    },
+    "context_agent": {
+      "input_tokens": 35510,
+      "output_tokens": 1514,
+      "total_tokens": 37024
+    },
+    "scope_agent": {
+      "input_tokens": 27983,
+      "output_tokens": 2597,
+      "total_tokens": 30580
+    },
+    "synthesizer": {
+      "input_tokens": 5417,
+      "output_tokens": 1166,
+      "total_tokens": 6583
+    },
+    "evaluator": {
+      "input_tokens": 2124,
+      "output_tokens": 406,
+      "total_tokens": 2530
+    }
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r3",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-02-A",
+  "level": "A",
+  "question": "Wer hilft den Kantonen dabei, geeignete Standorte für erneuerbare Energien zu bestimmen?",
+  "timestamp": "2026-04-08T17:58:16.805019+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.25,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_11\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 105417,
+  "input_tokens": 100375,
+  "output_tokens": 5042,
+  "total_duration_s": 111.7,
+  "total_tool_calls": 23,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_11"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_11",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 11 Abs. 1 und 2 des Energiegesetzes vom 30. September 2016 (EnG) erarbeitet der Bund methodische Grundlagen, um die Kantone bei der Festlegung geeigneter Gebiete für die Nutzung erneuerbarer Energien im Richtplan zu unterstützen. Dabei stellt der Bund die Gesamtsicht, Einheitlichkeit und Koordination sicher; das UVEK ist für die Erarbeitung federführend und bezieht andere betroffene Departemente angemessen ein.\", \"untersatz\": \"Die Rechtsfrage betrifft die Unterstützung der Kantone bei der Standortplanung für erneuerbare Energien. Gemäss Art. 11 EnG ist der Bund durch das UVEK verpflichtet, methodische Grundlagen bereitzustellen, die den Kantonen als Planungshilfe dienen. Diese Aufgabe erfüllt der Bund, um die kantonalen Richtpläne gemäss Art. 10 EnG mit einer schweizweiten Gesamtsicht zu koordinieren.\", \"rechtsfolge\": \"Der Bund, federführend durch das UVEK, ist verpflichtet, methodische Grundlagen für die Standortplanung erneuerbarer Energien zu entwickeln und bei der Koordination zwischen den Kantonen sicherzustellen, dass die Standortbestimmungen in den Richtplänen einheitlich und abgestimmt erfolgen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_11\", \"text\": \"Art. 11 EnG: Unterstützung der Kantone bei der Festlegung geeigneter Gebiete für die Nutzung erneuerbarer Energien.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 11 Abs. 1 EnG\", \"beschreibung\": \"Vorgabe, dass der Bund bei der Unterstützung die Gesamtsicht, Einheitlichkeit und Koordination sicherstellen muss.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 11 Abs. 2 EnG\", \"beschreibung\": \"Verfahrensrechtliche Einbezugspflicht: Das UVEK muss andere betroffene Departemente bei der Erarbeitung der Grundlagen angemessen einbeziehen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.51
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 1.36
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.85
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.91
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.67
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_11"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.37
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 17.76
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.52
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 347,
+      "output_tokens": 236,
+      "total_tokens": 583
+    },
+    "norm_finder": {
+      "input_tokens": 9541,
+      "output_tokens": 510,
+      "total_tokens": 10051
+    },
+    "rule_extractor": {
+      "input_tokens": 38963,
+      "output_tokens": 2103,
+      "total_tokens": 41066
+    },
+    "context_agent": {
+      "input_tokens": 31069,
+      "output_tokens": 613,
+      "total_tokens": 31682
+    },
+    "scope_agent": {
+      "input_tokens": 17389,
+      "output_tokens": 950,
+      "total_tokens": 18339
+    },
+    "synthesizer": {
+      "input_tokens": 2050,
+      "output_tokens": 537,
+      "total_tokens": 2587
+    },
+    "evaluator": {
+      "input_tokens": 1016,
+      "output_tokens": 93,
+      "total_tokens": 1109
+    }
+  }
+}

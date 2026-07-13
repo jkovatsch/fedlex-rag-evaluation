@@ -1,0 +1,176 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-12-B",
+  "level": "B",
+  "question": "Welche beiden Bedingungen müssen erfüllt sein, damit der Bundesrat einer Anlage zur Nutzung erneuerbarer Energien trotz Nichterreichens der erforderlichen Grösse ein nationales Interesse zuerkennen kann (Art. 13 Abs. 1)?",
+  "timestamp": "2026-04-08T20:51:36.115385+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.25,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_13\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 55123,
+  "input_tokens": 51923,
+  "output_tokens": 3200,
+  "total_duration_s": 70.4,
+  "total_tool_calls": 10,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_13"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_13",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Der Bundesrat kann einer Anlage zur Nutzung erneuerbarer Energien trotz Nichterreichens der erforderlichen Grösse ausnahmsweise ein nationales Interesse zuerkennen, wenn sie einen zentralen Beitrag zur Erreichung der Ausbaurichtwerte leistet (Art. 13 Abs. 1 lit. a EnG) und der Standortkanton einen entsprechenden Antrag stellt (Art. 13 Abs. 1 lit. b EnG). Quelle: Art. 13 Abs. 1 Energiegesetz vom 30. September 2016 (EnG), SR 730.0.\", \"untersatz\": \"Die Subsumtion setzt für die Anerkennung des nationalen Interesses zwei kumulative Merkmale voraus: Erstens muss die Anlage substanziell zur Erreichung der gesetzlich definierten Ausbaurichtwerte beitragen. Zweitens ist ein formeller Antrag des Standortkantons zwingend erforderlich, da der Bundesrat ohne diese Initiative nicht tätig werden kann. Eine weitere Abwägung erfolgt durch den Bundesrat unter Berücksichtigung von Art. 13 Abs. 2 EnG, wonach alternative Standorte zu prüfen sind.\", \"rechtsfolge\": \"Bei Vorliegen beider Bedingungen ist der Bundesrat befugt, der Anlage ausnahmsweise ein nationales Interesse zuzuerkennen, was sie in den Anwendungsbereich der nationalen Bedeutung nach Art. 12 EnG rückt.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_13\", \"text\": \"Art. 13 Abs. 1 EnG: Voraussetzungen für die Zuerkennung des nationalen Interesses.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 13 Abs. 1 EnG\", \"beschreibung\": \"Die Zuerkennung erfolgt ausnahmsweise; es handelt sich um eine Ermessensentscheidung.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 13 Abs. 2 EnG\", \"beschreibung\": \"Verpflichtung zur Prüfung von Alternativstandorten als inhaltliche Abwägungsschranke.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 13 Abs. 1 lit. b EnG\", \"beschreibung\": \"Zwingendes Erfordernis eines Antrags durch den Standortkanton (Verfahrensschranke).\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.75
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.13
+    },
+    {
+      "tool": "explore_triples",
+      "arguments": {
+        "uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 85,
+      "duration_s": 0.13
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.67
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.6
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_13"
+      },
+      "cached": false,
+      "result_chars": 406,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.3
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.75
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 377,
+      "output_tokens": 198,
+      "total_tokens": 575
+    },
+    "norm_finder": {
+      "input_tokens": 9449,
+      "output_tokens": 523,
+      "total_tokens": 9972
+    },
+    "rule_extractor": {
+      "input_tokens": 3652,
+      "output_tokens": 481,
+      "total_tokens": 4133
+    },
+    "context_agent": {
+      "input_tokens": 31219,
+      "output_tokens": 741,
+      "total_tokens": 31960
+    },
+    "scope_agent": {
+      "input_tokens": 4052,
+      "output_tokens": 546,
+      "total_tokens": 4598
+    },
+    "synthesizer": {
+      "input_tokens": 2048,
+      "output_tokens": 618,
+      "total_tokens": 2666
+    },
+    "evaluator": {
+      "input_tokens": 1126,
+      "output_tokens": 93,
+      "total_tokens": 1219
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-29-C",
+  "level": "C",
+  "question": "wer kriegt die marktpremie für grosse wasserkraftwerke wenn das risiko weiter gegeben wurde?",
+  "timestamp": "2026-04-08T07:43:12.536668+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_30\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 17218,
+  "input_tokens": 16965,
+  "output_tokens": 253,
+  "total_duration_s": 2.634,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_30"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "distance": 0.2504
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.2874
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.3171
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_26",
+      "distance": 0.3329
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_a",
+      "distance": 0.3351
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.3417
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.3465
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_34",
+      "distance": 0.348
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_b",
+      "distance": 0.3523
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_31",
+      "distance": 0.3549
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) ist die Regelung für die Marktprämie bei Grosswasserkraftanlagen (Leistung > 10 MW) in **Art. 30** wie folgt festgelegt:\n\n*   **Grundsatz:** Die Marktprämie steht primär den Betreibern zu (Art. 30 Abs. 1).\n*   **Risiko bei den Eignern:** Wenn nicht die Betreiber selbst, sondern ihre Eigner das Risiko nicht gedeckter Gestehungskosten tragen, steht die Marktprämie den **Eignern** zu, sofern die Betreiber diese Risikotragung bestätigen (Art. 30 Abs. 2).\n*   **Risiko bei Elektrizitätsversorgungsunternehmen (EVU):** Wenn weder die Betreiber noch die Eigner das Risiko tragen, sondern Elektrizitätsversorgungsunternehmen (weil sie vertraglich zum Bezug der Elektrizität zu Gestehungskosten oder ähnlichen Konditionen verpflichtet sind), steht die Marktprämie diesen **Unternehmen** zu, sofern die Eigner diese Risikotragung bestätigen (Art. 30 Abs. 2).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

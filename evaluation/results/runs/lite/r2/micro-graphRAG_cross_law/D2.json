@@ -1,0 +1,125 @@
+{
+  "run_id": "micro-graphRAG_cross_law_lite_r2",
+  "experiment": "EXP4",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions.json",
+  "question_id": "D2",
+  "level": "D",
+  "question": "Darf der Netzbetreiber die Kosten für diesen Solarstrom über die Grundversorgungstarife an die Grossbäckerei weiterverrechnen, wenn diese einen jährlichen Stromverbrauch von 150 MWh hat?",
+  "timestamp": "2026-04-08T13:22:53.265868+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 4,
+  "recall": 0.0,
+  "precision_law": 0.0,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 4,
+  "total_tokens": 766906,
+  "input_tokens": 766560,
+  "output_tokens": 346,
+  "total_duration_s": 24.979,
+  "total_tool_calls": 15,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_6"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_4"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_4"
+    }
+  ],
+  "sources": [],
+  "answer": "⚠️ Max turns erreicht.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Kosten Solarstrom Grundversorgung Grossverbraucher",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Netzkosten Solarstrom",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Einspeisevergütung Kostenüberwälzung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Grossverbraucher Strommarkt",
+      "hits": 0
+    },
+    {
+      "tool": "get_document_structure",
+      "total_nodes": 780
+    },
+    {
+      "tool": "search_text",
+      "query": "Grundversorgung Grossverbraucher 100 MWh",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Strommarkt Liberalisierung 100 MWh",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Netzkostenüberwälzung Solarstrom",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Einspeisevergütung Kosten Grundversorgung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Kostenüberwälzung Solarstrom",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Netzbetreiber Kosten Solarstrom",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Einspeisevergütung Kosten Netzbetreiber",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Einspeisevergütung Kostenüberwälzung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Einspeisevergütung Kosten",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Einspeisevergütung",
+      "hits": 59
+    }
+  ],
+  "usage_by_agent": {}
+}

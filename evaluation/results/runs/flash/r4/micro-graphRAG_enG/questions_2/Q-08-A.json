@@ -1,0 +1,61 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-08-A",
+  "level": "A",
+  "question": "Wie hoch ist die maximale Busse für vorsätzliche Übertretungen (z.B. falsche Angaben im Rahmen des Einspeisevergütungssystems)?",
+  "timestamp": "2026-04-08T10:05:37.616474+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_70\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 7952,
+  "input_tokens": 7783,
+  "output_tokens": 169,
+  "total_duration_s": 5.928,
+  "total_tool_calls": 3,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_70"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_70"
+    }
+  ],
+  "answer": "Artikel: Art. 70\neId: art_70\nBegründung: Art. 70 Abs. 1 EnG legt fest, dass vorsätzliche Übertretungen mit einer Busse von bis zu 100'000 Franken bestraft werden. Buchstabe b nennt explizit das Machen unrichtiger oder unvollständiger Angaben im Rahmen des Einspeisevergütungssystems (Art. 19) als Tatbestand.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Busse",
+      "hits": 8
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_70",
+      "articles": [
+        "art_70"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_70",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

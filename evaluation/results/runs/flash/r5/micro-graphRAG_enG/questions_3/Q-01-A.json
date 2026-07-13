@@ -1,0 +1,61 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r5",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-01-A",
+  "level": "A",
+  "question": "Warum gibt es eigentlich ein Energiegesetz in der Schweiz?",
+  "timestamp": "2026-04-08T10:34:04.477927+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_1\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 10000,
+  "input_tokens": 9848,
+  "output_tokens": 152,
+  "total_duration_s": 5.752,
+  "total_tool_calls": 3,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_1"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_1"
+    }
+  ],
+  "answer": "Artikel: Art. 1\neId: art_1\nBegründung: Dieser Artikel definiert den Zweck des Gesetzes. Es soll zu einer ausreichenden, breit gefächerten, sicheren, wirtschaftlichen und umweltverträglichen Energieversorgung beitragen. Zudem bezweckt es die sparsame und effiziente Energienutzung sowie den Übergang zu einer Energieversorgung auf Basis erneuerbarer Energien.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Zweck",
+      "hits": 18
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_1",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_1",
+      "articles": [
+        "art_1"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,275 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r3",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-22-C",
+  "level": "C",
+  "question": "ist ein grosses windrad wichtiger als naturschutz?",
+  "timestamp": "2026-04-08T20:08:07.667144+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.25,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 67140,
+  "input_tokens": 61452,
+  "output_tokens": 5688,
+  "total_duration_s": 143.7,
+  "total_tool_calls": 33,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 12 Abs. 3 des Energiegesetzes (EnG) vom 30. September 2016 (SR 730.0) gilt das öffentliche Interesse an der Erstellung von Windenergieanlagen von nationaler Bedeutung als gleichrangig mit anderen nationalen Interessen, insbesondere dem Natur- und Heimatschutz. Nach Art. 12 Abs. 2 EnG sind Anlagen in Biotopen von nationaler Bedeutung gemäss Art. 18a des Bundesgesetzes über den Natur- und Heimatschutz (NHG) sowie in Wasser- und Zugvogelreservaten gemäss Jagdgesetz ausgeschlossen.\", \"untersatz\": \"Die Anwendbarkeit der gesetzlichen Gleichrangigkeit ist an das Erreichen der nationalen Bedeutung gemäss Art. 12 Abs. 4 EnG geknüpft. Liegt die Anlage in einem Schutzgebiet gemäss Art. 12 Abs. 2 EnG, findet keine Interessenabwägung zugunsten des Windrads statt, da diese Gebiete für die Erstellung explizit ausgeschlossen sind. Ausserhalb dieser Ausschlusszonen ist das Interesse an der Stromproduktion bei Anlagen von nationaler Bedeutung zwingend als gleichrangig gegenüber Naturschutzinteressen zu gewichten.\", \"rechtsfolge\": \"Das Windrad ist nicht per se wichtiger als der Naturschutz, sondern bei Vorliegen der nationalen Bedeutung gesetzlich als gleichrangig mit anderen nationalen Schutzinteressen definiert. Die Behörde hat im Einzelfall eine Abwägung vorzunehmen, sofern die Anlage nicht in einem Ausschlussgebiet (Biotop/Reservat) liegt.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_12\", \"text\": \"Regelt die Interessenabwägung für Windenergieanlagen von nationaler Bedeutung.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 12 Abs. 2 EnG\", \"beschreibung\": \"Ausschluss von Anlagen in Biotopen von nationaler Bedeutung und Wasser- und Zugvogelreservaten.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 12 Abs. 4 EnG\", \"beschreibung\": \"Beschränkung auf Anlagen von nationaler Bedeutung gemäss Kriterien des Bundesrates.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.65
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/1966/1637_1695_1679/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 1.74
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.31
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Bundesgesetz über den Natur- und Heimatschutz NHG"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.55
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.58
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1695_1679/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.64
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/20240101/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.69
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1695_1679/20240101/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.8
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.77
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_12"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.19
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.36
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1695_1679/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.22
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 15.37
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1695_1679/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 15.25
+    },
+    {
+      "tool": "get_oc_details",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.36
+    },
+    {
+      "tool": "get_oc_details",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1695_1679/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.3
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1966/1637_1695_1679/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.59
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 337,
+      "output_tokens": 276,
+      "total_tokens": 613
+    },
+    "norm_finder": {
+      "input_tokens": 9063,
+      "output_tokens": 810,
+      "total_tokens": 9873
+    },
+    "rule_extractor": {
+      "input_tokens": 23899,
+      "output_tokens": 1529,
+      "total_tokens": 25428
+    },
+    "context_agent": {
+      "input_tokens": 7463,
+      "output_tokens": 970,
+      "total_tokens": 8433
+    },
+    "scope_agent": {
+      "input_tokens": 17060,
+      "output_tokens": 1430,
+      "total_tokens": 18490
+    },
+    "synthesizer": {
+      "input_tokens": 2581,
+      "output_tokens": 580,
+      "total_tokens": 3161
+    },
+    "evaluator": {
+      "input_tokens": 1049,
+      "output_tokens": 93,
+      "total_tokens": 1142
+    }
+  }
+}

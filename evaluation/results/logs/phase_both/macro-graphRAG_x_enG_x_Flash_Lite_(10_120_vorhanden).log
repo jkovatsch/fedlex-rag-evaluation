@@ -1,0 +1,43 @@
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP2
+  System:     macro-graphRAG
+  Modell:     gemini-3.1-flash-lite-preview (lite)
+  Datensatz:  enG (30 Fragen)
+  Run-ID:     macro-graphRAG_enG_lite_r1
+════════════════════════════════════════════════════════════
+
+  [1/30] Q-01-A: ⏭ übersprungen (existiert bereits)
+  [2/30] Q-02-A: ⏭ übersprungen (existiert bereits)
+  [3/30] Q-03-A: ⏭ übersprungen (existiert bereits)
+  [4/30] Q-04-A: ⏭ übersprungen (existiert bereits)
+  [5/30] Q-05-A: ⏭ übersprungen (existiert bereits)
+  [6/30] Q-06-A: ⏭ übersprungen (existiert bereits)
+  [7/30] Q-07-A: ⏭ übersprungen (existiert bereits)
+  [8/30] Q-08-A: ⏭ übersprungen (existiert bereits)
+  [9/30] Q-09-A: ⏭ übersprungen (existiert bereits)
+  [10/30] Q-10-A: ⏭ übersprungen (existiert bereits)
+  [11/30] Q-11-B: Nennen Sie die drei Hauptziele, die mit dem Energiegesetz ge... ./macro-graphRAG-fedlex/src/agents/planner.py:76: UserWarning: Interactions usage is experimental and may change in future versions.
+  interaction = client.interactions.create(
+  ⚠ Quelle entfernt (eId nicht verifiziert): https://fedlex.data.admin.ch/eli/cc/2017/762 / art_1
+✅ 191.2s 112,918tok  recall=1.00 (1/1 Normen)
+  [12/30] Q-12-B: Welche beiden Bedingungen müssen erfüllt sein, damit der Bun... 💥 ERROR: context_agent: Gemini-API hat nach 120s nicht geantwortet
+  [13/30] Q-13-B: Welche Kriterien (mindestens drei) berücksichtigt der Bundes... ✅ 125.9s 104,072tok  recall=1.00 (1/1 Normen)
+  [14/30] Q-14-B: Welche fünf Verwendungszwecke (neben Vollzugskosten) des Net... ✅ 244.2s 200,124tok  recall=1.00 (1/1 Normen)
+  [15/30] Q-15-B: Welche beiden Hauptpflichten hat ein Lieferant, der Endverbr... Traceback (most recent call last):
+  File "./evaluation/experiment/macro_graphRAG/run_exp_enG.py", line 32, in <module>
+    main()
+    ~~~~^^
+  File "./evaluation/experiment/macro_graphRAG/run_exp_enG.py", line 28, in main
+    run_experiment(system=SYSTEM, dataset="enG", model_key=args.model,
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                   run_id=run_id, questions_file=qf)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./evaluation/experiment/run.py", line 667, in run_experiment
+    result = future.result(timeout=QUESTION_TIMEOUT_S)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/_base.py", line 451, in result
+    self._condition.wait(timeout)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/threading.py", line 363, in wait
+    gotit = waiter.acquire(True, timeout)
+KeyboardInterrupt

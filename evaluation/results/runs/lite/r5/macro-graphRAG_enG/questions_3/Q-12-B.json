@@ -1,0 +1,261 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-12-B",
+  "level": "B",
+  "question": "Unter welchen Umständen kann eine kleinere Energieanlage trotzdem als national wichtig eingestuft werden?",
+  "timestamp": "2026-04-09T04:53:13.569824+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 1,
+  "recall": 0.0,
+  "precision_law": 0.0909,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 102976,
+  "input_tokens": 97177,
+  "output_tokens": 5799,
+  "total_duration_s": 138.3,
+  "total_tool_calls": 32,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_13"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_9",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "art_8",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763/de",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "730.03",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "Verordnung vom 1. November 2017 über die Förderung der Produktion von Elektrizität aus erneuerbaren Energien (Energieförderungsverordnung, EnFV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "732.11",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2005/68",
+      "heading": "Kernenergieverordnung vom 10. Dezember 2004 (KEV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "Energieverordnung vom 1. November 2017 (EnV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/28",
+      "heading": "Energieverordnung vom 7. Dezember 1998 (EnV)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "art_8",
+      "eli": "https://fedlex.admin.ch/eli/cc/2017/763/20210101/de",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "art_9",
+      "eli": "https://fedlex.admin.ch/eli/cc/2017/763/20210101/de",
+      "heading": "",
+      "in_force": ""
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 8 und Art. 9 der Energieverordnung (EnV) vom 1. November 2017 (SR 730.01) können Wasserkraftanlagen (Art. 8) und Windkraftanlagen (Art. 9) als Anlagen von nationalem Interesse eingestuft werden, sofern sie bestimmte Produktions- und Leistungsschwellen erreichen bzw. bei Windkraftanlagen durch eine gemeinsame Betrachtung als Windpark qualifizieren.\", \"untersatz\": \"Für Wasserkraftanlagen (Art. 8 EnV) ist die nationale Bedeutung an eine mittlere Jahresproduktion von 20 GWh gebunden, wobei neue Anlagen ab 10 GWh (bei 800h Stauinhalt) und bestehende Anlagen ab 5 GWh (bei 400h Stauinhalt) privilegiert werden. Bei Windkraftanlagen (Art. 9 EnV) können kleinere Anlagen als national wichtig eingestuft werden, wenn sie entweder in einem im kantonalen Richtplan festgelegten Windenergiegebiet liegen oder für sie ein gemeinsamer Umweltverträglichkeitsbericht erstellt wird, sofern der so definierte Windpark insgesamt mindestens 20 GWh jährlich produziert.\", \"rechtsfolge\": \"Die Anlage wird als Anlage von nationalem Interesse eingestuft, was für raumplanerische Abwägungen und Bewilligungsverfahren gemäss Energiegesetz (EnG) eine rechtliche Vorzugsstellung begründet.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/763/de\", \"eid\": \"art_8\", \"text\": \"Wasserkraftanlagen von nationalem Interesse\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/763/de\", \"eid\": \"art_9\", \"text\": \"Windkraftanlagen von nationalem Interesse\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 8 Abs. 4 EnV\", \"beschreibung\": \"Pumpspeicherkraftwerke gelten nur ab einer installierten Leistung von 100 MW als von nationalem Interesse; hier sind keine Ausnahmen für kleinere Anlagen vorgesehen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.62
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/763/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.59
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.51
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.33
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.57
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 0.6
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieförderungsverordnung"
+      },
+      "cached": false,
+      "result_chars": 257,
+      "duration_s": 1.33
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/766"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung"
+      },
+      "cached": false,
+      "result_chars": 474,
+      "duration_s": 1.32
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.71
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": true,
+      "result_chars": 751,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 345,
+      "output_tokens": 242,
+      "total_tokens": 587
+    },
+    "norm_finder": {
+      "input_tokens": 3096,
+      "output_tokens": 429,
+      "total_tokens": 3525
+    },
+    "rule_extractor": {
+      "input_tokens": 38511,
+      "output_tokens": 2161,
+      "total_tokens": 40672
+    },
+    "context_agent": {
+      "input_tokens": 17925,
+      "output_tokens": 629,
+      "total_tokens": 18554
+    },
+    "scope_agent": {
+      "input_tokens": 33398,
+      "output_tokens": 1690,
+      "total_tokens": 35088
+    },
+    "synthesizer": {
+      "input_tokens": 2870,
+      "output_tokens": 555,
+      "total_tokens": 3425
+    },
+    "evaluator": {
+      "input_tokens": 1032,
+      "output_tokens": 93,
+      "total_tokens": 1125
+    }
+  }
+}

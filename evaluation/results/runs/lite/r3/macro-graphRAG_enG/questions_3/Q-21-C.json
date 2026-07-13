@@ -1,0 +1,271 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r3",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-21-C",
+  "level": "C",
+  "question": "Soll die Schweiz bis 2050 mehr beim Stromverbrauch oder mehr beim Gesamtenergieverbrauch einsparen?",
+  "timestamp": "2026-04-08T18:39:20.514004+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6667,
+  "precision_art": 0.1667,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_3\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 158251,
+  "input_tokens": 148712,
+  "output_tokens": 9539,
+  "total_duration_s": 174.3,
+  "total_tool_calls": 32,
+  "loops": 2,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_3"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_3",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_4",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_1",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 3 Abs. 1 und Abs. 2 des Energiegesetzes vom 30. September 2016 (EnG) strebt der Bund für den Gesamtenergieverbrauch pro Person und Jahr eine Senkung um 43 Prozent bis zum Jahr 2035 gegenüber dem Stand von 2000 an. Für den Elektrizitätsverbrauch pro Person und Jahr wird eine Senkung um 13 Prozent bis zum Jahr 2035 gegenüber dem Stand von 2000 angestrebt.\", \"untersatz\": \"Die Rechtsfrage zielt auf eine Gewichtung der Einsparziele zwischen Gesamtenergie und Stromverbrauch für das Jahr 2050 ab. Die in Art. 3 EnG normierten Zielsetzungen sind jedoch zeitlich auf das Jahr 2035 begrenzt. Das Gesetz definiert die Ziele für den Gesamtenergieverbrauch und den Stromverbrauch als eigenständige, quantitative Richtwerte. Eine gesetzliche Hierarchisierung, die eine Priorisierung der Einsparung einer Kategorie gegenüber der anderen für das Jahr 2050 vorsieht, existiert nicht. Die Bestimmungen dienen gemäss Art. 1 EnG als Grundlage für die effiziente Energienutzung, jedoch ohne eine wechselseitige Unterordnung der Zielkategorien.\", \"rechtsfolge\": \"Es besteht keine rechtliche Vorgabe, die eine stärkere Einsparung beim Stromverbrauch gegenüber dem Gesamtenergieverbrauch (oder umgekehrt) bis 2050 erzwingt. Die Zielgrössen sind als parallele Richtwerte konzipiert, die das Ziel der sparsamen Energienutzung kollektiv unterstützen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_1\", \"text\": \"Zweck des Gesetzes ist die sparsame und effiziente Energienutzung.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_3\", \"text\": \"Festlegung der Richtwerte für den Gesamtenergie- und Stromverbrauch bis 2035.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 3 EnG\", \"beschreibung\": \"Die Zielsetzungen sind als Richtwerte und nicht als direkt einklagbare Pflichten ausgestaltet.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 3 EnG\", \"beschreibung\": \"Die quantitativen Zielwerte sind zeitlich auf das Jahr 2035 befristet.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.53
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 2.07
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.54
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.53
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.58
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_3"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.18
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_4"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 17.5
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2024/602/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.66
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.12
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 3.31
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.51
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 30015,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 931,
+      "output_tokens": 460,
+      "total_tokens": 1391
+    },
+    "norm_finder": {
+      "input_tokens": 24163,
+      "output_tokens": 1060,
+      "total_tokens": 25223
+    },
+    "rule_extractor": {
+      "input_tokens": 27883,
+      "output_tokens": 2444,
+      "total_tokens": 30327
+    },
+    "context_agent": {
+      "input_tokens": 50317,
+      "output_tokens": 1519,
+      "total_tokens": 51836
+    },
+    "scope_agent": {
+      "input_tokens": 37782,
+      "output_tokens": 2487,
+      "total_tokens": 40269
+    },
+    "synthesizer": {
+      "input_tokens": 5499,
+      "output_tokens": 1173,
+      "total_tokens": 6672
+    },
+    "evaluator": {
+      "input_tokens": 2137,
+      "output_tokens": 396,
+      "total_tokens": 2533
+    }
+  }
+}

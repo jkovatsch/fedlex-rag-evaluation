@@ -1,0 +1,264 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-26-C",
+  "level": "C",
+  "question": "können mieter die bei einem solar zusammenschluss mitmachen wider zurück zum normalen stromanbieter?",
+  "timestamp": "2026-04-09T05:44:37.545823+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.4,
+  "precision_art": 0.2,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_17\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 89333,
+  "input_tokens": 81040,
+  "output_tokens": 8293,
+  "total_duration_s": 170.2,
+  "total_tool_calls": 30,
+  "loops": 2,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 17 Abs. 3 des Energiegesetzes (EnG) vom 30. September 2016 haben Endverbraucher, die an einem Zusammenschluss zum Eigenverbrauch (ZEV) teilnehmen, bei dessen Einführung das Recht, sich für die Grundversorgung durch den regulären Netzbetreiber zu entscheiden. Hat ein Endverbraucher der Teilnahme am ZEV zugestimmt, so kann er dieses Recht auf Rückkehr zur Grundversorgung zu einem späteren Zeitpunkt nur dann geltend machen, wenn die Grundeigentümerschaft ihre Pflichten gegenüber den am ZEV Beteiligten nicht erfüllt.\", \"untersatz\": \"Ein Mieter, der sich bereits für die Teilnahme an einem ZEV entschieden hat, ist an diese Wahl gebunden. Eine Rückkehr zum ursprünglichen Grundversorger ist nach erfolgter Zustimmung nicht mehr frei wählbar, sondern setzt voraus, dass die Grundeigentümerschaft ihre vertraglichen oder gesetzlichen Pflichten innerhalb des ZEV verletzt hat.\", \"rechtsfolge\": \"Die Rückkehr zum regulären Stromanbieter ist für Mieter, die einem ZEV bereits zugestimmt haben, nur bei einer Pflichtverletzung durch die Grundeigentümerschaft zulässig; andernfalls besteht kein Anspruch auf Rückkehr zur Grundversorgung.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_17\", \"text\": \"Art. 17 Energiegesetz (EnG) betreffend den Zusammenschluss zum Eigenverbrauch.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 17 Abs. 3 EnG\", \"beschreibung\": \"Einschränkung des Rückkehrrechts: Nach erfolgter Zustimmung ist eine Rückkehr nur bei Nichterfüllung der Pflichten durch die Grundeigentümerschaft möglich.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.38
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsgesetz StromVG SR 734.7"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.69
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.31
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsgesetz"
+      },
+      "cached": false,
+      "result_chars": 201,
+      "duration_s": 1.45
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.64
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 803,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_17"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 14.93
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/763/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": true,
+      "result_chars": 455,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_17"
+      },
+      "cached": true,
+      "result_chars": 262,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 14.44
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.16
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 1006,
+      "output_tokens": 490,
+      "total_tokens": 1496
+    },
+    "norm_finder": {
+      "input_tokens": 10088,
+      "output_tokens": 1121,
+      "total_tokens": 11209
+    },
+    "rule_extractor": {
+      "input_tokens": 23451,
+      "output_tokens": 2056,
+      "total_tokens": 25507
+    },
+    "context_agent": {
+      "input_tokens": 22969,
+      "output_tokens": 1401,
+      "total_tokens": 24370
+    },
+    "scope_agent": {
+      "input_tokens": 16645,
+      "output_tokens": 1684,
+      "total_tokens": 18329
+    },
+    "synthesizer": {
+      "input_tokens": 4863,
+      "output_tokens": 1060,
+      "total_tokens": 5923
+    },
+    "evaluator": {
+      "input_tokens": 2018,
+      "output_tokens": 481,
+      "total_tokens": 2499
+    }
+  }
+}

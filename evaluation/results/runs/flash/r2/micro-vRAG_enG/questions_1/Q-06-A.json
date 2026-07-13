@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r2",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-06-A",
+  "level": "A",
+  "question": "Welche Mindestleistung müssen neue Windenergieanlagen haben, um einen Investitionsbeitrag beanspruchen zu können (Art. 27a Abs. 1)?",
+  "timestamp": "2026-04-08T07:52:08.408933+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_27_a\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 12075,
+  "input_tokens": 11840,
+  "output_tokens": 44,
+  "total_duration_s": 2.574,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_27_a"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_27_a",
+      "distance": 0.121
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_26",
+      "distance": 0.1941
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5",
+      "distance": 0.2092
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_27",
+      "distance": 0.2152
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_24",
+      "distance": 0.2222
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_27_b",
+      "distance": 0.2343
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_25",
+      "distance": 0.2345
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_a",
+      "distance": 0.2689
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.2721
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "distance": 0.2721
+    }
+  ],
+  "answer": "Gemäss Art. 27a Abs. 1 EnG müssen neue Windenergieanlagen eine Leistung von **mindestens 2 MW** aufweisen, um einen Investitionsbeitrag in Anspruch nehmen zu können.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

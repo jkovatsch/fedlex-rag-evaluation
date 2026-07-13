@@ -1,0 +1,493 @@
+// ansV Fedlex – Realisierungsplan
+// ================================
+// Abhängigkeitsgraph: Was existiert → Was wird gebaut → In welcher Reihenfolge
+// Rendering: dot -Tpng doc/realization_plan.dot -o doc/realization_plan.png -Gdpi=150
+
+digraph realization_plan {
+
+    // ─── GLOBAL ───
+    rankdir=TB
+    fontname="Helvetica"
+    fontsize=12
+    compound=true
+    newrank=true
+    nodesep=0.6
+    ranksep=1.0
+
+    node [fontname="Helvetica", fontsize=10, style="filled,rounded", shape=box]
+    edge [fontname="Helvetica", fontsize=9]
+
+    // ═══════════════════════════════════════════
+    // PHASE 0: FUNDAMENT (existiert bereits ✅)
+    // ═══════════════════════════════════════════
+
+    subgraph cluster_phase0 {
+        label="Phase 0 – Fundament  ✅ ERLEDIGT"
+        style="filled,rounded"
+        fillcolor="#E8F5E9"
+        color="#2E7D32"
+        fontcolor="#2E7D32"
+        fontsize=13
+        penwidth=2
+
+        p0_jolux [
+            label="✅ JOLux Tools (12)\njolux_tools.py\n─────────────────\n• SPARQL-Adapter\n• 12 Funktionen produktionsreif\n• 42 Validierungstests grün"
+            fillcolor="#C8E6C9"
+            color="#2E7D32"
+        ]
+
+        p0_akn [
+            label="✅ AKN Tools (5)\nakn_tools.py\n─────────────────\n• XML-Parser mit Hollowing\n• 5 Funktionen produktionsreif\n• 24 Validierungstests grün"
+            fillcolor="#C8E6C9"
+            color="#2E7D32"
+        ]
+
+        p0_api [
+            label="✅ FastAPI Backend\nmain.py\n─────────────────\n• 17 REST-Endpunkte\n• CORS konfiguriert\n• Stateless Architektur"
+            fillcolor="#C8E6C9"
+            color="#2E7D32"
+        ]
+
+        p0_frontend [
+            label="✅ React Frontend\nApp.jsx\n─────────────────\n• Suche + 3 Tabs\n• Terminal-Sidebar\n• DOMPurify"
+            fillcolor="#C8E6C9"
+            color="#2E7D32"
+        ]
+
+        p0_test_agents [
+            label="✅ Test-Agenten\ntest_jolux_agent.py\ntest_akn_agent.py\n─────────────────\n• Interactions API verifiziert\n• Function Calling funktioniert\n• Tool-Schemas validiert"
+            fillcolor="#C8E6C9"
+            color="#2E7D32"
+        ]
+
+        p0_architecture [
+            label="✅ Architektur v3\nagent_architecture.dot\n─────────────────\n• Juristischer Syllogismus\n• Interactions API Mapping\n• Alle Schnittstellen definiert"
+            fillcolor="#C8E6C9"
+            color="#2E7D32"
+        ]
+    }
+
+    // ═══════════════════════════════════════════
+    // PHASE 1: AGENT-INFRASTRUKTUR
+    // ═══════════════════════════════════════════
+
+    subgraph cluster_phase1 {
+        label="Phase 1 – Agent-Infrastruktur"
+        style="filled,rounded"
+        fillcolor="#E3F2FD"
+        color="#1565C0"
+        fontcolor="#1565C0"
+        fontsize=13
+        penwidth=2
+
+        p1_middleware [
+            label="🔧 AKN Middleware\nsrc/backend/akn_middleware.py\n─────────────────\n• XML → strukturiertes Markdown\n• Token-Budget-Logik\n• eId-Metadaten beibehalten\n• Wrap bestehende AKN Tools\n─────────────────\nAbhängig von: akn_tools.py"
+            fillcolor="#BBDEFB"
+            color="#1565C0"
+        ]
+
+        p1_schemas [
+            label="📋 JSON Schemas\nsrc/agents/schemas/\n─────────────────\n• planner_output.json\n• synthesizer_output.json\n• evaluator_output.json\n─────────────────\nFür: response_format\n  in interactions.create()"
+            fillcolor="#BBDEFB"
+            color="#1565C0"
+        ]
+
+        p1_instructions [
+            label="📝 System Instructions\nsrc/agents/instructions/\n─────────────────\n• norm_finder.md\n• rule_extractor.md\n• context_agent.md\n• scope_agent.md\n• synthesizer.md\n• evaluator.md\n─────────────────\nJeweils: Rolle, Aufgabe,\nOutput-Format, Grenzen"
+            fillcolor="#BBDEFB"
+            color="#1565C0"
+        ]
+
+        p1_tool_defs [
+            label="🔌 Tool Declarations\nsrc/agents/tool_definitions.py\n─────────────────\n• JOLux × 12 FunctionDeclaration\n• AKN × 5 FunctionDeclaration\n• Extended Bridge (5 JOLux):\n  search_law, get_law_metadata,\n  get_citations, get_subdivisions,\n  get_article_history\n─────────────────\nRefactored aus test_*_agent.py\n(DRY: Einmal definieren)"
+            fillcolor="#BBDEFB"
+            color="#1565C0"
+        ]
+    }
+
+    // ═══════════════════════════════════════════
+    // PHASE 2: EINZELNE AGENTEN
+    // ═══════════════════════════════════════════
+
+    subgraph cluster_phase2 {
+        label="Phase 2 – Agenten (einzeln testbar)"
+        style="filled,rounded"
+        fillcolor="#FFF3E0"
+        color="#E65100"
+        fontcolor="#E65100"
+        fontsize=13
+        penwidth=2
+
+        p2_norm_finder [
+            label="📊 Norm-Finder Agent\nsrc/agents/norm_finder.py\n─────────────────\n• interactions.create()\n• tools: JOLux × 12\n• thinking_level: low\n• Multi-Turn Tool Loop\n• Input: Suchbegriffe\n• Output: ELI-Liste + XML-URLs\n─────────────────\nTest: Stand-alone aufrufbar\nmit fester Frage"
+            fillcolor="#FFE0B2"
+            color="#E65100"
+        ]
+
+        p2_rule_extractor [
+            label="📄 Rule Extractor Agent\nsrc/agents/rule_extractor.py\n─────────────────\n• interactions.create()\n• tools: AKN × 5 + Bridge × 5\n• thinking_level: high\n• prev_id: Norm-Finder\n• Ref-Following: Querverweis\n  → search_law → metadata\n  → get_article_text (autonom)\n• Output: Tatbestand + Rechtsfolge\n─────────────────\nTest: Mit Mock-ELIs oder\nechtem Norm-Finder Output"
+            fillcolor="#FFE0B2"
+            color="#E65100"
+        ]
+
+        p2_context_agent [
+            label="📊 Context Agent\nsrc/agents/context_agent.py\n─────────────────\n• interactions.create()\n• tools: JOLux × 12\n• thinking_level: medium\n• prev_id: Rule Extractor\n• Input: ELIs\n• Output: Historie + Zitationen\n─────────────────\nTest: Stand-alone mit\nbekannten ELIs"
+            fillcolor="#FFE0B2"
+            color="#E65100"
+        ]
+
+        p2_scope_agent [
+            label="⚖️ Scope Agent\nsrc/agents/scope_agent.py\n─────────────────\n• interactions.create()\n• tools: AKN × 5 + Bridge × 5\n• thinking_level: high\n• prev_id: Context Agent\n• Ref-Following: Verweis auf\n  Verordnung → search_law\n  → get_article_text (autonom)\n• Output: Schranken + Geltung\n─────────────────\nTest: Stand-alone mit\nbekannten Artikeln"
+            fillcolor="#FFE0B2"
+            color="#E65100"
+        ]
+
+        p2_synthesizer [
+            label="🔗 Synthesizer Agent\nsrc/agents/synthesizer.py\n─────────────────\n• interactions.create()\n• Kein Tool-Zugriff\n• thinking_level: high\n• response_format: JSON\n• prev_id: Scope Agent\n• Input: Gesamte Kette\n• Output: Syllogismus-JSON\n─────────────────\nTest: Mit festem\nKontext-Block"
+            fillcolor="#FFE0B2"
+            color="#E65100"
+        ]
+
+        p2_evaluator [
+            label="✅ Evaluator Agent\nsrc/agents/evaluator.py\n─────────────────\n• interactions.create()\n• Kein Tool-Zugriff\n• thinking_level: high\n• response_format: JSON\n• prev_id: Synthesizer\n• Input: Syllogismus\n• Output: passed/critique\n─────────────────\nTest: Mit gutem und\nschlechtem Syllogismus"
+            fillcolor="#FFE0B2"
+            color="#E65100"
+        ]
+    }
+
+    // ═══════════════════════════════════════════
+    // PHASE 3: ORCHESTRIERUNG
+    // ═══════════════════════════════════════════
+
+    subgraph cluster_phase3 {
+        label="Phase 3 – Orchestrator + Pipeline"
+        style="filled,rounded"
+        fillcolor="#F3E5F5"
+        color="#6A1B9A"
+        fontcolor="#6A1B9A"
+        fontsize=13
+        penwidth=2
+
+        p3_orchestrator [
+            label="🎯 Orchestrator\nsrc/agents/orchestrator.py\n─────────────────\n• Python-Steuerlogik\n• interaction.id-Kette verwalten\n• tools + system_instruction\n  pro Agent-Schritt neu setzen\n• Critique-Loop (max 3×)\n• store=true für Observability\n─────────────────\nVerkettet: Planner →\nA → B → C → D →\nSynthesizer → Evaluator"
+            fillcolor="#E1BEE7"
+            color="#6A1B9A"
+        ]
+
+        p3_planner [
+            label="🧠 Query Planner\nsrc/agents/planner.py\n─────────────────\n• interactions.create()\n• thinking_level: high\n• response_format: JSON\n• Input: Frage + ggf. Critique\n• Output: Recherche-Strategie\n─────────────────\nSeparat testbar, aber\nvom Orchestrator aufgerufen"
+            fillcolor="#E1BEE7"
+            color="#6A1B9A"
+        ]
+
+        p3_pipeline [
+            label="🔄 Pipeline Runner\nsrc/agents/pipeline.py\n─────────────────\n• run_pipeline(frage: str)\n• Steuert: Planner → Agenten\n  → Synthesizer → Evaluator\n• Critique-Loop mit\n  Handlungsanweisung\n• Gibt finalen Syllogismus zurück\n─────────────────\nCLI-fähig: python -m\nagents.pipeline «Frage»"
+            fillcolor="#E1BEE7"
+            color="#6A1B9A"
+        ]
+    }
+
+    // ═══════════════════════════════════════════
+    // PHASE 4: INTEGRATION
+    // ═══════════════════════════════════════════
+
+    subgraph cluster_phase4 {
+        label="Phase 4 – Integration & API"
+        style="filled,rounded"
+        fillcolor="#FBE9E7"
+        color="#BF360C"
+        fontcolor="#BF360C"
+        fontsize=13
+        penwidth=2
+
+        p4_endpoint [
+            label="🌐 FastAPI Endpunkt\nPOST /api/legal-question\n─────────────────\n• Nimmt Rechtsfrage entgegen\n• Ruft Pipeline auf\n• Gibt Syllogismus-JSON zurück\n• Streaming (optional, SSE)"
+            fillcolor="#FFCCBC"
+            color="#BF360C"
+        ]
+
+        p4_frontend [
+            label="💻 Frontend Tab\n«Rechtsauskunft»\n─────────────────\n• Freitext-Eingabe\n• Ladeanimation\n• Syllogismus-Darstellung:\n  Obersatz, Untersatz,\n  Rechtsfolge, Schranken\n• Quellen-Links (ELI + eId)"
+            fillcolor="#FFCCBC"
+            color="#BF360C"
+        ]
+
+        p4_e2e [
+            label="🧪 E2E-Test\nvalidate_pipeline.py\n─────────────────\n• 5 Referenz-Rechtsfragen\n• Ground Truth Syllogismen\n• Prüft: Tatbestandsmerkmale,\n  korrekte Normen, Geltung\n• Automatisiert (kein LLM-Judge)"
+            fillcolor="#FFCCBC"
+            color="#BF360C"
+        ]
+    }
+
+    // ═══════════════════════════════════════════
+    // MEILENSTEINE (Diamonds)
+    // ═══════════════════════════════════════════
+
+    m0 [
+        label="M0\nFundament\nsteht"
+        shape=diamond
+        fillcolor="#A5D6A7"
+        color="#2E7D32"
+        penwidth=2
+        fontsize=9
+    ]
+
+    m1 [
+        label="M1\nInfrastruktur\nbereit"
+        shape=diamond
+        fillcolor="#90CAF9"
+        color="#1565C0"
+        penwidth=2
+        fontsize=9
+    ]
+
+    m2 [
+        label="M2\nAlle Agenten\neinzeln testbar"
+        shape=diamond
+        fillcolor="#FFCC80"
+        color="#E65100"
+        penwidth=2
+        fontsize=9
+    ]
+
+    m3 [
+        label="M3\nPipeline\nfunktioniert E2E"
+        shape=diamond
+        fillcolor="#CE93D8"
+        color="#6A1B9A"
+        penwidth=2
+        fontsize=9
+    ]
+
+    m4 [
+        label="M4\nProduktions-\nreif"
+        shape=diamond
+        fillcolor="#EF9A9A"
+        color="#BF360C"
+        penwidth=2
+        fontsize=9
+    ]
+
+    // ═══════════════════════════════════════════
+    // EDGES – Abhängigkeiten (vertikal)
+    // ═══════════════════════════════════════════
+
+    // Phase 0 → Milestone 0
+    p0_jolux -> m0 [style=invis]
+    p0_akn -> m0 [style=invis]
+    p0_test_agents -> m0 [style=invis]
+
+    // Phase 0 → Phase 1 Abhängigkeiten
+    p0_akn -> p1_middleware [
+        label="Basis"
+        color="#2E7D32"
+        penwidth=1.5
+    ]
+    p0_test_agents -> p1_tool_defs [
+        label="Refactor\nTool-Schemas"
+        color="#2E7D32"
+        penwidth=1.5
+    ]
+    p0_architecture -> p1_schemas [
+        label="JSON-Schemas\naus Architektur"
+        color="#2E7D32"
+        penwidth=1.5
+    ]
+    p0_architecture -> p1_instructions [
+        label="Rollen\naus Architektur"
+        color="#2E7D32"
+        penwidth=1.5
+    ]
+
+    // M0 → Phase 1
+    m0 -> p1_middleware [style=invis]
+
+    // Phase 1 → Milestone 1
+    p1_middleware -> m1 [style=invis]
+    p1_schemas -> m1 [style=invis]
+    p1_instructions -> m1 [style=invis]
+    p1_tool_defs -> m1 [style=invis]
+
+    // Phase 1 → Phase 2 Abhängigkeiten
+    p1_tool_defs -> p2_norm_finder [
+        label="Tool\nDeclarations"
+        color="#1565C0"
+        penwidth=1.5
+    ]
+    p1_tool_defs -> p2_rule_extractor [
+        label="Tool\nDeclarations"
+        color="#1565C0"
+        penwidth=1.5
+    ]
+    p1_tool_defs -> p2_context_agent [
+        label="Tool\nDeclarations"
+        color="#1565C0"
+        penwidth=1.5
+    ]
+    p1_tool_defs -> p2_scope_agent [
+        label="Tool\nDeclarations"
+        color="#1565C0"
+        penwidth=1.5
+    ]
+
+    p1_instructions -> p2_norm_finder [
+        label="System\nInstruction"
+        color="#1565C0"
+        style=dashed
+    ]
+    p1_instructions -> p2_rule_extractor [style=invis]
+    p1_instructions -> p2_context_agent [style=invis]
+    p1_instructions -> p2_scope_agent [style=invis]
+
+    p1_schemas -> p2_synthesizer [
+        label="JSON\nSchema"
+        color="#1565C0"
+        penwidth=1.5
+    ]
+    p1_schemas -> p2_evaluator [
+        label="JSON\nSchema"
+        color="#1565C0"
+        penwidth=1.5
+    ]
+
+    p1_middleware -> p2_rule_extractor [
+        label="Markdown\nstatt XML"
+        color="#F57F17"
+        penwidth=1.5
+    ]
+    p1_middleware -> p2_scope_agent [
+        label="Markdown\nstatt XML"
+        color="#F57F17"
+        penwidth=1.5
+    ]
+
+    // Phase 2 interne Reihenfolge (empfohlen, nicht zwingend)
+    p2_norm_finder -> p2_rule_extractor [
+        label="erst JOLux,\ndann AKN"
+        style=dashed
+        color="#E65100"
+    ]
+    p2_rule_extractor -> p2_context_agent [style=invis]
+    p2_context_agent -> p2_scope_agent [style=invis]
+
+    p2_scope_agent -> p2_synthesizer [
+        label="Integration\nnach Agenten"
+        style=dashed
+        color="#E65100"
+    ]
+    p2_synthesizer -> p2_evaluator [
+        label="Synthese\nvor Bewertung"
+        style=dashed
+        color="#E65100"
+    ]
+
+    // Phase 2 → Milestone 2
+    p2_evaluator -> m2 [style=invis]
+
+    // Phase 2 → Phase 3 Abhängigkeiten
+    p2_norm_finder -> p3_orchestrator [
+        label="Agent\nModule"
+        color="#E65100"
+        penwidth=1.5
+    ]
+    p2_evaluator -> p3_orchestrator [
+        label="Agent\nModule"
+        color="#E65100"
+        penwidth=1.5
+    ]
+    p1_schemas -> p3_planner [
+        label="JSON\nSchema"
+        color="#1565C0"
+        penwidth=1.5
+    ]
+    p1_instructions -> p3_planner [
+        style=dashed
+        color="#1565C0"
+    ]
+    p3_planner -> p3_orchestrator [
+        label="Planner\nvor Pipeline"
+        color="#6A1B9A"
+        penwidth=1.5
+    ]
+    p3_orchestrator -> p3_pipeline [
+        label="Core\nLogik"
+        color="#6A1B9A"
+        penwidth=1.5
+    ]
+
+    // Phase 3 → Milestone 3
+    p3_pipeline -> m3 [style=invis]
+
+    // Phase 3 → Phase 4 Abhängigkeiten
+    p3_pipeline -> p4_endpoint [
+        label="Pipeline\nanbinden"
+        color="#6A1B9A"
+        penwidth=1.5
+    ]
+    p4_endpoint -> p4_frontend [
+        label="API\nRoute"
+        color="#BF360C"
+        penwidth=1.5
+    ]
+    p3_pipeline -> p4_e2e [
+        label="Pipeline\ntesten"
+        color="#6A1B9A"
+        penwidth=1.5
+    ]
+
+    // Phase 4 → Milestone 4
+    p4_frontend -> m4 [style=invis]
+    p4_e2e -> m4 [style=invis]
+
+    // ═══════════════════════════════════════════
+    // RANK CONSTRAINTS (Phasen-Zuordnung)
+    // ═══════════════════════════════════════════
+
+    { rank=same; p0_jolux; p0_akn; p0_api; p0_frontend; p0_test_agents; p0_architecture }
+    { rank=same; m0 }
+    { rank=same; p1_middleware; p1_schemas; p1_instructions; p1_tool_defs }
+    { rank=same; m1 }
+    { rank=same; p2_norm_finder; p2_rule_extractor; p2_context_agent; p2_scope_agent }
+    { rank=same; p2_synthesizer; p2_evaluator }
+    { rank=same; m2 }
+    { rank=same; p3_planner; p3_orchestrator; p3_pipeline }
+    { rank=same; m3 }
+    { rank=same; p4_endpoint; p4_frontend; p4_e2e }
+    { rank=same; m4 }
+
+    // ═══════════════════════════════════════════
+    // LEGENDE
+    // ═══════════════════════════════════════════
+
+    subgraph cluster_legend {
+        label="Legende"
+        style="rounded"
+        color="#BDBDBD"
+        fontsize=11
+        rank=sink
+
+        node [shape=plaintext, fillcolor=white, fontsize=10]
+
+        legend [label=<
+            <TABLE BORDER="0" CELLBORDER="0" CELLSPACING="4">
+            <TR><TD COLSPAN="2" ALIGN="LEFT"><B>Realisierungsplan ansV Fedlex</B></TD></TR>
+            <TR><TD COLSPAN="2" ALIGN="LEFT"> </TD></TR>
+            <TR><TD ALIGN="LEFT"><FONT COLOR="#2E7D32"><B>■ Phase 0</B></FONT></TD><TD ALIGN="LEFT">Fundament (existiert, 66 Tests grün)</TD></TR>
+            <TR><TD ALIGN="LEFT"><FONT COLOR="#1565C0"><B>■ Phase 1</B></FONT></TD><TD ALIGN="LEFT">Agent-Infrastruktur (Middleware, Schemas, Instructions, Tool Defs)</TD></TR>
+            <TR><TD ALIGN="LEFT"><FONT COLOR="#E65100"><B>■ Phase 2</B></FONT></TD><TD ALIGN="LEFT">6 Agenten einzeln implementieren und testen</TD></TR>
+            <TR><TD ALIGN="LEFT"><FONT COLOR="#6A1B9A"><B>■ Phase 3</B></FONT></TD><TD ALIGN="LEFT">Orchestrator + Pipeline (prev_id-Kette, Critique-Loop)</TD></TR>
+            <TR><TD ALIGN="LEFT"><FONT COLOR="#BF360C"><B>■ Phase 4</B></FONT></TD><TD ALIGN="LEFT">Integration (API-Endpunkt, Frontend, E2E-Tests)</TD></TR>
+            <TR><TD COLSPAN="2" ALIGN="LEFT"> </TD></TR>
+            <TR><TD ALIGN="LEFT"><B>◆</B></TD><TD ALIGN="LEFT">Meilenstein (M0–M4)</TD></TR>
+            <TR><TD ALIGN="LEFT"><B>━━━</B></TD><TD ALIGN="LEFT">Harte Abhängigkeit (blockiert)</TD></TR>
+            <TR><TD ALIGN="LEFT"><B>- - -</B></TD><TD ALIGN="LEFT">Empfohlene Reihenfolge (nicht blockierend)</TD></TR>
+            <TR><TD COLSPAN="2" ALIGN="LEFT"> </TD></TR>
+            <TR><TD COLSPAN="2" ALIGN="LEFT"><B>Dateien pro Phase:</B></TD></TR>
+            <TR><TD ALIGN="LEFT"><B>P1</B></TD><TD ALIGN="LEFT">akn_middleware.py, schemas/, instructions/, tool_definitions.py</TD></TR>
+            <TR><TD ALIGN="LEFT"><B>P2</B></TD><TD ALIGN="LEFT">norm_finder.py, rule_extractor.py, context_agent.py, scope_agent.py, synthesizer.py, evaluator.py</TD></TR>
+            <TR><TD ALIGN="LEFT"><B>P3</B></TD><TD ALIGN="LEFT">planner.py, orchestrator.py, pipeline.py</TD></TR>
+            <TR><TD ALIGN="LEFT"><B>P4</B></TD><TD ALIGN="LEFT">main.py (Endpunkt), App.jsx (Tab), validate_pipeline.py</TD></TR>
+            </TABLE>
+        >]
+    }
+}

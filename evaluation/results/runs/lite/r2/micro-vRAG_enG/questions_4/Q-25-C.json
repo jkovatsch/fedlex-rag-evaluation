@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r2",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-25-C",
+  "level": "C",
+  "question": "was ist der unterschid zwischen strom abnahme pflicht und einspeise vergütung?",
+  "timestamp": "2026-04-08T13:27:54.707176+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 18563,
+  "input_tokens": 17701,
+  "output_tokens": 862,
+  "total_duration_s": 5.978,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.2559
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "distance": 0.258
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.27
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.2834
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.2934
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "distance": 0.2957
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.3025
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_1",
+      "distance": 0.3044
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_b",
+      "distance": 0.3071
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.3093
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) lassen sich die Unterschiede zwischen der Abnahme- und Vergütungspflicht und dem Einspeisevergütungssystem wie folgt zusammenfassen:\n\n### 1. Abnahme- und Vergütungspflicht (Art. 15 EnG)\nDies ist eine grundlegende Pflicht für Netzbetreiber, Elektrizität aus erneuerbaren Energien in ihrem Netzgebiet abzunehmen und zu vergüten, sofern der Produzent nicht am Einspeisevergütungssystem teilnimmt.\n\n*   **Zielgruppe:** Anlagen mit einer Leistung von höchstens 3 MW oder einer jährlichen Produktion von höchstens 5000 MWh (abzüglich Eigenverbrauch).\n*   **Vergütungshöhe:** Wenn keine Einigung erzielt wird, erfolgt die Vergütung zu einem schweizweit harmonisierten Preis. Bei Elektrizität aus erneuerbaren Energien richtet sich dieser nach dem vierteljährlich gemittelten Marktpreis zum Zeitpunkt der Einspeisung (Art. 15 Abs. 1bis).\n*   **Ausschluss:** Diese Pflicht ist nicht anwendbar, solange der Produzent am Einspeisevergütungssystem (Art. 19) teilnimmt oder Betriebskostenbeiträge (Art. 33a) erhält (Art. 15 Abs. 4).\n\n### 2. Einspeisevergütungssystem (Art. 19 ff. EnG)\nDies ist ein spezifisches Förderinstrument des Bundes für bestimmte Neuanlagen zur Erzeugung von Elektrizität aus erneuerbaren Energien (Wasserkraft, Sonne, Wind, Geothermie, Biomasse).\n\n*   **Zielgruppe:** Betreiber von Neuanlagen (in Betrieb genommen nach dem 1. Januar 2013), die bestimmte Kriterien erfüllen. Es gibt spezifische Ausschlusskriterien (z. B. Photovoltaikanlagen unter 30 kW, Art. 19 Abs. 4).\n*   **Vergütungsmechanismus:** Die Vergütung erfolgt primär über das Modell der **Direktvermarktung** (Art. 21). Der Betreiber verkauft die Elektrizität am Markt und erhält zusätzlich eine **Einspeiseprämie**. Diese Prämie ergibt sich aus der Differenz zwischen einem festgelegten Vergütungssatz (orientiert an den Gestehungskosten von Referenzanlagen, Art. 22) und dem Referenz-Marktpreis (Art. 21 Abs. 4).\n*   **Finanzierung:** Das System wird durch den Netzzuschlag finanziert, der auf dem Netznutzungsentgelt erhoben wird (Art. 35 Abs. 2).\n*   **Begrenzung:** Die Teilnahme ist nur möglich, soweit die Mittel im Netzzuschlagsfonds reichen (Art. 19 Abs. 2).\n\n### Zusammenfassender Vergleich\n| Merkmal | Abnahme- und Vergütungspflicht (Art. 15) | Einspeisevergütungssystem (Art. 19 ff.) |\n| :--- | :--- | :--- |\n| **Charakter** | Gesetzliche Grundpflicht des Netzbetreibers | Förderinstrument des Bundes |\n| **Preisbildung** | Marktpreis (vierteljährlich gemittelt) | Vergütungssatz (Gestehungskosten) + Prämie |\n| **Voraussetzung** | Anlagen bis 3 MW / 5000 MWh | Erfüllung spezifischer Kriterien (Neuanlagen) |\n| **Finanzierung** | Netzbetreiber (verrechenbar an Endverbraucher) | Netzzuschlagsfonds |\n\n**Wichtiger Hinweis:** Wenn ein Produzent am Einspeisevergütungssystem teilnimmt, greift die allgemeine Abnahme- und Vergütungspflicht nach Art. 15 für diese Anlage nicht (Art. 15 Abs. 4).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

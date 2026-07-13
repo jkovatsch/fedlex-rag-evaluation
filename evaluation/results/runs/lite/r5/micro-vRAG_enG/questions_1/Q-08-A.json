@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r5",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-08-A",
+  "level": "A",
+  "question": "Wie hoch ist die maximale Busse für vorsätzliche Übertretungen (z.B. falsche Angaben im Rahmen des Einspeisevergütungssystems) gemäß Art. 70 Abs. 1?",
+  "timestamp": "2026-04-08T13:40:35.102456+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_70\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 19684,
+  "input_tokens": 19601,
+  "output_tokens": 83,
+  "total_duration_s": 2.321,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_70"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_70",
+      "distance": 0.1415
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_13",
+      "distance": 0.1709
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_71",
+      "distance": 0.2985
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_25_a",
+      "distance": 0.339
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_14",
+      "distance": 0.342
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.3436
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.3444
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_12",
+      "distance": 0.3496
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_1",
+      "distance": 0.3498
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.352
+    }
+  ],
+  "answer": "Gemäss Art. 70 Abs. 1 des Energiegesetzes (EnG) beträgt die maximale Busse für vorsätzliche Übertretungen (einschliesslich unrichtiger oder unvollständiger Angaben im Rahmen des Einspeisevergütungssystems gemäss Art. 70 Abs. 1 Bst. b) 100 000 Franken.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

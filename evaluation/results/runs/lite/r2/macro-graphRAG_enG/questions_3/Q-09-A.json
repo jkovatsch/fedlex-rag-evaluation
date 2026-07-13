@@ -1,0 +1,340 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r2",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-09-A",
+  "level": "A",
+  "question": "Welche Stromkonsumenten bekommen die bezahlten Netzgebühren vollständig zurück?",
+  "timestamp": "2026-04-08T13:30:14.091487+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 1,
+  "recall": 0.0,
+  "precision_law": 0.0,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 120905,
+  "input_tokens": 110529,
+  "output_tokens": 10376,
+  "total_duration_s": 218.9,
+  "total_tool_calls": 55,
+  "loops": 2,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_39"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "734.7",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_14",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_9",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Nach dem Stromversorgungsgesetz (StromVG, SR 734.7) sind die Netzbetreiber berechtigt, für die Nutzung ihrer Elektrizitätsnetze ein angemessenes Netznutzungsentgelt zu erheben, das auf den anrechenbaren Kosten basiert (Art. 14 Abs. 1 StromVG). Das Gesetz sieht keine Bestimmung für eine vollständige Rückerstattung der bezahlten Netzgebühren an Endverbraucher vor.\", \"untersatz\": \"Die Prüfung der gesetzlichen Bestimmungen ergibt, dass Stromkonsumenten (Endverbraucher) keinen gesetzlichen Anspruch auf eine Rückerstattung ihrer bereits bezahlten Netzgebühren haben. Art. 9 Abs. 5 StromVG sieht zwar Rückerstattungen vor, diese beziehen sich jedoch ausschliesslich auf finanzielle Abwicklungen zwischen der nationalen Netzgesellschaft und den Kosten für Massnahmen zur Versorgungssicherheit, nicht auf die Entgelte der Endnutzer. Zudem folgt die Tarifgestaltung dem Verursacherprinzip zur Deckung der Betriebskosten gemäss Art. 14 StromVG.\", \"rechtsfolge\": \"Es besteht kein gesetzlicher Anspruch für Stromkonsumenten auf eine vollständige Rückerstattung der von ihnen bezahlten Netzgebühren.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2007/418\", \"eid\": \"art_14\", \"text\": \"Regelung des Netznutzungsentgelts basierend auf anrechenbaren Kosten.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2007/418\", \"eid\": \"art_9\", \"text\": \"Rückerstattungsbestimmungen für Massnahmen zur Versorgungssicherheit zwischen Netzgesellschaft und Systemteilnehmern.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 14 Abs. 5 StromVG\", \"beschreibung\": \"Vorbehalt bestehender Wasserrechtskonzessionen, die Leistungen vereinbaren, welche nicht von den allgemeinen Netznutzungstarifen berührt werden.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 14 Abs. 4 StromVG\", \"beschreibung\": \"Kantonaler Ausgleich zur Angleichung unverhältnismässiger Unterschiede bei den Netznutzungstarifen, jedoch keine Rückerstattung an Konsumenten.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.52
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2008/226/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.51
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.78
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2008/226/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.59
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsgesetz"
+      },
+      "cached": false,
+      "result_chars": 201,
+      "duration_s": 1.62
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 803,
+      "duration_s": 1.17
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2008/226"
+      },
+      "cached": false,
+      "result_chars": 761,
+      "duration_s": 0.72
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.4
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2008/226/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.18
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 15.82
+    },
+    {
+      "tool": "explore_triples",
+      "arguments": {
+        "uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": false,
+      "result_chars": 898,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_oc_details",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.64
+    },
+    {
+      "tool": "get_oc_details",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2008/226/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.57
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsgesetz"
+      },
+      "cached": true,
+      "result_chars": 201,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.26
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.88
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://www.fedlex.admin.ch/eli/cc/2007/418/de/art_14"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.34
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": false,
+      "result_chars": 389,
+      "duration_s": 1.82
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsgesetz"
+      },
+      "cached": true,
+      "result_chars": 201,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": true,
+      "result_chars": 803,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": true,
+      "result_chars": 803,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/art_9"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.2
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 14.93
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 823,
+      "output_tokens": 502,
+      "total_tokens": 1325
+    },
+    "norm_finder": {
+      "input_tokens": 14013,
+      "output_tokens": 1210,
+      "total_tokens": 15223
+    },
+    "rule_extractor": {
+      "input_tokens": 38984,
+      "output_tokens": 3179,
+      "total_tokens": 42163
+    },
+    "context_agent": {
+      "input_tokens": 26365,
+      "output_tokens": 1629,
+      "total_tokens": 27994
+    },
+    "scope_agent": {
+      "input_tokens": 23948,
+      "output_tokens": 2514,
+      "total_tokens": 26462
+    },
+    "synthesizer": {
+      "input_tokens": 4510,
+      "output_tokens": 1038,
+      "total_tokens": 5548
+    },
+    "evaluator": {
+      "input_tokens": 1886,
+      "output_tokens": 304,
+      "total_tokens": 2190
+    }
+  }
+}

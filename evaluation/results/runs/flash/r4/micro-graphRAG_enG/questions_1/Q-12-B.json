@@ -1,0 +1,56 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-12-B",
+  "level": "B",
+  "question": "Welche beiden Bedingungen müssen erfüllt sein, damit der Bundesrat einer Anlage zur Nutzung erneuerbarer Energien trotz Nichterreichens der erforderlichen Grösse ein nationales Interesse zuerkennen kann (Art. 13 Abs. 1)?",
+  "timestamp": "2026-04-08T10:01:49.224267+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_13\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 4917,
+  "input_tokens": 4762,
+  "output_tokens": 155,
+  "total_duration_s": 5.287,
+  "total_tool_calls": 2,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_13"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_13"
+    }
+  ],
+  "answer": "Artikel: Art. 13\neId: art_13\nBegründung: Gemäss Art. 13 Abs. 1 EnG kann der Bundesrat einer Anlage trotz Nichterreichens der erforderlichen Grösse ein nationales Interesse zuerkennen, wenn (a) die Anlage einen zentralen Beitrag zur Erreichung der Ausbauziele leistet und (b) der Standortkanton einen entsprechenden Antrag stellt. Zudem gilt dies nur, solange die Ausbauziele noch nicht erreicht sind.",
+  "tool_log": [
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_13",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_13",
+      "articles": [
+        "art_13"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,55 @@
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP2
+  System:     macro-graphRAG
+  Modell:     gemini-3-flash-preview (flash)
+  Datensatz:  enG (30 Fragen)
+  Run-ID:     macro-graphRAG_enG_flash_r3
+════════════════════════════════════════════════════════════
+
+  [1/30] Q-01-A: Warum gibt es eigentlich ein Energiegesetz in der Schweiz?... ./macro-graphRAG-fedlex/src/agents/planner.py:76: UserWarning: Interactions usage is experimental and may change in future versions.
+  interaction = client.interactions.create(
+✅ 156.6s 103,166tok  recall=1.00 (1/1 Normen)
+  [2/30] Q-02-A: Wer hilft den Kantonen dabei, geeignete Standorte für erneue... ✅ 204.3s 151,189tok  recall=1.00 (1/1 Normen)
+  [3/30] Q-03-A: Wie viel Strom aus Wasserkraft soll die Schweiz bis 2050 pro... ✅ 228.3s 191,266tok  recall=1.00 (1/1 Normen)
+  [4/30] Q-04-A: Wie viel darf maximal pro Kilowattstunde für die Förderung e... ✅ 167.2s 137,387tok  recall=1.00 (1/1 Normen)
+  [5/30] Q-05-A: Wann darf man den selbst produzierten Strom selber brauchen ... ✅ 171.1s 129,817tok  recall=1.00 (1/1 Normen)
+  [6/30] Q-06-A: Ab welcher Grösse werden Windräder vom Bund finanziell unter... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [7/30] Q-07-A: Wie lange bekommen grosse Wasserkraftwerke noch eine finanzi... 💥 ERROR: rule_extractor: Gemini-API hat nach 120s nicht geantwortet
+  [8/30] Q-08-A: Welche Strafe droht wenn jemand beim Einspeisevergütungssyst... 💥 ERROR: rule_extractor: Gemini-API hat nach 120s nicht geantwortet
+  [9/30] Q-09-A: Welche Stromkonsumenten bekommen die bezahlten Netzgebühren ... ❌ 323.0s 300,626tok  recall=0.00 (0/1 Normen)
+  [10/30] Q-10-A: Welche Stromproduzenten sind davon ausgenommen, dass der Net...   ⚠ Quelle entfernt (eId nicht verifiziert): https://fedlex.data.admin.ch/eli/cc/2017/762 / art_16
+⏱️ TIMEOUT: TIMEOUT nach 360s
+  [11/30] Q-11-B: Was will die Schweiz mit ihrer Energiepolitik grundsätzlich ... ✅ 286.0s 254,328tok  recall=1.00 (1/1 Normen)
+  [12/30] Q-12-B: Unter welchen Umständen kann eine kleinere Energieanlage tro... ✅ 261.7s 230,734tok  recall=1.00 (1/1 Normen)
+  [13/30] Q-13-B: Wie wird entschieden ob eine Energieanlage gross und wichtig... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [14/30] Q-14-B: Wofür wird das Geld aus dem Stromzuschlag eigentlich verwend... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [15/30] Q-15-B: Was muss ein Stromversorger bezüglich Transparenz und Buchfü...   ⚠ Quelle entfernt (eId nicht verifiziert): https://fedlex.data.admin.ch/eli/cc/2007/418 / art_14
+✅ 254.0s 212,633tok  recall=1.00 (1/1 Normen)
+  [16/30] Q-16-B: Unter welchen Voraussetzungen bekommt ein Unternehmen den be... ✅ 197.5s 176,508tok  recall=1.00 (1/1 Normen)
+  [17/30] Q-17-B: Welche Arten von Kraftwerken bekommen keine Einspeisevergütu... ✅ 198.1s 136,860tok  recall=1.00 (1/1 Normen)
+  [18/30] Q-18-B: In welchen drei Ausnahmefällen dürfen trotz des grundsätzlic... 💥 ERROR: rule_extractor: Gemini-API hat nach 120s nicht geantwortet
+  [19/30] Q-19-B: Wie wird der Zuschuss berechnet wenn Ökostrom direkt am Mark... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [20/30] Q-20-B: Wann müssen Kantone bei Gebäudeabständen eine Ausnahme mache... 💥 ERROR: rule_extractor: Gemini-API hat nach 120s nicht geantwortet
+  [21/30] Q-21-C: Soll die Schweiz bis 2050 mehr beim Stromverbrauch oder mehr... ✅ 228.2s 218,660tok  recall=1.00 (1/1 Normen)
+  [22/30] Q-22-C: Wie wichtig ist ein grosses Windkraftprojekt gegenüber Natur... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [23/30] Q-23-C: Wie werden Mieter geschützt wenn der Vermieter eine Solaranl... ✅ 223.3s 119,407tok  recall=1.00 (1/1 Normen)
+  [24/30] Q-24-C: Was passiert finanziell wenn ein Kraftwerksbetreiber zuerst ... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [25/30] Q-25-C: Was ist der Unterschied zwischen der normalen Pflicht Strom ... ✅ 169.0s 115,522tok  recall=1.00 (1/1 Normen)
+  [26/30] Q-26-C: Können Mieter die bei einem Solarstrom-Zusammenschluss mitma... ✅ 164.7s 139,099tok  recall=1.00 (1/1 Normen)
+  [27/30] Q-27-C: Was passiert wenn jemand mit dem Bau einer Energieanlage anf... ✅ 209.8s 187,293tok  recall=1.00 (1/1 Normen)
+  [28/30] Q-28-C: Was ist der Unterschied zwischen den pauschalen Zuschüssen d... ✅ 223.3s 188,772tok  recall=1.00 (1/1 Normen)
+  [29/30] Q-29-C: Wer bekommt die Marktprämie für grosse Wasserkraftwerke wenn... ✅ 161.6s 125,202tok  recall=1.00 (1/1 Normen)
+  [30/30] Q-30-C: Wann muss man bei einem Neubau mit grossem Dach keine Solara... ✅ 237.5s 220,536tok  recall=1.00 (1/1 Normen)
+
+────────────────────────────────────────────────────────────
+  Normen:     18/30 gefunden (60%)
+  Ø Recall:   0.60
+  Vollst.:    18/30 Fragen alle Normen (60%)
+  Errors:     11/30
+  Ø Tokens:   111,300
+  Ø Latenz:   242.0s
+  Ergebnisse: ./evaluation/results/runs/flash/r3/macro-graphRAG_enG/questions_3
+  CSV:        ./evaluation/results/runs/all_results.csv
+────────────────────────────────────────────────────────────
+

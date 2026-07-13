@@ -1,0 +1,151 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r2",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-11-B",
+  "level": "B",
+  "question": "Was will die Schweiz mit ihrer Energiepolitik grundsätzlich erreichen?",
+  "timestamp": "2026-04-08T13:35:05.854187+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.3333,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_1\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 66038,
+  "input_tokens": 61814,
+  "output_tokens": 4224,
+  "total_duration_s": 76.3,
+  "total_tool_calls": 11,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_1"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_1",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_3",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_2",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 1 Abs. 1 des Energiegesetzes (EnG, SR 730.0) strebt der Bund an, dass die Energieversorgung ausreichend, breit gefächert, sicher, wirtschaftlich und umweltverträglich ist. Art. 3 Abs. 1 EnG konkretisiert dies durch Zielvorgaben für die Senkung des Energie- und Elektrizitätsverbrauchs, insbesondere durch eine Senkung des Energieverbrauchs pro Person um 43 % bis zum Jahr 2035 gegenüber dem Stand von 2000.\", \"untersatz\": \"Die schweizerische Energiepolitik ist darauf ausgerichtet, durch gesetzliche Massnahmen gemäss Art. 1 Abs. 2 EnG eine wirtschaftliche und umweltverträgliche Energiebereitstellung sicherzustellen, eine effiziente Energienutzung zu fördern und den Ausbau einheimischer erneuerbarer Energien voranzutreiben. Dabei werden quantitative Etappenziele definiert, um den Energieverbrauch pro Person systematisch zu senken (Art. 3 EnG).\", \"rechtsfolge\": \"Die Energiepolitik des Bundes zielt auf eine nachhaltige Transformation des Energiesystems ab, welche durch einen Mix aus Effizienzsteigerung, Förderung erneuerbarer Energien und die Sicherstellung der Versorgungssicherheit gekennzeichnet ist.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_1\", \"text\": \"Zweck des Gesetzes: Energieversorgung ausreichend, breit gefächert, sicher, wirtschaftlich und umweltverträglich zu gestalten.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_2\", \"text\": \"Ausbauziele für erneuerbare Energien.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_3\", \"text\": \"Quantitative Zielvorgaben zur Senkung des Energie- und Elektrizitätsverbrauchs pro Person.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 2 EnG\", \"beschreibung\": \"Die Wasserkraft wird bei den Ausbau-Richtwerten separat betrachtet; bei Pumpspeicherkraftwerken zählen nur die auf natürlichen Zuflüssen basierenden Anteile.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.74
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.62
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.74
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_1"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_3"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.42
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 20.85
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 338,
+      "output_tokens": 206,
+      "total_tokens": 544
+    },
+    "norm_finder": {
+      "input_tokens": 4836,
+      "output_tokens": 518,
+      "total_tokens": 5354
+    },
+    "rule_extractor": {
+      "input_tokens": 3882,
+      "output_tokens": 828,
+      "total_tokens": 4710
+    },
+    "context_agent": {
+      "input_tokens": 31424,
+      "output_tokens": 849,
+      "total_tokens": 32273
+    },
+    "scope_agent": {
+      "input_tokens": 17757,
+      "output_tokens": 1119,
+      "total_tokens": 18876
+    },
+    "synthesizer": {
+      "input_tokens": 2496,
+      "output_tokens": 611,
+      "total_tokens": 3107
+    },
+    "evaluator": {
+      "input_tokens": 1081,
+      "output_tokens": 93,
+      "total_tokens": 1174
+    }
+  }
+}

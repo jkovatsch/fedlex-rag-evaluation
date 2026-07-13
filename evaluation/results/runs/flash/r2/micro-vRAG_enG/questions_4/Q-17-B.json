@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r2",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-17-B",
+  "level": "B",
+  "question": "welche kraftwerke bekomen kein geld vom einspeisevergütungs system?",
+  "timestamp": "2026-04-08T08:04:55.715174+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_19\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 19626,
+  "input_tokens": 17904,
+  "output_tokens": 706,
+  "total_duration_s": 11.853,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_19"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.25
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "distance": 0.2591
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.2838
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.2957
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.3026
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "distance": 0.3083
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.3099
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5",
+      "distance": 0.3112
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.3119
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_a",
+      "distance": 0.3125
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) sind folgende Kraftwerke bzw. Anlagen vom Einspeisevergütungssystem ausgeschlossen:\n\n**1. Generelle Ausschlüsse nach Anlagetyp und Leistung (Art. 19 Abs. 4)**\nNicht am Einspeisevergütungssystem teilnehmen können:\n*   **Wasserkraftanlagen** mit einer Leistung von weniger als 1 MW oder von mehr als 10 MW (Art. 19 Abs. 4 Bst. a).\n    *   *Ausnahme:* Anlagen unter 1 MW können teilnehmen, wenn sie mit Trinkwasserversorgungs- oder Abwasseranlagen verbunden sind oder keine neuen Eingriffe in natürliche Gewässer erfordern (Art. 19 Abs. 5).\n*   **Photovoltaikanlagen** mit einer Leistung von weniger als 30 kW (Art. 19 Abs. 4 Bst. b).\n*   **Verbrennungsanlagen für Siedlungsabfälle** (Kehrichtverbrennungsanlagen) (Art. 19 Abs. 4 Bst. c).\n*   **Schlammverbrennungs-, Klärgas- und Deponiegasanlagen** (Art. 19 Abs. 4 Bst. d).\n*   **Anlagen, die teilweise fossile Brenn- oder Treibstoffe nutzen** (Art. 19 Abs. 4 Bst. e).\n\n**2. Ausschluss aufgrund des Inbetriebnahmedatums (Art. 19 Abs. 3)**\n*   Anlagen, die **vor dem 1. Januar 2013** in Betrieb genommen worden sind, gelten nicht als Neuanlagen und sind daher grundsätzlich ausgeschlossen (Art. 19 Abs. 3).\n    *   *Hinweis:* Für Anlagen mit einem Wartelistenbescheid bis zum 31. Juli 2013 bestehen besondere Übergangsregeln (Art. 72 Abs. 4).\n\n**3. Zeitlicher Ausschluss für neue Verpflichtungen (Art. 38 Abs. 1)**\n*   Seit dem **1. Januar des sechsten Jahres nach Inkrafttreten des Gesetzes** (da das Gesetz am 1. Januar 2018 in Kraft trat, betrifft dies den 1. Januar 2023) werden **keine neuen Verpflichtungen** für das Einspeisevergütungssystem mehr eingegangen (Art. 38 Abs. 1 Bst. a in Verbindung mit Art. 77 Abs. 2).\n\n**4. Ausschluss bei fehlenden Mitteln (Art. 19 Abs. 2)**\n*   Eine Teilnahme ist nur möglich, **soweit die Mittel** aus dem Netzzuschlagsfonds **reichen** (Art. 19 Abs. 2 sowie Art. 35 und 36).\n\n**5. Ausschluss aufgrund von Mindestanforderungen (Art. 19 Abs. 7)**\n*   Anlagen, welche die vom Bundesrat festgelegten **energetischen, ökologischen oder anderen Mindestanforderungen** nicht erfüllen, können ebenfalls ausgeschlossen werden oder deren Anspruch kann vorzeitig erlöschen (Art. 19 Abs. 7 Bst. c und d).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

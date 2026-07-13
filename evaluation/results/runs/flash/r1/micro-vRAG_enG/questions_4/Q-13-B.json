@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-13-B",
+  "level": "B",
+  "question": "wie entscheidet man ob eine anlage groos genug ist für bevorzugte behandlung?",
+  "timestamp": "2026-04-08T01:57:36.844624+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 18515,
+  "input_tokens": 16710,
+  "output_tokens": 942,
+  "total_duration_s": 11.999,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_5",
+      "distance": 0.3582
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.3672
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "distance": 0.3675
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.372
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29",
+      "distance": 0.3739
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.3742
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_26",
+      "distance": 0.3743
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.3745
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_25",
+      "distance": 0.3748
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_27",
+      "distance": 0.3786
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) entscheidet sich die Frage, ob eine Anlage gross genug für eine bevorzugte Behandlung (insbesondere im Sinne des nationalen Interesses oder für spezifische Fördermassnahmen) ist, nach folgenden Kriterien:\n\n### 1. Nationales Interesse (Art. 12)\nAnlagen zur Nutzung erneuerbarer Energien gelten ab einer bestimmten Grösse und Bedeutung als von **nationalem Interesse**. Dies hat zur Folge, dass dieses Interesse bei einer Interessenabwägung anderen nationalen Interessen gleichrangig ist und kantonalen oder lokalen Interessen vorgeht (Art. 12 Abs. 3).\n\n*   **Festlegung durch den Bundesrat:** Der Bundesrat legt die erforderliche Grösse und Bedeutung für Wasser-, Solar- und Windkraftanlagen fest (Art. 12 Abs. 4).\n*   **Beurteilungskriterien:** Bei dieser Festlegung berücksichtigt der Bundesrat insbesondere die **Leistung**, die **Produktion** (speziell im Winter) sowie die Fähigkeit, **flexibel und marktorientiert** zu produzieren (Art. 12 Abs. 5).\n\n### 2. Schwellenwerte für Fördermassnahmen\nDas Gesetz definiert für verschiedene Technologien spezifische Leistungsgrenzen, ab denen ein Anspruch auf Unterstützung besteht:\n\n*   **Wasserkraft:**\n    *   **Investitionsbeiträge:** Neue Anlagen benötigen eine Leistung von mindestens **1 MW**. Erhebliche Erweiterungen oder Erneuerungen müssen nach dem Umbau mindestens **300 kW** aufweisen (Art. 26 Abs. 1).\n    *   **Marktprämie für Grosswasserkraft:** Gilt für Anlagen mit einer Leistung von mehr als **10 MW** (Art. 30 Abs. 1).\n    *   **Gleitende Marktprämie:** Neue Anlagen ab **1 MW**, Erweiterungen/Erneuerungen ab **300 kW** (Art. 29a Abs. 1).\n\n*   **Photovoltaik (PV):**\n    *   **Gleitende Marktprämie:** Nur für Anlagen ohne Eigenverbrauch mit einer Leistung ab **150 kW** (Art. 29a Abs. 1 Bst. c).\n    *   **Auktionen:** Für Anlagen ohne Eigenverbrauch ab **150 kW** kann die Höhe der Einmalvergütung durch Auktionen bestimmt werden (Art. 25a Abs. 1).\n    *   **Photovoltaik-Grossanlagen (Übergangsbestimmung Art. 71a):** Diese geniessen erhebliche Erleichterungen (z.B. keine Planungspflicht), wenn sie eine jährliche Mindestproduktion von **10 GWh** aufweisen und im Winterhalbjahr mindestens **500 kWh pro 1 kW** installierter Leistung produzieren (Art. 71a Abs. 2).\n\n*   **Windenergie:**\n    *   **Investitionsbeiträge:** Erfordern eine Leistung von mindestens **2 MW** (Art. 27a Abs. 1).\n    *   **Beschleunigte Verfahren (Art. 71c):** Gelten für Windenergieanlagen von nationalem Interesse bis zu einer schweizweit zusätzlich installierten Leistung von 600 MW.\n\n*   **Einspeisevergütungssystem (Art. 19):**\n    *   Wasserkraft: Zwischen **1 MW und 10 MW** (Art. 19 Abs. 4 Bst. a).\n    *   Photovoltaik: Mindestens **30 kW** (Art. 19 Abs. 4 Bst. b).\n\n### 3. Ausnahmen von Untergrenzen\nFür bestimmte Anlagen gelten die Mindestgrössen nicht, namentlich für **Nebennutzungsanlagen** bei der Wasserkraft (Art. 26 Abs. 4) oder für Wasserkraftanlagen, die mit Trinkwasser- oder Abwasseranlagen verbunden sind (Art. 19 Abs. 5).\n\nZusammenfassend erfolgt die Einstufung primär über **Leistungsschwellen (kW/MW)** oder **Produktionsmengen (GWh)**, wobei der Bundesrat ermächtigt ist, die genauen Werte für die Anerkennung des nationalen Interesses im Detail zu definieren.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

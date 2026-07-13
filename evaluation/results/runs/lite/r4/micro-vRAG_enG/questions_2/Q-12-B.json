@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r4",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-12-B",
+  "level": "B",
+  "question": "Welche beiden Bedingungen müssen erfüllt sein, damit der Bundesrat einer Anlage zur Nutzung erneuerbarer Energien trotz Nichterreichens der erforderlichen Grösse ein nationales Interesse zuerkennen kann?",
+  "timestamp": "2026-04-08T13:35:54.255617+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_13\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 19494,
+  "input_tokens": 19346,
+  "output_tokens": 148,
+  "total_duration_s": 2.286,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_13"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_13",
+      "distance": 0.1382
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "distance": 0.1636
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_2",
+      "distance": 0.2161
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2",
+      "distance": 0.228
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29",
+      "distance": 0.27
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_71_a",
+      "distance": 0.2731
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "distance": 0.2756
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_14_a",
+      "distance": 0.2759
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5",
+      "distance": 0.2774
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_a",
+      "distance": 0.2818
+    }
+  ],
+  "answer": "Damit der Bundesrat einer Anlage zur Nutzung erneuerbarer Energien trotz Nichterreichens der erforderlichen Grösse und Bedeutung ein nationales Interesse zuerkennen kann, müssen gemäss **Artikel 13 Absatz 1** folgende zwei Bedingungen erfüllt sein:\n\na. Die Anlage leistet einen zentralen Beitrag zur Erreichung der Ausbauziele für die Produktion von Elektrizität aus erneuerbaren Energien; und\nb. der Standortkanton stellt einen entsprechenden Antrag.\n\nZudem muss gemäss Artikel 13 Absatz 1 die Voraussetzung gelten, dass die Ziele für den Ausbau der Produktion von Elektrizität aus erneuerbaren Energien zum Zeitpunkt der Zuerkennung noch nicht erreicht sind.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

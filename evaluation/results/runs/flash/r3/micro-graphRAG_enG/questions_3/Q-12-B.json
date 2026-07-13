@@ -1,0 +1,66 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r3",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-12-B",
+  "level": "B",
+  "question": "Unter welchen Umständen kann eine kleinere Energieanlage trotzdem als national wichtig eingestuft werden?",
+  "timestamp": "2026-04-08T09:46:41.508987+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_13\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 16708,
+  "input_tokens": 16528,
+  "output_tokens": 180,
+  "total_duration_s": 7.509,
+  "total_tool_calls": 4,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_13"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_13"
+    }
+  ],
+  "answer": "Artikel: Art. 13\neId: art_13\nBegründung: Gemäss Art. 13 Abs. 1 EnG kann der Bundesrat einer Anlage zur Nutzung erneuerbarer Energien trotz Nichterreichens der erforderlichen Grösse und Bedeutung ein nationales Interesse zuerkennen, sofern die Ausbauziele noch nicht erreicht sind, die Anlage einen zentralen Beitrag dazu leistet und der Standortkanton einen entsprechenden Antrag stellt.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "nationale Bedeutung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Bedeutung",
+      "hits": 30
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_13",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_13",
+      "articles": [
+        "art_13"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,192 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-05-A",
+  "level": "A",
+  "question": "darf ich meinen eignen solarstrom selber verbrauchen?",
+  "timestamp": "2026-04-09T04:07:01.250898+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6,
+  "precision_art": 0.2,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_16\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 68021,
+  "input_tokens": 63490,
+  "output_tokens": 4531,
+  "total_duration_s": 87.2,
+  "total_tool_calls": 14,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_16"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 16 Abs. 1 des Energiegesetzes (EnG) vom 30. September 2016 sind Betreiberinnen und Betreiber von Anlagen zur Produktion von Elektrizität aus erneuerbaren Energien berechtigt, die produzierte Energie am Ort der Produktion ganz oder teilweise selbst zu verbrauchen oder an Dritte zu veräussern. Dies gilt gemäss Art. 16 Abs. 2 EnG unabhängig davon, ob die Anlage Teil eines Einspeisevergütungssystems ist oder eine Investitionsbeihilfe erhalten hat.\", \"untersatz\": \"Die Rechtsfrage bezieht sich auf die Zulässigkeit des Eigenverbrauchs von selbst produziertem Solarstrom. Da der Nutzer als Betreiber einer Photovoltaikanlage agiert, sind die Tatbestandsmerkmale von Art. 16 Abs. 1 EnG erfüllt, sofern der Verbrauch am Ort der Produktion erfolgt. Eine Einschränkung besteht durch die Anforderungen an den Zusammenschluss zum Eigenverbrauch (ZEV) gemäss Art. 17 EnG, falls der Strom nicht nur für den eigenen Bedarf, sondern für Dritte an diesem Ort verwendet werden soll.\", \"rechtsfolge\": \"Betreiber von Solarstromanlagen haben ein gesetzlich verankertes Recht, den selbst produzierten Strom am Ort der Produktion für den eigenen Verbrauch zu nutzen oder ihn an Dritte zu veräussern.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_16\", \"text\": \"Recht auf Eigenverbrauch und Veräusserung am Ort der Produktion.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_17\", \"text\": \"Regelungen zum Zusammenschluss zum Eigenverbrauch (ZEV).\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 16 Abs. 1 EnG\", \"beschreibung\": \"Der Eigenverbrauch ist auf den Ort der Produktion beschränkt.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 17 EnG\", \"beschreibung\": \"Bei einem Zusammenschluss zum Eigenverbrauch (ZEV) gelten zusätzliche Pflichten hinsichtlich der Versorgung und Mieterrechte.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.59
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 389,
+      "duration_s": 1.62
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.42
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.36
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.68
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 2.44
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_16"
+      },
+      "cached": false,
+      "result_chars": 407,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.36
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 17.52
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 340,
+      "output_tokens": 192,
+      "total_tokens": 532
+    },
+    "norm_finder": {
+      "input_tokens": 14700,
+      "output_tokens": 800,
+      "total_tokens": 15500
+    },
+    "rule_extractor": {
+      "input_tokens": 6340,
+      "output_tokens": 821,
+      "total_tokens": 7161
+    },
+    "context_agent": {
+      "input_tokens": 31622,
+      "output_tokens": 838,
+      "total_tokens": 32460
+    },
+    "scope_agent": {
+      "input_tokens": 6722,
+      "output_tokens": 1197,
+      "total_tokens": 7919
+    },
+    "synthesizer": {
+      "input_tokens": 2704,
+      "output_tokens": 590,
+      "total_tokens": 3294
+    },
+    "evaluator": {
+      "input_tokens": 1062,
+      "output_tokens": 93,
+      "total_tokens": 1155
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r5",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-25-C",
+  "level": "C",
+  "question": "was ist der unterschid zwischen strom abnahme pflicht und einspeise vergütung?",
+  "timestamp": "2026-04-08T10:59:06.658062+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 55601,
+  "input_tokens": 54875,
+  "output_tokens": 726,
+  "total_duration_s": 17.67,
+  "total_tool_calls": 7,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "answer": "Im Schweizer Energiegesetz (EnG) wird zwischen der allgemeinen Abnahmepflicht und dem spezifischen Einspeisevergütungssystem unterschieden:\n\n### 1. Abnahme- und Vergütungspflicht (Art. 15 EnG)\nDies ist die **allgemeine Grundregel** für alle Stromproduzenten, die nicht an einem speziellen Förderprogramm teilnehmen.\n*   **Inhalt:** Der lokale Netzbetreiber ist gesetzlich verpflichtet, den in seinem Netzgebiet produzierten Strom aus erneuerbaren Energien abzunehmen.\n*   **Vergütung:** Die Vergütung orientiert sich am Marktpreis zum Zeitpunkt der Einspeisung (vierteljährlich gemittelt). Für kleine Anlagen (< 150 kW) legt der Bundesrat Minimalvergütungen fest, die eine Amortisation über die Lebensdauer ermöglichen sollen.\n*   **Anwendung:** Gilt standardmässig für Anlagen bis zu einer gewissen Grösse (3 MW oder 5000 MWh/Jahr), sofern sie nicht im Einspeisevergütungssystem sind.\n\n### 2. Einspeisevergütungssystem (Art. 19 EnG)\nDies ist ein **spezifisches Förderinstrument** des Bundes zur Förderung von erneuerbaren Energien.\n*   **Inhalt:** Produzenten können sich für dieses System anmelden (sofern die Mittel reichen). Es handelt sich um eine staatlich koordinierte Förderung, die über den Netzzuschlagsfonds finanziert wird.\n*   **Vergütung:** Die Vergütung erfolgt hier oft über eine gleitende Marktprämie oder feste Sätze, die über einen längeren Zeitraum (Vergütungsdauer) garantiert sind, um Investitionssicherheit zu bieten.\n*   **Anwendung:** Nur für Neuanlagen und innerhalb bestimmter Leistungsgrenzen (z. B. Photovoltaik ab 30 kW, Wasserkraft 1–10 MW).\n\n**Zusammenfassend:** Die **Abnahmepflicht (Art. 15)** ist die gesetzliche Pflicht des lokalen Strombieters, Ihren Strom überhaupt zu kaufen (meist zu Marktpreisen), während die **Einspeisevergütung (Art. 19)** ein spezielles Subventionsprogramm mit festen Förderbedingungen ist, für das man sich aktiv bewerben muss.\n\nArtikel: Art. 15\neId: art_15\nBegründung: Dieser Artikel regelt die allgemeine Abnahme- und Vergütungspflicht der Netzbetreiber und grenzt diese in Absatz 4 explizit vom Einspeisevergütungssystem nach Artikel 19 ab.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Abnahmepflicht",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Abnahme",
+      "hits": 17
+    },
+    {
+      "tool": "search_text",
+      "query": "Vergütung",
+      "hits": 123
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_15",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_19",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_15",
+      "articles": [
+        "art_15"
+      ]
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_19",
+      "articles": [
+        "art_19"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

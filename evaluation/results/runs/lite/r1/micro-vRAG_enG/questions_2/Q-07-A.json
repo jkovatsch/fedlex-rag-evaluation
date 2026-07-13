@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-07-A",
+  "level": "A",
+  "question": "Bis zu welchem Jahr wird die Marktprämie für Elektrizität aus Grosswasserkraftanlagen letztmals ausgerichtet?",
+  "timestamp": "2026-04-08T07:36:45.110981+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_38\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 17256,
+  "input_tokens": 17210,
+  "output_tokens": 46,
+  "total_duration_s": 1.217,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_38"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.2206
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "distance": 0.2229
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_38",
+      "distance": 0.2437
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.2664
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_a",
+      "distance": 0.2806
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_1",
+      "distance": 0.2925
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.2932
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_26",
+      "distance": 0.2949
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_31",
+      "distance": 0.2953
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.2985
+    }
+  ],
+  "answer": "Die Marktprämie für Elektrizität aus Grosswasserkraftanlagen nach Artikel 30 wird letztmals für das Jahr 2030 ausgerichtet (Art. 38 Abs. 2 EnG).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

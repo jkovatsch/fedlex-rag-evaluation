@@ -1,0 +1,54 @@
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP2
+  System:     macro-graphRAG
+  Modell:     gemini-3-flash-preview (flash)
+  Datensatz:  enG (30 Fragen)
+  Run-ID:     macro-graphRAG_enG_flash_r1
+════════════════════════════════════════════════════════════
+
+  [1/30] Q-01-A: ⏭ übersprungen (existiert bereits)
+  [2/30] Q-02-A: ⏭ übersprungen (existiert bereits)
+  [3/30] Q-03-A: ⏭ übersprungen (existiert bereits)
+  [4/30] Q-04-A: ⏭ übersprungen (existiert bereits)
+  [5/30] Q-05-A: ⏭ übersprungen (existiert bereits)
+  [6/30] Q-06-A: wie gross muss ein windrad sein damit man geld vom bund beko... ./macro-graphRAG-fedlex/src/agents/planner.py:76: UserWarning: Interactions usage is experimental and may change in future versions.
+  interaction = client.interactions.create(
+💥 ERROR: rule_extractor: Gemini-API hat nach 120s nicht geantwortet
+  [7/30] Q-07-A: bis wan bekommen grosse wasserkraftwerke noch förderung?... 💥 ERROR: scope_agent: Gemini-API hat nach 120s nicht geantwortet
+  [8/30] Q-08-A: ⏭ übersprungen (existiert bereits)
+  [9/30] Q-09-A: welche firmen kriegen den netz zuschlag zurük?... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [10/30] Q-10-A: wer muss seinen strom nicht an den netzbetreiber verkaufen?... ✅ 235.6s 120,264tok  recall=1.00 (1/1 Normen)
+  [11/30] Q-11-B: ⏭ übersprungen (existiert bereits)
+  [12/30] Q-12-B: ⏭ übersprungen (existiert bereits)
+  [13/30] Q-13-B: wie entscheidet man ob eine anlage groos genug ist für bevor... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [14/30] Q-14-B: ⏭ übersprungen (existiert bereits)
+  [15/30] Q-15-B: ⏭ übersprungen (existiert bereits)
+  [16/30] Q-16-B: wann bekommt eine firma den strom zuschlag zurück erstatet?... ✅ 162.3s 138,186tok  recall=1.00 (1/1 Normen)
+  [17/30] Q-17-B: welche kraftwerke bekomen kein geld vom einspeisevergütungs ... ✅ 187.3s 152,673tok  recall=1.00 (1/1 Normen)
+  [18/30] Q-18-B: wo darf man keine energie anlagen in naturschutzgebiten baue... ✅ 181.6s 124,830tok  recall=1.00 (1/1 Normen)
+  [19/30] Q-19-B: wie rechnet man den zuschuss aus wenn ökostrom direkt verkau... ✅ 187.1s 186,785tok  recall=1.00 (1/1 Normen)
+  [20/30] Q-20-B: müssen kantone eine ausname machen bei gebäude abständen weg... ✅ 227.6s 134,561tok  recall=1.00 (1/1 Normen)
+  [21/30] Q-21-C: muss die schweiz mer strom oder mer gesamtenergie einsparen ... ✅ 252.7s 204,015tok  recall=1.00 (1/1 Normen)
+  [22/30] Q-22-C: ist ein grosses windrad wichtiger als naturschutz?... ✅ 206.3s 143,900tok  recall=1.00 (1/1 Normen)
+  [23/30] Q-23-C: wie werden mieter geschüzt wenn der vermieter solar baut und... ✅ 149.7s 110,897tok  recall=1.00 (1/1 Normen)
+  [24/30] Q-24-C: was passiert mit dem geld wenn ein kraftwerk zuerst investit... ❌ 277.5s 252,029tok  recall=0.00 (0/1 Normen)
+  [25/30] Q-25-C: was ist der unterschid zwischen strom abnahme pflicht und ei... 💥 ERROR: planner: Gemini-API hat nach 120s nicht geantwortet
+  [26/30] Q-26-C: können mieter die bei einem solar zusammenschluss mitmachen ... ✅ 204.3s 150,313tok  recall=1.00 (1/1 Normen)
+  [27/30] Q-27-C: was passirt wenn man schon baut befor man die fördergelder g... ❌ 184.4s 110,192tok  recall=0.00 (0/1 Normen)
+  [28/30] Q-28-C: was ist der unterschied zwischen pauschalen zuschüssen an ka... ✅ 216.8s 173,356tok  recall=1.00 (1/1 Normen)
+  [29/30] Q-29-C: wer kriegt die marktpremie für grosse wasserkraftwerke wenn ... ✅ 251.8s 228,331tok  recall=1.00 (1/1 Normen)
+  [30/30] Q-30-C: wann muss man bei einem neubau keine solaranlage aufs dach m... ✅ 260.6s 305,446tok  recall=1.00 (1/1 Normen)
+
+────────────────────────────────────────────────────────────
+  Übersprungen: 10/30 (bereits vorhanden)
+  Normen:     23/30 gefunden (77%)
+  Ø Recall:   0.77
+  Vollst.:    23/30 Fragen alle Normen (77%)
+  Errors:     5/30
+  Ø Tokens:   141,008
+  Ø Latenz:   217.8s
+  Ergebnisse: ./evaluation/results/runs/flash/r1/macro-graphRAG_enG/questions_4
+  CSV:        ./evaluation/results/runs/all_results.csv
+────────────────────────────────────────────────────────────
+

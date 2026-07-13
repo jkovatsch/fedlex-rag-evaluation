@@ -1,0 +1,66 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r5",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-17-B",
+  "level": "B",
+  "question": "welche kraftwerke bekomen kein geld vom einspeisevergütungs system?",
+  "timestamp": "2026-04-08T10:57:54.089278+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_19\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 35893,
+  "input_tokens": 35654,
+  "output_tokens": 239,
+  "total_duration_s": 13.188,
+  "total_tool_calls": 4,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_19"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_19"
+    }
+  ],
+  "answer": "Artikel: Art. 19\neId: art_19\nBegründung: Dieser Artikel regelt die Teilnahme am Einspeisevergütungssystem. In Absatz 4 werden die Anlagen explizit aufgelistet, die nicht teilnehmen können: Wasserkraftanlagen unter 1 MW (mit Ausnahmen) oder über 10 MW, Photovoltaikanlagen unter 30 kW, Kehrichtverbrennungsanlagen, Schlammverbrennungs-, Klärgas- und Deponiegasanlagen sowie Anlagen mit fossilen Brennstoffen. Zudem hält Art. 38 fest, dass seit Anfang 2023 generell keine neuen Anlagen mehr in dieses System aufgenommen werden.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Einspeisevergütung",
+      "hits": 59
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_19",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_19",
+      "articles": [
+        "art_19"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_38",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-06-A",
+  "level": "A",
+  "question": "wie gross muss ein windrad sein damit man geld vom bund bekommt?",
+  "timestamp": "2026-04-08T01:56:33.378781+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_27_a\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 16931,
+  "input_tokens": 15620,
+  "output_tokens": 492,
+  "total_duration_s": 9.609,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_27_a"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_27_a",
+      "distance": 0.2449
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_26",
+      "distance": 0.2827
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5",
+      "distance": 0.2914
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "distance": 0.3068
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.3099
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.3121
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_a",
+      "distance": 0.3148
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_24",
+      "distance": 0.3194
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_25",
+      "distance": 0.3228
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.3232
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG, SR 730.0) gelten für die finanzielle Unterstützung von Windenergieanlagen folgende Bestimmungen bezüglich der Grösse (Leistung):\n\n*   **Investitionsbeiträge:** Für die Erstellung einer neuen Windenergieanlage muss diese eine Leistung von **mindestens 2 MW** aufweisen, um einen Investitionsbeitrag beanspruchen zu können (**Art. 27a Abs. 1 EnG**). Dieser Beitrag beträgt höchstens 60 Prozent der anrechenbaren Investitionskosten (**Art. 27a Abs. 2 EnG**).\n*   **Projektierungsbeiträge:** Auch für die Projektierung neuer Windenergieanlagen können Beiträge in Anspruch genommen werden. Hierfür nennt das Gesetz keine explizite Mindestleistung, hält jedoch fest, dass dieser Beitrag (höchstens 40 Prozent der Kosten) von einem allfälligen späteren Investitionsbeitrag abgezogen wird (**Art. 27a Abs. 3 EnG**).\n*   **Gleitende Marktprämie:** Windenergieanlagen können zudem eine gleitende Marktprämie für die Einspeisung von Elektrizität beanspruchen (**Art. 29a Abs. 1 Bst. d EnG**). Im Gegensatz zu Wasserkraft- oder Photovoltaikanlagen wird für Windenergieanlagen in diesem Artikel keine spezifische gesetzliche Mindestleistung genannt.\n*   **Einspeisevergütungssystem:** Windenergieanlagen können grundsätzlich am Einspeisevergütungssystem teilnehmen (**Art. 19 Abs. 1 Bst. c EnG**). Während für Wasserkraft und Photovoltaik Untergrenzen definiert sind (z. B. 1 MW bzw. 30 kW), führt das Gesetz für Windenergie keine spezifische Mindestgrösse als Ausschlusskriterium auf (**Art. 19 Abs. 4 EnG**).\n\n**Zusammenfassend:** Um einen direkten **Investitionsbeitrag** für den Bau zu erhalten, ist eine Leistung von **mindestens 2 MW** erforderlich (**Art. 27a Abs. 1 EnG**). Für andere Förderinstrumente wie die gleitende Marktprämie sieht das Gesetz keine fixe Mindestgrösse vor.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

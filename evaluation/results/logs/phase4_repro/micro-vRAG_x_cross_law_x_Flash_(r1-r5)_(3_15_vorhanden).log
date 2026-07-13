@@ -1,0 +1,74 @@
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP4
+  System:     micro-vRAG
+  Modell:     gemini-3-flash-preview (flash)
+  Datensatz:  cross_law (3 Fragen)
+  Run-ID:     micro-vRAG_cross_law_flash_r1
+════════════════════════════════════════════════════════════
+
+  [1/3] CL-S3-01: Haben Herr Müller und Frau Meier das Recht auf einen solchen... ⚠️ 10.5s 17,812tok  recall=0.17 (1/6 Normen)
+  [2/3] CL-S2-01: Darf Frau Müller bei der Einführung des ZEV die Teilnahme ve... ❌ 5.3s 24,165tok  recall=0.00 (0/2 Normen)
+  [3/3] CL-S2-02: Darf der Netzbetreiber die Kosten für diesen Solarstrom über... ⚠️ 9.5s 17,669tok  recall=0.25 (1/4 Normen)
+
+────────────────────────────────────────────────────────────
+  Normen:     2/12 gefunden (17%)
+  Ø Recall:   0.14
+  Vollst.:    0/3 Fragen alle Normen (0%)
+  Errors:     0/3
+  Ø Tokens:   19,882
+  Ø Latenz:   8.5s
+  Ergebnisse: ./evaluation/results/runs/flash/r1/micro-vRAG_cross_law/micro-vRAG
+  CSV:        ./evaluation/results/runs/all_results.csv
+────────────────────────────────────────────────────────────
+
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP4
+  System:     micro-vRAG
+  Modell:     gemini-3-flash-preview (flash)
+  Datensatz:  cross_law (3 Fragen)
+  Run-ID:     micro-vRAG_cross_law_flash_r2
+════════════════════════════════════════════════════════════
+
+  [1/3] CL-S3-01: Haben Herr Müller und Frau Meier das Recht auf einen solchen... ⚠️ 9.7s 17,710tok  recall=0.17 (1/6 Normen)
+  [2/3] CL-S2-01: Darf Frau Müller bei der Einführung des ZEV die Teilnahme ve... ❌ 6.0s 24,315tok  recall=0.00 (0/2 Normen)
+  [3/3] CL-S2-02: Darf der Netzbetreiber die Kosten für diesen Solarstrom über... ⚠️ 10.3s 17,811tok  recall=0.25 (1/4 Normen)
+
+────────────────────────────────────────────────────────────
+  Normen:     2/12 gefunden (17%)
+  Ø Recall:   0.14
+  Vollst.:    0/3 Fragen alle Normen (0%)
+  Errors:     0/3
+  Ø Tokens:   19,945
+  Ø Latenz:   8.7s
+  Ergebnisse: ./evaluation/results/runs/flash/r2/micro-vRAG_cross_law/micro-vRAG
+  CSV:        ./evaluation/results/runs/all_results.csv
+────────────────────────────────────────────────────────────
+
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP4
+  System:     micro-vRAG
+  Modell:     gemini-3-flash-preview (flash)
+  Datensatz:  cross_law (3 Fragen)
+  Run-ID:     micro-vRAG_cross_law_flash_r3
+════════════════════════════════════════════════════════════
+
+  [1/3] CL-S3-01: Haben Herr Müller und Frau Meier das Recht auf einen solchen... Traceback (most recent call last):
+  File "./evaluation/experiment/micro_vRAG/run_exp_cross_law.py", line 27, in <module>
+    main()
+    ~~~~^^
+  File "./evaluation/experiment/micro_vRAG/run_exp_cross_law.py", line 23, in main
+    run_experiment(system=SYSTEM, dataset="cross_law", model_key=args.model,
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                   run_id=run_id)
+                   ^^^^^^^^^^^^^^
+  File "./evaluation/experiment/run.py", line 667, in run_experiment
+    result = future.result(timeout=QUESTION_TIMEOUT_S)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/_base.py", line 451, in result
+    self._condition.wait(timeout)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/threading.py", line 363, in wait
+    gotit = waiter.acquire(True, timeout)
+KeyboardInterrupt

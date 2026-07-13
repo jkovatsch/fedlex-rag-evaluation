@@ -1,0 +1,49 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r3",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-20-B",
+  "level": "B",
+  "question": "Unter welchen Voraussetzungen müssen die Kantone gemäß EnGArt. 45 Abs. 4 bei der Berechnung von Abständen eine durch Wärmedämmung oder Anlagen zur besseren Nutzung einheimischer erneuerbarer Energien verursachte Überschreitung von maximal 20 cm nicht mitzählen?",
+  "timestamp": "2026-04-08T13:43:35.505038+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_45\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 3007,
+  "input_tokens": 2859,
+  "output_tokens": 148,
+  "total_duration_s": 2.517,
+  "total_tool_calls": 1,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_45"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_45"
+    }
+  ],
+  "answer": "Artikel: Art. 45\neId: art_45\nBegründung: Gemäß Art. 45 Abs. 4 EnG müssen die Kantone die Überschreitung von maximal 20 cm bei der Berechnung von Abständen (z. B. Gebäude-, Grenz-, Gewässer-, Strassen- oder Parkplatzabstände) nicht mitzählen, sofern es sich um beheizte Gebäude handelt, die mindestens den Minergiestandard, den Standard der Mustervorschriften der Kantone im Energiebereich (MuKEn) oder einen vergleichbaren Baustandard erreichen.",
+  "tool_log": [
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_45",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,211 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r3",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-14-B",
+  "level": "B",
+  "question": "Wofür wird das Geld aus dem Stromzuschlag eigentlich verwendet?",
+  "timestamp": "2026-04-08T18:22:45.183281+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.3333,
+  "precision_art": 0.1111,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_35\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 83348,
+  "input_tokens": 77766,
+  "output_tokens": 5582,
+  "total_duration_s": 97.3,
+  "total_tool_calls": 22,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "734.7",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_28",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_28a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_9",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_39",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 35 Abs. 2 des Energiegesetzes vom 30. September 2016 (EnG) werden die Mittel aus dem Netzzuschlag zweckgebunden zur Finanzierung von Förderinstrumenten (wie Einspeiseprämien, Investitionsbeiträgen, Einmalvergütungen und Marktprämien), nicht durch Marktpreise gedeckten Kosten für Altlasten, wettbewerblichen Ausschreibungen, Geothermie-Garantien, Entschädigungen sowie den Vollzugskosten des Bundesamtes für Energie und der bezeichneten Vollzugsstelle verwendet.\", \"untersatz\": \"Der Netzzuschlag wird als Abgabe auf dem Netznutzungsentgelt erhoben und in den Netzzuschlagsfonds geleitet. Die Verwendung dieser Mittel ist durch Art. 35 Abs. 2 EnG gesetzlich definiert und auf die genannten energiewirtschaftlichen Förderzwecke sowie die Deckung der Vollzugskosten limitiert. Eine Verwendung für andere als die im Gesetz explizit aufgeführten Zwecke ist durch die gesetzliche Zweckbindung ausgeschlossen.\", \"rechtsfolge\": \"Die Einnahmen aus dem Netzzuschlag dürfen ausschliesslich für die Finanzierung der in Art. 35 Abs. 2 EnG abschliessend aufgezählten Massnahmen eingesetzt werden.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_35\", \"text\": \"Verwendung der Mittel aus dem Netzzuschlag zur Finanzierung von Förderungen und Vollzugskosten.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_39\", \"text\": \"Regelung zur Rückerstattung für energieintensive Unternehmen.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 35 Abs. 3 EnG\", \"beschreibung\": \"Maximale Obergrenze des Netzzuschlags von 2,3 Rappen pro Kilowattstunde.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 39 EnG\", \"beschreibung\": \"Rückerstattungsmöglichkeit für energieintensive Unternehmen, wodurch die Belastung für diese Unternehmen reduziert werden kann.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsgesetz"
+      },
+      "cached": false,
+      "result_chars": 201,
+      "duration_s": 1.37
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 803,
+      "duration_s": 0.68
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.5
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.3
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_35"
+      },
+      "cached": false,
+      "result_chars": 893,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_37"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.13
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.95
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 342,
+      "output_tokens": 171,
+      "total_tokens": 513
+    },
+    "norm_finder": {
+      "input_tokens": 4892,
+      "output_tokens": 434,
+      "total_tokens": 5326
+    },
+    "rule_extractor": {
+      "input_tokens": 31135,
+      "output_tokens": 2401,
+      "total_tokens": 33536
+    },
+    "context_agent": {
+      "input_tokens": 32161,
+      "output_tokens": 808,
+      "total_tokens": 32969
+    },
+    "scope_agent": {
+      "input_tokens": 5272,
+      "output_tokens": 1077,
+      "total_tokens": 6349
+    },
+    "synthesizer": {
+      "input_tokens": 2892,
+      "output_tokens": 598,
+      "total_tokens": 3490
+    },
+    "evaluator": {
+      "input_tokens": 1072,
+      "output_tokens": 93,
+      "total_tokens": 1165
+    }
+  }
+}

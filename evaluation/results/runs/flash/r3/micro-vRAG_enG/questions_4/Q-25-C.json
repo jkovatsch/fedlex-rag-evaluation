@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r3",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-25-C",
+  "level": "C",
+  "question": "was ist der unterschid zwischen strom abnahme pflicht und einspeise vergütung?",
+  "timestamp": "2026-04-08T08:22:03.241653+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 19606,
+  "input_tokens": 17701,
+  "output_tokens": 926,
+  "total_duration_s": 13.356,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.2559
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "distance": 0.258
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.27
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.2834
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.2934
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "distance": 0.2957
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.3025
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_1",
+      "distance": 0.3044
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_b",
+      "distance": 0.3071
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.3093
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) lassen sich die Unterschiede zwischen der allgemeinen Abnahme- und Vergütungspflicht und dem spezifischen Einspeisevergütungssystem wie folgt festhalten:\n\n### 1. Die allgemeine Abnahme- und Vergütungspflicht (Art. 15 EnG)\nDies ist die Grundregel für alle Produzenten, die nicht an speziellen Fördersystemen teilnehmen.\n\n*   **Pflicht des Netzbetreibers:** Netzbetreiber müssen die in ihrem Netzgebiet angebotene Elektrizität aus erneuerbaren Energien abnehmen und vergüten (**Art. 15 Abs. 1**).\n*   **Höhe der Vergütung:** Die Vergütung richtet sich nach dem **vierteljährlich gemittelten Marktpreis** zum Zeitpunkt der Einspeisung (**Art. 15 Abs. 1bis**). Für sehr kleine Anlagen (unter 150 kW) legt der Bundesrat Minimalvergütungen fest, die sich an der Amortisation orientieren.\n*   **Einschränkung:** Diese Pflicht gilt nur für Anlagen mit einer Leistung von höchstens 3 MW oder einer jährlichen Produktion von höchstens 5000 MWh (**Art. 15 Abs. 2**).\n\n### 2. Das Einspeisevergütungssystem (Art. 19 ff. EnG)\nDies ist ein spezielles Förderinstrument für den Ausbau erneuerbarer Energien.\n\n*   **Teilnahme:** Es ist ein freiwilliges System für Betreiber von Neuanlagen (Wasserkraft, Sonne, Wind, Geothermie, Biomasse), sofern die Mittel aus dem Netzzuschlagsfonds ausreichen (**Art. 19 Abs. 1 und 2**).\n*   **Höhe der Vergütung (Vergütungssatz):** Im Gegensatz zur allgemeinen Pflicht orientiert sich der Vergütungssatz hier an den **Gestehungskosten** von Referenzanlagen (**Art. 22 Abs. 1**). Das Ziel ist es, die Kosten zu decken, die über dem Marktpreis liegen.\n*   **Direktvermarktung:** Die Betreiber verkaufen ihren Strom in der Regel selbst am Markt. Die \"Einspeisevergütung\" besteht dann aus dem am Markt erzielten Erlös plus einer **Einspeiseprämie**, welche die Differenz zum festgelegten Vergütungssatz ausgleicht (**Art. 21 Abs. 1–4**).\n\n### Die wesentlichen Unterschiede im Überblick\n\n1.  **Vergütungsbasis:**\n    *   Bei der **Abnahmepflicht (Art. 15)** ist der **Marktpreis** massgebend.\n    *   Beim **Einspeisevergütungssystem (Art. 19 ff.)** sind die **Gestehungskosten** (Produktionskosten) massgebend.\n\n2.  **Verhältnis zueinander (Exklusivität):**\n    *   Die allgemeine Abnahme- und Vergütungspflicht nach Art. 15 ist **nicht anwendbar**, solange ein Produzent am Einspeisevergütungssystem nach Art. 19 teilnimmt (**Art. 15 Abs. 4**). Man kann nicht beide Systeme gleichzeitig beanspruchen.\n\n3.  **Finanzierung:**\n    *   Die Vergütungen nach Art. 15 werden letztlich den festen Endverbrauchern verrechnet (**Art. 15 Abs. 3**).\n    *   Die Einspeiseprämien des Einspeisevergütungssystems werden aus dem **Netzzuschlagsfonds** finanziert (**Art. 35 Abs. 2 Bst. a**).\n\n4.  **Zeitliche Befristung:**\n    *   Für das Einspeisevergütungssystem werden spätestens ab dem sechsten Jahr nach Inkrafttreten des Gesetzes (d.h. seit 2023) keine neuen Verpflichtungen mehr eingegangen (**Art. 38 Abs. 1 Bst. a**). Die allgemeine Abnahmepflicht nach Art. 15 bleibt hingegen als dauerhafte gesetzliche Regelung bestehen.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

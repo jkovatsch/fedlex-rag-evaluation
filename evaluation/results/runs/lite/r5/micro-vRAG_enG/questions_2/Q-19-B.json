@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r5",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-19-B",
+  "level": "B",
+  "question": "Wie lautet die Formel für die Einspeiseprämie bei der Direktvermarktung von Elektrizität aus erneuerbaren Energien und welche Konsequenz ergibt sich, wenn der Referenz-Marktpreis den Vergütungssatz übersteigt?",
+  "timestamp": "2026-04-08T13:42:31.499517+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_21\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 13906,
+  "input_tokens": 13645,
+  "output_tokens": 261,
+  "total_duration_s": 2.926,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_21"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.1931
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_d",
+      "distance": 0.2238
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.2265
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.2485
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_23",
+      "distance": 0.2586
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_c",
+      "distance": 0.2595
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_31",
+      "distance": 0.2636
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "distance": 0.2636
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "distance": 0.2642
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.27
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) gelten für die Direktvermarktung von Elektrizität aus erneuerbaren Energien folgende Bestimmungen:\n\n**Formel für die Einspeiseprämie:**\nDie Einspeiseprämie ergibt sich aus der Differenz zwischen dem Vergütungssatz und dem Referenz-Marktpreis (Art. 21 Abs. 4 EnG).\n\n**Konsequenz bei Überschreiten des Vergütungssatzes:**\nÜbersteigt der Referenz-Marktpreis den Vergütungssatz, so steht der übersteigende Teil dem Netzzuschlagsfonds (Art. 37 EnG) zu (Art. 21 Abs. 5 EnG).\n\n*Hinweis:* Für das System der gleitenden Marktprämie gelten diese Bestimmungen gemäss Art. 29d Abs. 1 EnG sinngemäss. Eine Ausnahme besteht hierbei in den Monaten Dezember bis März, in denen der Betreiber 10 bis 40 Prozent des übersteigenden Teils einbehalten kann, wobei der genaue Anteil vom Bundesrat festgesetzt wird (Art. 29d Abs. 3 EnG).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

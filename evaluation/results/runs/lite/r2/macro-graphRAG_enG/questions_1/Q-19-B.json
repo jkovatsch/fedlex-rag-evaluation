@@ -1,0 +1,176 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r2",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-19-B",
+  "level": "B",
+  "question": "Wie lautet die Formel für die Einspeiseprämie bei der Direktvermarktung von Elektrizität aus erneuerbaren Energien gemäß Art. 21 Abs. 4 und welche Konsequenz ergibt sich, wenn der Referenz-Marktpreis den Vergütungssatz übersteigt (Art. 21 Abs. 5)?",
+  "timestamp": "2026-04-08T11:46:03.714711+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.25,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_21\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 50370,
+  "input_tokens": 46397,
+  "output_tokens": 3973,
+  "total_duration_s": 88.3,
+  "total_tool_calls": 13,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_21"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 21 Abs. 4 des Energiegesetzes vom 30. September 2016 (EnG) berechnet sich die Einspeiseprämie als Differenz zwischen dem massgeblichen Vergütungssatz und dem Referenz-Marktpreis. Gemäss Art. 21 Abs. 5 EnG fällt der übersteigende Teil der Erlöse an den Netzzuschlagsfonds, sofern der Referenz-Marktpreis den Vergütungssatz übersteigt.\", \"untersatz\": \"Im Falle der Direktvermarktung von Elektrizität aus erneuerbaren Energien bildet der Vergütungssatz die Grundlage. Die Einspeiseprämie dient als Ausgleich, wenn der Referenz-Marktpreis unter dem Vergütungssatz liegt. Wenn jedoch der Referenz-Marktpreis den festgelegten Vergütungssatz übersteigt, entfällt der Anspruch auf eine Prämie, und der Mehrerlös ist zugunsten des Netzzuschlagsfonds abzuführen, um eine Überförderung zu vermeiden.\", \"rechtsfolge\": \"Die Einspeiseprämie entspricht der Differenz von Vergütungssatz minus Referenz-Marktpreis. Bei einem Referenz-Marktpreis, der den Vergütungssatz übersteigt, steht die Differenz dem Netzzuschlagsfonds zu.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_21\", \"text\": \"Art. 21 Einspeiseprämie für die Direktvermarktung\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 21 Abs. 2 EnG\", \"beschreibung\": \"Ausnahme von der Direktvermarktungspflicht für bestimmte Anlagetypen bei unverhältnismässigem Aufwand.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 21 Abs. 5 EnG\", \"beschreibung\": \"Finanzielle Schranke: Überschüssige Erlöse fliessen zwingend in den Netzzuschlagsfonds.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.53
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.53
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.12
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.36
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.44
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 1.1
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_21"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.37
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 18.49
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 403,
+      "output_tokens": 203,
+      "total_tokens": 606
+    },
+    "norm_finder": {
+      "input_tokens": 10918,
+      "output_tokens": 555,
+      "total_tokens": 11473
+    },
+    "rule_extractor": {
+      "input_tokens": 3801,
+      "output_tokens": 666,
+      "total_tokens": 4467
+    },
+    "context_agent": {
+      "input_tokens": 18604,
+      "output_tokens": 739,
+      "total_tokens": 19343
+    },
+    "scope_agent": {
+      "input_tokens": 9113,
+      "output_tokens": 1162,
+      "total_tokens": 10275
+    },
+    "synthesizer": {
+      "input_tokens": 2468,
+      "output_tokens": 555,
+      "total_tokens": 3023
+    },
+    "evaluator": {
+      "input_tokens": 1090,
+      "output_tokens": 93,
+      "total_tokens": 1183
+    }
+  }
+}

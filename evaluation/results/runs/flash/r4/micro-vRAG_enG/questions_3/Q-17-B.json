@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-17-B",
+  "level": "B",
+  "question": "Welche Arten von Kraftwerken bekommen keine Einspeisevergütung vom Bund?",
+  "timestamp": "2026-04-08T09:37:44.487573+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_19\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 19872,
+  "input_tokens": 18146,
+  "output_tokens": 714,
+  "total_duration_s": 10.915,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_19"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.2389
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "distance": 0.2466
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.2833
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.2931
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.2937
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5",
+      "distance": 0.2993
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.3002
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.3021
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "distance": 0.3023
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_a",
+      "distance": 0.3031
+    }
+  ],
+  "answer": "Basierend auf den Bestimmungen des Energiegesetzes (EnG) sind folgende Arten von Kraftwerken von der Einspeisevergütung ausgeschlossen:\n\n**1. Generelle Ausschlüsse nach Art. 19 Abs. 4 EnG:**\n*   **Wasserkraftanlagen:** Anlagen mit einer Leistung von weniger als 1 MW oder von mehr als 10 MW (Art. 19 Abs. 4 Bst. a).\n    *   *Ausnahme:* Wasserkraftanlagen, die mit Trinkwasserversorgungs- oder Abwasseranlagen verbunden sind, können auch unter 1 MW teilnehmen (Art. 19 Abs. 5).\n*   **Photovoltaikanlagen:** Anlagen mit einer Leistung von weniger als 30 kW (Art. 19 Abs. 4 Bst. b).\n*   **Abfallverbrennungsanlagen:** Verbrennungsanlagen für Siedlungsabfälle (Kehrichtverbrennungsanlagen) (Art. 19 Abs. 4 Bst. c).\n*   **Spezifische Biogasanlagen:** Schlammverbrennungs-, Klärgas- und Deponiegasanlagen (Art. 19 Abs. 4 Bst. d).\n*   **Fossile Mitverbrennung:** Anlagen, die teilweise fossile Brenn- oder Treibstoffe nutzen (Art. 19 Abs. 4 Bst. e).\n\n**2. Zeitliche und statusbezogene Ausschlüsse:**\n*   **Altanlagen:** Anlagen, die vor dem 1. Januar 2013 in Betrieb genommen worden sind, gelten nicht als Neuanlagen und sind somit grundsätzlich nicht teilnahmeberechtigt (Art. 19 Abs. 3).\n*   **Fehlende Mittel:** Eine Teilnahme ist nur möglich, soweit die Mittel aus dem Netzzuschlagsfonds reichen (Art. 19 Abs. 2).\n*   **Ende der Neuaufnahme:** Für das Einspeisevergütungssystem werden spätestens ab dem 1. Januar des sechsten Jahres nach Inkrafttreten des Gesetzes (d.h. ab 1. Januar 2023) keine neuen Verpflichtungen mehr eingegangen (Art. 38 Abs. 1 Bst. a).\n\n**3. Ausschlüsse bei der gleitenden Marktprämie (Art. 29a Abs. 3 EnG):**\nFür das System der gleitenden Marktprämie gelten ähnliche Ausschlüsse wie beim Einspeisevergütungssystem, zusätzlich sind jedoch explizit ausgeschlossen:\n*   **Umwälzbetrieb:** Wasserkraftanlagen, die überwiegend dem Umwälzbetrieb (Pumpspeicherung) dienen, sofern kein vom Bundesrat festgestellter Bedarf an zusätzlichen Speicherkapazitäten besteht (Art. 29a Abs. 3 Bst. d).\n\n**4. Ausschluss bei Betriebskostenbeiträgen (Art. 33a Abs. 5 EnG):**\nFür Biomasseanlagen können keine Betriebskostenbeiträge beansprucht werden, wenn es sich um Kehrichtverbrennungsanlagen, Schlammverbrennungs-, Klärgas- oder Deponiegasanlagen handelt oder wenn sie teilweise fossile Brennstoffe nutzen.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

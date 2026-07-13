@@ -1,0 +1,172 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r2",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-01-A",
+  "level": "A",
+  "question": "Was ist der Zweck des Energiegesetzes?",
+  "timestamp": "2026-04-08T12:14:48.645651+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6667,
+  "precision_art": 0.1667,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_1\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 67552,
+  "input_tokens": 63954,
+  "output_tokens": 3598,
+  "total_duration_s": 74.7,
+  "total_tool_calls": 11,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_1"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_1",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_2",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_77",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Art. 1 des Energiegesetzes vom 30. September 2016 (EnG) legt fest: Das Gesetz bezweckt eine ausreichende, breit gefächerte, sichere, wirtschaftliche und umweltverträgliche Energieversorgung sowie die sparsame und effiziente Energienutzung und den Übergang zu einer Energieversorgung, die stärker auf erneuerbaren Energien basiert.\", \"untersatz\": \"Die Subsumtion erfolgt durch die Ausrichtung des staatlichen Handelns auf die in Art. 1 EnG normierten Ziele. Dies umfasst die Prüfung von Massnahmen des Bundes und der Kantone darauf, ob sie die Energieversorgung sichern (Abs. 1), die Effizienz fördern (Abs. 2 lit. b) und den Ausbau erneuerbarer Energien unterstützen (Abs. 2 lit. c).\", \"rechtsfolge\": \"Die Rechtsfolge ist die gesetzgeberische Verpflichtung, das gesamte Handeln von Bund und Kantonen sowie die regulatorischen Rahmenbedingungen des Gesetzes auf die in Art. 1 EnG definierten Zwecke auszurichten.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_1\", \"text\": \"Zweck des Energiegesetzes\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_2\", \"text\": \"Richtwerte für erneuerbare Energien\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_77\", \"text\": \"Inkrafttreten des Energiegesetzes\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 2 EnG\", \"beschreibung\": \"Ausnahme für Wasserkraft bei der Festlegung von Richtwerten für erneuerbare Energien; separate Berechnungsgrundlagen für Pumpspeicherkraftwerke.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.4
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.93
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.55
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.4
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_1"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.33
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 17.4
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 336,
+      "output_tokens": 95,
+      "total_tokens": 431
+    },
+    "norm_finder": {
+      "input_tokens": 6401,
+      "output_tokens": 434,
+      "total_tokens": 6835
+    },
+    "rule_extractor": {
+      "input_tokens": 3600,
+      "output_tokens": 534,
+      "total_tokens": 4134
+    },
+    "context_agent": {
+      "input_tokens": 31083,
+      "output_tokens": 613,
+      "total_tokens": 31696
+    },
+    "scope_agent": {
+      "input_tokens": 19205,
+      "output_tokens": 1301,
+      "total_tokens": 20506
+    },
+    "synthesizer": {
+      "input_tokens": 2333,
+      "output_tokens": 528,
+      "total_tokens": 2861
+    },
+    "evaluator": {
+      "input_tokens": 996,
+      "output_tokens": 93,
+      "total_tokens": 1089
+    }
+  }
+}

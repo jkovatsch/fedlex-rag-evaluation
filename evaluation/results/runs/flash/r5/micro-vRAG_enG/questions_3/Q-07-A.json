@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r5",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-07-A",
+  "level": "A",
+  "question": "Wie lange bekommen grosse Wasserkraftwerke noch eine finanzielle Unterstützung vom Bund?",
+  "timestamp": "2026-04-08T09:53:31.071278+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_38\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 19950,
+  "input_tokens": 18800,
+  "output_tokens": 273,
+  "total_duration_s": 7.649,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_38"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.2457
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_26",
+      "distance": 0.2534
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_38",
+      "distance": 0.2734
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5",
+      "distance": 0.2854
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_9",
+      "distance": 0.2925
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "distance": 0.2927
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_9/sec_2",
+      "distance": 0.296
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_14",
+      "distance": 0.2968
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_1",
+      "distance": 0.2996
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.3002
+    }
+  ],
+  "answer": "Basierend auf den Bestimmungen des Energiegesetzes (EnG) ist bei der finanziellen Unterstützung für Grosswasserkraftwerke zwischen zwei verschiedenen Instrumenten zu unterscheiden, für die unterschiedliche Fristen gelten:\n\n1.  **Marktprämie (Art. 30):**\n    Die Marktprämie für Elektrizität aus Grosswasserkraftanlagen (Anlagen mit einer Leistung von mehr als 10 MW) wird gemäss **Art. 38 Abs. 2** letztmals für das Jahr **2030** ausgerichtet.\n\n2.  **Investitionsbeiträge (Art. 26):**\n    Für Investitionsbeiträge an Wasserkraftanlagen (neue Anlagen ab 1 MW sowie erhebliche Erweiterungen oder Erneuerungen ab 300 kW) werden gemäss **Art. 38 Abs. 1 Bst. b Ziff. 2** neue Verpflichtungen spätestens ab dem **1. Januar 2036** nicht mehr eingegangen.\n\nZusammenfassend endet die laufende Unterstützung des Betriebs mittels Marktprämien im Jahr 2030, während Förderzusicherungen für Investitionen (Neubau/Umbau) noch bis Anfang 2036 möglich sind.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

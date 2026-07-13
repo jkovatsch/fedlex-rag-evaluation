@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r3",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-02-A",
+  "level": "A",
+  "question": "Welche Behörde erstellt die methodischen Grundlagen zur Unterstützung der Kantone bei der Festlegung von Gebieten für erneuerbare Energien?",
+  "timestamp": "2026-04-08T08:10:28.803815+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_11\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 21324,
+  "input_tokens": 20764,
+  "output_tokens": 160,
+  "total_duration_s": 4.64,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_11"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_2",
+      "distance": 0.2373
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2",
+      "distance": 0.2479
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_11",
+      "distance": 0.2565
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_10",
+      "distance": 0.2597
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_14_a",
+      "distance": 0.2737
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_9",
+      "distance": 0.2834
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_9/sec_1",
+      "distance": 0.2841
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_49",
+      "distance": 0.2853
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_8",
+      "distance": 0.2877
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45",
+      "distance": 0.2947
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) werden die methodischen Grundlagen zur Unterstützung der Kantone durch folgende Behörde erstellt:\n\nDas **Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK)** ist für die Erarbeitung dieser Grundlagen zuständig (**Art. 11 Abs. 2 EnG**).\n\nDabei gelten folgende ergänzende Bestimmungen:\n*   Der Bund erarbeitet diese Grundlagen, um die Kantone zu unterstützen und die Gesamtsicht, Einheitlichkeit sowie Koordination sicherzustellen (**Art. 11 Abs. 1 EnG**).\n*   Das UVEK bezieht bei der Erarbeitung die anderen betroffenen Departemente angemessen ein (**Art. 11 Abs. 2 EnG**).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

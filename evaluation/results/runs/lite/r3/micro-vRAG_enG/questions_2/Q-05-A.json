@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r3",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-05-A",
+  "level": "A",
+  "question": "Was gilt im Rahmen des Energiegesetzes als Eigenverbrauch?",
+  "timestamp": "2026-04-08T13:29:45.002990+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_16\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 17686,
+  "input_tokens": 17486,
+  "output_tokens": 200,
+  "total_duration_s": 2.387,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_16"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "distance": 0.2116
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.2336
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_1",
+      "distance": 0.3003
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_8",
+      "distance": 0.3018
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_1",
+      "distance": 0.3066
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_1",
+      "distance": 0.3138
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2",
+      "distance": 0.3148
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.3166
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_6",
+      "distance": 0.3195
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "distance": 0.3244
+    }
+  ],
+  "answer": "Gemäss Art. 16 Abs. 1 des Energiegesetzes (EnG) gilt als Eigenverbrauch:\n\n*   Das **selbst produzierte Energie** am Ort der Produktion ganz oder teilweise **selber verbrauchen**.\n*   Das **selbst produzierte Energie** am Ort der Produktion ganz oder teilweise **veräussern** (zum Verbrauch am Ort der Produktion).\n\nDer Bundesrat erlässt Bestimmungen zur Definition und Eingrenzung des Orts der Produktion und kann die Nutzung von Anschlussleitungen erlauben (Art. 16 Abs. 1 EnG).\n\nZudem können sich mehrere Grundeigentümerinnen und Grundeigentümer, die am Ort der Produktion Endverbraucherinnen und Endverbraucher sind, zu einem **gemeinsamen Eigenverbrauch** zusammenschliessen, sofern die gesamte Produktionsleistung im Verhältnis zur Anschlussleistung des Zusammenschlusses erheblich ist (Art. 17 Abs. 1 EnG).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

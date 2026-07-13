@@ -1,0 +1,183 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-29-C",
+  "level": "C",
+  "question": "Wer bekommt die Marktprämie für grosse Wasserkraftwerke wenn das finanzielle Risiko vertraglich vom Betreiber an den Eigentümer und weiter an den Stromversorger weitergegeben wurde?",
+  "timestamp": "2026-04-09T05:52:19.057852+00:00",
+  "hit": 0,
+  "candidate_match": 1,
+  "norm_distance": 1,
+  "recall": 0.0,
+  "precision_law": 0.2,
+  "precision_art": 0.2,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 50425,
+  "input_tokens": 46352,
+  "output_tokens": 4073,
+  "total_duration_s": 76.1,
+  "total_tool_calls": 12,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_30"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "art_30",
+      "eli": "https://fedlex.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "art_31",
+      "eli": "https://fedlex.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": ""
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 30 Abs. 2 des Energiegesetzes (EnG, SR 730.0) sind bei Grosswasserkraftanlagen (über 10 MW) anstelle der Betreiber die Eigner anspruchsberechtigt, sofern sie das finanzielle Risiko tragen und die Betreiber dies bestätigen. Tragen Elektrizitätsversorgungsunternehmen (EVU) das finanzielle Risiko der nicht gedeckten Gestehungskosten aufgrund einer vertraglichen Verpflichtung zum Bezug der Elektrizität, sind diese anstelle der Eigner anspruchsberechtigt, sofern die Eigner diese Risikotragung bestätigen.\", \"untersatz\": \"Im vorliegenden Fall wurde das finanzielle Risiko für die nicht gedeckten Gestehungskosten vertraglich vom Betreiber an den Eigentümer und in einer weiteren Kette an ein Elektrizitätsversorgungsunternehmen (EVU) weitergegeben. Da das EVU vertraglich zum Bezug der Elektrizität verpflichtet ist und das finanzielle Risiko der nicht gedeckten Gestehungskosten trägt, sind bei Vorliegen einer entsprechenden Bestätigung der Risikotragung durch die Eigentümer gegenüber der zuständigen Behörde die Tatbestandsmerkmale für eine Anspruchsberechtigung des EVU erfüllt.\", \"rechtsfolge\": \"Das Elektrizitätsversorgungsunternehmen (EVU) ist berechtigt, die Marktprämie anstelle der Betreiber und Eigentümer zu beanspruchen, sofern die erforderliche Bestätigung der Risikotragung durch die Eigentümer erbracht wurde.\", \"quellen\": [{\"eli\": \"https://fedlex.admin.ch/eli/cc/2017/762\", \"eid\": \"art_30\", \"text\": \"Marktprämie für Elektrizität aus Grosswasserkraftanlagen\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 30 Abs. 1 EnG\", \"beschreibung\": \"Anspruch ist auf Anlagen mit einer installierten Leistung von mehr als 10 MW begrenzt und unterliegt einem Budgetvorbehalt (soweit Mittel reichen).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 30 Abs. 1 EnG\", \"beschreibung\": \"Die Marktprämie beträgt höchstens 1,0 Rappen pro Kilowattstunde.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 30 Abs. 3 EnG\", \"beschreibung\": \"Berechtigte müssen den Antrag für sämtliche zur Marktprämie berechtigende Elektrizität in ihrem Portfolio stellen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.59
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.17
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 395,
+      "duration_s": 1.39
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.37
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.38
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_30"
+      },
+      "cached": false,
+      "result_chars": 145,
+      "duration_s": 0.18
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.43
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 367,
+      "output_tokens": 200,
+      "total_tokens": 567
+    },
+    "norm_finder": {
+      "input_tokens": 11013,
+      "output_tokens": 626,
+      "total_tokens": 11639
+    },
+    "rule_extractor": {
+      "input_tokens": 4422,
+      "output_tokens": 838,
+      "total_tokens": 5260
+    },
+    "context_agent": {
+      "input_tokens": 18733,
+      "output_tokens": 598,
+      "total_tokens": 19331
+    },
+    "scope_agent": {
+      "input_tokens": 8102,
+      "output_tokens": 1071,
+      "total_tokens": 9173
+    },
+    "synthesizer": {
+      "input_tokens": 2569,
+      "output_tokens": 647,
+      "total_tokens": 3216
+    },
+    "evaluator": {
+      "input_tokens": 1146,
+      "output_tokens": 93,
+      "total_tokens": 1239
+    }
+  }
+}

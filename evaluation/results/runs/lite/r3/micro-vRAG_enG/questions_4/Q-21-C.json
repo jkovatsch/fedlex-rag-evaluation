@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r3",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-21-C",
+  "level": "C",
+  "question": "muss die schweiz mer strom oder mer gesamtenergie einsparen bis 2050?",
+  "timestamp": "2026-04-08T13:33:44.844454+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_3\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 14533,
+  "input_tokens": 14381,
+  "output_tokens": 152,
+  "total_duration_s": 2.132,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_3"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_1",
+      "distance": 0.2218
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_3",
+      "distance": 0.2349
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_46_a",
+      "distance": 0.237
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_8",
+      "distance": 0.2569
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_2",
+      "distance": 0.2696
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_50",
+      "distance": 0.2786
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_5",
+      "distance": 0.2806
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_46",
+      "distance": 0.2862
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_8",
+      "distance": 0.2915
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_46_b",
+      "distance": 0.2981
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) sind für beide Bereiche Senkungsziele definiert, wobei die prozentuale Senkung beim Gesamtenergieverbrauch höher ausfällt als beim Elektrizitätsverbrauch.\n\nGemäss **Art. 3 Abs. 1 und 2 EnG** gelten folgende Ziele für das Jahr 2050 (im Vergleich zum Stand im Jahr 2000):\n\n*   **Gesamtenergieverbrauch:** Dieser ist pro Person und Jahr um **53 Prozent** zu senken.\n*   **Elektrizitätsverbrauch:** Dieser ist pro Person und Jahr um **5 Prozent** zu senken.\n\nDie Schweiz muss somit prozentual gesehen deutlich mehr Gesamtenergie als Strom einsparen.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

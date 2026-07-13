@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-19-B",
+  "level": "B",
+  "question": "Wie wird der Zuschuss berechnet wenn Ökostrom direkt am Markt verkauft wird statt über eine feste Vergütung?",
+  "timestamp": "2026-04-08T01:54:24.174559+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_21\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 14803,
+  "input_tokens": 13299,
+  "output_tokens": 643,
+  "total_duration_s": 10.394,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_21"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.2343
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_d",
+      "distance": 0.2631
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.2775
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.2817
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.2854
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_c",
+      "distance": 0.2883
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "distance": 0.2888
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_31",
+      "distance": 0.2917
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_23",
+      "distance": 0.3011
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_e",
+      "distance": 0.3071
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) wird die finanzielle Unterstützung bei der Direktvermarktung von Elektrizität aus erneuerbaren Energien wie folgt berechnet:\n\n### 1. Zusammensetzung der Vergütung\nBei der Direktvermarktung setzt sich die gesamte Einspeisevergütung für den Betreiber aus zwei Komponenten zusammen (**Art. 21 Abs. 3 EnG**):\n*   Dem **am Markt erzielten Erlös**, den der Betreiber durch den eigenständigen Verkauf der Elektrizität erwirtschaftet.\n*   Der **Einspeiseprämie** (dem eigentlichen «Zuschuss»).\n\n### 2. Berechnung der Einspeiseprämie\nDie Höhe der Einspeiseprämie wird gemäss **Art. 21 Abs. 4 EnG** wie folgt berechnet:\n*   **Einspeiseprämie = Vergütungssatz ./. Referenz-Marktpreis**\n\nDabei gelten folgende Definitionen:\n*   **Vergütungssatz:** Dieser orientiert sich an den Gestehungskosten von Referenzanlagen (**Art. 22 Abs. 1 EnG**) bzw. wird bei der gleitenden Marktprämie teilweise durch Auktionen festgelegt (**Art. 29e Abs. 3 EnG**).\n*   **Referenz-Marktpreis:** Dies ist ein für einen bestimmten Zeitraum gemittelter Marktpreis (**Art. 23 Abs. 1 EnG**).\n\n### 3. Gleitende Marktprämie\nFür Anlagen im System der gleitenden Marktprämie gelten diese Berechnungsgrundsätze (Art. 21 Abs. 1–4) sinngemäss (**Art. 29d Abs. 1 EnG**).\n\n### 4. Sonderfall: Hohe Marktpreise\nÜbersteigt der Referenz-Marktpreis den festgelegten Vergütungssatz, so gilt:\n*   Grundsätzlich steht der übersteigende Teil dem **Netzzuschlagsfonds** zu (**Art. 21 Abs. 5 EnG** und **Art. 29d Abs. 2 EnG**).\n*   Im System der gleitenden Marktprämie darf der Betreiber jedoch in den Wintermonaten (**Dezember bis März**) einen Teil dieses Mehrerlöses (zwischen 10 und 40 Prozent) einbehalten (**Art. 29d Abs. 3 EnG**).\n\n### 5. Ausnahme für kleine Anlagen\nFalls der Aufwand für die Direktvermarktung unverhältnismässig gross wäre (insbesondere bei kleinen Anlagen), kann der Bundesrat vorsehen, dass diese nicht direkt vermarkten müssen. In diesem Fall setzt sich die Vergütung aus dem **Referenz-Marktpreis** und der **Einspeiseprämie** zusammen (**Art. 21 Abs. 2 und 3 EnG**).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,217 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r2",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-25-C",
+  "level": "C",
+  "question": "was ist der unterschid zwischen strom abnahme pflicht und einspeise vergütung?",
+  "timestamp": "2026-04-08T15:25:36.047694+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.3333,
+  "precision_art": 0.1667,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 90991,
+  "input_tokens": 86615,
+  "output_tokens": 4376,
+  "total_duration_s": 121.1,
+  "total_tool_calls": 15,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_8",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Art. 15 Abs. 1 bis 3 des Energiegesetzes vom 30. September 2016 (EnG) legt fest, dass Netzbetreiber verpflichtet sind, Elektrizität aus erneuerbaren Energien, aus fossil-teilweise erneuerbar betriebenen Wärme-Kraft-Kopplungsanlagen sowie aus Biogas abzunehmen und angemessen zu vergüten.\", \"untersatz\": \"Die Unterscheidung erfolgt auf Tatbestandsebene: Die Abnahmepflicht (Art. 15 Abs. 1 EnG) verpflichtet den Netzbetreiber zur physischen Aufnahme des Stroms ins Netz, sofern die Anlage die Grenzwerte von maximal 3 MW Leistung oder 5000 MWh jährlicher Produktion nicht überschreitet (Art. 15 Abs. 2 EnG). Die Vergütungspflicht (Art. 15 Abs. 1 und 3 EnG) begründet den Anspruch des Produzenten auf eine finanzielle Entschädigung, wobei die Höhe primär durch Vereinbarung festgelegt wird und bei Nichteinigung subsidiäre Kriterien greifen.\", \"rechtsfolge\": \"Der Produzent hat einen rechtlichen Anspruch auf Netzzugang (Abnahme) sowie auf eine angemessene Vergütung der eingespeisten Elektrizität, sofern er nicht am Einspeisevergütungssystem teilnimmt.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_15\", \"text\": \"Abnahme- und Vergütungspflicht für Strom aus erneuerbaren Energien und bestimmten Kraftwerken.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 15 Abs. 2 EnG\", \"beschreibung\": \"Begrenzung auf Anlagen mit einer Leistung von maximal 3 MW oder einer Jahresproduktion von maximal 5000 MWh.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 15 Abs. 3 EnG\", \"beschreibung\": \"Vorrang der freien Preisvereinbarung zwischen den Parteien vor gesetzlichen Vergütungsstandards.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 15 Abs. 4 EnG\", \"beschreibung\": \"Ausschluss der Abnahme- und Vergütungspflicht bei Teilnahme am Einspeisevergütungssystem (EVS) gemäss Art. 19 EnG.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energierecht EnG StromVG"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.08
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.41
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsgesetz StromVG"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.64
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 2.08
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsgesetz"
+      },
+      "cached": false,
+      "result_chars": 201,
+      "duration_s": 1.56
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.88
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 803,
+      "duration_s": 1.33
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.53
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.75
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 25.3
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.38
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 346,
+      "output_tokens": 213,
+      "total_tokens": 559
+    },
+    "norm_finder": {
+      "input_tokens": 12716,
+      "output_tokens": 653,
+      "total_tokens": 13369
+    },
+    "rule_extractor": {
+      "input_tokens": 4245,
+      "output_tokens": 1007,
+      "total_tokens": 5252
+    },
+    "context_agent": {
+      "input_tokens": 58182,
+      "output_tokens": 885,
+      "total_tokens": 59067
+    },
+    "scope_agent": {
+      "input_tokens": 7212,
+      "output_tokens": 910,
+      "total_tokens": 8122
+    },
+    "synthesizer": {
+      "input_tokens": 2821,
+      "output_tokens": 615,
+      "total_tokens": 3436
+    },
+    "evaluator": {
+      "input_tokens": 1093,
+      "output_tokens": 93,
+      "total_tokens": 1186
+    }
+  }
+}

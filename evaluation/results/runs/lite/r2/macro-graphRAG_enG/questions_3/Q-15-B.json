@@ -1,0 +1,185 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r2",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-15-B",
+  "level": "B",
+  "question": "Was muss ein Stromversorger bezüglich Transparenz und Buchführung gegenüber seinen Kunden einhalten?",
+  "timestamp": "2026-04-08T13:42:39.737758+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 1,
+  "recall": 0.0,
+  "precision_law": 0.0,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 87494,
+  "input_tokens": 82190,
+  "output_tokens": 5304,
+  "total_duration_s": 96.8,
+  "total_tool_calls": 21,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_9"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "734.7",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "Stromversorgungsverordnung vom 14. März 2008 (StromVV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_11",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_12",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 11 StromVG müssen Netzbetreiber für jedes Netz eine eigene Jahresrechnung sowie eine Kostenrechnung führen und von übrigen Tätigkeitsbereichen trennen. Gemäss Art. 12 StromVG sind Netzbetreiber verpflichtet, netznutzungsrelevante Informationen zu veröffentlichen, Netznutzungsrechnungen transparent zu gestalten und Leistungen wie Abgaben oder Stromlieferungen gegenüber Endverbrauchern gesondert auszuweisen.\", \"untersatz\": \"Ein Stromversorger unterliegt bei der Ausübung seiner Tätigkeit als Netzbetreiber oder Lieferant den Anforderungen an die buchhalterische Entflechtung und Transparenz. Er muss sicherstellen, dass die Kostenrechnung jährlich der ElCom vorgelegt wird und sämtliche Netznutzungstarife sowie betriebliche Anforderungen für Kunden leicht zugänglich sind. Zudem muss er auf der Rechnung für den Endkunden eine klare Trennung zwischen Netznutzungsentgelten, Abgaben an Gemeinwesen und allfälligen Kosten für die Stromlieferung vornehmen.\", \"rechtsfolge\": \"Der Stromversorger ist zur ordnungsgemässen Buchführung, zur regelmässigen Berichterstattung an die ElCom und zur vollumfänglichen Transparenz gegenüber seinen Kunden verpflichtet, was die gesonderte Ausweisung aller Rechnungspositionen zwingend einschliesst.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2007/418\", \"eid\": \"art_11\", \"text\": \"Buchführung und Rechnungswesen der Netzbetreiber\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2007/418\", \"eid\": \"art_12\", \"text\": \"Transparenz und Information gegenüber Kunden\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 2 StromVG\", \"beschreibung\": \"Sachlicher Geltungsbereich beschränkt auf Elektrizitätsnetze mit 50 Hz Wechselstrom, sofern nicht durch den Bundesrat erweitert.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 17 Abs. 6 StromVG\", \"beschreibung\": \"Möglichkeit befristeter Ausnahmen beim Netzzugang und der Kostenanrechenbarkeit für grenzüberschreitende Übertragungsnetze.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsgesetz"
+      },
+      "cached": false,
+      "result_chars": 201,
+      "duration_s": 3.26
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsverordnung"
+      },
+      "cached": false,
+      "result_chars": 167,
+      "duration_s": 2.01
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 803,
+      "duration_s": 1.19
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2008/226"
+      },
+      "cached": false,
+      "result_chars": 761,
+      "duration_s": 1.77
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.31
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/art_11"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/art_12"
+      },
+      "cached": false,
+      "result_chars": 1128,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.75
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2008/226"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.41
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 348,
+      "output_tokens": 222,
+      "total_tokens": 570
+    },
+    "norm_finder": {
+      "input_tokens": 5378,
+      "output_tokens": 541,
+      "total_tokens": 5919
+    },
+    "rule_extractor": {
+      "input_tokens": 21966,
+      "output_tokens": 1827,
+      "total_tokens": 23793
+    },
+    "context_agent": {
+      "input_tokens": 44209,
+      "output_tokens": 825,
+      "total_tokens": 45034
+    },
+    "scope_agent": {
+      "input_tokens": 6619,
+      "output_tokens": 1200,
+      "total_tokens": 7819
+    },
+    "synthesizer": {
+      "input_tokens": 2594,
+      "output_tokens": 596,
+      "total_tokens": 3190
+    },
+    "evaluator": {
+      "input_tokens": 1076,
+      "output_tokens": 93,
+      "total_tokens": 1169
+    }
+  }
+}

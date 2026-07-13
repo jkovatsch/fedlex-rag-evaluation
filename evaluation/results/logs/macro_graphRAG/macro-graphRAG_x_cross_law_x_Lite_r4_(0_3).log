@@ -1,0 +1,101 @@
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP3
+  System:     macro-graphRAG
+  Modell:     gemini-3.1-flash-lite-preview (lite)
+  Datensatz:  cross_law (3 Fragen)
+  Run-ID:     macro-graphRAG_cross_law_lite_r1
+════════════════════════════════════════════════════════════
+
+  [1/3] CL-S3-01: ⏭ übersprungen (existiert bereits)
+  [2/3] CL-S2-01: ⏭ übersprungen (existiert bereits)
+  [3/3] CL-S2-02: ⏭ übersprungen (existiert bereits)
+
+────────────────────────────────────────────────────────────
+  Übersprungen: 3/3 (bereits vorhanden)
+  Normen:     6/12 gefunden (50%)
+  Ø Recall:   0.58
+  Vollst.:    1/3 Fragen alle Normen (33%)
+  Errors:     0/3
+  Ø Tokens:   167,412
+  Ø Latenz:   234.1s
+  Ergebnisse: ./evaluation/results/runs/lite/r1/macro-graphRAG_cross_law
+  CSV:        ./evaluation/results/runs/all_results.csv
+────────────────────────────────────────────────────────────
+
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP3
+  System:     macro-graphRAG
+  Modell:     gemini-3.1-flash-lite-preview (lite)
+  Datensatz:  cross_law (3 Fragen)
+  Run-ID:     macro-graphRAG_cross_law_lite_r2
+════════════════════════════════════════════════════════════
+
+  [1/3] CL-S3-01: ⏭ übersprungen (existiert bereits)
+  [2/3] CL-S2-01: ⏭ übersprungen (existiert bereits)
+  [3/3] CL-S2-02: ⏭ übersprungen (existiert bereits)
+
+────────────────────────────────────────────────────────────
+  Übersprungen: 3/3 (bereits vorhanden)
+  Normen:     3/12 gefunden (25%)
+  Ø Recall:   0.42
+  Vollst.:    1/3 Fragen alle Normen (33%)
+  Errors:     1/3
+  Ø Tokens:   64,418
+  Ø Latenz:   225.5s
+  Ergebnisse: ./evaluation/results/runs/lite/r2/macro-graphRAG_cross_law
+  CSV:        ./evaluation/results/runs/all_results.csv
+────────────────────────────────────────────────────────────
+
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP3
+  System:     macro-graphRAG
+  Modell:     gemini-3.1-flash-lite-preview (lite)
+  Datensatz:  cross_law (3 Fragen)
+  Run-ID:     macro-graphRAG_cross_law_lite_r3
+════════════════════════════════════════════════════════════
+
+  [1/3] CL-S3-01: ⏭ übersprungen (existiert bereits)
+  [2/3] CL-S2-01: ⏭ übersprungen (existiert bereits)
+  [3/3] CL-S2-02: ⏭ übersprungen (existiert bereits)
+
+────────────────────────────────────────────────────────────
+  Übersprungen: 3/3 (bereits vorhanden)
+  Normen:     6/12 gefunden (50%)
+  Ø Recall:   0.58
+  Vollst.:    1/3 Fragen alle Normen (33%)
+  Errors:     0/3
+  Ø Tokens:   97,557
+  Ø Latenz:   144.2s
+  Ergebnisse: ./evaluation/results/runs/lite/r3/macro-graphRAG_cross_law
+  CSV:        ./evaluation/results/runs/all_results.csv
+────────────────────────────────────────────────────────────
+
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP3
+  System:     macro-graphRAG
+  Modell:     gemini-3.1-flash-lite-preview (lite)
+  Datensatz:  cross_law (3 Fragen)
+  Run-ID:     macro-graphRAG_cross_law_lite_r4
+════════════════════════════════════════════════════════════
+
+  [1/3] CL-S3-01: Haben Herr Müller und Frau Meier das Recht auf einen solchen... ./macro-graphRAG-fedlex/src/agents/planner.py:76: UserWarning: Interactions usage is experimental and may change in future versions.
+  interaction = client.interactions.create(
+❌ 135.0s 57,605tok  recall=0.00 (0/6 Normen)
+  [2/3] CL-S2-01: Darf Frau Müller bei der Einführung des ZEV die Teilnahme ve... ✅ 124.8s 83,766tok  recall=1.00 (2/2 Normen)
+  [3/3] CL-S2-02: Darf der Netzbetreiber die Kosten für diesen Solarstrom über... ⚠️ 88.7s 43,317tok  recall=0.25 (1/4 Normen)
+
+────────────────────────────────────────────────────────────
+  Normen:     3/12 gefunden (25%)
+  Ø Recall:   0.42
+  Vollst.:    1/3 Fragen alle Normen (33%)
+  Errors:     0/3
+  Ø Tokens:   61,563
+  Ø Latenz:   116.2s
+  Ergebnisse: ./evaluation/results/runs/lite/r4/macro-graphRAG_cross_law
+  CSV:        ./evaluation/results/runs/all_results.csv
+────────────────────────────────────────────────────────────
+

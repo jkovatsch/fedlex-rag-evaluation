@@ -1,0 +1,176 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r3",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-21-C",
+  "level": "C",
+  "question": "Vergleichen Sie die Verbrauchsziele für den durchschnittlichen Energieverbrauch und den durchschnittlichen Elektrizitätsverbrauch pro Person bis zum Jahr 2050 im Vergleich zum Jahr 2000 (Art. 3). Welche Schlussfolgerung kann hinsichtlich der relativen Sparsamkeit in den beiden Bereichen gezogen werden?",
+  "timestamp": "2026-04-08T16:27:05.559847+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.25,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_3\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 49116,
+  "input_tokens": 45444,
+  "output_tokens": 3672,
+  "total_duration_s": 79.2,
+  "total_tool_calls": 12,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_3"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_3",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 3 des Energiegesetzes vom 30. September 2016 (EnG) gelten Richtwerte für den durchschnittlichen Energieverbrauch pro Person (Senkung um 16 % bis 2020 und um 43 % bis 2035 gegenüber 2000) sowie für den durchschnittlichen Elektrizitätsverbrauch pro Person (Senkung um 3 % bis 2020 und um 13 % bis 2035 gegenüber 2000).\", \"untersatz\": \"Die Subsumtion ergibt, dass das EnG für den Zeitraum bis 2050 keine expliziten quantitativen Zielvorgaben enthält. Ein Vergleich der Etappenziele bis 2035 zeigt, dass der Gesetzgeber mit einer Senkung von 43 % im allgemeinen Energieverbrauch ein deutlich ambitionierteres Ziel verfolgt als beim Elektrizitätsverbrauch (13 % Senkung). Dies lässt auf eine politische Priorisierung der Effizienzsteigerung im allgemeinen Energiebereich schliessen.\", \"rechtsfolge\": \"Für das Jahr 2050 lassen sich aus Art. 3 EnG keine unmittelbaren quantitativen Rechtsfolgen oder Zielwerte ableiten; die bestehenden Zielvorgaben sind als politische Richtwerte definiert, deren Erreichung durch den Bundesrat gemäss Art. 55 EnG zu überprüfen ist.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_3\", \"text\": \"Festlegung der Richtwerte für den durchschnittlichen Energie- und Elektrizitätsverbrauch pro Person bis 2035.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 3 EnG\", \"beschreibung\": \"Die Vorgaben sind als Richtwerte definiert und nicht als verbindliche Grenzwerte für Einzelpersonen ausgestaltet.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 3 EnG\", \"beschreibung\": \"Es existieren keine gesetzlich verankerten Verbrauchsrichtwerte für das Jahr 2050.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.59
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.12
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 389,
+      "duration_s": 1.38
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.48
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.37
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.56
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_3"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.92
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 393,
+      "output_tokens": 182,
+      "total_tokens": 575
+    },
+    "norm_finder": {
+      "input_tokens": 11017,
+      "output_tokens": 602,
+      "total_tokens": 11619
+    },
+    "rule_extractor": {
+      "input_tokens": 3713,
+      "output_tokens": 652,
+      "total_tokens": 4365
+    },
+    "context_agent": {
+      "input_tokens": 18717,
+      "output_tokens": 524,
+      "total_tokens": 19241
+    },
+    "scope_agent": {
+      "input_tokens": 8229,
+      "output_tokens": 1084,
+      "total_tokens": 9313
+    },
+    "synthesizer": {
+      "input_tokens": 2315,
+      "output_tokens": 535,
+      "total_tokens": 2850
+    },
+    "evaluator": {
+      "input_tokens": 1060,
+      "output_tokens": 93,
+      "total_tokens": 1153
+    }
+  }
+}

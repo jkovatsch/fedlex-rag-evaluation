@@ -1,0 +1,66 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r5",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-19-B",
+  "level": "B",
+  "question": "Wie wird der Zuschuss berechnet wenn Ökostrom direkt am Markt verkauft wird statt über eine feste Vergütung?",
+  "timestamp": "2026-04-08T10:37:23.341036+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_21\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 11206,
+  "input_tokens": 10999,
+  "output_tokens": 207,
+  "total_duration_s": 8.263,
+  "total_tool_calls": 4,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_21"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_21"
+    }
+  ],
+  "answer": "Artikel: Art. 21\neId: art_21\nBegründung: Dieser Artikel regelt die Direktvermarktung von Elektrizität. Absatz 4 legt explizit fest, dass sich die Einspeiseprämie (der Zuschuss) aus der Differenz zwischen dem festgelegten Vergütungssatz und dem Referenz-Marktpreis ergibt. Gemäss Absatz 3 setzt sich die gesamte Vergütung bei der Direktvermarktung aus dem am Markt erzielten Erlös und dieser Einspeiseprämie zusammen.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Markt Verkauf Vergütung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Einspeiseprämie",
+      "hits": 13
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_21",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_21",
+      "articles": [
+        "art_21"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r3",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-19-B",
+  "level": "B",
+  "question": "wie rechnet man den zuschuss aus wenn ökostrom direkt verkauft wird?",
+  "timestamp": "2026-04-08T08:21:16.942168+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_21\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 19434,
+  "input_tokens": 17828,
+  "output_tokens": 767,
+  "total_duration_s": 10.275,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_21"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.2558
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_d",
+      "distance": 0.2775
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_31",
+      "distance": 0.2876
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.2937
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.2943
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.3025
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.3089
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.311
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "distance": 0.3123
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_1",
+      "distance": 0.3163
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) hängt die Berechnung des Zuschusses (der Prämie) davon ab, in welchem Fördersystem sich die Anlage befindet. Es lassen sich folgende Fälle unterscheiden:\n\n### 1. Einspeisevergütungssystem (Art. 21)\nBei der Direktvermarktung im regulären Einspeisevergütungssystem setzt sich die Vergütung für den Betreiber aus dem am Markt erzielten Erlös und einer **Einspeiseprämie** zusammen (Art. 21 Abs. 3).\n\n*   **Berechnung der Einspeiseprämie:** Diese ergibt sich aus der Differenz zwischen dem festgelegten Vergütungssatz und dem Referenz-Marktpreis (Art. 21 Abs. 4).\n*   **Formel:** `Einspeiseprämie = Vergütungssatz - Referenz-Marktpreis`\n*   **Besonderheit:** Übersteigt der Referenz-Marktpreis den Vergütungssatz, steht der übersteigende Teil dem Netzzuschlagsfonds zu (Art. 21 Abs. 5).\n\n### 2. Gleitende Marktprämie (Art. 29d)\nFür Anlagen im System der gleitenden Marktprämie gelten die Regeln der Direktvermarktung des Artikels 21 sinngemäss (Art. 29d Abs. 1).\n\n*   **Berechnung:** Auch hier ist die Differenz zwischen Vergütungssatz und Referenz-Marktpreis massgebend.\n*   **Winter-Bonus:** Wenn der Referenz-Marktpreis den Vergütungssatz übersteigt, muss der Überschuss grundsätzlich an den Netzzuschlagsfonds abgegeben werden (Art. 29d Abs. 2). In den Monaten **Dezember bis März** darf der Betreiber jedoch **10 bis 40 Prozent** dieses übersteigenden Teils einbehalten (Art. 29d Abs. 3).\n\n### 3. Marktprämie für Grosswasserkraft (Art. 30)\nBetreiber von Grosswasserkraftanlagen (> 10 MW), die ihren Strom am Markt unter den Gestehungskosten verkaufen müssen, können eine Marktprämie beanspruchen (Art. 30 Abs. 1).\n\n*   **Berechnung:** Die Prämie soll die nicht gedeckten Gestehungskosten ausgleichen.\n*   **Begrenzung:** Die Prämie beträgt höchstens **1,0 Rappen/kWh** (Art. 30 Abs. 1).\n\n### 4. Betriebskostenbeitrag für Biomasseanlagen (Art. 33a)\nFür Biomasseanlagen wird ein Beitrag pro eingespeiste Kilowattstunde entrichtet (Art. 33a Abs. 2).\n\n*   **Berechnung:** Der Beitrag entspricht dem vom Bundesrat festgelegten Beitragssatz abzüglich des Referenz-Marktpreises.\n*   **Formel:** `Betriebskostenbeitrag = Beitragssatz - Referenz-Marktpreis`\n\n### Wichtige Definitionen\n*   **Referenz-Marktpreis:** Dies ist ein für einen bestimmten Zeitraum gemittelter Marktpreis (Art. 23 Abs. 1).\n*   **Vergütungssatz:** Dieser orientiert sich an den Gestehungskosten von Referenzanlagen (Art. 22 Abs. 1).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,136 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r2",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-10-A",
+  "level": "A",
+  "question": "Für welche Anlagenkategorien gilt die Pflicht zur Abnahme und Vergütung von Elektrizität durch Netzbetreiber nicht?",
+  "timestamp": "2026-04-08T13:26:24.881153+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 772477,
+  "input_tokens": 771997,
+  "output_tokens": 480,
+  "total_duration_s": 22.597,
+  "total_tool_calls": 14,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "answer": "Artikel: Art. 15\neId: art_15\nBegründung: Artikel 15 Absatz 2 des Energiegesetzes legt fest, dass die Pflicht zur Abnahme und Vergütung von Elektrizität durch Netzbetreiber nur für Anlagen gilt, die eine Leistung von höchstens 3 MW oder eine jährliche Produktion (abzüglich Eigenverbrauch) von höchstens 5000 MWh aufweisen. Anlagen, die diese Grenzwerte überschreiten, fallen somit nicht unter diese gesetzliche Abnahme- und Vergütungspflicht. Zudem sind gemäss Absatz 4 Anlagen ausgenommen, deren Produzenten am Einspeisevergütungssystem teilnehmen oder Betriebskostenbeiträge erhalten.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Abnahme Vergütung Elektrizität Netzbetreiber Pflicht Ausnahmen",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Abnahme Vergütung Elektrizität Netzbetreiber",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Einspeisevergütung Pflicht Netzbetreiber",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Abnahme Elektrizität Netzbetreiber",
+      "hits": 0
+    },
+    {
+      "tool": "get_document_structure",
+      "total_nodes": 780
+    },
+    {
+      "tool": "search_text",
+      "query": "Abnahme Vergütung Elektrizität",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Einspeisung Vergütung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Netzbetreiber Abnahme Pflicht",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Anlagenkategorien Elektrizität",
+      "hits": 0
+    },
+    {
+      "tool": "get_section_articles",
+      "section_eid": "chap_2/sec_1",
+      "articles": [
+        "art_6",
+        "art_7",
+        "art_8",
+        "art_8_a",
+        "art_9"
+      ]
+    },
+    {
+      "tool": "get_section_articles",
+      "section_eid": "chap_2/sec_2",
+      "articles": [
+        "art_10",
+        "art_11",
+        "art_12",
+        "art_13",
+        "art_14",
+        "art_14_a",
+        "art_14_b",
+        "art_14_c"
+      ]
+    },
+    {
+      "tool": "get_section_articles",
+      "section_eid": "chap_3",
+      "articles": [
+        "art_15",
+        "art_16",
+        "art_17",
+        "art_18",
+        "art_18_a"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_15",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_15",
+      "articles": [
+        "art_15"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

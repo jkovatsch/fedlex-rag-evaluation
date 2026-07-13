@@ -1,0 +1,135 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-14-B",
+  "level": "B",
+  "question": "Wofür wird das Geld aus dem Stromzuschlag eigentlich verwendet?",
+  "timestamp": "2026-04-08T23:21:31.613408+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.5,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_35\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 44293,
+  "input_tokens": 39859,
+  "output_tokens": 4434,
+  "total_duration_s": 71.3,
+  "total_tool_calls": 9,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_36",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 35 Abs. 2 des Energiegesetzes (EnG) dienen die Einnahmen aus dem Netzzuschlag der Finanzierung von Massnahmen zur Förderung erneuerbarer Energien, der Effizienzsteigerung sowie der Deckung damit verbundener Vollzugskosten. Die Erhebung und Verwendung unterliegt gemäss Art. 36 EnG spezifischen finanziellen Begrenzungen und Kontingentierungen.\", \"untersatz\": \"Die Mittel aus dem Netzzuschlag werden zweckgebunden eingesetzt, um das Einspeisevergütungssystem, Investitionsbeiträge für Photovoltaik, Wasserkraft und Biomasse, Marktprämien für Grosswasserkraft sowie Forschungs- und Effizienzmassnahmen zu finanzieren. Die Verwendung ist durch eine gesetzliche Höchstgrenze von 2,3 Rappen pro kWh für den Netzzuschlag (Art. 35 Abs. 3 EnG) sowie durch spezifische Rappen-Kontingente für Teilbereiche (z.B. 0,1 Rp./kWh für wettbewerbliche Ausschreibungen gemäss Art. 36 Abs. 1 EnG) sowie administrative Kontingentierungen durch das Bundesamt für Energie (Art. 36 Abs. 2 und 3 EnG) eingeschränkt.\", \"rechtsfolge\": \"Die Einnahmen aus dem Netzzuschlag bilden einen zweckgebundenen Fonds, aus dem die gesetzlich definierten Förderinstrumente für erneuerbare Energien und Energieeffizienz finanziert werden, sofern die normierten Höchstgrenzen und Kontingente eingehalten werden.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_35\", \"text\": \"Erhebung und Verwendung des Netzzuschlags\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_36\", \"text\": \"Begrenzungen und Kontingente der Verwendung\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 35 Abs. 3 EnG\", \"beschreibung\": \"Gesamte Höchstgrenze des Netzzuschlags auf 2,3 Rp./kWh begrenzt.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 36 Abs. 1 EnG\", \"beschreibung\": \"Spezifische Höchstanteile pro Verwendungszweck (z.B. 0,1 Rp./kWh für wettbewerbliche Ausschreibungen).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 36 Abs. 2 und 3 EnG\", \"beschreibung\": \"Möglichkeit der Kontingentierung durch das BFE zur Vermeidung von Missverhältnissen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.53
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_35"
+      },
+      "cached": false,
+      "result_chars": 893,
+      "duration_s": 0.37
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_36"
+      },
+      "cached": false,
+      "result_chars": 407,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.83
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 342,
+      "output_tokens": 201,
+      "total_tokens": 543
+    },
+    "norm_finder": {
+      "input_tokens": 4837,
+      "output_tokens": 477,
+      "total_tokens": 5314
+    },
+    "rule_extractor": {
+      "input_tokens": 5970,
+      "output_tokens": 1112,
+      "total_tokens": 7082
+    },
+    "context_agent": {
+      "input_tokens": 19399,
+      "output_tokens": 800,
+      "total_tokens": 20199
+    },
+    "scope_agent": {
+      "input_tokens": 5335,
+      "output_tokens": 1031,
+      "total_tokens": 6366
+    },
+    "synthesizer": {
+      "input_tokens": 2782,
+      "output_tokens": 720,
+      "total_tokens": 3502
+    },
+    "evaluator": {
+      "input_tokens": 1194,
+      "output_tokens": 93,
+      "total_tokens": 1287
+    }
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r1",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-16-B",
+  "level": "B",
+  "question": "Welche vier Bedingungen (Art. 40) müssen für die Rückerstattung des Netzzuschlags erfüllt sein?",
+  "timestamp": "2026-04-08T09:28:37.010974+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.3333,
+  "precision_art": 0.3333,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_40\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 61240,
+  "input_tokens": 57022,
+  "output_tokens": 4218,
+  "total_duration_s": 94.0,
+  "total_tool_calls": 20,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_40"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_40",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "art_40",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762/20210101",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "art_41",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762/20210101",
+      "heading": "",
+      "in_force": ""
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 40 des Energiegesetzes (EnG) vom 30. September 2016 haben Endverbraucherinnen und Endverbraucher Anspruch auf Rückerstattung des Netzzuschlags, wenn sie: a. sich in einer Zielvereinbarung mit dem Bund zur Steigerung der Energieeffizienz verpflichtet haben; b. dem Bund regelmässig über die Umsetzung der Zielvereinbarung Bericht erstatten; c. für das betreffende Geschäftsjahr ein Gesuch um Rückerstattung stellen; und d. der Rückerstattungsbetrag im betreffenden Geschäftsjahr mindestens 20 000 Franken beträgt.\", \"untersatz\": \"Die Subsumtion erfolgt anhand der vier kumulativen Tatbestandsmerkmale von Art. 40 EnG. Erstens muss der Endverbraucher eine Zielvereinbarung zur Energieeffizienzsteigerung mit dem Bund abgeschlossen haben. Zweitens muss die Erfüllung dieser Zielvereinbarung durch regelmässige Berichterstattung gegenüber dem Bund belegt werden. Drittens ist ein formeller Antrag für das spezifische Geschäftsjahr erforderlich. Viertens muss die rechnerische Prüfung des Rückerstattungsbetrags ergeben, dass dieser den Schwellenwert von 20 000 Franken erreicht oder überschreitet.\", \"rechtsfolge\": \"Sind alle vier kumulativen Bedingungen erfüllt, besteht ein Rechtsanspruch auf die Rückerstattung des geleisteten Netzzuschlags für das entsprechende Geschäftsjahr.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_40\", \"text\": \"Art. 40 EnG: Voraussetzungen für die Rückerstattung des Netzzuschlags.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762/20210101\", \"eid\": \"art_41\", \"text\": \"Art. 41 EnG: Ergänzende Bestimmungen zu Zielvereinbarungen und Anspruchsvoraussetzungen.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 41 Abs. 1 EnG\", \"beschreibung\": \"Die Zielvereinbarung muss spätestens in dem Geschäftsjahr abgeschlossen sein, für das die Rückerstattung beantragt wird.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 41 Abs. 2 EnG\", \"beschreibung\": \"Die Massnahmen müssen nach dem Stand der Technik wirtschaftlich tragbar sein.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 41 Abs. 3 EnG\", \"beschreibung\": \"Nichteinhaltung der Zielvereinbarung führt zum Verlust des Rückerstattungsanspruchs.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 41 Abs. 4 EnG\", \"beschreibung\": \"Mitwirkungspflichten wie Dokumentationsvorlage und Zutrittsgewährung für Überprüfungen durch das BFE.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.52
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.53
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.71
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.78
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.59
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_40"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.34
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 353,
+      "output_tokens": 195,
+      "total_tokens": 548
+    },
+    "norm_finder": {
+      "input_tokens": 7598,
+      "output_tokens": 356,
+      "total_tokens": 7954
+    },
+    "rule_extractor": {
+      "input_tokens": 8513,
+      "output_tokens": 715,
+      "total_tokens": 9228
+    },
+    "context_agent": {
+      "input_tokens": 18286,
+      "output_tokens": 394,
+      "total_tokens": 18680
+    },
+    "scope_agent": {
+      "input_tokens": 18902,
+      "output_tokens": 1697,
+      "total_tokens": 20599
+    },
+    "synthesizer": {
+      "input_tokens": 2117,
+      "output_tokens": 768,
+      "total_tokens": 2885
+    },
+    "evaluator": {
+      "input_tokens": 1253,
+      "output_tokens": 93,
+      "total_tokens": 1346
+    }
+  }
+}

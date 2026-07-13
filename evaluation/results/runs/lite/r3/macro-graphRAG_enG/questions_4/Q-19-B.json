@@ -1,0 +1,37 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r3",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-19-B",
+  "level": "B",
+  "question": "wie rechnet man den zuschuss aus wenn ökostrom direkt verkauft wird?",
+  "timestamp": "2026-04-08T19:53:50.088115+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 4,
+  "recall": 0.0,
+  "precision_law": 0.0,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "total_duration_s": 360.013,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 1,
+  "error_message": "TIMEOUT nach 360s",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_21"
+    }
+  ],
+  "sources": [],
+  "answer": "",
+  "traceback": "Traceback (most recent call last):\n  File \"./evaluation/experiment/run.py\", line 667, in run_experiment\n    result = future.result(timeout=QUESTION_TIMEOUT_S)\n  File \"/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/_base.py\", line 458, in result\n    raise TimeoutError()\nTimeoutError\n"
+}

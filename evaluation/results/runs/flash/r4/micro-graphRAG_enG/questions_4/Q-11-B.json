@@ -1,0 +1,79 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-11-B",
+  "level": "B",
+  "question": "was sind die ziele vom energi gesetz? also was will man erreichen?",
+  "timestamp": "2026-04-08T10:16:30.931714+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_1\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 30119,
+  "input_tokens": 29862,
+  "output_tokens": 257,
+  "total_duration_s": 15.92,
+  "total_tool_calls": 6,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_1"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_1"
+    }
+  ],
+  "answer": "Artikel: Art. 1\neId: art_1\nBegründung: Dieser Artikel legt den allgemeinen Zweck und die übergeordneten Ziele des Gesetzes fest. Er besagt, dass das Gesetz zu einer ausreichenden, breit gefächerten, sicheren, wirtschaftlichen und umweltverträglichen Energieversorgung beitragen soll. Zudem werden spezifische Ziele wie die sparsame Energienutzung und der Übergang zu erneuerbaren Energien genannt. (Ergänzend dazu definieren die Artikel 2 und 3 die konkreten quantitativen Ausbau- und Verbrauchsziele).",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Ziele",
+      "hits": 28
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_1",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_2",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_3",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_1",
+      "articles": [
+        "art_1"
+      ]
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_2",
+      "articles": [
+        "art_2",
+        "art_2_a"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

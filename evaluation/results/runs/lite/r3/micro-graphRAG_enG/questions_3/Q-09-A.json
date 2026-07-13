@@ -1,0 +1,81 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r3",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-09-A",
+  "level": "A",
+  "question": "Welche Stromkonsumenten bekommen die bezahlten Netzgebühren vollständig zurück?",
+  "timestamp": "2026-04-08T13:52:45.742434+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_39\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 19473,
+  "input_tokens": 19205,
+  "output_tokens": 268,
+  "total_duration_s": 10.46,
+  "total_tool_calls": 7,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_39"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_39"
+    }
+  ],
+  "answer": "Artikel: Art. 39\neId: art_39\nBegründung: Gemäss Art. 39 Abs. 1 EnG erhalten Endverbraucherinnen und Endverbraucher, deren Elektrizitätskosten mindestens 10 Prozent ihrer Bruttowertschöpfung ausmachen, den bezahlten Netzzuschlag vollumfänglich zurückerstattet. (Hinweis: Es handelt sich hierbei um den Netzzuschlag, nicht um die allgemeinen Netznutzungsentgelte).",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Netzgebühren zurückerstattet",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Rückerstattung Netzgebühren",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Netznutzungsentgelt Rückerstattung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Netzkosten Rückerstattung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Rückerstattung",
+      "hits": 32
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_39",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_39",
+      "articles": [
+        "art_39"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,61 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-17-B",
+  "level": "B",
+  "question": "Welche Arten von Kraftwerken bekommen keine Einspeisevergütung vom Bund?",
+  "timestamp": "2026-04-08T10:12:18.931400+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_19\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 26089,
+  "input_tokens": 25711,
+  "output_tokens": 378,
+  "total_duration_s": 9.396,
+  "total_tool_calls": 3,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_19"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_19"
+    }
+  ],
+  "answer": "Gemäss dem Energiegesetz (EnG) sind bestimmte Arten von Kraftwerken von der Teilnahme am Einspeisevergütungssystem ausgeschlossen.\n\nArtikel 19 Absatz 4 EnG legt fest, dass die Betreiber der folgenden Anlagen **nicht** am Einspeisevergütungssystem teilnehmen können:\n\n*   **Wasserkraftanlagen** mit einer Leistung von weniger als 1 MW oder von mehr als 10 MW (wobei für Anlagen an Trinkwasser- oder Abwasserleitungen sowie bestimmte andere Fälle Ausnahmen bestehen, siehe Abs. 5).\n*   **Photovoltaikanlagen** mit einer Leistung von weniger als 30 kW.\n*   **Verbrennungsanlagen für Siedlungsabfälle** (Kehrichtverbrennungsanlagen).\n*   **Schlammverbrennungs-, Klärgas- und Deponiegasanlagen**.\n*   **Anlagen, die teilweise fossile Brenn- oder Treibstoffe nutzen**.\n\nZudem können grundsätzlich nur **Neuanlagen** teilnehmen, die nach dem 1. Januar 2013 in Betrieb genommen wurden (Art. 19 Abs. 3).\n\nArtikel: Art. 19\neId: art_19\nBegründung: Dieser Artikel regelt die Teilnahme am Einspeisevergütungssystem und listet in Absatz 4 explizit die Kategorien von Kraftwerken auf, die von der Vergütung ausgeschlossen sind.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Einspeisevergütung",
+      "hits": 59
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_19",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_19",
+      "articles": [
+        "art_19"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

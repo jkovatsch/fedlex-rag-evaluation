@@ -1,0 +1,182 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r1",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-27-C",
+  "level": "C",
+  "question": "Erklären Sie die Regelung zur Abgrenzung von Projekten bei der Förderung erneuerbarer Energien. Welche Konsequenz droht einem Investor, der mit dem Bau beginnt, bevor die zuständige Behörde die Zusicherung erteilt hat, und welcher Vorgang ist zur Vermeidung dieses Risikos vorgesehen?",
+  "timestamp": "2026-04-08T10:24:25.878150+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_28\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 87703,
+  "input_tokens": 83055,
+  "output_tokens": 4648,
+  "total_duration_s": 117.2,
+  "total_tool_calls": 23,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_28"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_28",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 28 Abs. 1 EnG dürfen mit den Bau-, Erweiterungs- oder Erneuerungsarbeiten für Anlagen, für die ein Investitionsbeitrag nach Art. 26 oder 27 EnG beansprucht wird, erst begonnen werden, wenn das Bundesamt für Energie (BFE) eine Zusicherung erteilt hat. Gemäss Art. 28 Abs. 2 EnG besteht bei Zuwiderhandlung kein Anspruch auf den Investitionsbeitrag.\", \"untersatz\": \"Ein Investor, der den Bau beginnt, bevor eine Zusicherung des BFE vorliegt, erfüllt den Tatbestand der Zuwiderhandlung gegen die verfahrensrechtlichen Vorgaben des Art. 28 Abs. 1 EnG. Um dieses Risiko des Anspruchsverlusts zu vermeiden, ist als zwingender Vorgang die Einholung einer behördlichen Bewilligung für einen früheren Baubeginn vorgesehen, sofern der Bau zwingend vor der eigentlichen Zusicherung begonnen werden muss.\", \"rechtsfolge\": \"Die Konsequenz für einen Investor, der ohne vorherige Zusicherung und ohne behördliche Bewilligung für einen vorzeitigen Baubeginn mit dem Bau beginnt, ist der vollständige Verlust des Anspruchs auf den Investitionsbeitrag nach Art. 28 Abs. 2 EnG.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_28\", \"text\": \"Art. 28 Abs. 1 und 2 EnG regeln die Pflichten zum Baubeginn und die Rechtsfolgen bei Zuwiderhandlung.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 28 Abs. 1 EnG\", \"beschreibung\": \"Möglichkeit der Einholung einer Bewilligung für einen früheren Baubeginn beim BFE als Ausnahme.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 28 Abs. 3 EnG\", \"beschreibung\": \"Kompetenz des Bundesrates zur Ausweitung der Regelung auf Einmalvergütungen für Photovoltaikanlagen ab einer bestimmten Leistung.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 1.14
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.25
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 395,
+      "duration_s": 2.2
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.53
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.35
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_28"
+      },
+      "cached": false,
+      "result_chars": 145,
+      "duration_s": 0.2
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.94
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 4,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 16.77
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 391,
+      "output_tokens": 241,
+      "total_tokens": 632
+    },
+    "norm_finder": {
+      "input_tokens": 6158,
+      "output_tokens": 449,
+      "total_tokens": 6607
+    },
+    "rule_extractor": {
+      "input_tokens": 28510,
+      "output_tokens": 1536,
+      "total_tokens": 30046
+    },
+    "context_agent": {
+      "input_tokens": 31268,
+      "output_tokens": 676,
+      "total_tokens": 31944
+    },
+    "scope_agent": {
+      "input_tokens": 13442,
+      "output_tokens": 1103,
+      "total_tokens": 14545
+    },
+    "synthesizer": {
+      "input_tokens": 2213,
+      "output_tokens": 550,
+      "total_tokens": 2763
+    },
+    "evaluator": {
+      "input_tokens": 1073,
+      "output_tokens": 93,
+      "total_tokens": 1166
+    }
+  }
+}

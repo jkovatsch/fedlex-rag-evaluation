@@ -1,0 +1,61 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r5",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-27-C",
+  "level": "C",
+  "question": "Was passiert wenn jemand mit dem Bau einer Energieanlage anfängt bevor er die offizielle Genehmigung für die Fördergelder hat?",
+  "timestamp": "2026-04-08T10:38:33.405272+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_28\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 4940,
+  "input_tokens": 4777,
+  "output_tokens": 163,
+  "total_duration_s": 4.266,
+  "total_tool_calls": 3,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_28"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_28"
+    }
+  ],
+  "answer": "Artikel: Art. 28\neId: art_28\nBegründung: Art. 28 Abs. 2 EnG regelt explizit die Folgen eines vorzeitigen Baubeginns. Wer mit den Bau-, Erweiterungs- oder Erneuerungsarbeiten beginnt, bevor eine Zusicherung oder eine Bewilligung für einen vorzeitigen Baubeginn vorliegt, verliert den Anspruch auf den entsprechenden Investitionsbeitrag.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Baubeginn",
+      "hits": 5
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_28",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_28",
+      "articles": [
+        "art_28"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

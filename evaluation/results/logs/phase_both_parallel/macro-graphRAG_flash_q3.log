@@ -1,0 +1,24 @@
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP2
+  System:     macro-graphRAG
+  Modell:     gemini-3-flash-preview (flash)
+  Datensatz:  enG (30 Fragen)
+  Run-ID:     macro-graphRAG_enG_flash_r1
+════════════════════════════════════════════════════════════
+
+  [1/30] Q-01-A: Warum gibt es eigentlich ein Energiegesetz in der Schweiz?... ./macro-graphRAG-fedlex/src/agents/planner.py:76: UserWarning: Interactions usage is experimental and may change in future versions.
+  interaction = client.interactions.create(
+✅ 329.8s 295,499tok  recall=1.00 (1/1 Normen)
+  [2/30] Q-02-A: Wer hilft den Kantonen dabei, geeignete Standorte für erneue... ✅ 271.1s 284,455tok  recall=1.00 (1/1 Normen)
+  [3/30] Q-03-A: Wie viel Strom aus Wasserkraft soll die Schweiz bis 2050 pro... ✅ 198.8s 177,795tok  recall=1.00 (1/1 Normen)
+  [4/30] Q-04-A: Wie viel darf maximal pro Kilowattstunde für die Förderung e... ✅ 130.2s 102,041tok  recall=1.00 (1/1 Normen)
+  [5/30] Q-05-A: Wann darf man den selbst produzierten Strom selber brauchen ... ✅ 179.3s 153,018tok  recall=1.00 (1/1 Normen)
+  [6/30] Q-06-A: Ab welcher Grösse werden Windräder vom Bund finanziell unter... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [7/30] Q-07-A: Wie lange bekommen grosse Wasserkraftwerke noch eine finanzi... 💥 ERROR: rule_extractor: Gemini-API hat nach 120s nicht geantwortet
+  [8/30] Q-08-A: Welche Strafe droht wenn jemand beim Einspeisevergütungssyst... ✅ 243.7s 237,095tok  recall=1.00 (1/1 Normen)
+  [9/30] Q-09-A: Welche Stromkonsumenten bekommen die bezahlten Netzgebühren ... ⏱️ TIMEOUT: TIMEOUT nach 360s
+  [10/30] Q-10-A: Welche Stromproduzenten sind davon ausgenommen, dass der Net... ✅ 195.5s 137,061tok  recall=1.00 (1/1 Normen)
+  [11/30] Q-11-B: Was will die Schweiz mit ihrer Energiepolitik grundsätzlich ...   ⚠ Quelle entfernt (eId nicht verifiziert): https://fedlex.data.admin.ch/eli/cc/2004/723 / art_12a
+💥 ERROR: Error code: 400 - {'error': {'message': 'Model generated invalid JSON syntax and the output could not be parsed. Please retry the request. If the issue persists, include this error message in the retry prompt to instruct the model to produce valid JSON.', 'code': 'malformed_tool_call'}}
+  [12/30] Q-12-B: Unter welchen Umständen kann eine kleinere Energieanlage tro... 

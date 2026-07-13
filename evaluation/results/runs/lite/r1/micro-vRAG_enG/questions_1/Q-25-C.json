@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-25-C",
+  "level": "C",
+  "question": "Erläutern Sie den Unterschied zwischen der Abnahme- und Vergütungspflicht und der Teilnahme am Einspeisevergütungssystem in Bezug auf die Art der Vergütung.",
+  "timestamp": "2026-04-08T07:36:15.001848+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 13785,
+  "input_tokens": 12987,
+  "output_tokens": 798,
+  "total_duration_s": 4.288,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "distance": 0.2459
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.2492
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.2645
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "distance": 0.2672
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.2752
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.3028
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_b",
+      "distance": 0.3035
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_20",
+      "distance": 0.306
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.3071
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_e",
+      "distance": 0.3161
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) ergeben sich folgende Unterschiede in der Art der Vergütung zwischen der allgemeinen Abnahme- und Vergütungspflicht und dem Einspeisevergütungssystem:\n\n### 1. Abnahme- und Vergütungspflicht (Art. 15 EnG)\nDiese Pflicht gilt für Netzbetreiber gegenüber Produzenten, die nicht am Einspeisevergütungssystem teilnehmen (Art. 15 Abs. 4 EnG). Die Vergütung ist wie folgt geregelt:\n*   **Elektrizität aus erneuerbaren Energien:** Die Vergütung richtet sich nach dem **vierteljährlich gemittelten Marktpreis** zum Zeitpunkt der Einspeisung (Art. 15 Abs. 1bis EnG).\n*   **Anlagen < 150 kW:** Für diese Anlagen legt der Bundesrat **Minimalvergütungen** fest, die sich an der Amortisation von Referenzanlagen über ihre Lebensdauer orientieren (Art. 15 Abs. 1bis EnG).\n*   **Wärme-Kraft-Kopplungsanlagen:** Die Vergütung richtet sich nach dem **Marktpreis** im Zeitpunkt der Einspeisung (Art. 15 Abs. 1ter EnG).\n*   **Erneuerbares Gas:** Die Vergütung orientiert sich am Preis, den der Netzbetreiber für den Kauf bei einem Dritten zu bezahlen hätte (Art. 15 Abs. 1quater EnG).\n\n### 2. Einspeisevergütungssystem (Art. 19 ff. EnG)\nDas Einspeisevergütungssystem ist ein spezifisches Förderinstrument für Neuanlagen (Art. 19 EnG). Die Vergütung erfolgt hierbei über ein anderes Modell:\n*   **Vergütungssatz:** Dieser orientiert sich an den Gestehungskosten von **Referenzanlagen** (effizienteste Technologie), die bei der Inbetriebnahme massgeblich sind (Art. 22 Abs. 1 EnG). Der Satz bleibt während der gesamten Vergütungsdauer gleich (Art. 22 Abs. 2 EnG).\n*   **Direktvermarktung (Regelfall):** Die Betreiber verkaufen ihre Elektrizität selbst am Markt (Art. 21 Abs. 1 EnG). Die Vergütung setzt sich aus dem **am Markt erzielten Erlös und einer Einspeiseprämie** zusammen (Art. 21 Abs. 3 EnG).\n*   **Einspeiseprämie:** Diese ergibt sich aus der Differenz zwischen dem (höheren) Vergütungssatz und dem (niedrigeren) Referenz-Marktpreis (Art. 21 Abs. 4 EnG).\n*   **Ausnahme für kleine Anlagen:** Für kleine Anlagen kann der Bundesrat vorsehen, dass diese nicht direkt vermarkten müssen, sondern zum Referenz-Marktpreis einspeisen können (Art. 21 Abs. 2 EnG). In diesem Fall setzt sich die Vergütung aus dem Referenz-Marktpreis und der Einspeiseprämie zusammen (Art. 21 Abs. 3 EnG).\n\n**Zusammenfassend:** Während die allgemeine Abnahme- und Vergütungspflicht primär auf den Marktpreis (bzw. eine Minimalvergütung für kleine Anlagen) abstellt, basiert das Einspeisevergütungssystem auf einem festgelegten Vergütungssatz, der sich an den Gestehungskosten orientiert und durch eine Einspeiseprämie (Differenz zwischen Vergütungssatz und Marktpreis) ergänzt wird.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,57 @@
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP2
+  System:     macro-graphRAG
+  Modell:     gemini-3.1-flash-lite-preview (lite)
+  Datensatz:  enG (30 Fragen)
+  Run-ID:     macro-graphRAG_enG_lite_r1
+════════════════════════════════════════════════════════════
+
+  [1/30] Q-01-A: ⏭ übersprungen (existiert bereits)
+  [2/30] Q-02-A: ⏭ übersprungen (existiert bereits)
+  [3/30] Q-03-A: ⏭ übersprungen (existiert bereits)
+  [4/30] Q-04-A: ⏭ übersprungen (existiert bereits)
+  [5/30] Q-05-A: ⏭ übersprungen (existiert bereits)
+  [6/30] Q-06-A: ⏭ übersprungen (existiert bereits)
+  [7/30] Q-07-A: ⏭ übersprungen (existiert bereits)
+  [8/30] Q-08-A: ⏭ übersprungen (existiert bereits)
+  [9/30] Q-09-A: ⏭ übersprungen (existiert bereits)
+  [10/30] Q-10-A: ⏭ übersprungen (existiert bereits)
+  [11/30] Q-11-B: ⏭ übersprungen (existiert bereits)
+  [12/30] Q-12-B: Unter welchen Umständen kann eine kleinere Energieanlage tro... ./macro-graphRAG-fedlex/src/agents/planner.py:76: UserWarning: Interactions usage is experimental and may change in future versions.
+  interaction = client.interactions.create(
+✅ 105.0s 74,703tok  recall=1.00 (1/1 Normen)
+  [13/30] Q-13-B: ⏭ übersprungen (existiert bereits)
+  [14/30] Q-14-B: ⏭ übersprungen (existiert bereits)
+  [15/30] Q-15-B: ⏭ übersprungen (existiert bereits)
+  [16/30] Q-16-B: ⏭ übersprungen (existiert bereits)
+  [17/30] Q-17-B: ⏭ übersprungen (existiert bereits)
+  [18/30] Q-18-B: ⏭ übersprungen (existiert bereits)
+  [19/30] Q-19-B: ⏭ übersprungen (existiert bereits)
+  [20/30] Q-20-B: ⏭ übersprungen (existiert bereits)
+  [21/30] Q-21-C: ⏭ übersprungen (existiert bereits)
+  [22/30] Q-22-C: ⏭ übersprungen (existiert bereits)
+  [23/30] Q-23-C: ⏭ übersprungen (existiert bereits)
+  [24/30] Q-24-C: Was passiert finanziell wenn ein Kraftwerksbetreiber zuerst ...   ⚠ Quelle entfernt (eId nicht verifiziert): https://fedlex.data.admin.ch/eli/cc/2017/766 / null
+  ⚠ Quelle entfernt (eId nicht verifiziert): https://fedlex.data.admin.ch/eli/cc/2017/766 / keine spezifische eId
+❌ 355.3s 238,069tok  recall=0.00 (0/1 Normen)
+  [25/30] Q-25-C: ⏭ übersprungen (existiert bereits)
+  [26/30] Q-26-C: ⏭ übersprungen (existiert bereits)
+  [27/30] Q-27-C: Was passiert wenn jemand mit dem Bau einer Energieanlage anf...   ⚠ Quelle entfernt (eId nicht verifiziert): https://fedlex.data.admin.ch/eli/cc/2017/762 / art_26
+✅ 114.5s 92,458tok  recall=1.00 (1/1 Normen)
+  [28/30] Q-28-C: Was ist der Unterschied zwischen den pauschalen Zuschüssen d... ✅ 115.4s 86,962tok  recall=1.00 (1/1 Normen)
+  [29/30] Q-29-C: Wer bekommt die Marktprämie für grosse Wasserkraftwerke wenn... ✅ 200.9s 118,785tok  recall=1.00 (1/1 Normen)
+  [30/30] Q-30-C: Wann muss man bei einem Neubau mit grossem Dach keine Solara... ❌ 312.4s 324,848tok  recall=0.00 (0/1 Normen)
+
+────────────────────────────────────────────────────────────
+  Übersprungen: 24/30 (bereits vorhanden)
+  Normen:     23/30 gefunden (77%)
+  Ø Recall:   0.77
+  Vollst.:    23/30 Fragen alle Normen (77%)
+  Errors:     0/30
+  Ø Tokens:   136,788
+  Ø Latenz:   169.1s
+  Ergebnisse: ./evaluation/results/runs/lite/r1/macro-graphRAG_enG/questions_3
+  CSV:        ./evaluation/results/runs/all_results.csv
+────────────────────────────────────────────────────────────
+

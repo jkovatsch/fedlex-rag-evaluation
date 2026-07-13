@@ -1,0 +1,55 @@
+# ── Virtual Environments ──
+.venv/
+venv/
+
+# ── Python ──
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# ── Environment / Secrets ──
+.env
+
+# ── Thesis (LaTeX Build-Artefakte + gesamter Ordner) ──
+thesis/
+
+
+# ── OS ──
+.DS_Store
+._*
+Thumbs.db
+# iCloud-Duplikate (z.B. "foo 2.xml")
+* 2.*
+* 3.*
+
+# ── Node ──
+node_modules/
+
+# ── Data / Results (generiert) ──
+context.md
+
+# ── Submodule-Artefakte ──
+# JOLux-Ontologie wird via `make clone-jolux` reproduziert, nicht committet
+data_understanding/jolux/fedlex-jolux/
+macro-graphRAG-fedlex/fedlex-jolux/
+
+# ── Exploration-Downloads (werden von src/data_crisp/**/explore/*.py on-demand geladen) ──
+macro-graphRAG-fedlex/data/
+
+# ── Externe Google-API-Doku (keine produktive Nutzung, wird separat bezogen) ──
+**/interactions-api-gemini.md
+
+# ── VS Code (persoenliche Einstellungen werden mitgeliefert) ──
+.vscode/*
+!.vscode/settings.json
+
+# ── Regenerierbare Grossartefakte (nicht auf GitHub, siehe README) ──
+macro-vRAG-fedlex/data/xml/
+macro-vRAG-fedlex/data/chunks/
+macro-vRAG-fedlex/data/vector_db/
+evaluation/results/analysis/f10_distances*.json
+evaluation/results/analysis/runs/f10_distances*.json
+# generierte Kontext-Doku (enthält externe API-Doku-Kopien)
+macro-graphRAG-fedlex/src/context/dev_stack_context.md
+*.bak

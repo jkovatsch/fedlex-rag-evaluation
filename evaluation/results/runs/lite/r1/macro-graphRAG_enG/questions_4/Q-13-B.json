@@ -1,0 +1,254 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r1",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-13-B",
+  "level": "B",
+  "question": "wie entscheidet man ob eine anlage groos genug ist für bevorzugte behandlung?",
+  "timestamp": "2026-04-08T10:01:04.217671+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 1,
+  "recall": 0.0,
+  "precision_law": 0.2,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 134644,
+  "input_tokens": 129434,
+  "output_tokens": 5210,
+  "total_duration_s": 119.5,
+  "total_tool_calls": 25,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "732.11",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2005/68",
+      "heading": "Kernenergieverordnung vom 10. Dezember 2004 (KEV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "Energieverordnung vom 1. November 2017 (EnV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/28",
+      "heading": "Energieverordnung vom 7. Dezember 1998 (EnV)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "art_13",
+      "eli": "https://fedlex.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "730.03",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "Verordnung vom 1. November 2017 über die Förderung der Produktion von Elektrizität aus erneuerbaren Energien (Energieförderungsverordnung, EnFV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_36",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/766",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 29 Abs. 3 Bst. d des Energiegesetzes vom 30. September 2016 (EnG) kann der Bundesrat die für eine Einmalvergütung nötige Mindestgrösse einer Anlage bestimmen. Die Energieförderungsverordnung (EnFV) legt in Art. 36 fest, dass Anlagen für eine Einmalvergütung eine Leistung von mindestens 2 kW aufweisen müssen.\", \"untersatz\": \"Die Subsumtion erfolgt anhand der Anlagengrösse: Eine Anlage ist 'gross genug' für eine bevorzugte Behandlung, wenn sie die gesetzlich definierte Mindestleistung von 2 kW erreicht. Gemäss Art. 36 EnFV liegt die förderfähige Obergrenze bei 50 MW.\", \"rechtsfolge\": \"Erfüllt eine Photovoltaikanlage die Mindestgrösse von 2 kW und überschreitet sie die Obergrenze von 50 MW nicht, besteht grundsätzlich ein Anspruch auf Einmalvergütung, sofern keine Ausschlussgründe (wie Doppelförderung oder Sperrfristen gemäss EnFV) vorliegen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_29\", \"text\": \"Der Bundesrat kann die für eine Einmalvergütung nötige Mindestgrösse einer Anlage bestimmen.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/766\", \"eid\": \"art_36\", \"text\": \"Anlagen erhalten eine Einmalvergütung, wenn sie eine Leistung von mindestens 2 kW aufweisen und höchstens 50 MW betragen.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 31 EnFV\", \"beschreibung\": \"Ausschluss bei bereits erhaltener Einspeisevergütung oder Investitionsbeiträgen (Doppelförderungsverbot).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 35 EnFV\", \"beschreibung\": \"Sperrfristen für die erneute Inanspruchnahme einer Einmalvergütung für dieselbe Anlage.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.52
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.48
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 2.23
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.21
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 2.92
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 2.6
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.96
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_29"
+      },
+      "cached": false,
+      "result_chars": 145,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.35
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.66
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung"
+      },
+      "cached": false,
+      "result_chars": 474,
+      "duration_s": 1.53
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieförderungsverordnung"
+      },
+      "cached": false,
+      "result_chars": 257,
+      "duration_s": 1.5
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 345,
+      "output_tokens": 247,
+      "total_tokens": 592
+    },
+    "norm_finder": {
+      "input_tokens": 12448,
+      "output_tokens": 516,
+      "total_tokens": 12964
+    },
+    "rule_extractor": {
+      "input_tokens": 23610,
+      "output_tokens": 1257,
+      "total_tokens": 24867
+    },
+    "context_agent": {
+      "input_tokens": 31235,
+      "output_tokens": 716,
+      "total_tokens": 31951
+    },
+    "scope_agent": {
+      "input_tokens": 58062,
+      "output_tokens": 1801,
+      "total_tokens": 59863
+    },
+    "synthesizer": {
+      "input_tokens": 2677,
+      "output_tokens": 580,
+      "total_tokens": 3257
+    },
+    "evaluator": {
+      "input_tokens": 1057,
+      "output_tokens": 93,
+      "total_tokens": 1150
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-06-A",
+  "level": "A",
+  "question": "Welche Mindestleistung müssen neue Windenergieanlagen haben, um einen Investitionsbeitrag beanspruchen zu können?",
+  "timestamp": "2026-04-08T10:05:18.987130+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_27_a\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 39242,
+  "input_tokens": 39045,
+  "output_tokens": 197,
+  "total_duration_s": 10.812,
+  "total_tool_calls": 6,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_27_a"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_27_a"
+    }
+  ],
+  "answer": "Artikel: Art. 27a\neId: art_27_a\nBegründung: Gemäss Art. 27a Abs. 1 EnG kann für die Erstellung neuer Windenergieanlagen ein Investitionsbeitrag in Anspruch genommen werden, sofern diese eine Leistung von mindestens 2 MW aufweisen.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Investitionsbeitrag Wind",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Investitionsbeitrag",
+      "hits": 46
+    },
+    {
+      "tool": "search_text",
+      "query": "Windenergieanlage",
+      "hits": 27
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_27",
+      "articles": [
+        "art_27",
+        "art_27_a",
+        "art_27_b"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_27_a",
+      "found": true
+    },
+    {
+      "tool": "get_section_articles",
+      "section_eid": "chap_5",
+      "articles": [
+        "art_24",
+        "art_25",
+        "art_25_a",
+        "art_26",
+        "art_27",
+        "art_27_a",
+        "art_27_b",
+        "art_28",
+        "art_29"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

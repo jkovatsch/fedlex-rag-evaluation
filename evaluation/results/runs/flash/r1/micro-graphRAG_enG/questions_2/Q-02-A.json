@@ -1,0 +1,75 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-02-A",
+  "level": "A",
+  "question": "Welche Behörde erstellt die methodischen Grundlagen zur Unterstützung der Kantone bei der Festlegung von Gebieten für erneuerbare Energien?",
+  "timestamp": "2026-04-08T03:07:02.330505+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_11\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 240351,
+  "input_tokens": 240140,
+  "output_tokens": 211,
+  "total_duration_s": 12.653,
+  "total_tool_calls": 6,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_11"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_11"
+    }
+  ],
+  "answer": "Artikel: Art. 11\neId: art_11\nBegründung: Gemäss Art. 11 Abs. 1 EnG erarbeitet der Bund zur Unterstützung der Kantone methodische Grundlagen für die Nutzung erneuerbarer Energien. In Abs. 2 wird präzisiert, dass diese Grundlagen durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) erarbeitet werden.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "methodische Grundlagen",
+      "hits": 5
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_11",
+      "articles": [
+        "art_11"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_11",
+      "found": true
+    },
+    {
+      "tool": "get_document_structure",
+      "total_nodes": 780
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_10",
+      "found": true
+    },
+    {
+      "tool": "search_text",
+      "query": "methodische Grundlagen",
+      "hits": 5
+    }
+  ],
+  "usage_by_agent": {}
+}

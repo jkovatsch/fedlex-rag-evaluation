@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r2",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-03-A",
+  "level": "A",
+  "question": "Wie viel Strom aus Wasserkraft soll die Schweiz bis 2050 produzieren?",
+  "timestamp": "2026-04-08T13:25:04.285597+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_2\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 18878,
+  "input_tokens": 18817,
+  "output_tokens": 61,
+  "total_duration_s": 1.412,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_2"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_2",
+      "distance": 0.2152
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_1",
+      "distance": 0.2523
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_26",
+      "distance": 0.3121
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_50",
+      "distance": 0.3139
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_3",
+      "distance": 0.3152
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_2_a",
+      "distance": 0.3244
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2",
+      "distance": 0.328
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_46_a",
+      "distance": 0.3319
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.3384
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5",
+      "distance": 0.341
+    }
+  ],
+  "answer": "Gemäss Art. 2 Abs. 2 des Energiegesetzes (EnG, SR 730.0) hat die Nettoproduktion von Elektrizität aus Wasserkraft im Jahr 2050 mindestens 39 200 GWh zu betragen.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

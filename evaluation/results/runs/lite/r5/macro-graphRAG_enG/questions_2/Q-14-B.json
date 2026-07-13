@@ -1,0 +1,183 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-14-B",
+  "level": "B",
+  "question": "Welche fünf Verwendungszwecke (neben Vollzugskosten) des Netzzuschlags sind im 5., 5a. und 6. Kapitel des Energiegesetzes verankert?",
+  "timestamp": "2026-04-09T03:22:14.286999+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6,
+  "precision_art": 0.2,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_35\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 68442,
+  "input_tokens": 63988,
+  "output_tokens": 4454,
+  "total_duration_s": 97.6,
+  "total_tool_calls": 14,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_28",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 35 Abs. 2 des Energiegesetzes vom 30. September 2016 (EnG) dient der Netzzuschlag zur Finanzierung verschiedener Förderinstrumente und Vollzugskosten, namentlich: a) der Einspeiseprämie und der Abwicklungskosten, b) der Einspeisevergütungen nach bisherigem Recht, d) der Investitionsförderung (Einmalvergütungen und Investitionsbeiträge), e) der Marktprämie für Grosswasserkraft sowie f) der wettbewerblichen Ausschreibungen für Stromeffizienz.\", \"untersatz\": \"Der Netzzuschlag wird als Finanzierungsquelle für die in den Kapiteln 5, 5a und 6 des EnG normierten Förderinstrumente genutzt. Die Verwendung erfolgt zweckgebunden gemäss der abschliessenden Aufzählung in Art. 35 Abs. 2 EnG. Diese Mittel ermöglichen die Auszahlung von Beiträgen für erneuerbare Energien, die Finanzierung von Stromeffizienzmassnahmen und die Stützung der Grosswasserkraft, um die energiepolitischen Ziele der genannten Kapitel zu erreichen.\", \"rechtsfolge\": \"Die vom Netzzuschlagsfonds verwalteten Mittel sind ausschliesslich zur Deckung der in Art. 35 Abs. 2 EnG enumerativ aufgeführten Zwecke zu verwenden, wobei eine Überwälzung der Kosten auf die Endverbraucherinnen und Endverbraucher bis zu einem Höchstbetrag von 2,3 Rappen pro Kilowattstunde zulässig ist.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_35\", \"text\": \"Verwendung des Netzzuschlags\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 35 Abs. 3 EnG\", \"beschreibung\": \"Begrenzung des Netzzuschlags auf maximal 2,3 Rappen pro Kilowattstunde.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 35 Abs. 2 EnG\", \"beschreibung\": \"Zweckbindung: Mittel dürfen nur für die explizit genannten Zwecke verwendet werden.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 35 Abs. 2 lit. b und c EnG\", \"beschreibung\": \"Marktpreis-Abhängigkeit: Finanzierung von Einspeise- und Mehrkostenvergütungen nur für jene Kosten, die nicht durch Marktpreise gedeckt sind.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.57
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.26
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 389,
+      "duration_s": 1.87
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.44
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.36
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_35"
+      },
+      "cached": false,
+      "result_chars": 893,
+      "duration_s": 0.35
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.13
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 369,
+      "output_tokens": 261,
+      "total_tokens": 630
+    },
+    "norm_finder": {
+      "input_tokens": 11027,
+      "output_tokens": 581,
+      "total_tokens": 11608
+    },
+    "rule_extractor": {
+      "input_tokens": 23371,
+      "output_tokens": 1459,
+      "total_tokens": 24830
+    },
+    "context_agent": {
+      "input_tokens": 20699,
+      "output_tokens": 716,
+      "total_tokens": 21415
+    },
+    "scope_agent": {
+      "input_tokens": 4726,
+      "output_tokens": 689,
+      "total_tokens": 5415
+    },
+    "synthesizer": {
+      "input_tokens": 2640,
+      "output_tokens": 655,
+      "total_tokens": 3295
+    },
+    "evaluator": {
+      "input_tokens": 1156,
+      "output_tokens": 93,
+      "total_tokens": 1249
+    }
+  }
+}

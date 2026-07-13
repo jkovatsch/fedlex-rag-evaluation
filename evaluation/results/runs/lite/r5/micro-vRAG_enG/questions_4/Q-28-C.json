@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r5",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-28-C",
+  "level": "C",
+  "question": "was ist der unterschied zwischen pauschalen zuschüssen an kantone und direkte förderung von einzelnen energieprojekten?",
+  "timestamp": "2026-04-08T13:46:03.194480+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_51\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 24152,
+  "input_tokens": 23443,
+  "output_tokens": 709,
+  "total_duration_s": 5.419,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_51"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_9/sec_2",
+      "distance": 0.2298
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_51",
+      "distance": 0.2379
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_9",
+      "distance": 0.254
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_52",
+      "distance": 0.268
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_49",
+      "distance": 0.2889
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_9/sec_1",
+      "distance": 0.2908
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_50_a",
+      "distance": 0.3011
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_53",
+      "distance": 0.3042
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5",
+      "distance": 0.3154
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.3228
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) lassen sich die Unterschiede zwischen Globalbeiträgen an Kantone und Finanzhilfen an Einzelprojekte wie folgt zusammenfassen:\n\n### 1. Globalbeiträge an Kantone (Art. 51, 52 EnG)\n*   **Empfänger:** Die Kantone.\n*   **Voraussetzung:** Der Kanton muss über ein Förderprogramm im jeweiligen Bereich verfügen (Art. 52 Abs. 1).\n*   **Finanzierung:** Die Beiträge dürfen den vom Kanton für das Förderprogramm bewilligten jährlichen Kredit nicht überschreiten (Art. 52 Abs. 1). Die Höhe bemisst sich nach der Wirksamkeit des kantonalen Programms und der Höhe des kantonalen Kredits (Art. 52 Abs. 4).\n*   **Zweckbindung:** Im Bereich Energie- und Abwärmenutzung (Art. 50) müssen mindestens 50 Prozent des Globalbeitrags für Massnahmen Privater (inkl. Nah- und Fernwärmenetze) eingesetzt werden (Art. 52 Abs. 3).\n*   **Berichtspflicht:** Die Kantone müssen dem Bundesamt für Energie (BFE) jährlich Bericht erstatten (Art. 52 Abs. 4). Nicht verwendete Mittel sind zurückzuerstatten, sofern kein Übertrag ins Folgejahr bewilligt wurde (Art. 52 Abs. 5).\n\n### 2. Finanzhilfen an Einzelprojekte (Art. 51, 53 EnG)\n*   **Empfänger:** Einzelne Projektträger (z. B. Private oder Organisationen).\n*   **Voraussetzung:** Für Massnahmen im Bereich Energie- und Abwärmenutzung (Art. 50) werden Finanzhilfen nur in **Ausnahmefällen** gewährt, insbesondere wenn das Projekt von exemplarischer Bedeutung ist oder der Markteinführung neuer Technologien dient (Art. 51 Abs. 1).\n*   **Form:** In der Regel nicht rückzahlbare Geldleistungen; Betriebsbeiträge nur ausnahmsweise (Art. 53 Abs. 1).\n*   **Höhe:** Die Finanzhilfen sind prozentual auf die anrechenbaren Kosten begrenzt (Art. 53 Abs. 2):\n    *   Regelfall: maximal 40 Prozent.\n    *   Ausnahmefall (bei hoher Qualität, besonderem Bundesinteresse oder schwieriger finanzieller Lage): bis zu 60 Prozent.\n    *   Für Pilot- und Demonstrationsanlagen (Art. 49 Abs. 2): maximal 50 Prozent, ausnahmsweise bis zu 70 Prozent (Art. 53 Abs. 2bis).\n*   **Rückforderung:** Bei Erwirtschaftung eines erheblichen Gewinns kann der Bund die Finanzhilfe ganz oder teilweise zurückfordern (Art. 53 Abs. 4).\n\n**Zusammenfassend:** Während Globalbeiträge die kantonalen Förderstrukturen stärken und auf kantonalen Programmen basieren, dienen Finanzhilfen an Einzelprojekte der direkten Unterstützung spezifischer, oft innovativer oder exemplarischer Vorhaben durch den Bund, wobei hier strengere Kriterien für die Gewährung und die Kostenbeteiligung gelten.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

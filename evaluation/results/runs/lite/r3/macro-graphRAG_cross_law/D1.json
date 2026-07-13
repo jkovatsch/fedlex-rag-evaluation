@@ -1,0 +1,205 @@
+{
+  "run_id": "macro-graphRAG_cross_law_lite_r3",
+  "experiment": "EXP3",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions.json",
+  "question_id": "D1",
+  "level": "D",
+  "question": "Darf Frau Müller bei der Einführung des ZEV die Teilnahme verweigern, und welcher Artikel verpflichtet den lokalen Netzbetreiber, sie in diesem Fall weiterhin zu beliefern?",
+  "timestamp": "2026-04-08T15:56:35.130286+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.6,
+  "precision_art": 0.4,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_17\"}, {\"sr\": \"734.7\", \"eid\": \"art_6\"}]",
+  "expected_norms_count": 2,
+  "total_tokens": 64945,
+  "input_tokens": 60966,
+  "output_tokens": 3979,
+  "total_duration_s": 95.4,
+  "total_tool_calls": 13,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_6"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_6",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 17 Abs. 3 des Energiegesetzes (EnG) vom 30. September 2016 (SR 730.0) haben Mieterinnen und Mieter oder Pächterinnen und Pächter das Recht, sich bei der Einführung eines Zusammenschlusses zum Eigenverbrauch (ZEV) gegen die Teilnahme zu entscheiden und stattdessen die Grundversorgung durch den lokalen Netzbetreiber zu wählen. Die Grundversorgungspflicht des Netzbetreibers leitet sich aus Art. 6 des Stromversorgungsgesetzes (StromVG) vom 23. März 2007 (SR 734.7) ab.\", \"untersatz\": \"Frau Müller ist als Mieterin von der Einführung eines ZEV betroffen. Da sie ihr Wahlrecht bei der Einführung ausübt, greift die gesetzliche Bestimmung, welche ihr die Möglichkeit einräumt, die Teilnahme zu verweigern. Durch die Verweigerung bleibt ihr Status als feste Endverbraucherin gemäss Art. 6 StromVG erhalten, womit der lokale Netzbetreiber weiterhin zur Belieferung verpflichtet bleibt.\", \"rechtsfolge\": \"Frau Müller darf die Teilnahme am ZEV verweigern. Der lokale Netzbetreiber ist aufgrund des gesetzlichen Anspruchs auf Grundversorgung gemäss Art. 6 StromVG in Verbindung mit Art. 17 Abs. 3 EnG verpflichtet, Frau Müller weiterhin mit Strom zu beliefern.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_17\", \"text\": \"Regelung des ZEV und Wahlrecht der Mieter/Pächter.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2007/418\", \"eid\": \"art_6\", \"text\": \"Pflichten des Netzbetreibers in der Grundversorgung.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 17 Abs. 3 EnG\", \"beschreibung\": \"Das Wahlrecht ist primär an den Zeitpunkt der Einführung des ZEV gebunden. Ein späterer Wechsel in die Grundversorgung ist nur möglich, wenn die Grundeigentümerschaft ihre Pflichten gemäss Art. 17 Abs. 2 EnG verletzt.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 6 StromVG\", \"beschreibung\": \"Anspruch auf Grundversorgung gilt für feste Endverbraucher mit einem Jahresverbrauch von weniger als 100 MWh.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.78
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.63
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.55
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 2.55
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_17"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.21
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/art_6"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.28
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/art_7"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/art_13"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 19.32
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.33
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 362,
+      "output_tokens": 131,
+      "total_tokens": 493
+    },
+    "norm_finder": {
+      "input_tokens": 11667,
+      "output_tokens": 744,
+      "total_tokens": 12411
+    },
+    "rule_extractor": {
+      "input_tokens": 4215,
+      "output_tokens": 750,
+      "total_tokens": 4965
+    },
+    "context_agent": {
+      "input_tokens": 33778,
+      "output_tokens": 774,
+      "total_tokens": 34552
+    },
+    "scope_agent": {
+      "input_tokens": 7423,
+      "output_tokens": 840,
+      "total_tokens": 8263
+    },
+    "synthesizer": {
+      "input_tokens": 2380,
+      "output_tokens": 647,
+      "total_tokens": 3027
+    },
+    "evaluator": {
+      "input_tokens": 1141,
+      "output_tokens": 93,
+      "total_tokens": 1234
+    }
+  }
+}

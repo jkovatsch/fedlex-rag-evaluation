@@ -1,0 +1,217 @@
+{
+  "run_id": "macro-graphRAG_cross_law_lite_r3",
+  "experiment": "EXP3",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions.json",
+  "question_id": "D3",
+  "level": "D",
+  "question": "Haben Herr Müller und Frau Meier das Recht auf einen solchen Zusammenschluss, haben sie einen gesetzlichen Anspruch auf die intelligenten Messsysteme und in welcher exakten Frist muss der Netzbetreiber diese zwingend installieren?",
+  "timestamp": "2026-04-08T15:55:00.595467+00:00",
+  "hit": 0,
+  "candidate_match": 1,
+  "norm_distance": 4,
+  "recall": 0.5,
+  "precision_law": 0.7143,
+  "precision_art": 0.2857,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_17\"}, {\"sr\": \"734.71\", \"eid\": \"art_31_e\"}, {\"sr\": \"734.71\", \"eid\": \"art_31_e\"}]",
+  "expected_norms_count": 6,
+  "total_tokens": 79278,
+  "input_tokens": 73345,
+  "output_tokens": 5933,
+  "total_duration_s": 88.0,
+  "total_tool_calls": 18,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_15"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_17_a_bis"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_8_a_decies"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_31_e"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_31_e"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_18",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_8_a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "art_31_e",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Art. 17 Abs. 1 und 2 EnG (SR 730.0) regelt das Recht auf den Zusammenschluss zum Eigenverbrauch (ZEV). Art. 8a StromVV (SR 734.71) verpflichtet zum Einsatz intelligenter Messsysteme, deren Ausrollung durch Art. 31e StromVV zeitlich definiert ist.\", \"untersatz\": \"Herr Müller und Frau Meier sind berechtigt, sich zum Eigenverbrauch zusammenzuschliessen, sofern die Produktionsleistung im Verhältnis zur Anschlussleistung erheblich ist und der Zusammenschluss am Ort der Produktion erfolgt. Da intelligente Messsysteme gemäss Art. 8a StromVV gesetzlich vorgeschrieben sind, besteht ein Anspruch auf deren Installation. Während der Netzbetreiber regulär bis zum 31. Dezember 2027 Zeit hat, 80 % seines Netzes auszustatten (Art. 31e Abs. 1 StromVV), besteht bei Ausübung des Rechts auf Netzzugang oder beim Anschluss einer neuen Erzeugungsanlage gemäss Art. 31e Abs. 2 StromVV ein Anspruch auf eine zwingende Vorziehung der Installation.\", \"rechtsfolge\": \"Die Parteien bilden gegenüber dem Netzbetreiber eine Gemeinschaft für den ZEV. Der Netzbetreiber ist zur Installation des intelligenten Messsystems verpflichtet; bei Vorliegen der Voraussetzungen gemäss Art. 31e Abs. 2 StromVV muss die Installation priorisiert und unabhängig von der regulären Frist erfolgen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_17\", \"text\": \"Zusammenschluss zum Eigenverbrauch\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_18\", \"text\": \"Verhältnis zum Netzbetreiber\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2008/226\", \"eid\": \"art_8_a\", \"text\": \"Intelligente Messsysteme\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2008/226\", \"eid\": \"art_31_e\", \"text\": \"Fristen für die Ausstattung mit intelligenten Messsystemen\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 17 Abs. 1 EnG\", \"beschreibung\": \"Erfordernis einer erheblichen Produktionsleistung am Ort der Produktion.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 31e Abs. 1 StromVV\", \"beschreibung\": \"Reguläre Frist zur Ausrollung bis zum 31.12.2027.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 389,
+      "duration_s": 2.22
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.34
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.37
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.58
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 3.7
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.46
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2008/226"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.41
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 376,
+      "output_tokens": 257,
+      "total_tokens": 633
+    },
+    "norm_finder": {
+      "input_tokens": 13346,
+      "output_tokens": 932,
+      "total_tokens": 14278
+    },
+    "rule_extractor": {
+      "input_tokens": 17634,
+      "output_tokens": 1884,
+      "total_tokens": 19518
+    },
+    "context_agent": {
+      "input_tokens": 30294,
+      "output_tokens": 765,
+      "total_tokens": 31059
+    },
+    "scope_agent": {
+      "input_tokens": 7260,
+      "output_tokens": 1264,
+      "total_tokens": 8524
+    },
+    "synthesizer": {
+      "input_tokens": 3189,
+      "output_tokens": 738,
+      "total_tokens": 3927
+    },
+    "evaluator": {
+      "input_tokens": 1246,
+      "output_tokens": 93,
+      "total_tokens": 1339
+    }
+  }
+}

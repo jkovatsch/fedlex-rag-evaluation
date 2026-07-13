@@ -1,0 +1,167 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r2",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-17-B",
+  "level": "B",
+  "question": "Welche Anlagekategorien sind gemäß Art. 19 Abs. 4 vom Einspeisevergütungssystem ausgeschlossen (mindestens drei Beispiele)?",
+  "timestamp": "2026-04-08T11:39:36.806546+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.25,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_19\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 43640,
+  "input_tokens": 40402,
+  "output_tokens": 3238,
+  "total_duration_s": 108.4,
+  "total_tool_calls": 9,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_19"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Art. 19 Abs. 4 Energiegesetz (EnG) legt fest: 'Vom Einspeisevergütungssystem ausgeschlossen sind Anlagen, die: a. Wasserkraftanlagen mit einer Leistung von weniger als 1 MW oder mehr als 10 MW sind; b. Photovoltaikanlagen mit einer Leistung von weniger als 30 kW sind; c. Verbrennungsanlagen für Siedlungsabfälle (Kehrichtverbrennungsanlagen) sind; d. Schlammverbrennungs-, Klärgas- und Deponiegasanlagen sind; e. teilweise fossile Brenn- oder Treibstoffe nutzen.'\", \"untersatz\": \"Die Rechtsfrage verlangt die Identifizierung von Ausschlusskategorien. Gemäß Art. 19 Abs. 4 EnG werden Anlagenbetreiber bereits dann vom System ausgeschlossen, wenn ihre Anlage in eine der explizit aufgezählten Kategorien fällt. Dies betrifft unter anderem Wasserkraftanlagen außerhalb des Leistungsbereichs von 1 bis 10 MW (Bst. a), kleine Photovoltaikanlagen unter 30 kW (Bst. b) sowie thermische Verwertungsanlagen für Abfall oder Klärschlamm (Bst. c und d).\", \"rechtsfolge\": \"Betreiber der genannten Anlagenkategorien sind vom Anspruch auf die Einspeisevergütung ausgeschlossen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_19\", \"text\": \"Ausschlusskriterien für das Einspeisevergütungssystem gemäß Energiegesetz\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 19 Abs. 5 EnG\", \"beschreibung\": \"Ausnahme für Wasserkraftanlagen in Verbindung mit Trinkwasser- oder Abwasseranlagen.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 19 Abs. 3 EnG\", \"beschreibung\": \"Zeitliche Beschränkung: Nur Neuanlagen mit Inbetriebnahme nach dem 1. Januar 2013 sind teilnahmeberechtigt.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.33
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.77
+    },
+    {
+      "tool": "explore_triples",
+      "arguments": {
+        "uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 85,
+      "duration_s": 0.25
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.35
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.62
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_19"
+      },
+      "cached": false,
+      "result_chars": 145,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.63
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 359,
+      "output_tokens": 192,
+      "total_tokens": 551
+    },
+    "norm_finder": {
+      "input_tokens": 9423,
+      "output_tokens": 531,
+      "total_tokens": 9954
+    },
+    "rule_extractor": {
+      "input_tokens": 4168,
+      "output_tokens": 589,
+      "total_tokens": 4757
+    },
+    "context_agent": {
+      "input_tokens": 18560,
+      "output_tokens": 493,
+      "total_tokens": 19053
+    },
+    "scope_agent": {
+      "input_tokens": 4676,
+      "output_tokens": 801,
+      "total_tokens": 5477
+    },
+    "synthesizer": {
+      "input_tokens": 2186,
+      "output_tokens": 539,
+      "total_tokens": 2725
+    },
+    "evaluator": {
+      "input_tokens": 1030,
+      "output_tokens": 93,
+      "total_tokens": 1123
+    }
+  }
+}

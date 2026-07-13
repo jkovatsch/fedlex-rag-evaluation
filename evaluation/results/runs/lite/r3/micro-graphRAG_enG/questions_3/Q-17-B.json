@@ -1,0 +1,71 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r3",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-17-B",
+  "level": "B",
+  "question": "Welche Arten von Kraftwerken bekommen keine Einspeisevergütung vom Bund?",
+  "timestamp": "2026-04-08T13:54:24.291894+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_19\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 27421,
+  "input_tokens": 27168,
+  "output_tokens": 253,
+  "total_duration_s": 6.956,
+  "total_tool_calls": 5,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_19"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_19"
+    }
+  ],
+  "answer": "Artikel: Art. 19\neId: art_19\nBegründung: Artikel 19 Absatz 4 des Energiegesetzes (EnG) listet explizit die Arten von Anlagen auf, die nicht am Einspeisevergütungssystem teilnehmen können. Dazu gehören unter anderem bestimmte Wasserkraftanlagen (unter 1 MW oder über 10 MW), kleine Photovoltaikanlagen (unter 30 kW), Kehrichtverbrennungsanlagen, Schlammverbrennungs-, Klärgas- und Deponiegasanlagen sowie Anlagen, die teilweise fossile Brenn- oder Treibstoffe nutzen.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Einspeisevergütung Ausschluss Kraftwerke",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Einspeisevergütung Anspruch",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Einspeisevergütung",
+      "hits": 59
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_19",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_19",
+      "articles": [
+        "art_19"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

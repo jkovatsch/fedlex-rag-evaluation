@@ -1,0 +1,275 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-23-C",
+  "level": "C",
+  "question": "Interpretieren Sie die Regelung in Art. 17 Abs. 4 bezüglich der Kostenüberwälzung beim Zusammenschluss zum Eigenverbrauch auf Mieter und Pächter. Welcher Grundsatz soll damit geschützt werden?",
+  "timestamp": "2026-04-08T17:26:33.455319+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.3077,
+  "precision_art": 0.0769,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_17\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 99288,
+  "input_tokens": 84235,
+  "output_tokens": 7306,
+  "total_duration_s": 183.4,
+  "total_tool_calls": 24,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "732.11",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2005/68",
+      "heading": "Kernenergieverordnung vom 10. Dezember 2004 (KEV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "Energieverordnung vom 1. November 2017 (EnV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/28",
+      "heading": "Energieverordnung vom 7. Dezember 1998 (EnV)",
+      "in_force": ""
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_16",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_14",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_15",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_73",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.01",
+      "eid": "art_102",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/763",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 17 Abs. 4 EnG (SR 730.0) trägt die Grundeigentümerschaft die Kosten für die Einführung eines Zusammenschlusses zum Eigenverbrauch (ZEV); eine Überwälzung dieser Kosten auf Mieter oder Pächter ist explizit untersagt. Ergänzend präzisiert Art. 16 Abs. 3 EnV (SR 730.01), dass die den Mietern in Rechnung gestellten internen Kosten für den Eigenverbrauch nicht höher sein dürfen als die Kosten, die beim Bezug des externen Standardstromprodukts (Grundversorgung) anfallen würden (Kostendeckelung).\", \"untersatz\": \"Die Einführung eines ZEV umfasst Aufwendungen für die Planung, den Umbau der Messinfrastruktur sowie administrative Initialkosten. Da diese Kosten gemäss Art. 17 Abs. 4 EnG zwingend vom Eigentümer zu tragen sind und der Strompreis im ZEV durch Art. 16 Abs. 3 EnV nach oben begrenzt wird, wird verhindert, dass Mieter durch die Teilnahme am ZEV finanziell schlechter gestellt werden als in der herkömmlichen Grundversorgung. Der ZEV fungiert hierbei als Monopolstellung des Vermieters gegenüber 'gefangenen Kunden' ohne freie Rechtswahl des Stromanbieters. Die Regelung schützt somit das Wirtschaftlichkeitsprinzip und die finanzielle Besitzstandswahrung der Mieterschaft.\", \"rechtsfolge\": \"Die Einführungskosten des ZEV verbleiben vollumfänglich beim Grundeigentümer als Investition in die Liegenschaft. Mieter und Pächter sind vor einer Kostenüberwälzung geschützt und profitieren von einer gesetzlichen Preisgarantie, die sicherstellt, dass der Eigenverbrauch für sie kostenneutral oder kostengünstiger als der Netzstrombezug bleibt. Der geschützte Grundsatz ist der wirtschaftliche Mieterschutz.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_17\", \"text\": \"Art. 17 Abs. 4: Die Kosten für die Einführung des Zusammenschlusses zum Eigenverbrauch dürfen nicht auf die Mieterinnen und Mieter oder Pächterinnen und Pächter überwälzt werden.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/763\", \"eid\": \"art_16\", \"text\": \"Art. 16 Abs. 3: Die Kosten [...] dürfen nicht höher sein als die Kosten, welche die Mieterinnen und Mieter [...] für das externe Standardstromprodukt [...] bezahlen müssten.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 17 Abs. 3 EnG\", \"beschreibung\": \"Bestehende Mieter können bei Einführung des ZEV auf die Teilnahme verzichten (Wahlfreiheit).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 15 Abs. 1 EnV\", \"beschreibung\": \"Die Produktionsleistung der Anlage muss mindestens 10 % der Anschlussleistung des Zusammenschlusses betragen.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 16 Abs. 3 Satz 2 EnV\", \"beschreibung\": \"Gewinnbeteiligung des Vermieters bei Kosteneinsparungen ist auf höchstens 50 % der Einsparung begrenzt.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 16 Abs. 5 lit. a EnV\", \"beschreibung\": \"Endverbraucher mit einem Jahresverbrauch > 100.000 kWh können den ZEV unter Einhaltung einer Frist verlassen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.67
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.62
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energieverordnung"
+      },
+      "cached": false,
+      "result_chars": 474,
+      "duration_s": 2.12
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 1.17
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": true,
+      "result_chars": 751,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.59
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.86
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_17"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.37
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763/art_16"
+      },
+      "cached": false,
+      "result_chars": 447,
+      "duration_s": 0.38
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_17"
+      },
+      "cached": false,
+      "error": "HTTPSConnectionPool(host='fedlex.data.admin.ch', port=443): Read timed out. (read timeout=30)",
+      "duration_s": 30.14
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/763/art_16"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 25.53
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 377,
+      "output_tokens": 203,
+      "total_tokens": 1084
+    },
+    "norm_finder": {
+      "input_tokens": 9498,
+      "output_tokens": 895,
+      "total_tokens": 10826
+    },
+    "rule_extractor": {
+      "input_tokens": 5524,
+      "output_tokens": 1251,
+      "total_tokens": 8027
+    },
+    "context_agent": {
+      "input_tokens": 34914,
+      "output_tokens": 1355,
+      "total_tokens": 37474
+    },
+    "scope_agent": {
+      "input_tokens": 28342,
+      "output_tokens": 2586,
+      "total_tokens": 33041
+    },
+    "synthesizer": {
+      "input_tokens": 4148,
+      "output_tokens": 923,
+      "total_tokens": 6447
+    },
+    "evaluator": {
+      "input_tokens": 1432,
+      "output_tokens": 93,
+      "total_tokens": 2389
+    }
+  }
+}

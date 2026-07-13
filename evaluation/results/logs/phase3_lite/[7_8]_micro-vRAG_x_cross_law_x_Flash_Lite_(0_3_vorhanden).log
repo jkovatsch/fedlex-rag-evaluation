@@ -1,0 +1,24 @@
+
+════════════════════════════════════════════════════════════
+  Experiment: EXP4
+  System:     micro-vRAG
+  Modell:     gemini-3.1-flash-lite-preview (lite)
+  Datensatz:  cross_law (3 Fragen)
+  Run-ID:     micro-vRAG_cross_law_lite_r1
+════════════════════════════════════════════════════════════
+
+  [1/3] CL-S3-01: Haben Herr Müller und Frau Meier das Recht auf einen solchen... ⚠️ 3.1s 16,624tok  recall=0.17 (1/6 Normen)
+  [2/3] CL-S2-01: Darf Frau Müller bei der Einführung des ZEV die Teilnahme ve... ❌ 2.0s 23,461tok  recall=0.00 (0/2 Normen)
+  [3/3] CL-S2-02: Darf der Netzbetreiber die Kosten für diesen Solarstrom über... ⚠️ 5.1s 16,966tok  recall=0.25 (1/4 Normen)
+
+────────────────────────────────────────────────────────────
+  Normen:     2/12 gefunden (17%)
+  Ø Recall:   0.14
+  Vollst.:    0/3 Fragen alle Normen (0%)
+  Errors:     0/3
+  Ø Tokens:   19,017
+  Ø Latenz:   3.4s
+  Ergebnisse: ./evaluation/results/runs/lite/r1/micro-vRAG_cross_law
+  CSV:        ./evaluation/results/runs/all_results.csv
+────────────────────────────────────────────────────────────
+

@@ -1,0 +1,634 @@
+{
+  "run_id": "macro-vRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-06-A",
+  "level": "A",
+  "question": "wie gross muss ein windrad sein damit man geld vom bund bekommt?",
+  "timestamp": "2026-04-08T13:42:03.071633+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.0588,
+  "precision_art": 0.0118,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_27_a\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 50098,
+  "input_tokens": 49890,
+  "output_tokens": 208,
+  "total_duration_s": 3.28,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_27_a"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.03",
+      "eid": "annex_1_1/lvl_u1/lvl_2",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_1_3/lvl_u1/lvl_1",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_1_3/lvl_u1/lvl_2",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_1_3/lvl_u1/lvl_3",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_1_3/lvl_u1/lvl_4",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_1_3/lvl_u1/lvl_5",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_1_3/lvl_u1/lvl_6",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_1_5/lvl_u1/lvl_3",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_2_1/lvl_u1/lvl_2",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_2_4/lvl_u1/lvl_1",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_2_4/lvl_u1/lvl_2",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_2_4/lvl_u1/lvl_3",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_2_4/lvl_u1/lvl_4",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_2_4/lvl_u1/lvl_5",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_5/lvl_u1/lvl_3",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_6_2/lvl_u1/lvl_1",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_6_2/lvl_u1/lvl_2",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_6_2/lvl_u1/lvl_3",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_6_2/lvl_u1/lvl_4",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "annex_6_3/lvl_u1/lvl_3",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_13",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_26",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_b_bis",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_d_bis",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_d_octies",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_d_quater",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_d_quinquies",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_d_septies",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_d_sexies",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_d_ter",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30_e_ter",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_30d",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_35b",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_36",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_38",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_38a",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_38b",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_46p",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_48",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_51",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_63",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_68",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_7",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_71",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_87a",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_87d",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_87i",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_87o",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "730.03",
+      "eid": "art_88",
+      "score": 151.62,
+      "n_hits": 49,
+      "mean_dist": 0.3132
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_1_3/lvl_u1",
+      "score": 71.44,
+      "n_hits": 23,
+      "mean_dist": 0.3119
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_1_3/lvl_u1/lvl_2",
+      "score": 71.44,
+      "n_hits": 23,
+      "mean_dist": 0.3119
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_2_1/lvl_u1",
+      "score": 71.44,
+      "n_hits": 23,
+      "mean_dist": 0.3119
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_2_4/lvl_u1/lvl_1",
+      "score": 71.44,
+      "n_hits": 23,
+      "mean_dist": 0.3119
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_2_4/lvl_u1/lvl_2",
+      "score": 71.44,
+      "n_hits": 23,
+      "mean_dist": 0.3119
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_2_4/lvl_u1/lvl_3",
+      "score": 71.44,
+      "n_hits": 23,
+      "mean_dist": 0.3119
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_2_4/lvl_u1/lvl_4",
+      "score": 71.44,
+      "n_hits": 23,
+      "mean_dist": 0.3119
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_2_4/lvl_u1/lvl_5",
+      "score": 71.44,
+      "n_hits": 23,
+      "mean_dist": 0.3119
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_5/lvl_u1",
+      "score": 71.44,
+      "n_hits": 23,
+      "mean_dist": 0.3119
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_6_2/lvl_u1/lvl_1",
+      "score": 71.44,
+      "n_hits": 23,
+      "mean_dist": 0.3119
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_6_2/lvl_u1/lvl_2",
+      "score": 71.44,
+      "n_hits": 23,
+      "mean_dist": 0.3119
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_6_2/lvl_u1/lvl_3",
+      "score": 71.44,
+      "n_hits": 23,
+      "mean_dist": 0.3119
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_6_2/lvl_u1/lvl_4",
+      "score": 71.44,
+      "n_hits": 23,
+      "mean_dist": 0.3119
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "annex_6_3/lvl_u1/lvl_3",
+      "score": 71.44,
+      "n_hits": 23,
+      "mean_dist": 0.3119
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p0",
+      "score": 71.44,
+      "n_hits": 23,
+      "mean_dist": 0.3119
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p10",
+      "score": 71.44,
+      "n_hits": 23,
+      "mean_dist": 0.3119
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p2",
+      "score": 71.44,
+      "n_hits": 23,
+      "mean_dist": 0.3119
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p3",
+      "score": 71.44,
+      "n_hits": 23,
+      "mean_dist": 0.3119
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p5",
+      "score": 71.44,
+      "n_hits": 23,
+      "mean_dist": 0.3119
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p6",
+      "score": 71.44,
+      "n_hits": 23,
+      "mean_dist": 0.3119
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p7",
+      "score": 71.44,
+      "n_hits": 23,
+      "mean_dist": 0.3119
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p8",
+      "score": 71.44,
+      "n_hits": 23,
+      "mean_dist": 0.3119
+    },
+    {
+      "sr": "AS 2024 708",
+      "eid": "lvl_I_p9",
+      "score": 71.44,
+      "n_hits": 23,
+      "mean_dist": 0.3119
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "score": 15.72,
+      "n_hits": 5,
+      "mean_dist": 0.3082
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_24",
+      "score": 15.72,
+      "n_hits": 5,
+      "mean_dist": 0.3082
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_26",
+      "score": 15.72,
+      "n_hits": 5,
+      "mean_dist": 0.3082
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_27a",
+      "score": 15.72,
+      "n_hits": 5,
+      "mean_dist": 0.3082
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29a",
+      "score": 15.72,
+      "n_hits": 5,
+      "mean_dist": 0.3082
+    },
+    {
+      "sr": "AS 2022 771",
+      "eid": "annex_5/lvl_u1/lvl_3",
+      "score": 12.34,
+      "n_hits": 4,
+      "mean_dist": 0.3143
+    },
+    {
+      "sr": "AS 2022 771",
+      "eid": "lvl_I_p0",
+      "score": 12.34,
+      "n_hits": 4,
+      "mean_dist": 0.3143
+    },
+    {
+      "sr": "AS 2022 771",
+      "eid": "lvl_I_p2",
+      "score": 12.34,
+      "n_hits": 4,
+      "mean_dist": 0.3143
+    },
+    {
+      "sr": "AS 2022 771",
+      "eid": "lvl_I_p3",
+      "score": 12.34,
+      "n_hits": 4,
+      "mean_dist": 0.3143
+    },
+    {
+      "sr": "RU 2025 830",
+      "eid": "annex_2_1/lvl_u1",
+      "score": 12.05,
+      "n_hits": 4,
+      "mean_dist": 0.3219
+    },
+    {
+      "sr": "RU 2025 830",
+      "eid": "lvl_I_p0",
+      "score": 12.05,
+      "n_hits": 4,
+      "mean_dist": 0.3219
+    },
+    {
+      "sr": "RU 2025 830",
+      "eid": "lvl_I_p1",
+      "score": 12.05,
+      "n_hits": 4,
+      "mean_dist": 0.3219
+    },
+    {
+      "sr": "RU 2025 830",
+      "eid": "lvl_I_p2",
+      "score": 12.05,
+      "n_hits": 4,
+      "mean_dist": 0.3219
+    }
+  ],
+  "answer": "Um für einen Investitionsbeitrag des Bundes für eine neue Windenergieanlage in Anspruch genommen zu werden, muss die Anlage eine Leistung von **mindestens 2 MW** aufweisen.\n\nDies ist in folgendem Rechtstext festgelegt:\n\n*   **SR 730.0 – Energiegesetz (EnG), Art. 27a Abs. 1:** „Für die Erstellung neuer Windenergieanlagen mit einer Leistung von mindestens 2 MW kann ein Investitionsbeitrag in Anspruch genommen werden.“\n\nZusätzlich ist zu beachten, dass für die Teilnahme am System der gleitenden Marktprämie für Windenergieanlagen keine explizite Leistungsuntergrenze in den gelieferten Texten genannt wird, jedoch müssen für das Gesuch Windmessungen oder Betriebsdaten sowie ein Ertragsgutachten vorliegen, die den Mindestanforderungen entsprechen (SR 730.03 – Energieförderungsverordnung, Art. 30dquinquies Abs. 2).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

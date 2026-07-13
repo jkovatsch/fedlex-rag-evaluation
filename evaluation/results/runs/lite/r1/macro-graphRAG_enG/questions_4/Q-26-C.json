@@ -1,0 +1,192 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r1",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-26-C",
+  "level": "C",
+  "question": "können mieter die bei einem solar zusammenschluss mitmachen wider zurück zum normalen stromanbieter?",
+  "timestamp": "2026-04-08T11:02:29.668993+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.4,
+  "precision_art": 0.2,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_17\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 57295,
+  "input_tokens": 53286,
+  "output_tokens": 4009,
+  "total_duration_s": 75.4,
+  "total_tool_calls": 12,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Nach Art. 17 Abs. 3 des Energiegesetzes vom 30. September 2016 (EnG) haben Mieterinnen oder Mieter bei der Einführung des gemeinsamen Eigenverbrauchs die Möglichkeit, sich für die Grundversorgung durch den Netzbetreiber zu entscheiden. Diesen Anspruch können sie zu einem späteren Zeitpunkt nur noch geltend machen, wenn die Grundeigentümerin oder der Grundeigentümer den Pflichten nach Absatz 2 nicht nachkommt.\", \"untersatz\": \"Die Prüfung des Sachverhalts ergibt: 1. Mieter haben ein Wahlrecht zum Zeitpunkt der Einführung eines Zusammenschlusses zum Eigenverbrauch (ZEV). 2. Ein nachträglicher Ausstieg aus dem ZEV und die Rückkehr zur Grundversorgung ist nach erfolgter Einführung nur dann rechtlich möglich, wenn eine Nichterfüllung der Versorgungspflichten durch den Grundeigentümer gemäss Art. 17 Abs. 2 EnG vorliegt. Eine einseitige Abkehr ohne diesen Grund ist nicht vorgesehen.\", \"rechtsfolge\": \"Mieter, die sich für den ZEV entschieden haben oder das Wahlrecht bei Einführung nicht ausgeübt haben, können nicht einseitig zur Grundversorgung zurückkehren, sofern der Grundeigentümer seinen Versorgungspflichten nachkommt. Bei Nichterfüllung der Pflichten durch den Grundeigentümer besteht hingegen ein Anspruch auf Rückkehr zur Grundversorgung.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_17\", \"text\": \"Art. 17 Abs. 3 EnG: Regelung zum Wahlrecht der Mieter und Bedingungen für den späteren Wechsel.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 17 Abs. 3 EnG\", \"beschreibung\": \"Zeitliche Bindung an die Entscheidung bei Einführung des ZEV.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 17 Abs. 3 EnG\", \"beschreibung\": \"Anspruch auf späteren Wechsel nur bei Verletzung der Versorgungspflichten durch den Grundeigentümer.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 17 Abs. 4 EnG\", \"beschreibung\": \"Verbot der Überwälzung der Kosten für die Einführung des ZEV auf die Mieter.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.74
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsgesetz StromVG SR 734.7"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.8
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 2.46
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsgesetz"
+      },
+      "cached": false,
+      "result_chars": 201,
+      "duration_s": 1.55
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 803,
+      "duration_s": 0.51
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_17"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.33
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.51
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.65
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 347,
+      "output_tokens": 202,
+      "total_tokens": 549
+    },
+    "norm_finder": {
+      "input_tokens": 6965,
+      "output_tokens": 745,
+      "total_tokens": 7710
+    },
+    "rule_extractor": {
+      "input_tokens": 6100,
+      "output_tokens": 817,
+      "total_tokens": 6917
+    },
+    "context_agent": {
+      "input_tokens": 31533,
+      "output_tokens": 632,
+      "total_tokens": 32165
+    },
+    "scope_agent": {
+      "input_tokens": 4734,
+      "output_tokens": 919,
+      "total_tokens": 5653
+    },
+    "synthesizer": {
+      "input_tokens": 2527,
+      "output_tokens": 601,
+      "total_tokens": 3128
+    },
+    "evaluator": {
+      "input_tokens": 1080,
+      "output_tokens": 93,
+      "total_tokens": 1173
+    }
+  }
+}

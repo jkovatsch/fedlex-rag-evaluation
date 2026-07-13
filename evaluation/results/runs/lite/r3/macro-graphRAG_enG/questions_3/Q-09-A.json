@@ -1,0 +1,235 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r3",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-09-A",
+  "level": "A",
+  "question": "Welche Stromkonsumenten bekommen die bezahlten Netzgebühren vollständig zurück?",
+  "timestamp": "2026-04-08T18:12:31.319217+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 1,
+  "recall": 0.0,
+  "precision_law": 0.0,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 104842,
+  "input_tokens": 95737,
+  "output_tokens": 9105,
+  "total_duration_s": 169.9,
+  "total_tool_calls": 29,
+  "loops": 2,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_39"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "734.7",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_9",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_14",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2007/418",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "734.71",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2008/226",
+      "heading": "Stromversorgungsverordnung vom 14. März 2008 (StromVV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "art_23_a",
+      "eli": "https://fedlex.admin.ch/eli/cc/2007/418/de",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "art_23a",
+      "eli": "https://fedlex.admin.ch/eli/cc/2007/418/de",
+      "heading": "",
+      "in_force": ""
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 23a Abs. 4 StromVG (SR 734.7) können Endverbraucher, die an einem vom UVEK bewilligten Pilotprojekt zur Entwicklung innovativer Technologien, Geschäftsmodelle oder Produkte im Energiesektor teilnehmen, von der Pflicht zur Entrichtung des Netznutzungsentgelts befreit werden, sofern dies in der spezifischen Verordnung für das Pilotprojekt so vorgesehen ist.\", \"untersatz\": \"Die Rechtsfrage zielt auf eine vollständige Rückerstattung oder Befreiung der Netzgebühren ab. Eine solche Befreiung ist kein allgemeiner Anspruch für Stromkonsumenten, sondern auf Teilnehmer an Pilotprojekten gemäss Art. 23a Abs. 1–3 StromVG beschränkt. Da die Befreiung nur für Teilnehmer an explizit bewilligten Projekten gilt, haben normale Stromkonsumenten ausserhalb dieser gesetzlich eng definierten Pilotvorhaben keinen Anspruch auf Befreiung oder Rückerstattung der Netznutzungsentgelte.\", \"rechtsfolge\": \"Die betroffenen Endverbraucher in einem bewilligten Pilotprojekt werden von der Pflicht zur Entrichtung des Netznutzungsentgelts befreit. Es existiert kein Anspruch auf eine allgemeine Rückerstattung für reguläre Stromkonsumenten.\", \"quellen\": [{\"eli\": \"https://fedlex.admin.ch/eli/cc/2007/418/de\", \"eid\": \"art_23a\", \"text\": \"Befreiung von der Pflicht zur Entrichtung des Netznutzungsentgelts für Pilotprojekte\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 23a Abs. 2 StromVG\", \"beschreibung\": \"Zeitliche Befristung der Pilotprojekte auf maximal 4 Jahre (mit einmaliger Verlängerungsmöglichkeit um maximal 2 Jahre).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 23a Abs. 1 und 3 StromVG\", \"beschreibung\": \"Erfordernis einer expliziten Bewilligung durch das UVEK und Aufnahme in eine spezifische Pilotprojektverordnung.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsgesetz StromVG SR 734.7"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.5
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsgesetz"
+      },
+      "cached": false,
+      "result_chars": 201,
+      "duration_s": 2.02
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 803,
+      "duration_s": 0.59
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.34
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418/art_9"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.53
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.95
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Stromversorgungsverordnung"
+      },
+      "cached": false,
+      "result_chars": 167,
+      "duration_s": 2.18
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2008/226"
+      },
+      "cached": false,
+      "result_chars": 761,
+      "duration_s": 0.77
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.admin.ch/eli/cc/2007/418/de/art_23a"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2007/418/de/art_23a"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 15.34
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2007/418/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.35
+    },
+    {
+      "tool": "explore_triples",
+      "arguments": {
+        "uri": "https://fedlex.admin.ch/eli/cc/2007/418/de/art_23a"
+      },
+      "cached": false,
+      "result_chars": 93,
+      "duration_s": 0.2
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 985,
+      "output_tokens": 431,
+      "total_tokens": 1416
+    },
+    "norm_finder": {
+      "input_tokens": 11315,
+      "output_tokens": 1068,
+      "total_tokens": 12383
+    },
+    "rule_extractor": {
+      "input_tokens": 23840,
+      "output_tokens": 2634,
+      "total_tokens": 26474
+    },
+    "context_agent": {
+      "input_tokens": 38086,
+      "output_tokens": 1473,
+      "total_tokens": 39559
+    },
+    "scope_agent": {
+      "input_tokens": 14724,
+      "output_tokens": 1956,
+      "total_tokens": 16680
+    },
+    "synthesizer": {
+      "input_tokens": 4763,
+      "output_tokens": 1074,
+      "total_tokens": 5837
+    },
+    "evaluator": {
+      "input_tokens": 2024,
+      "output_tokens": 469,
+      "total_tokens": 2493
+    }
+  }
+}

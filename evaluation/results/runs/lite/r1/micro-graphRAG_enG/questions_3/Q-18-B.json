@@ -1,0 +1,64 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-18-B",
+  "level": "B",
+  "question": "In welchen drei Ausnahmefällen dürfen trotz des grundsätzlichen Verbots neue Energieanlagen in geschützten Biotopen gebaut werden?",
+  "timestamp": "2026-04-08T07:51:13.954098+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 9180,
+  "input_tokens": 9016,
+  "output_tokens": 164,
+  "total_duration_s": 6.532,
+  "total_tool_calls": 4,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "answer": "Artikel: Art. 12\neId: art_12\nBegründung: Artikel 12 Absatz 2bis regelt das grundsätzliche Verbot für neue Anlagen zur Nutzung erneuerbarer Energien in Biotopen von nationaler Bedeutung und nennt unter den Buchstaben a, b und c die drei spezifischen Ausnahmefälle, in denen dieses Verbot nicht gilt.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Biotope Energieanlagen Verbot Ausnahme",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "geschützte Biotope Energieanlagen",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Biotope",
+      "hits": 11
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_12",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

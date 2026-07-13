@@ -1,0 +1,64 @@
+{
+  "run_id": "micro-graphRAG_enG_lite_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-25-C",
+  "level": "C",
+  "question": "was ist der unterschid zwischen strom abnahme pflicht und einspeise vergütung?",
+  "timestamp": "2026-04-08T07:57:56.161048+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 19394,
+  "input_tokens": 19102,
+  "output_tokens": 292,
+  "total_duration_s": 5.548,
+  "total_tool_calls": 4,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "answer": "Artikel: Art. 15\neId: art_15\nBegründung: Artikel 15 des Energiegesetzes regelt sowohl die Abnahmepflicht als auch die Vergütungspflicht für Netzbetreiber. Die **Abnahmepflicht** verpflichtet Netzbetreiber dazu, ihnen angebotene Elektrizität aus erneuerbaren Energien in ihrem Netzgebiet abzunehmen (Abs. 1). Die **Vergütungspflicht** regelt, dass diese Elektrizität zu einem Preis vergütet werden muss, wobei sich dieser bei fehlender Einigung nach dem Marktpreis richtet (Abs. 1 und 1bis). Das Einspeisevergütungssystem (Art. 19) ist ein separates, spezifisches Fördersystem, für das die allgemeine Abnahme- und Vergütungspflicht nach Art. 15 nicht gilt, solange der Produzent daran teilnimmt (Abs. 4).",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Abnahmepflicht Einspeisevergütung",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Abnahmepflicht",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Einspeisevergütung",
+      "hits": 59
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_15",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

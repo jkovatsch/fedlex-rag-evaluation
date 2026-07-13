@@ -1,0 +1,93 @@
+{
+  "run_id": "micro-vRAG_cross_law_lite_r4",
+  "experiment": "EXP4",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions.json",
+  "question_id": "D1",
+  "level": "D",
+  "question": "Darf Frau Müller bei der Einführung des ZEV die Teilnahme verweigern, und welcher Artikel verpflichtet den lokalen Netzbetreiber, sie in diesem Fall weiterhin zu beliefern?",
+  "timestamp": "2026-04-08T13:22:56.733808+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 4,
+  "recall": 0.0,
+  "precision_law": 1.0,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 2,
+  "total_tokens": 23486,
+  "input_tokens": 23280,
+  "output_tokens": 206,
+  "total_duration_s": 2.142,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_6"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.3083
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_1",
+      "distance": 0.3271
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "distance": 0.3367
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.3379
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_14",
+      "distance": 0.3385
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.3401
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2",
+      "distance": 0.3428
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_8",
+      "distance": 0.3433
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.3456
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_12",
+      "distance": 0.346
+    }
+  ],
+  "answer": "Ja, Frau Müller darf bei der Einführung eines Zusammenschlusses zum Eigenverbrauch (ZEV) die Teilnahme verweigern.\n\nGemäss **Artikel 17 Absatz 3 EnG** haben Mieterinnen oder Mieter (bzw. Pächterinnen oder Pächter) bei der Einführung des gemeinsamen Eigenverbrauchs durch die Grundeigentümerin oder den Grundeigentümer die Möglichkeit, sich für die Grundversorgung durch den Netzbetreiber zu entscheiden.\n\nDer lokale Netzbetreiber ist in diesem Fall verpflichtet, sie weiterhin zu beliefern, da Mieterinnen oder Mieter grundsätzlich ihren Anspruch auf Netzzugang nach **Artikel 13 StromVG** behalten, auf den in **Artikel 17 Absatz 3 EnG** explizit verwiesen wird. Zudem gilt für die Versorgung der am Zusammenschluss Beteiligten **Artikel 6 oder 7 StromVG** sinngemäss (Art. 17 Abs. 2 EnG).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,76 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r2",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-25-C",
+  "level": "C",
+  "question": "was ist der unterschid zwischen strom abnahme pflicht und einspeise vergütung?",
+  "timestamp": "2026-04-08T08:12:46.089636+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 54615,
+  "input_tokens": 54116,
+  "output_tokens": 499,
+  "total_duration_s": 15.982,
+  "total_tool_calls": 6,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "answer": "Der Unterschied zwischen der allgemeinen Abnahmepflicht und dem Einspeisevergütungssystem (oft einfach «Einspeisevergütung» genannt) liegt in der Art der Vergütung und dem Kreis der berechtigten Anlagen:\n\n1.  **Abnahme- und Vergütungspflicht (Art. 15 EnG):** Dies ist die allgemeine Regelung. Jeder Netzbetreiber ist verpflichtet, den in seinem Netzgebiet aus erneuerbaren Energien produzierten Strom abzunehmen. Die Vergütung orientiert sich dabei am **Marktpreis** (für kleine Anlagen unter 150 kW gibt es zudem gesetzliche Minimalvergütungen).\n2.  **Einspeisevergütungssystem (Art. 19 EnG):** Dies ist ein spezielles **Förderprogramm** des Bundes für Grossanlagen oder bestimmte Technologien. Wer an diesem System teilnimmt, erhält eine staatlich festgelegte Vergütung (oft höher als der Marktpreis), die aus dem Netzzuschlagsfonds finanziert wird. Die Teilnahme ist jedoch begrenzt (Kontingente) und an spezifische Bedingungen geknüpft.\n\nGemäss Art. 15 Abs. 4 EnG schliessen sich beide Systeme aus: Wer die spezielle Einspeisevergütung nach Art. 19 erhält, kann nicht gleichzeitig die allgemeine Vergütung nach Art. 15 beanspruchen.\n\nArtikel: Art. 15\neId: art_15\nBegründung: Dieser Artikel regelt die allgemeine Abnahme- und Vergütungspflicht der Netzbetreiber und grenzt diese in Absatz 4 explizit vom speziellen Einspeisevergütungssystem nach Artikel 19 ab.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Abnahmepflicht",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Einspeisevergütung",
+      "hits": 59
+    },
+    {
+      "tool": "search_text",
+      "query": "Abnahme",
+      "hits": 17
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_15",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_19",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_15",
+      "articles": [
+        "art_15"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

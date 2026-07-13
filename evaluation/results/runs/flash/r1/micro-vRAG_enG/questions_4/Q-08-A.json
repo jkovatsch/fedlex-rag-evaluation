@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-08-A",
+  "level": "A",
+  "question": "was passirt wenn man beim strom einspeisen betrugt?",
+  "timestamp": "2026-04-08T01:56:51.503091+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_70\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 22028,
+  "input_tokens": 20595,
+  "output_tokens": 617,
+  "total_duration_s": 9.913,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_70"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_70",
+      "distance": 0.3017
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_13",
+      "distance": 0.3148
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.3313
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.3453
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.3538
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.3575
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_20",
+      "distance": 0.36
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_1",
+      "distance": 0.3638
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.3641
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.3661
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG, SR 730.0) hat Betrug bzw. das Machen unrichtiger Angaben im Zusammenhang mit der Stromeinspeisung folgende Konsequenzen:\n\n**1. Strafbestimmungen (Bussen)**\nWer vorsätzlich unrichtige oder unvollständige Angaben macht, wird mit einer **Busse bis zu 100 000 Franken** bestraft (**Art. 70 Abs. 1 EnG**). Dies gilt insbesondere in folgenden Fällen:\n*   Im Rahmen des **Einspeisevergütungssystems** (Art. 19) oder bei **Investitionsbeiträgen** (Art. 25–27b) (**Art. 70 Abs. 1 Bst. b EnG**).\n*   Im Zusammenhang mit der **Marktprämie** für Elektrizität aus Grosswasserkraftanlagen (**Art. 70 Abs. 1 Bst. c EnG**).\n*   Wenn gegenüber der zuständigen Behörde verlangte Auskünfte verweigert oder unrichtige/unvollständige Angaben gemacht werden (**Art. 70 Abs. 1 Bst. f EnG**).\n\nFalls die Tat nur **fahrlässig** (also ohne direkte Absicht, aber pflichtwidrig unvorsichtig) begangen wurde, beträgt die Busse bis zu **20 000 Franken** (**Art. 70 Abs. 2 EnG**).\n\n**2. Rückforderung von Geldern**\nNeben der Strafe sieht das Gesetz administrative Massnahmen vor:\n*   **Marktprämien:** Der Bundesrat regelt die spätere ganze oder teilweise Rückforderung der Marktprämie, insbesondere wenn diese aufgrund unrichtiger oder unvollständiger Angaben ausgezahlt wurde (**Art. 30 Abs. 4 Bst. h EnG**).\n*   **Investitionsbeiträge:** Auch hier kann der Bundesrat eine Rückforderung vorsehen (**Art. 29 Abs. 3 Bst. c EnG**).\n\n**3. Zuständigkeit und Verfahren**\n*   Zuständige Behörde für die Verfolgung und Beurteilung dieser Widerhandlungen ist das **Bundesamt für Energie (BFE)** (**Art. 71 Abs. 1 EnG**).\n*   Das Verfahren richtet sich nach dem Bundesgesetz über das **Verwaltungsstrafrecht (VStrR)** (**Art. 71 Abs. 1 EnG**).\n*   Unter bestimmten Umständen (wenn die Ermittlung der strafbaren Personen unverhältnismässig wäre und die Busse maximal 20 000 Franken beträgt), kann anstelle einer Einzelperson der **Geschäftsbetrieb** zur Bezahlung der Busse verurteilt werden (**Art. 71 Abs. 2 EnG**).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

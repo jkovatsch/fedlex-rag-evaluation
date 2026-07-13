@@ -1,0 +1,50 @@
+{
+  "type": "object",
+  "description": "Output des Synthesizers: Juristischer Syllogismus mit Quellenangaben",
+  "properties": {
+    "obersatz": {
+      "type": "string",
+      "description": "Anwendbare Norm(en) im Wortlaut mit Quellenangabe"
+    },
+    "untersatz": {
+      "type": "string",
+      "description": "Subsumtion: Anwendung der Norm auf die konkrete Rechtsfrage"
+    },
+    "rechtsfolge": {
+      "type": "string",
+      "description": "Rechtliches Ergebnis / Konsequenz"
+    },
+    "schranken": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "norm": {"type": "string", "description": "Einschränkende Norm (Artikel + Gesetz)"},
+          "beschreibung": {"type": "string", "description": "Art der Einschränkung"},
+          "geltung": {"type": "string", "description": "in_kraft | aufgehoben | unklar"}
+        },
+        "required": ["norm", "beschreibung"]
+      },
+      "description": "Einschränkungen, Ausnahmen, Vorbehalte"
+    },
+    "quellen": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "eli": {"type": "string", "description": "ELI-URI des Gesetzes"},
+          "eid": {"type": "string", "description": "eId des Artikels/Absatzes"},
+          "text": {"type": "string", "description": "Relevanter Textauszug (kurz)"}
+        },
+        "required": ["eli", "eid"]
+      },
+      "description": "Alle verwendeten Quellen mit ELI + eId"
+    },
+    "geltungsstatus": {
+      "type": "string",
+      "enum": ["in_kraft", "aufgehoben", "teilweise_aufgehoben", "noch_nicht_in_kraft"],
+      "description": "Geltungsstatus der Hauptnorm"
+    }
+  },
+  "required": ["obersatz", "untersatz", "rechtsfolge", "quellen", "geltungsstatus"]
+}

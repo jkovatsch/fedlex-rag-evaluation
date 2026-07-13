@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r4",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-25-C",
+  "level": "C",
+  "question": "Was ist der Unterschied zwischen der normalen Pflicht Strom abzunehmen und dem Einspeisevergütungssystem?",
+  "timestamp": "2026-04-08T13:38:15.510887+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 17100,
+  "input_tokens": 16160,
+  "output_tokens": 940,
+  "total_duration_s": 6.017,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.2544
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "distance": 0.2612
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.265
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.2742
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "distance": 0.2863
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.2948
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.3073
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_b",
+      "distance": 0.3122
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_20",
+      "distance": 0.3127
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "distance": 0.314
+    }
+  ],
+  "answer": "Der Unterschied zwischen der allgemeinen Abnahme- und Vergütungspflicht und dem Einspeisevergütungssystem (EVS) im Energiegesetz (EnG) lässt sich wie folgt zusammenfassen:\n\n### 1. Allgemeine Abnahme- und Vergütungspflicht (Art. 15 EnG)\n*   **Geltungsbereich:** Diese Pflicht gilt für Netzbetreiber in ihrem jeweiligen Netzgebiet gegenüber Produzenten von Elektrizität aus erneuerbaren Energien oder erneuerbarem Gas.\n*   **Voraussetzungen:** Die Anlage darf eine Leistung von höchstens 3 MW oder eine jährliche Produktion (abzüglich Eigenverbrauch) von höchstens 5000 MWh aufweisen (Art. 15 Abs. 2).\n*   **Vergütung:** Wenn keine Einigung erzielt wird, erfolgt die Vergütung zu einem schweizweit harmonisierten Preis. Bei Elektrizität aus erneuerbaren Energien richtet sich dieser nach dem vierteljährlich gemittelten Marktpreis zum Zeitpunkt der Einspeisung (Art. 15 Abs. 1bis). Für Anlagen unter 150 kW legt der Bundesrat zudem Minimalvergütungen fest.\n*   **Ausschluss:** Diese Pflicht ist nicht anwendbar, wenn der Produzent bereits am Einspeisevergütungssystem (Art. 19) teilnimmt oder Betriebskostenbeiträge (Art. 33a) erhält (Art. 15 Abs. 4).\n\n### 2. Einspeisevergütungssystem (EVS) (Art. 19 ff. EnG)\n*   **Geltungsbereich:** Das EVS ist ein spezifisches Förderinstrument für Betreiber von Neuanlagen (in Betrieb nach dem 1. Januar 2013), die Elektrizität aus erneuerbaren Energien (Wasserkraft, Sonne, Wind, Geothermie, Biomasse) erzeugen (Art. 19 Abs. 1 und 3).\n*   **Einschränkungen:** Es gibt spezifische Ausschlusskriterien (z. B. Photovoltaikanlagen unter 30 kW, bestimmte Verbrennungsanlagen) und die Teilnahme ist durch die verfügbaren Mittel begrenzt (Art. 19 Abs. 2 und 4).\n*   **Vergütungsmechanismus:**\n    *   Die Betreiber vermarkten ihren Strom grundsätzlich selbst am Markt (**Direktvermarktung**, Art. 21 Abs. 1).\n    *   Die Vergütung setzt sich aus dem am Markt erzielten Erlös und einer **Einspeiseprämie** zusammen (Art. 21 Abs. 3).\n    *   Die Einspeiseprämie entspricht der Differenz zwischen einem festgelegten Vergütungssatz (der sich an den Gestehungskosten von Referenzanlagen orientiert, Art. 22) und dem Referenz-Marktpreis (Art. 21 Abs. 4).\n*   **Finanzierung:** Die Einspeiseprämien werden aus dem Netzzuschlagsfonds finanziert (Art. 35 Abs. 2 Bst. a).\n\n### Zusammenfassender Vergleich\n| Merkmal | Allgemeine Abnahmepflicht (Art. 15) | Einspeisevergütungssystem (Art. 19 ff.) |\n| :--- | :--- | :--- |\n| **Zielgruppe** | Kleinere Anlagen (bis 3 MW / 5000 MWh) | Neuanlagen (bestimmte Technologien/Grössen) |\n| **Vergütungsbasis** | Marktpreis (vierteljährlich gemittelt) | Vergütungssatz (Gestehungskosten) + Prämie |\n| **Vermarktung** | Netzbetreiber nimmt ab | Direktvermarktung durch Betreiber |\n| **Finanzierung** | Netzbetreiber (Verrechnung an Endverbraucher) | Netzzuschlagsfonds |\n\nKurz gesagt: Während die allgemeine Abnahmepflicht eine Grundversorgung für kleinere Produzenten sicherstellt, ist das Einspeisevergütungssystem ein gezieltes Förderinstrument für bestimmte Neuanlagen, bei dem die Differenz zwischen Marktpreis und Gestehungskosten durch den Netzzuschlagsfonds ausgeglichen wird.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

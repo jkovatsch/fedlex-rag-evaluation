@@ -1,0 +1,415 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-20-B",
+  "level": "B",
+  "question": "Unter welchen Voraussetzungen müssen die Kantone bei der Berechnung von Abständen eine durch Wärmedämmung oder Anlagen zur besseren Nutzung einheimischer erneuerbarer Energien verursachte Überschreitung von maximal 20 cm nicht mitzählen?",
+  "timestamp": "2026-04-08T22:21:22.391675+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 1,
+  "recall": 0.0,
+  "precision_law": 0.0,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 252713,
+  "input_tokens": 238289,
+  "output_tokens": 14424,
+  "total_duration_s": 316.3,
+  "total_tool_calls": 77,
+  "loops": 2,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_45"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "700",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573",
+      "heading": "Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "700",
+      "eid": "art_34a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "700.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2000/310",
+      "heading": "Raumplanungsverordnung vom 28. Juni 2000 (RPV)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "art_43a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2000/310/20260701",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "art_32a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2000/310/20260701",
+      "heading": "",
+      "in_force": ""
+    },
+    {
+      "sr": "0.700.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2003/389",
+      "heading": "Übereinkommen vom 7. November 1991 zum Schutz der Alpen (Alpenkonvention) (mit Anhang) ",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1989/1985_1985_1985",
+      "heading": "Verordnung vom 2. Oktober 1989 über die Raumplanung (RPV)",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1981/1410_1410_1410",
+      "heading": "Verordnung vom 26. August 1981 über die Raumplanung",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1986/626_626_626",
+      "heading": "Verordnung vom 26. März 1986 über die Raumplanung",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1972/686_694_618",
+      "heading": "Vollziehungsverordnung vom 29. März 1972 zum Bundesbeschluss vom 29. März 1972 über dringliche Massnahmen auf dem Gebiete der Raumplanung",
+      "in_force": ""
+    },
+    {
+      "sr": "0.700.11",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2003/390",
+      "heading": "Protokoll vom 20. Dezember 1994 über den Beitritt des Fürstentums Monaco zum Übereinkommen zum Schutz der Alpen (Beitrittsprotokoll)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "700.1",
+      "eid": "art_43_a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2000/310",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "700.1",
+      "eid": "art_32_a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2000/310",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "700.1",
+      "eid": "art_43a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2000/310",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "700.1",
+      "eid": "art_43",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2000/310",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 43a der Raumplanungsverordnung vom 28. Juni 2000 (RPV) dürfen Kantone bei der Berechnung von Abständen eine Überschreitung von maximal 20 cm nicht mitzählen, wenn diese durch eine energetische Sanierung (Wärmedämmung) oder durch Anlagen zur besseren Nutzung einheimischer erneuerbarer Energien verursacht wird.\", \"untersatz\": \"Die Subsumtion erfolgt bei Vorliegen eines Bauvorhabens, das entweder eine zusätzliche Wärmedämmung zur energetischen Verbesserung oder eine Anlage zur Nutzung einheimischer erneuerbarer Energien beinhaltet. Sofern die durch diese Massnahmen bedingte bauliche Veränderung zu einer Überschreitung der geltenden Bauabstände führt, ist zu prüfen, ob diese Überschreitung das Mass von 20 cm nicht übersteigt. Ist dies der Fall, sind die Voraussetzungen für die Nicht-Anrechnung der Überschreitung bei der Abstandsberechnung gemäss Art. 43a RPV erfüllt.\", \"rechtsfolge\": \"Die Kantone sind berechtigt, diese Überschreitung von maximal 20 cm bei der Abstandsberechnung unberücksichtigt zu lassen, was die energetische Sanierung oder die energetische Nutzung erleichtert.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2000/310\", \"eid\": \"art_43a\", \"text\": \"Überschreitungen von höchstens 20 cm, die durch Wärmedämmungen oder Anlagen zur besseren Nutzung einheimischer erneuerbarer Energien verursacht werden, dürfen bei der Berechnung von Abständen nicht mitgezählt werden.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 43a RPV\", \"beschreibung\": \"Die Ausnahme gilt nur für Wärmedämmungen oder Anlagen zur Nutzung erneuerbarer Energien und ist auf eine Überschreitung von maximal 20 cm begrenzt.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Raumplanungsgesetz RPG SR 700"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.43
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Raumplanungsgesetz"
+      },
+      "cached": false,
+      "result_chars": 198,
+      "duration_s": 1.56
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
+      },
+      "cached": false,
+      "result_chars": 832,
+      "duration_s": 0.64
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Raumplanungsverordnung"
+      },
+      "cached": false,
+      "result_chars": 158,
+      "duration_s": 1.64
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2000/310"
+      },
+      "cached": false,
+      "result_chars": 13167,
+      "duration_s": 0.45
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/art_34_a"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.72
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Raumplanungsgesetz Abstände 20 cm"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.45
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Abstände Wärmedämmung 20 cm"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.54
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Raumplanungsgesetz 20 cm Abstand"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.47
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "700.1"
+      },
+      "cached": false,
+      "result_chars": 1386,
+      "duration_s": 1.69
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
+      },
+      "cached": true,
+      "result_chars": 832,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2000/121/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.92
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2000/121/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.51
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.admin.ch/eli/cc/2000/121/de/art_43a"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.42
+    },
+    {
+      "tool": "explore_triples",
+      "arguments": {
+        "uri": "https://fedlex.admin.ch/eli/cc/2000/121/de"
+      },
+      "cached": false,
+      "result_chars": 85,
+      "duration_s": 0.37
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Raumplanungsverordnung"
+      },
+      "cached": true,
+      "result_chars": 158,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2000/310"
+      },
+      "cached": false,
+      "result_chars": 751,
+      "duration_s": 0.62
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Raumplanungsgesetz"
+      },
+      "cached": true,
+      "result_chars": 198,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Raumplanungsverordnung 2000"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.67
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "700.1"
+      },
+      "cached": true,
+      "result_chars": 1386,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Raumplanungsgesetz Abstände 20 cm"
+      },
+      "cached": true,
+      "result_chars": 2,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2000/310/art_43a"
+      },
+      "cached": false,
+      "result_chars": 154,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2000/310"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.33
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2000/310"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.0
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Raumplanungsgesetz"
+      },
+      "cached": true,
+      "result_chars": 198,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 962,
+      "output_tokens": 354,
+      "total_tokens": 1316
+    },
+    "norm_finder": {
+      "input_tokens": 17207,
+      "output_tokens": 1157,
+      "total_tokens": 18364
+    },
+    "rule_extractor": {
+      "input_tokens": 103729,
+      "output_tokens": 6458,
+      "total_tokens": 110187
+    },
+    "context_agent": {
+      "input_tokens": 53847,
+      "output_tokens": 1271,
+      "total_tokens": 55118
+    },
+    "scope_agent": {
+      "input_tokens": 56058,
+      "output_tokens": 3872,
+      "total_tokens": 59930
+    },
+    "synthesizer": {
+      "input_tokens": 4532,
+      "output_tokens": 938,
+      "total_tokens": 5470
+    },
+    "evaluator": {
+      "input_tokens": 1954,
+      "output_tokens": 374,
+      "total_tokens": 2328
+    }
+  }
+}

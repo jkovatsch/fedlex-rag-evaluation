@@ -1,0 +1,185 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r5",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-19-B",
+  "level": "B",
+  "question": "Wie lautet die Formel für die Einspeiseprämie bei der Direktvermarktung von Elektrizität aus erneuerbaren Energien gemäß Art. 21 Abs. 4 und welche Konsequenz ergibt sich, wenn der Referenz-Marktpreis den Vergütungssatz übersteigt (Art. 21 Abs. 5)?",
+  "timestamp": "2026-04-09T02:22:37.479284+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.25,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_21\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 62243,
+  "input_tokens": 57817,
+  "output_tokens": 4426,
+  "total_duration_s": 107.3,
+  "total_tool_calls": 20,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_21"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 21 Abs. 4 des Energiegesetzes (EnG) ergibt sich die Einspeiseprämie aus der Differenz zwischen dem Vergütungssatz und dem Referenz-Marktpreis. Gemäss Art. 21 Abs. 5 EnG steht der übersteigende Teil dem Netzzuschlagsfonds zu, falls der Referenz-Marktpreis den Vergütungssatz übersteigt.\", \"untersatz\": \"Bei der Direktvermarktung von Strom aus erneuerbaren Energien wird für die Berechnung des Anspruchs des Anlagenbetreibers die Differenz zwischen dem festgelegten Vergütungssatz und dem Referenz-Marktpreis ermittelt. Übersteigt der Referenz-Marktpreis den Vergütungssatz, findet keine Auszahlung des überschüssigen Erlöses an den Anlagenbetreiber statt.\", \"rechtsfolge\": \"Der Anspruch des Anlagenbetreibers auf die Einspeiseprämie beläuft sich auf die Differenz zwischen Vergütungssatz und Referenz-Marktpreis (Einspeiseprämie = Vergütungssatz – Referenz-Marktpreis). Übersteigt der Referenz-Marktpreis den Vergütungssatz, so hat der Anlagenbetreiber keinen Anspruch auf diesen Mehrertrag; dieser Betrag ist stattdessen an den Netzzuschlagsfonds abzuführen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_21\", \"text\": \"Art. 21 Abs. 4 und 5 des Energiegesetzes vom 30. September 2016.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 21 Abs. 2 EnG\", \"beschreibung\": \"Der Bundesrat kann für bestimmte Anlagetypen, bei denen die Direktvermarktung mit einem unverhältnismässig grossen Aufwand verbunden wäre, Ausnahmen von der Direktvermarktungspflicht vorsehen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.59
+    },
+    {
+      "tool": "get_subdivisions",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.13
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 385,
+      "duration_s": 1.73
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.42
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.36
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.55
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_21"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.32
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.68
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 403,
+      "output_tokens": 220,
+      "total_tokens": 623
+    },
+    "norm_finder": {
+      "input_tokens": 9244,
+      "output_tokens": 405,
+      "total_tokens": 9649
+    },
+    "rule_extractor": {
+      "input_tokens": 8803,
+      "output_tokens": 1009,
+      "total_tokens": 9812
+    },
+    "context_agent": {
+      "input_tokens": 18546,
+      "output_tokens": 633,
+      "total_tokens": 19179
+    },
+    "scope_agent": {
+      "input_tokens": 17347,
+      "output_tokens": 1554,
+      "total_tokens": 18901
+    },
+    "synthesizer": {
+      "input_tokens": 2427,
+      "output_tokens": 512,
+      "total_tokens": 2939
+    },
+    "evaluator": {
+      "input_tokens": 1047,
+      "output_tokens": 93,
+      "total_tokens": 1140
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-12-B",
+  "level": "B",
+  "question": "Welche beiden Bedingungen müssen erfüllt sein, damit der Bundesrat einer Anlage zur Nutzung erneuerbarer Energien trotz Nichterreichens der erforderlichen Grösse ein nationales Interesse zuerkennen kann?",
+  "timestamp": "2026-04-08T09:32:53.376201+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_13\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 20030,
+  "input_tokens": 19346,
+  "output_tokens": 162,
+  "total_duration_s": 5.814,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_13"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_13",
+      "distance": 0.1382
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "distance": 0.1636
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_2",
+      "distance": 0.2161
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2",
+      "distance": 0.228
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29",
+      "distance": 0.27
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_71_a",
+      "distance": 0.2731
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "distance": 0.2756
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_14_a",
+      "distance": 0.2759
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5",
+      "distance": 0.2774
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_a",
+      "distance": 0.2818
+    }
+  ],
+  "answer": "Gemäss **Art. 13 Abs. 1 EnG** kann der Bundesrat einer Anlage zur Nutzung erneuerbarer Energien (oder einem Pumpspeicherkraftwerk) trotz Nichterreichens der erforderlichen Grösse und Bedeutung ein nationales Interesse zuerkennen, sofern die Ausbauziele für Elektrizität aus erneuerbaren Energien noch nicht erreicht sind und die folgenden zwei Bedingungen erfüllt sind:\n\n1.  Die Anlage muss einen **zentralen Beitrag zur Erreichung der Ausbauziele** leisten (**Art. 13 Abs. 1 Bst. a**).\n2.  Der **Standortkanton** muss einen **entsprechenden Antrag** stellen (**Art. 13 Abs. 1 Bst. b**).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

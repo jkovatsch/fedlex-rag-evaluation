@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r5",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-09-A",
+  "level": "A",
+  "question": "welche firmen kriegen den netz zuschlag zurük?",
+  "timestamp": "2026-04-08T09:58:07.821995+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_39\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 14816,
+  "input_tokens": 13405,
+  "output_tokens": 647,
+  "total_duration_s": 9.948,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_39"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.2765
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "distance": 0.2844
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_2",
+      "distance": 0.2912
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_39",
+      "distance": 0.2926
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.3053
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_40",
+      "distance": 0.3107
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_1",
+      "distance": 0.3165
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_42",
+      "distance": 0.325
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_61",
+      "distance": 0.3348
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_75",
+      "distance": 0.3385
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG, SR 730.0) erhalten Endverbraucherinnen und Endverbraucher (Firmen) den bezahlten Netzzuschlag unter folgenden Bedingungen zurückerstattet:\n\n### 1. Anspruchsberechtigte nach Stromintensität (Art. 39)\n*   **Vollständige Rückerstattung:** Firmen, deren Elektrizitätskosten mindestens **10 Prozent der Bruttowertschöpfung** ausmachen (Art. 39 Abs. 1).\n*   **Teilweise Rückerstattung:** Firmen, deren Elektrizitätskosten mindestens **5, aber weniger als 10 Prozent der Bruttowertschöpfung** ausmachen. Der Betrag richtet sich nach dem Verhältnis zwischen Elektrizitätskosten und Bruttowertschöpfung (Art. 39 Abs. 2).\n\n### 2. Besondere Kategorien und Ausnahmen (Art. 39 & 42)\n*   **Grossforschungsanlagen:** Forschungseinrichtungen mit nationaler Bedeutung erhalten den Netzzuschlag für den Betrieb von Grossforschungsanlagen unabhängig von ihrer Stromintensität zurück (Art. 39 Abs. 3).\n*   **Härtefälle:** Der Bundesrat kann eine teilweise Rückerstattung für Firmen vorsehen, die nicht unter die oben genannten Prozentsätze fallen, aber durch den Netzzuschlag in ihrer **Wettbewerbsfähigkeit erheblich beeinträchtigt** würden (Art. 42).\n\n### 3. Zwingende Voraussetzungen für eine Rückerstattung (Art. 40 & 41)\nEine Rückerstattung erfolgt nur, wenn die Firma:\n*   eine **Zielvereinbarung** mit dem Bund zur Steigerung der Energieeffizienz abgeschlossen hat (Art. 40 lit. a). Diese muss wirtschaftliche Massnahmen umfassen (Art. 41 Abs. 2).\n*   dem Bund regelmässig über die Einhaltung der Zielvereinbarung **Bericht erstattet** (Art. 40 lit. b).\n*   für das betreffende Geschäftsjahr ein **Gesuch** stellt (Art. 40 lit. c).\n*   einen Rückerstattungsbetrag von **mindestens 20 000 Franken** im betreffenden Geschäftsjahr erreicht (Art. 40 lit. d).\n\n### 4. Ausschlusskriterien (Art. 39 Abs. 3)\nKeinen Anspruch auf Rückerstattung haben Endverbraucher (auch des privaten Rechts), die **überwiegend öffentlich-rechtliche Aufgaben** wahrnehmen, die ihnen gesetzlich oder vertraglich übertragen wurden (Art. 39 Abs. 3).\n\n### 5. Folgen bei Nichteinhaltung (Art. 41 Abs. 3)\nWird die eingegangene Verpflichtung aus der Zielvereinbarung nicht vollständig eingehalten, entfällt der Anspruch auf Rückerstattung. Bereits erhaltene Beträge müssen zurückbezahlt werden.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

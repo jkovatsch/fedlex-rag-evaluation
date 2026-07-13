@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-22-C",
+  "level": "C",
+  "question": "Wie wichtig ist ein grosses Windkraftprojekt gegenüber Naturschutz und anderen lokalen Interessen?",
+  "timestamp": "2026-04-08T07:38:42.025095+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 16571,
+  "input_tokens": 16195,
+  "output_tokens": 376,
+  "total_duration_s": 2.753,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "distance": 0.2886
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_2",
+      "distance": 0.3156
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_13",
+      "distance": 0.326
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2",
+      "distance": 0.3312
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_14_a",
+      "distance": 0.3389
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_14_b",
+      "distance": 0.3428
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_10",
+      "distance": 0.3485
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_71_c",
+      "distance": 0.358
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_14_c",
+      "distance": 0.3636
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_27_a",
+      "distance": 0.3641
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) ist die Bedeutung eines Windkraftprojekts von nationalem Interesse wie folgt einzustufen:\n\n*   **Nationales Interesse:** Windkraftanlagen ab einer bestimmten Grösse und Bedeutung sind von nationalem Interesse (Art. 12 Abs. 2 EnG).\n*   **Interessenabwägung:** Bei der Bewilligung einer solchen Anlage ist das nationale Interesse an der Realisierung bei der Interessenabwägung als **gleichrangig** mit anderen nationalen Interessen zu betrachten (Art. 12 Abs. 3 EnG).\n*   **Vorrang gegenüber lokalen Interessen:** Das nationale Interesse an der Realisierung geht entgegenstehenden Interessen von **kantonaler, regionaler oder lokaler Bedeutung vor** (Art. 12 Abs. 3 EnG).\n*   **Inventarobjekte:** Falls das Vorhaben ein Objekt betrifft, das in einem Inventar nach Artikel 5 des Natur- und Heimatschutzgesetzes (NHG) aufgeführt ist, darf ein Abweichen von der ungeschmälerten Erhaltung in Erwägung gezogen werden. Dabei kann auf Schutz-, Wiederherstellungs-, Ersatz- oder Ausgleichsmassnahmen verzichtet werden (Art. 12 Abs. 3bis EnG).\n\n**Wichtige Einschränkung:**\nIn Biotopen von nationaler Bedeutung (nach Art. 18a NHG) sowie in Wasser- und Zugvogelreservaten (nach Art. 11 des Jagdgesetzes) sind neue Anlagen zur Nutzung erneuerbarer Energien grundsätzlich **ausgeschlossen**, sofern keine der in Artikel 12 Absatz 2bis genannten Ausnahmen (z. B. bestimmte Auengebiete oder Schwall-Ausleitkraftwerke) vorliegt.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

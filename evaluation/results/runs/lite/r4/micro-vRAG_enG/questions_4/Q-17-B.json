@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r4",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-17-B",
+  "level": "B",
+  "question": "welche kraftwerke bekomen kein geld vom einspeisevergütungs system?",
+  "timestamp": "2026-04-08T13:39:36.290518+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_19\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 18193,
+  "input_tokens": 17904,
+  "output_tokens": 289,
+  "total_duration_s": 3.012,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_19"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.25
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "distance": 0.2591
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.2838
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.2957
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.3026
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "distance": 0.3083
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.3099
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5",
+      "distance": 0.3112
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.3119
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_a",
+      "distance": 0.3125
+    }
+  ],
+  "answer": "Gemäss **Art. 19 Abs. 4** des Energiegesetzes (EnG) können die Betreiber folgender Anlagen nicht am Einspeisevergütungssystem teilnehmen:\n\n*   **Wasserkraftanlagen** mit einer Leistung von weniger als 1 MW oder von mehr als 10 MW.\n*   **Photovoltaikanlagen** mit einer Leistung von weniger als 30 kW.\n*   **Verbrennungsanlagen für Siedlungsabfälle** (Kehrichtverbrennungsanlagen).\n*   **Schlammverbrennungs-, Klärgas- und Deponiegasanlagen**.\n*   **Anlagen, die teilweise fossile Brenn- oder Treibstoffe nutzen**.\n\nZudem ist die Teilnahme gemäss **Art. 19 Abs. 2** nur möglich, soweit die Mittel reichen.\n\n*Hinweis:* Für Wasserkraftanlagen, die mit Trinkwasserversorgungs- oder Abwasseranlagen verbunden sind, gelten gemäss **Art. 19 Abs. 5** Ausnahmen von der Untergrenze von 1 MW. Zudem kann der Bundesrat für weitere Wasserkraftanlagen Ausnahmen von dieser Untergrenze vorsehen, sofern sie innerhalb bereits genutzter Gewässerstrecken liegen oder mit keinen neuen Eingriffen in natürliche Gewässer verbunden sind (**Art. 19 Abs. 5**).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

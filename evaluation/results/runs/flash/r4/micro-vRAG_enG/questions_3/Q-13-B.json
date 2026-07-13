@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-13-B",
+  "level": "B",
+  "question": "Wie wird entschieden ob eine Energieanlage gross und wichtig genug ist um bevorzugt behandelt zu werden?",
+  "timestamp": "2026-04-08T09:37:03.893137+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 24759,
+  "input_tokens": 23502,
+  "output_tokens": 603,
+  "total_duration_s": 8.703,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "distance": 0.2964
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2",
+      "distance": 0.3096
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_13",
+      "distance": 0.3218
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_1",
+      "distance": 0.3377
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.3399
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.3405
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_2",
+      "distance": 0.342
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_8",
+      "distance": 0.3421
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_14",
+      "distance": 0.3436
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5",
+      "distance": 0.3472
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) wird die Entscheidung, ob eine Anlage zur Nutzung erneuerbarer Energien von nationalem Interesse ist und somit bei der Interessenabwägung bevorzugt behandelt wird, wie folgt getroffen:\n\n**1. Festlegung durch den Bundesrat (Art. 12)**\nDer Bundesrat ist zuständig für die Festlegung der erforderlichen Grösse und Bedeutung, ab welcher eine Anlage als von nationalem Interesse gilt (Art. 12 Abs. 4). Dies betrifft insbesondere:\n*   Speicher- und Laufwasserkraftwerke\n*   Pumpspeicherkraftwerke\n*   Solaranlagen\n*   Windkraftanlagen\n*   Elektrolyseure und Methanisierungsanlagen (Art. 12 Abs. 2).\n\n**2. Kriterien für die Beurteilung (Art. 12 Abs. 5)**\nBei der Festlegung der Grösse und Bedeutung berücksichtigt der Bundesrat folgende Kriterien:\n*   Die Leistung der Anlage.\n*   Die jährliche Produktion.\n*   Die Produktion im Winterhalbjahr.\n*   Die Fähigkeit, zeitlich flexibel und marktorientiert zu produzieren.\n\n**3. Zuerkennung in weiteren Fällen (Art. 13)**\nSolange die nationalen Ausbauziele für Elektrizität aus erneuerbaren Energien noch nicht erreicht sind, kann der Bundesrat einer Anlage das nationale Interesse auch dann zuerkennen, wenn sie die oben genannten Kriterien (Grösse/Bedeutung) eigentlich nicht erfüllt. Dies ist an zwei Bedingungen geknüpft:\n*   Die Anlage leistet einen zentralen Beitrag zur Erreichung der Ausbauziele.\n*   Der Standortkanton stellt einen entsprechenden Antrag (Art. 13 Abs. 1).\n\n**4. Spezialfall: Photovoltaik-Grossanlagen (Art. 71a)**\nFür Photovoltaik-Grossanlagen gelten spezifische gesetzliche Schwellenwerte, um direkt als von nationalem Interesse eingestuft zu werden:\n*   Eine jährliche Mindestproduktion von 10 GWh.\n*   Eine Stromproduktion im Winterhalbjahr (1. Oktober bis 31. März) von mindestens 500 kWh pro 1 kW installierter Leistung (Art. 71a Abs. 2).\n\n**Rechtliche Folge der Einstufung (Art. 12 Abs. 3)**\nWird das nationale Interesse bejaht, hat dies direkte Auswirkungen auf Bewilligungs- und Konzessionsverfahren:\n*   Das Interesse an der Realisierung ist bei der Interessenabwägung als **gleichrangig** mit anderen nationalen Interessen (z. B. Naturschutz) zu betrachten.\n*   Das nationale Interesse geht entgegenstehenden Interessen von kantonaler, regionaler oder lokaler Bedeutung **vor**.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

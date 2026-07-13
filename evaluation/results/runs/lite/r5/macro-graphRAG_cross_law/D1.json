@@ -1,0 +1,207 @@
+{
+  "run_id": "macro-graphRAG_cross_law_lite_r5",
+  "experiment": "EXP3",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions.json",
+  "question_id": "D1",
+  "level": "D",
+  "question": "Darf Frau Müller bei der Einführung des ZEV die Teilnahme verweigern, und welcher Artikel verpflichtet den lokalen Netzbetreiber, sie in diesem Fall weiterhin zu beliefern?",
+  "timestamp": "2026-04-08T16:13:48.421555+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 4,
+  "recall": 0.0,
+  "precision_law": 0.25,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 2,
+  "total_tokens": 38017,
+  "input_tokens": 34018,
+  "output_tokens": 3999,
+  "total_duration_s": 108.9,
+  "total_tool_calls": 14,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    },
+    {
+      "sr": "734.7",
+      "eid": "art_6"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "art_17",
+      "eli": "https://fedlex.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": ""
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 17 Abs. 3 des Energiegesetzes vom 30. September 2016 (EnG) haben Mieterinnen und Mieter bei der Einführung eines Zusammenschlusses zum Eigenverbrauch (ZEV) das Recht, die Teilnahme zu verweigern und die Versorgung durch den lokalen Netzbetreiber im Rahmen der Grundversorgung nach dem Stromversorgungsgesetz zu wählen.\", \"untersatz\": \"Frau Müller ist Mieterin und steht vor der Situation einer erstmaligen Einführung eines ZEV durch ihre Grundeigentümerschaft. Da das Gesetz ihr ausdrücklich das Wahlrecht einräumt, sich gegen das ZEV und für die beibehaltene Grundversorgung durch den Netzbetreiber zu entscheiden, erfüllt sie die Voraussetzungen für eine Verweigerung der Teilnahme.\", \"rechtsfolge\": \"Frau Müller darf die Teilnahme am ZEV verweigern. Der lokale Netzbetreiber ist in diesem Fall verpflichtet, sie weiterhin im Rahmen der Grundversorgung zu beliefern, da das EnG bei Ausübung dieses Wahlrechts den Anspruch auf Grundversorgung gemäss den Bestimmungen des Stromversorgungsgesetzes aufrechterhält.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_17\", \"text\": \"Art. 17 Abs. 3 EnG regelt das Wahlrecht der Mieter bei Einführung eines ZEV.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 17 Abs. 3 EnG\", \"beschreibung\": \"Das Wahlrecht muss bei der Einführung des ZEV ausgeübt werden. Ein späterer Wechsel zur Grundversorgung ist nach der erstmaligen Wahl ausgeschlossen, sofern die Grundeigentümerschaft ihren Informations- und Versorgungspflichten nachkommt.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.81
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 395,
+      "duration_s": 1.84
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG SR 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.48
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.41
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.7
+    },
+    {
+      "tool": "get_relations_tree",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 9908,
+      "duration_s": 3.33
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.admin.ch/eli/cc/2017/762/art_17"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.33
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.admin.ch/eli/cc/2007/418/art_6"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.admin.ch/eli/cc/2007/418/art_7"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 17.51
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2007/418"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 22.1
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 362,
+      "output_tokens": 219,
+      "total_tokens": 581
+    },
+    "norm_finder": {
+      "input_tokens": 14748,
+      "output_tokens": 764,
+      "total_tokens": 15512
+    },
+    "rule_extractor": {
+      "input_tokens": 6095,
+      "output_tokens": 964,
+      "total_tokens": 7059
+    },
+    "context_agent": {
+      "input_tokens": 4475,
+      "output_tokens": 783,
+      "total_tokens": 5258
+    },
+    "scope_agent": {
+      "input_tokens": 4882,
+      "output_tokens": 718,
+      "total_tokens": 5600
+    },
+    "synthesizer": {
+      "input_tokens": 2505,
+      "output_tokens": 458,
+      "total_tokens": 2963
+    },
+    "evaluator": {
+      "input_tokens": 951,
+      "output_tokens": 93,
+      "total_tokens": 1044
+    }
+  }
+}

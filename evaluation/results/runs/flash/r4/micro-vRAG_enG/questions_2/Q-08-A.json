@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-08-A",
+  "level": "A",
+  "question": "Wie hoch ist die maximale Busse für vorsätzliche Übertretungen (z.B. falsche Angaben im Rahmen des Einspeisevergütungssystems)?",
+  "timestamp": "2026-04-08T09:32:23.361657+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_70\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 20430,
+  "input_tokens": 19818,
+  "output_tokens": 211,
+  "total_duration_s": 5.661,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_70"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_70",
+      "distance": 0.1977
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_13",
+      "distance": 0.2214
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_71",
+      "distance": 0.3165
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_25_a",
+      "distance": 0.3389
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.3486
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_25",
+      "distance": 0.3557
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.3564
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5",
+      "distance": 0.3591
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_1",
+      "distance": 0.3597
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.3611
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG, SR 730.0) gilt für Übertretungen folgende Regelung:\n\nWer **vorsätzlich** unrichtige oder unvollständige Angaben im Rahmen des Einspeisevergütungssystems macht oder andere in diesem Artikel genannte Vorschriften verletzt, wird mit einer Busse von bis zu **100 000 Franken** bestraft (**Art. 70 Abs. 1 Bst. b EnG**).\n\nZusätzliche Informationen gemäss den Strafbestimmungen:\n*   **Fahrlässigkeit:** Wird die Tat lediglich fahrlässig begangen, beträgt die maximale Busse **20 000 Franken** (**Art. 70 Abs. 2 EnG**).\n*   **Zuständigkeit:** Für die Verfolgung und Beurteilung dieser Widerhandlungen ist das Bundesamt für Energie (BFE) zuständig (**Art. 71 Abs. 1 EnG**).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,160 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-01-A",
+  "level": "A",
+  "question": "Warum gibt es eigentlich ein Energiegesetz in der Schweiz?",
+  "timestamp": "2026-04-08T22:50:57.821139+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.3333,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_1\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 72804,
+  "input_tokens": 68729,
+  "output_tokens": 4075,
+  "total_duration_s": 82.5,
+  "total_tool_calls": 14,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_1"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_1",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_2",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_76",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Art. 1 Abs. 1 und Abs. 2 des Energiegesetzes (EnG) legt fest: Das Gesetz dient als Beitrag zu einer ausreichenden, breit gefächerten, sicheren, wirtschaftlichen und umweltverträglichen Energieversorgung. Es bezweckt insbesondere die Sicherstellung der Bereitstellung und Verteilung von Energie, die Förderung einer sparsamen und effizienten Energienutzung sowie die Unterstützung des Übergangs zu einer Energieversorgung auf Basis erneuerbarer Energien.\", \"untersatz\": \"Das Energiegesetz bildet den gesetzlichen Rahmen für die Umsetzung der energiepolitischen Ziele der Schweiz, bekannt als Energiestrategie 2050. Es fungiert als rechtliche Grundlage, um die Energieversorgung nachhaltig umzugestalten, wobei Art. 2 EnG ergänzend die quantitativen Zielgrößen für den Ausbau erneuerbarer Energien definiert.\", \"rechtsfolge\": \"Die Rechtsfolge besteht in der gesetzlichen Verankerung der nationalen Energiestrategie, welche als verbindlicher Auftrag für den Bund dient, entsprechende Massnahmen in Vollzugsverordnungen und spezifischen Förderprogrammen zu erlassen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_1\", \"text\": \"Zweckbestimmung des Energiegesetzes\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_2\", \"text\": \"Zielsetzungen der Energiestrategie\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 76 EnG\", \"beschreibung\": \"Schlussbestimmungen bezüglich Inkrafttreten und Übergangsregelungen zur Ablösung des bisherigen Rechts.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.59
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.61
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.59
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.34
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_1"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.62
+    },
+    {
+      "tool": "get_oc_details",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 227,
+      "duration_s": 0.29
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 338,
+      "output_tokens": 177,
+      "total_tokens": 515
+    },
+    "norm_finder": {
+      "input_tokens": 6257,
+      "output_tokens": 423,
+      "total_tokens": 6680
+    },
+    "rule_extractor": {
+      "input_tokens": 3550,
+      "output_tokens": 632,
+      "total_tokens": 4182
+    },
+    "context_agent": {
+      "input_tokens": 31230,
+      "output_tokens": 591,
+      "total_tokens": 31821
+    },
+    "scope_agent": {
+      "input_tokens": 24083,
+      "output_tokens": 1693,
+      "total_tokens": 25776
+    },
+    "synthesizer": {
+      "input_tokens": 2335,
+      "output_tokens": 466,
+      "total_tokens": 2801
+    },
+    "evaluator": {
+      "input_tokens": 936,
+      "output_tokens": 93,
+      "total_tokens": 1029
+    }
+  }
+}

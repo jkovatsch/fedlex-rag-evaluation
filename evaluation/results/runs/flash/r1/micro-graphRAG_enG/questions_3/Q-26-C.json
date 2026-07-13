@@ -1,0 +1,61 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-26-C",
+  "level": "C",
+  "question": "Können Mieter die bei einem Solarstrom-Zusammenschluss mitmachen später wieder zum normalen Stromanbieter zurückwechseln?",
+  "timestamp": "2026-04-08T03:17:40.491115+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_17\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 7684,
+  "input_tokens": 7479,
+  "output_tokens": 205,
+  "total_duration_s": 6.821,
+  "total_tool_calls": 3,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "answer": "Artikel: Art. 17\neId: art_17\nBegründung: Gemäss Art. 17 Abs. 3 EnG haben Mieterinnen und Mieter bei der Einführung eines Zusammenschlusses zum Eigenverbrauch (ZEV) die Wahl, ob sie teilnehmen oder in der Grundversorgung des Netzbetreibers bleiben wollen. Ein späterer Rückwechsel zum normalen Stromanbieter (Grundversorgung) ist jedoch nur dann zulässig, wenn die Grundeigentümerin oder der Grundeigentümer die gesetzlichen Pflichten (z. B. zur ordnungsgemässen Versorgung oder Abrechnung) nicht erfüllt.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Zusammenschluss zum Eigenverbrauch",
+      "hits": 7
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_17",
+      "articles": [
+        "art_17"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_17",
+      "found": true
+    }
+  ],
+  "usage_by_agent": {}
+}

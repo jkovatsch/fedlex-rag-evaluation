@@ -1,0 +1,37 @@
+{
+  "run_id": "macro-graphRAG_enG_flash_r3",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-18-B",
+  "level": "B",
+  "question": "In welchen drei Ausnahmefällen dürfen trotz des grundsätzlichen Verbots neue Energieanlagen in geschützten Biotopen gebaut werden?",
+  "timestamp": "2026-04-08T17:01:00.170133+00:00",
+  "hit": 0,
+  "candidate_match": 0,
+  "norm_distance": 4,
+  "recall": 0.0,
+  "precision_law": 0.0,
+  "precision_art": 0.0,
+  "matched_norms": "[]",
+  "expected_norms_count": 1,
+  "total_tokens": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "total_duration_s": 153.514,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 1,
+  "error_message": "rule_extractor: Gemini-API hat nach 120s nicht geantwortet",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [],
+  "answer": "",
+  "traceback": "Traceback (most recent call last):\n  File \"./macro-graphRAG-fedlex/src/agents/orchestrator.py\", line 94, in _step\n    result = future.result(timeout=STEP_TIMEOUT_S)\n  File \"/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/_base.py\", line 458, in result\n    raise TimeoutError()\nTimeoutError\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"./evaluation/experiment/run.py\", line 667, in run_experiment\n    result = future.result(timeout=QUESTION_TIMEOUT_S)\n  File \"/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/_base.py\", line 456, in result\n    return self.__get_result()\n           ~~~~~~~~~~~~~~~~~^^\n  File \"/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/_base.py\", line 401, in __get_result\n    raise self._exception\n  File \"/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/thread.py\", line 59, in run\n    result = self.fn(*self.args, **self.kwargs)\n  File \"./evaluation/experiment/run.py\", line 326, in call_macro_graphrag\n    raw = pipeline_run(question, client=client, verbose=False)\n  File \"./macro-graphRAG-fedlex/src/agents/pipeline.py\", line 76, in run\n    result = orchestrator_run(frage, client=client, critique=critique, on_event=on_event)\n  File \"./macro-graphRAG-fedlex/src/agents/orchestrator.py\", line 186, in run\n    step = _step(\"rule_extractor\", rule_extractor.run, re_prompt, client, on_event)\n  File \"./macro-graphRAG-fedlex/src/agents/orchestrator.py\", line 105, in _step\n    raise StepTimeoutError(f\"{name}: Gemini-API hat nach {STEP_TIMEOUT_S}s nicht geantwortet\")\nsrc.agents.orchestrator.StepTimeoutError: rule_extractor: Gemini-API hat nach 120s nicht geantwortet\n"
+}

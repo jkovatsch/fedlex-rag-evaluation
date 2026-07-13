@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-22-C",
+  "level": "C",
+  "question": "Angenommen, ein Windkraftprojekt ist von nationalem Interesse gemäß Art. 12 Abs. 2. Wie ist das nationale Interesse an der Realisierung dieses Vorhabens gegenüber anderen nationalen, kantonalen, regionalen oder lokalen Interessen in der Interessenabwägung zu gewichten (Art. 12 Abs. 3)?",
+  "timestamp": "2026-04-08T07:36:07.242396+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 19187,
+  "input_tokens": 19079,
+  "output_tokens": 108,
+  "total_duration_s": 1.584,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "distance": 0.1521
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_13",
+      "distance": 0.2111
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_2",
+      "distance": 0.2431
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_14_b",
+      "distance": 0.2704
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2",
+      "distance": 0.271
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_14_a",
+      "distance": 0.2716
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_10",
+      "distance": 0.2868
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_14_c",
+      "distance": 0.302
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_71_c",
+      "distance": 0.3136
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_75_d",
+      "distance": 0.3325
+    }
+  ],
+  "answer": "Gemäss Artikel 12 Absatz 3 des Energiegesetzes (EnG) ist bei der Interessenabwägung für ein Windkraftprojekt von nationalem Interesse Folgendes zu beachten:\n\n*   **Gleichrangigkeit mit anderen nationalen Interessen:** Das nationale Interesse an der Realisierung des Vorhabens ist als gleichrangig mit anderen nationalen Interessen zu betrachten.\n*   **Vorrang gegenüber anderen Interessen:** Das nationale Interesse geht entgegenstehenden Interessen von kantonaler, regionaler oder lokaler Bedeutung vor.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

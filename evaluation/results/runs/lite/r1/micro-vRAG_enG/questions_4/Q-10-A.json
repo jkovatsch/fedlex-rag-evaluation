@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-10-A",
+  "level": "A",
+  "question": "wer muss seinen strom nicht an den netzbetreiber verkaufen?",
+  "timestamp": "2026-04-08T07:39:32.211451+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 15560,
+  "input_tokens": 15150,
+  "output_tokens": 410,
+  "total_duration_s": 3.794,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.2606
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.2852
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "distance": 0.2919
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "distance": 0.2952
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.31
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.3179
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_18_a",
+      "distance": 0.3228
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_39",
+      "distance": 0.3322
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.3336
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_d",
+      "distance": 0.3354
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) gibt es folgende Möglichkeiten, den Strom nicht an den Netzbetreiber verkaufen zu müssen:\n\n1.  **Eigenverbrauch:** Gemäss **Art. 16 Abs. 1** dürfen Betreiber von Anlagen die selbst produzierte Energie am Ort der Produktion ganz oder teilweise selber verbrauchen. Dies gilt auch für Betreiber, die am Einspeisevergütungssystem teilnehmen oder Investitions- bzw. Betriebskostenbeiträge in Anspruch nehmen (**Art. 16 Abs. 2**).\n2.  **Veräusserung im Rahmen des Eigenverbrauchs:** Gemäss **Art. 16 Abs. 1** dürfen Betreiber die selbst produzierte Energie auch zum Verbrauch am Ort der Produktion ganz oder teilweise veräussern (was ebenfalls als Eigenverbrauch gilt).\n3.  **Direktvermarktung:** Gemäss **Art. 21 Abs. 1** verkaufen die Betreiber ihre Elektrizität grundsätzlich selber am Markt. Eine Pflicht zur Einspeisung zum Referenz-Marktpreis besteht nur für bestimmte Anlagetypen, für die der Bundesrat dies vorsieht, sofern der Aufwand für die Direktvermarktung unverhältnismässig gross wäre (**Art. 21 Abs. 2**).\n4.  **Eigennutzung durch den Bund:** Gemäss **Art. 18a Abs. 1** darf der Bund die von ihm produzierte Elektrizität zur Deckung des Energiebedarfs seiner Verwaltungseinheiten verwenden. Er darf sie nur dann zu Marktpreisen verkaufen, wenn er diese Energien nicht selbst verwenden kann.\n\nZusammenfassend ist der Netzbetreiber zwar gemäss **Art. 15 Abs. 1** zur Abnahme verpflichtet, wenn ihm Elektrizität angeboten wird, jedoch steht es den Produzenten frei, den Strom primär für den Eigenverbrauch zu nutzen oder direkt am Markt zu vermarkten.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

@@ -1,0 +1,72 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-03-A",
+  "level": "A",
+  "question": "wieviel wasserkraft strom soll die schweiz bis 2050 haben?",
+  "timestamp": "2026-04-08T03:18:57.620346+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_2\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 16578,
+  "input_tokens": 16380,
+  "output_tokens": 198,
+  "total_duration_s": 9.477,
+  "total_tool_calls": 5,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_2"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_2"
+    }
+  ],
+  "answer": "Artikel: Art. 2\neId: art_2\nBegründung: Gemäss Art. 2 Abs. 2 des Energiegesetzes (EnG) hat die Nettoproduktion von Elektrizität aus Wasserkraft im Jahr 2050 mindestens 39 200 GWh zu betragen. Dabei wird bei Pumpspeicherkraftwerken nur die Produktion aufgrund von natürlichen Zuflüssen angerechnet.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Wasserkraft 2050",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Richtwerte",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Ziele",
+      "hits": 28
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_2",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_2",
+      "articles": [
+        "art_2",
+        "art_2_a"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

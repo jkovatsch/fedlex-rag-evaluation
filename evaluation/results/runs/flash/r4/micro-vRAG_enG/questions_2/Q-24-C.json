@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-24-C",
+  "level": "C",
+  "question": "Welche finanzielle Konsequenz ergibt sich für einen Anlagenbetreiber, der sich für die Teilnahme am System der gleitenden Marktprämie entscheidet, nachdem er bereits einen Investitionsbeitrag in Anspruch genommen hatte?",
+  "timestamp": "2026-04-08T09:34:27.842864+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_29_b\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 13472,
+  "input_tokens": 12803,
+  "output_tokens": 177,
+  "total_duration_s": 5.572,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_29_b"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_29_b",
+      "distance": 0.1421
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.2668
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_75_a",
+      "distance": 0.2966
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_a",
+      "distance": 0.3013
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.3033
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_25",
+      "distance": 0.3073
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_c",
+      "distance": 0.3113
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_6",
+      "distance": 0.3149
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_30",
+      "distance": 0.3171
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5",
+      "distance": 0.3187
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) ergibt sich für diesen Fall folgende finanzielle Konsequenz:\n\nEntscheidet sich ein Anlagenbetreiber für die Teilnahme am System der gleitenden Marktprämie, nachdem er bereits einen Investitionsbeitrag (gemäss Art. 24 EnG) in Anspruch genommen hat, so stehen diese bereits bezogenen Investitionsbeiträge dem **Netzzuschlagsfonds** (gemäss Art. 37 EnG) zu (**Art. 29b Abs. 2 EnG**).\n\nDas Gesetz sieht in **Art. 29b Abs. 1 EnG** ein Wahlrecht für Betreiber vor, die grundsätzlich Anspruch auf beide Förderinstrumente hätten. Die Wahl der gleitenden Marktprämie schliesst somit das Behalten des Investitionsbeitrags aus.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

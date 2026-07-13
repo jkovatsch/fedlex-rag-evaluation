@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r1",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-09-A",
+  "level": "A",
+  "question": "Welche Stromkonsumenten bekommen die bezahlten Netzgebühren vollständig zurück?",
+  "timestamp": "2026-04-08T01:52:53.496787+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_39\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 16529,
+  "input_tokens": 15354,
+  "output_tokens": 471,
+  "total_duration_s": 7.601,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_39"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_39",
+      "distance": 0.2352
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_2",
+      "distance": 0.2474
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.2575
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_40",
+      "distance": 0.27
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.2821
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.2864
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_75",
+      "distance": 0.2864
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "distance": 0.2986
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_1",
+      "distance": 0.3045
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "distance": 0.307
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) erhalten folgende Endverbraucherinnen und Endverbraucher den bezahlten Netzzuschlag vollumfänglich zurückerstattet:\n\n1.  **Stromintensive Endverbraucher:** Endverbraucherinnen und Endverbraucher, deren Elektrizitätskosten **mindestens 10 Prozent der Bruttowertschöpfung** ausmachen (Art. 39 Abs. 1 EnG).\n2.  **Grossforschungsanlagen:** Endverbraucherinnen und Endverbraucher, die den Netzzuschlag für den Betrieb von **Grossforschungsanlagen in Forschungseinrichtungen mit nationaler Bedeutung** bezahlt haben. In diesem Fall erfolgt die Rückerstattung unabhängig von der Stromintensität (Art. 39 Abs. 3 EnG).\n\n### Voraussetzungen für die Rückerstattung\nDamit der Anspruch geltend gemacht werden kann, müssen gemäss **Art. 40 EnG** kumulativ folgende Voraussetzungen erfüllt sein:\n*   **Zielvereinbarung:** Verpflichtung gegenüber dem Bund zur Steigerung der Energieeffizienz (Art. 40 Bst. a).\n*   **Berichterstattung:** Regelmässige Berichterstattung an den Bund über die Fortschritte (Art. 40 Bst. b).\n*   **Gesuch:** Einreichung eines Gesuchs für das betreffende Geschäftsjahr (Art. 40 Bst. c).\n*   **Mindestbetrag:** Der Rückerstattungsbetrag muss im betreffenden Geschäftsjahr **mindestens 20 000 Franken** betragen (Art. 40 Bst. d).\n\n### Ausschlüsse\nKeinen Anspruch auf Rückerstattung haben Endverbraucher des öffentlichen oder privaten Rechts, die **überwiegend eine ihnen gesetzlich oder vertraglich übertragene öffentlich-rechtliche Aufgabe** wahrnehmen (ausgenommen die oben genannten Grossforschungsanlagen) (Art. 39 Abs. 3 EnG).\n\n*Hinweis: Endverbraucher, deren Elektrizitätskosten zwischen 5 und 10 Prozent der Bruttowertschöpfung liegen, erhalten den Zuschlag nur teilweise zurückerstattet (Art. 39 Abs. 2 EnG).*",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

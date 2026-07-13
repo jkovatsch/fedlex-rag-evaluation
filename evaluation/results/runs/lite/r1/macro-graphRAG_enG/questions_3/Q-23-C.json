@@ -1,0 +1,213 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r1",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-23-C",
+  "level": "C",
+  "question": "Wie werden Mieter geschützt wenn der Vermieter eine Solaranlage installiert und die Kosten auf sie abwälzt?",
+  "timestamp": "2026-04-08T10:30:57.218521+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.25,
+  "precision_art": 0.125,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_17\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 51669,
+  "input_tokens": 46320,
+  "output_tokens": 5349,
+  "total_duration_s": 67.3,
+  "total_tool_calls": 18,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_17"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "220",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377",
+      "heading": "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/5/635_577_577",
+      "heading": "Bundesgesetz über das Obligationenrecht",
+      "in_force": ""
+    },
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "220",
+      "eid": "art_269_a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_17",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "220",
+      "eid": "art_269a",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 269a lit. b OR sind Mietzinserhöhungen zulässig, wenn sie Mehrleistungen des Vermieters wie wertvermehrende Investitionen darstellen. Ergänzend sieht Art. 17 Abs. 3 und 4 des Energiegesetzes (EnG) vor, dass Mieter bei einem Zusammenschluss zum Eigenverbrauch (ZEV) ein Wahlrecht zur Grundversorgung haben und Kosten, die mit der Einführung des ZEV verbunden sind, nicht auf sie überwälzt werden dürfen.\", \"untersatz\": \"Die Installation einer Solaranlage stellt eine energetische Sanierung dar, die unter das OR fällt. Soweit die Anlage im Rahmen eines ZEV betrieben wird, sind die Kosten für die technische Erschliessung und Messung (Einführungskosten) gemäss Art. 17 Abs. 4 EnG vom Vermieter zu tragen. Mietzinserhöhungen nach Art. 269a OR dürfen daher nur auf den objektiven Mehrwert der Anlage gestützt werden, nicht jedoch auf die administrativen und technischen Kosten der ZEV-Einführung. Mieter haben zudem gemäss Art. 17 Abs. 3 EnG das Recht, sich gegen den ZEV zu entscheiden.\", \"rechtsfolge\": \"Der Vermieter kann den Mietzins aufgrund der Investition in die Solaranlage gemäss OR anpassen, sofern eine Mehrleistung vorliegt. Er darf jedoch keine Kosten für die ZEV-Einführung auf die Mieter überwälzen. Den Mietern steht das Recht zu, die Grundversorgung des Netzbetreibers anstelle des ZEV zu wählen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/27/317_321_377\", \"eid\": \"art_269a\", \"text\": \"Mietzinserhöhungen sind namentlich zulässig, wenn sie Mehrleistungen des Vermieters, wie wertvermehrende Investitionen, darstellen.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_17\", \"text\": \"Regelungen zum Zusammenschluss zum Eigenverbrauch, Wahlrecht zur Grundversorgung und Verbot der Überwälzung von Einführungskosten.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 17 Abs. 4 EnG\", \"beschreibung\": \"Verbot der Überwälzung von Kosten der Einführung des ZEV auf die Mieter.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 17 Abs. 3 EnG\", \"beschreibung\": \"Wahlrecht der Mieter zur Beibehaltung der Grundversorgung bei ZEV.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 269a lit. b OR\", \"beschreibung\": \"Mietzinserhöhung setzt objektive Mehrleistung voraus.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Obligationenrecht OR Mietrecht"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.81
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz EnG"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.59
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Obligationenrecht"
+      },
+      "cached": false,
+      "result_chars": 394,
+      "duration_s": 1.41
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.36
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
+      },
+      "cached": false,
+      "result_chars": 861,
+      "duration_s": 0.74
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/art_269a"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.59
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_17"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.49
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 353,
+      "output_tokens": 224,
+      "total_tokens": 577
+    },
+    "norm_finder": {
+      "input_tokens": 7070,
+      "output_tokens": 675,
+      "total_tokens": 7745
+    },
+    "rule_extractor": {
+      "input_tokens": 7854,
+      "output_tokens": 1424,
+      "total_tokens": 9278
+    },
+    "context_agent": {
+      "input_tokens": 18658,
+      "output_tokens": 838,
+      "total_tokens": 19496
+    },
+    "scope_agent": {
+      "input_tokens": 8241,
+      "output_tokens": 1353,
+      "total_tokens": 9594
+    },
+    "synthesizer": {
+      "input_tokens": 2917,
+      "output_tokens": 742,
+      "total_tokens": 3659
+    },
+    "evaluator": {
+      "input_tokens": 1227,
+      "output_tokens": 93,
+      "total_tokens": 1320
+    }
+  }
+}

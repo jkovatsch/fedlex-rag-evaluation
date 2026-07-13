@@ -1,0 +1,149 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r4",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-04-A",
+  "level": "A",
+  "question": "Wie viel darf maximal pro Kilowattstunde für die Förderung erneuerbarer Energien verlangt werden?",
+  "timestamp": "2026-04-08T23:02:48.480634+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.5,
+  "precision_art": 0.25,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_35\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 47298,
+  "input_tokens": 44152,
+  "output_tokens": 3146,
+  "total_duration_s": 73.4,
+  "total_tool_calls": 9,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_35"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Der Netzzuschlag zur Förderung erneuerbarer Energien beträgt gemäss Art. 35 Abs. 3 des Energiegesetzes vom 30. September 2016 (EnG) maximal 2,3 Rappen pro Kilowattstunde. Der Bundesrat legt die Höhe des Zuschlags bedarfsgerecht fest.\", \"untersatz\": \"Die Rechtsfrage zielt auf die gesetzliche Obergrenze des Netzzuschlags ab. Art. 35 Abs. 3 EnG definiert diesen Wert explizit als Höchstgrenze für Endverbraucherinnen und Endverbraucher, die den Zuschlag auf dem Netznutzungsentgelt entrichten müssen.\", \"rechtsfolge\": \"Der maximale Betrag für den Netzzuschlag zur Förderung erneuerbarer Energien ist auf 2,3 Rappen pro Kilowattstunde begrenzt.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_35\", \"text\": \"Der Zuschlag beträgt maximal 2,3 Rappen pro Kilowattstunde.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 39-43 EnG\", \"beschreibung\": \"Teilweise Rückerstattung des Netzzuschlags für energieintensive Unternehmen bei Erfüllung spezifischer Voraussetzungen.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz 730.0"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 1.64
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.57
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.82
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_35"
+      },
+      "cached": false,
+      "result_chars": 893,
+      "duration_s": 0.25
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 17.82
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 350,
+      "output_tokens": 125,
+      "total_tokens": 475
+    },
+    "norm_finder": {
+      "input_tokens": 6431,
+      "output_tokens": 447,
+      "total_tokens": 6878
+    },
+    "rule_extractor": {
+      "input_tokens": 6318,
+      "output_tokens": 489,
+      "total_tokens": 6807
+    },
+    "context_agent": {
+      "input_tokens": 18733,
+      "output_tokens": 472,
+      "total_tokens": 19205
+    },
+    "scope_agent": {
+      "input_tokens": 9354,
+      "output_tokens": 1152,
+      "total_tokens": 10506
+    },
+    "synthesizer": {
+      "input_tokens": 2116,
+      "output_tokens": 368,
+      "total_tokens": 2484
+    },
+    "evaluator": {
+      "input_tokens": 850,
+      "output_tokens": 93,
+      "total_tokens": 943
+    }
+  }
+}

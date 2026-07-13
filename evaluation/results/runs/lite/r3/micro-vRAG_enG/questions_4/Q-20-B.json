@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r3",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_4.json",
+  "question_id": "Q-20-B",
+  "level": "B",
+  "question": "müssen kantone eine ausname machen bei gebäude abständen wegen wärmedämung?",
+  "timestamp": "2026-04-08T13:33:42.276033+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_45\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 18173,
+  "input_tokens": 18028,
+  "output_tokens": 145,
+  "total_duration_s": 2.533,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_45"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_45",
+      "distance": 0.2334
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_45_a",
+      "distance": 0.2559
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_8",
+      "distance": 0.2571
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2/sec_2",
+      "distance": 0.2867
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_14_a",
+      "distance": 0.29
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_9/sec_1",
+      "distance": 0.2937
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_46_a",
+      "distance": 0.2975
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_9",
+      "distance": 0.299
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_2",
+      "distance": 0.2992
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_69",
+      "distance": 0.2996
+    }
+  ],
+  "answer": "Gemäss **Art. 45 Abs. 4 EnG** müssen die Kantone beim Erlass ihrer Vorschriften (insbesondere betreffend Gebäudehöhe, Gebäude-, Grenz-, Gewässer-, Strassen- oder Parkplatzabstände sowie Baulinien) beachten, dass eine Überschreitung von **maximal 20 cm** nicht mitgezählt wird, sofern diese durch die Wärmedämmung oder durch Anlagen zur besseren Nutzung einheimischer erneuerbarer Energien verursacht wird.\n\nDies gilt für beheizte Gebäude, die mindestens den Minergiestandard, den Standard der Mustervorschriften der Kantone im Energiebereich (MuKEn) oder einen vergleichbaren Baustandard erreichen.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

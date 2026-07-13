@@ -1,0 +1,80 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r3",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-22-C",
+  "level": "C",
+  "question": "Angenommen, ein Windkraftprojekt ist von nationalem Interesse. Wie ist dieses Interesse gegenüber anderen nationalen, kantonalen, regionalen oder lokalen Interessen in der Interessenabwägung zu gewichten?",
+  "timestamp": "2026-04-08T09:40:31.509926+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 13674,
+  "input_tokens": 13458,
+  "output_tokens": 216,
+  "total_duration_s": 8.089,
+  "total_tool_calls": 5,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "answer": "Artikel: Art. 12\neId: art_12\nBegründung: Art. 12 Abs. 3 EnG regelt die Gewichtung des nationalen Interesses an Anlagen zur Nutzung erneuerbarer Energien (wie Windkraftanlagen) in der Interessenabwägung. Demnach ist das nationale Interesse an solchen Vorhaben als gleichrangig mit anderen nationalen Interessen zu betrachten und geht entgegenstehenden Interessen von kantonaler, regionaler oder lokaler Bedeutung vor.",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "nationales Interesse Windkraft",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "nationales Interesse",
+      "hits": 7
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_12",
+      "articles": [
+        "art_12"
+      ]
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_12",
+      "found": true
+    },
+    {
+      "tool": "get_section_articles",
+      "section_eid": "chap_2/sec_2",
+      "articles": [
+        "art_10",
+        "art_11",
+        "art_12",
+        "art_13",
+        "art_14",
+        "art_14_a",
+        "art_14_b",
+        "art_14_c"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

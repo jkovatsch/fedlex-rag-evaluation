@@ -1,0 +1,155 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r2",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-22-C",
+  "level": "C",
+  "question": "Angenommen, ein Windkraftprojekt ist von nationalem Interesse. Wie ist dieses Interesse gegenüber anderen nationalen, kantonalen, regionalen oder lokalen Interessen in der Interessenabwägung zu gewichten?",
+  "timestamp": "2026-04-08T12:51:29.513275+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_12\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 69591,
+  "input_tokens": 65115,
+  "output_tokens": 4476,
+  "total_duration_s": 80.6,
+  "total_tool_calls": 13,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_12"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_12",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Gemäss Art. 12 Abs. 3 des Energiegesetzes (EnG, SR 730.0) gilt bei Bewilligungsverfahren für den Bau, die Erweiterung oder die Erneuerung von Anlagen zur Nutzung erneuerbarer Energien von nationalem Interesse das nationale Interesse an der Realisierung der Anlage bei der Interessenabwägung als gleichrangig mit anderen nationalen Interessen.\", \"untersatz\": \"Im vorliegenden Fall wird die Einstufung eines Windkraftprojekts als Anlage von nationalem Interesse geprüft. Die Anwendung von Art. 12 Abs. 3 EnG setzt voraus, dass die Anlage die durch den Bundesrat festgelegten Kriterien bezüglich Grösse und Bedeutung erfüllt. Ist diese Voraussetzung gegeben, führt das Gesetz dazu, dass das Interesse an der Windkraftanlage nicht nachgeordnet ist, sondern als gleichwertig gegenüber anderen nationalen Interessen (etwa Natur- und Heimatschutzinteressen von nationaler Bedeutung) in die behördliche Interessenabwägung einzustellen ist.\", \"rechtsfolge\": \"Das nationale Interesse an der Realisierung der Windkraftanlage ist als gleichrangig gegenüber anderen nationalen Interessen zu gewichten. Dies ermöglicht es, bei Kollisionen mit Objekten von nationaler Bedeutung gemäss NHG ein Abweichen von der ungeschmälerten Erhaltung in der Abwägung zu begründen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_12\", \"text\": \"Art. 12 EnG regelt die Interessenabwägung bei Anlagen zur Nutzung erneuerbarer Energien von nationalem Interesse.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 12 Abs. 2 EnG\", \"beschreibung\": \"Ausschluss von Standorten in Biotopen von nationaler Bedeutung sowie in Wasser- und Zugvogelreservaten.\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 12 Abs. 4 EnG\", \"beschreibung\": \"Erfordernis der Erfüllung bundesrätlicher Kriterien hinsichtlich Grösse und Bedeutung der Anlage.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.admin.ch/eli/cc/1979/1573_1573_1573/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 1.07
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.81
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
+      },
+      "cached": false,
+      "result_chars": 832,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_12"
+      },
+      "cached": false,
+      "result_chars": 262,
+      "duration_s": 0.16
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.33
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 16.96
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/art_1"
+      },
+      "cached": false,
+      "result_chars": 185,
+      "duration_s": 0.3
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 369,
+      "output_tokens": 273,
+      "total_tokens": 642
+    },
+    "norm_finder": {
+      "input_tokens": 5329,
+      "output_tokens": 640,
+      "total_tokens": 5969
+    },
+    "rule_extractor": {
+      "input_tokens": 19366,
+      "output_tokens": 1221,
+      "total_tokens": 20587
+    },
+    "context_agent": {
+      "input_tokens": 31659,
+      "output_tokens": 924,
+      "total_tokens": 32583
+    },
+    "scope_agent": {
+      "input_tokens": 4775,
+      "output_tokens": 784,
+      "total_tokens": 5559
+    },
+    "synthesizer": {
+      "input_tokens": 2575,
+      "output_tokens": 541,
+      "total_tokens": 3116
+    },
+    "evaluator": {
+      "input_tokens": 1042,
+      "output_tokens": 93,
+      "total_tokens": 1135
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r1",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-01-A",
+  "level": "A",
+  "question": "Was ist der Zweck des Energiegesetzes gemäss Art. 1 Abs. 1?",
+  "timestamp": "2026-04-08T07:35:14.378670+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.3333,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_1\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 53298,
+  "input_tokens": 49572,
+  "output_tokens": 3726,
+  "total_duration_s": 50.6,
+  "total_tool_calls": 9,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_1"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_1",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_2",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_3",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Art. 1 Abs. 1 EnG legt fest: Dieses Gesetz soll einen Beitrag leisten zu einer Energieversorgung, die ausreichend, breit gefächert, sicher, wirtschaftlich und umweltverträglich ist. Gemäss Art. 1 Abs. 2 EnG sind die spezifischen Zwecke die Sicherstellung einer wirtschaftlichen und umweltverträglichen Energiebereitstellung und -verteilung, die Förderung einer sparsamen und effizienten Energienutzung sowie die Förderung des Übergangs zu einer Energieversorgung auf Basis erneuerbarer Energien.\", \"untersatz\": \"Die Bestimmung des Zwecks des Energiegesetzes erfolgt durch die teleologische Auslegung von Art. 1 EnG. Hierbei handelt es sich um eine programmatische Norm, die den Rahmen für alle weiteren gesetzlichen Massnahmen, wie sie etwa in Art. 2 (Richtwerte für den Ausbau erneuerbarer Energien) und Art. 3 (Richtwerte für Energie- und Stromverbrauch) konkretisiert werden, vorgibt. Das Gesetz setzt den ordnungspolitischen und ökologischen Zielkatalog fest, an dem sich die Auslegung und Anwendung der übrigen Bestimmungen zu messen haben.\", \"rechtsfolge\": \"Die Rechtsfolge besteht in der Verpflichtung, das Energiegesetz und die darauf basierenden regulatorischen Massnahmen so auszugestalten und anzuwenden, dass sie zur Erreichung der in Art. 1 Abs. 1 und 2 EnG genannten Ziele (Sicherheit, Wirtschaftlichkeit, Umweltverträglichkeit, Effizienz und Energiewende) beitragen.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_1\", \"text\": \"Zweck des Gesetzes: Beitrag zu einer Energieversorgung, die ausreichend, breit gefächert, sicher, wirtschaftlich und umweltverträglich ist.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_2\", \"text\": \"Richtwerte für den Ausbau der Elektrizitätsproduktion aus erneuerbaren Energien.\"}, {\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_3\", \"text\": \"Richtwerte für den Energie- und Stromverbrauch.\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 2 EnG\", \"beschreibung\": \"Methodische Ausnahmen bei der Berechnung von Richtwerten, insbesondere Ausschluss von Wasser aus nicht-natürlichen Zuflüssen (Pumpspeicherung) bei der Anrechnung an Ausbauziele.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://www.fedlex.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.51
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.54
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_1"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.15
+    },
+    {
+      "tool": "get_impacts",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 0.33
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 346,
+      "output_tokens": 150,
+      "total_tokens": 496
+    },
+    "norm_finder": {
+      "input_tokens": 4799,
+      "output_tokens": 424,
+      "total_tokens": 5223
+    },
+    "rule_extractor": {
+      "input_tokens": 3601,
+      "output_tokens": 585,
+      "total_tokens": 4186
+    },
+    "context_agent": {
+      "input_tokens": 18178,
+      "output_tokens": 535,
+      "total_tokens": 18713
+    },
+    "scope_agent": {
+      "input_tokens": 19317,
+      "output_tokens": 1270,
+      "total_tokens": 20587
+    },
+    "synthesizer": {
+      "input_tokens": 2184,
+      "output_tokens": 669,
+      "total_tokens": 2853
+    },
+    "evaluator": {
+      "input_tokens": 1147,
+      "output_tokens": 93,
+      "total_tokens": 1240
+    }
+  }
+}

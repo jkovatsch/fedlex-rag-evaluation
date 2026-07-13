@@ -1,0 +1,71 @@
+{
+  "run_id": "micro-graphRAG_enG_flash_r3",
+  "experiment": "EXP1",
+  "system": "micro-graphRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-09-A",
+  "level": "A",
+  "question": "Welche Stromkonsumenten bekommen die bezahlten Netzgebühren vollständig zurück?",
+  "timestamp": "2026-04-08T09:43:50.372980+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 1.0,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_39\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 16504,
+  "input_tokens": 16197,
+  "output_tokens": 307,
+  "total_duration_s": 8.748,
+  "total_tool_calls": 5,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_39"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_39"
+    }
+  ],
+  "answer": "Gemäss dem Energiegesetz (EnG) erhalten Endverbraucherinnen und Endverbraucher den bezahlten Netzzuschlag (der oft umgangssprachlich mit Netzgebühren assoziiert wird) unter bestimmten Bedingungen vollständig zurück.\n\nArtikel: Art. 39\neId: art_39\nBegründung: Art. 39 Abs. 1 EnG legt fest, dass Endverbraucher, deren Elektrizitätskosten mindestens 10 Prozent der Bruttowertschöpfung ausmachen, den bezahlten Netzzuschlag vollumfänglich zurückerstattet bekommen. Zudem erhalten gemäss Abs. 3 auch Betreiber von Grossforschungsanlagen in Forschungseinrichtungen mit nationaler Bedeutung den Zuschlag unabhängig von ihrer Stromintensität zurück. Die Rückerstattung ist an weitere Voraussetzungen wie eine Zielvereinbarung zur Steigerung der Energieeffizienz geknüpft (Art. 40 EnG).",
+  "tool_log": [
+    {
+      "tool": "search_text",
+      "query": "Netzgebühren",
+      "hits": 0
+    },
+    {
+      "tool": "search_text",
+      "query": "Rückerstattung",
+      "hits": 32
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_39",
+      "found": true
+    },
+    {
+      "tool": "get_article_text",
+      "article_eid": "art_40",
+      "found": true
+    },
+    {
+      "tool": "list_articles_by_prefix",
+      "prefix": "art_39",
+      "articles": [
+        "art_39"
+      ]
+    }
+  ],
+  "usage_by_agent": {}
+}

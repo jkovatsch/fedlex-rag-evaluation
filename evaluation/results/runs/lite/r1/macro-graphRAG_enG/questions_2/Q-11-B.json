@@ -1,0 +1,188 @@
+{
+  "run_id": "macro-graphRAG_enG_lite_r1",
+  "experiment": "EXP2",
+  "system": "macro-graphRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_2.json",
+  "question_id": "Q-11-B",
+  "level": "B",
+  "question": "Nennen Sie die drei Hauptziele, die mit dem Energiegesetz verfolgt werden.",
+  "timestamp": "2026-04-08T09:50:14.011102+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 0.7143,
+  "precision_art": 0.1429,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_1\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 57667,
+  "input_tokens": 54217,
+  "output_tokens": 3450,
+  "total_duration_s": 76.9,
+  "total_tool_calls": 13,
+  "loops": 1,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_1"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/1999/27",
+      "heading": "Energiegesetz vom 26. Juni 1998 (EnG)",
+      "in_force": ""
+    },
+    {
+      "sr": "732.1",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2004/723",
+      "heading": "Kernenergiegesetz vom 21. März 2003 (KEG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "Energiegesetz vom 30. September 2016 (EnG)",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_1",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_2",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_75",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_76",
+      "eli": "https://fedlex.data.admin.ch/eli/cc/2017/762",
+      "heading": "",
+      "in_force": "In Kraft"
+    }
+  ],
+  "answer": "{\"obersatz\": \"Art. 1 Abs. 2 des Energiegesetzes vom 30. September 2016 (EnG) legt fest: Dieses Gesetz bezweckt: a. die Sicherstellung einer wirtschaftlichen und umweltverträglichen Bereitstellung und Verteilung der Energie; b. die sparsame und effiziente Energienutzung; c. den Übergang hin zu einer Energieversorgung, die stärker auf der Nutzung erneuerbarer Energien, insbesondere einheimischer erneuerbarer Energien, gründet.\", \"untersatz\": \"Die Prüfung der Rechtsfrage nach den Hauptzielen des Energiegesetzes erfolgt durch die Auslegung der gesetzlich fixierten Zweckbestimmung gemäss Art. 1 Abs. 2 EnG. Die drei gesetzlich genannten Ziele bilden die fundamentale Orientierung für alle nachgelagerten Bestimmungen des Gesetzes.\", \"rechtsfolge\": \"Die drei Hauptziele des Energiegesetzes sind die wirtschaftliche und umweltverträgliche Energiebereitstellung, die sparsame und effiziente Energienutzung sowie der verstärkte Einsatz erneuerbarer, insbesondere einheimischer Energien.\", \"quellen\": [{\"eli\": \"https://fedlex.data.admin.ch/eli/cc/2017/762\", \"eid\": \"art_1\", \"text\": \"Art. 1 Abs. 2 EnG: Zweckbestimmung des Gesetzes\"}], \"geltungsstatus\": \"in_kraft\", \"schranken\": [{\"norm\": \"Art. 2 EnG\", \"beschreibung\": \"Differenzierung und Einschränkung bei den Richtwerten für die Nutzung erneuerbarer Energien (insbesondere Ausschluss/Sonderregelung für Wasserkraft).\", \"geltung\": \"in_kraft\"}, {\"norm\": \"Art. 75 EnG\", \"beschreibung\": \"Übergangsbestimmung bezüglich Zielvereinbarungen für Endverbraucher unter altem Recht.\", \"geltung\": \"in_kraft\"}]}",
+  "tool_log": [
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.57
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/20240101/de"
+      },
+      "cached": false,
+      "result_chars": 4,
+      "duration_s": 0.68
+    },
+    {
+      "tool": "search_law",
+      "arguments": {
+        "query_text": "Energiegesetz"
+      },
+      "cached": false,
+      "result_chars": 455,
+      "duration_s": 1.9
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 756,
+      "duration_s": 0.59
+    },
+    {
+      "tool": "get_law_metadata",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": true,
+      "result_chars": 756,
+      "duration_s": 0.0
+    },
+    {
+      "tool": "get_article_history",
+      "arguments": {
+        "article_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762/art_1"
+      },
+      "cached": false,
+      "result_chars": 2,
+      "duration_s": 0.14
+    },
+    {
+      "tool": "get_citations",
+      "arguments": {
+        "eli_uri": "https://fedlex.data.admin.ch/eli/cc/2017/762"
+      },
+      "cached": false,
+      "result_chars": 30015,
+      "duration_s": 15.29
+    }
+  ],
+  "usage_by_agent": {
+    "planner": {
+      "input_tokens": 344,
+      "output_tokens": 161,
+      "total_tokens": 505
+    },
+    "norm_finder": {
+      "input_tokens": 7896,
+      "output_tokens": 518,
+      "total_tokens": 8414
+    },
+    "rule_extractor": {
+      "input_tokens": 3621,
+      "output_tokens": 414,
+      "total_tokens": 4035
+    },
+    "context_agent": {
+      "input_tokens": 18669,
+      "output_tokens": 492,
+      "total_tokens": 19161
+    },
+    "scope_agent": {
+      "input_tokens": 20753,
+      "output_tokens": 1295,
+      "total_tokens": 22048
+    },
+    "synthesizer": {
+      "input_tokens": 1982,
+      "output_tokens": 477,
+      "total_tokens": 2459
+    },
+    "evaluator": {
+      "input_tokens": 952,
+      "output_tokens": 93,
+      "total_tokens": 1045
+    }
+  }
+}

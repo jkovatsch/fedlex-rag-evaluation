@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r2",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-25-C",
+  "level": "C",
+  "question": "Erläutern Sie den Unterschied zwischen der Abnahme- und Vergütungspflicht und der Teilnahme am Einspeisevergütungssystem in Bezug auf die Art der Vergütung.",
+  "timestamp": "2026-04-08T13:23:23.502987+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 13674,
+  "input_tokens": 12987,
+  "output_tokens": 687,
+  "total_duration_s": 4.321,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "distance": 0.2459
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.2492
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.2645
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "distance": 0.2672
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.2752
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.3028
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_b",
+      "distance": 0.3035
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_20",
+      "distance": 0.306
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.3071
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_e",
+      "distance": 0.3161
+    }
+  ],
+  "answer": "Basierend auf dem Energiegesetz (EnG) ergeben sich folgende Unterschiede in der Art der Vergütung zwischen der allgemeinen Abnahme- und Vergütungspflicht und dem Einspeisevergütungssystem:\n\n### 1. Abnahme- und Vergütungspflicht (Art. 15 EnG)\nDiese Pflicht gilt für Netzbetreiber gegenüber Produzenten, die nicht am Einspeisevergütungssystem teilnehmen (Art. 15 Abs. 4 EnG).\n\n*   **Vergütungsbasis:** Die Vergütung für Elektrizität aus erneuerbaren Energien richtet sich nach dem **vierteljährlich gemittelten Marktpreis** zum Zeitpunkt der Einspeisung (Art. 15 Abs. 1bis EnG).\n*   **Besonderheit für kleine Anlagen:** Für Anlagen mit einer Leistung von weniger als 150 kW legt der Bundesrat **Minimalvergütungen** fest, die sich an der Amortisation von Referenzanlagen über ihre Lebensdauer orientieren (Art. 15 Abs. 1bis EnG).\n*   **Wärme-Kraft-Kopplung:** Hier richtet sich die Vergütung nach dem Marktpreis im Zeitpunkt der Einspeisung (Art. 15 Abs. 1ter EnG).\n\n### 2. Einspeisevergütungssystem (Art. 19 ff. EnG)\nDieses System ist eine spezifische Förderung für Neuanlagen (Art. 19 EnG).\n\n*   **Vergütungsbasis:** Die Vergütung basiert auf einem **Vergütungssatz**, der sich an den Gestehungskosten von Referenzanlagen orientiert (Art. 22 Abs. 1 EnG). Dieser Satz bleibt während der gesamten Vergütungsdauer gleich (Art. 22 Abs. 2 EnG).\n*   **Direktvermarktung:** Grundsätzlich verkaufen die Betreiber ihre Elektrizität selbst am Markt (Art. 21 Abs. 1 EnG). Die Vergütung setzt sich hier aus zwei Komponenten zusammen (Art. 21 Abs. 3 EnG):\n    1.  Dem am Markt erzielten Erlös (bzw. dem Referenz-Marktpreis bei kleinen Anlagen).\n    2.  Einer **Einspeiseprämie**, die sich aus der Differenz zwischen dem Vergütungssatz und dem Referenz-Marktpreis ergibt (Art. 21 Abs. 4 EnG).\n*   **Marktpreis-Risiko:** Übersteigt der Referenz-Marktpreis den Vergütungssatz, so steht dieser übersteigende Teil dem Netzzuschlagsfonds zu (Art. 21 Abs. 5 EnG).\n\n**Zusammenfassend:** Während die allgemeine Abnahme- und Vergütungspflicht primär auf den Marktpreis (bzw. eine Minimalvergütung für kleine Anlagen) abstellt, bietet das Einspeisevergütungssystem eine auf Gestehungskosten basierende Förderung, bei der eine Einspeiseprämie die Differenz zwischen Marktpreis und dem festgelegten Vergütungssatz ausgleicht.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

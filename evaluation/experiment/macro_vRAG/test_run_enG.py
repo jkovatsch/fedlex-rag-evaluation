@@ -1,0 +1,10 @@
+#!/usr/bin/env python3
+"""Test: macro-vRAG × EnG (1 Frage) — Pipeline-Validierung."""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from run import run_experiment
+
+if __name__ == "__main__":
+    run_experiment(system="macro-vRAG", dataset="test", model_key="flash",
+                   run_id="test_macro_vRAG_enG", questions_file="questions_enG.json")

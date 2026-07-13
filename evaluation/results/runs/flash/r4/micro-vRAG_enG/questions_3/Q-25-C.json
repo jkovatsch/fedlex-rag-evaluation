@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_flash_r4",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "flash",
+  "model_name": "gemini-3-flash-preview",
+  "questions_file": "questions_3.json",
+  "question_id": "Q-25-C",
+  "level": "C",
+  "question": "Was ist der Unterschied zwischen der normalen Pflicht Strom abzunehmen und dem Einspeisevergütungssystem?",
+  "timestamp": "2026-04-08T09:38:45.740218+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_15\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 18128,
+  "input_tokens": 16160,
+  "output_tokens": 974,
+  "total_duration_s": 12.82,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_15"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "chap_3",
+      "distance": 0.2544
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_15",
+      "distance": 0.2612
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_4",
+      "distance": 0.265
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_21",
+      "distance": 0.2742
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_19",
+      "distance": 0.2863
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.2948
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_5_a",
+      "distance": 0.3073
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_29_b",
+      "distance": 0.3122
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_20",
+      "distance": 0.3127
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_16",
+      "distance": 0.314
+    }
+  ],
+  "answer": "Basierend auf den vorliegenden Gesetzestexten des Energiegesetzes (EnG) lassen sich die Unterschiede zwischen der allgemeinen Abnahme- und Vergütungspflicht und dem Einspeisevergütungssystem wie folgt festhalten:\n\n### 1. Grundmechanismus und Vergütungshöhe\n*   **Allgemeine Abnahme- und Vergütungspflicht (Art. 15):** Netzbetreiber sind verpflichtet, die ihnen angebotene Elektrizität aus ihrem Netzgebiet abzunehmen. Die Vergütung richtet sich nach dem **vierteljährlich gemittelten Marktpreis** zum Zeitpunkt der Einspeisung (Art. 15 Abs. 1bis). Für kleine Anlagen (unter 150 kW) legt der Bundesrat Minimalvergütungen fest, die sich an der Amortisation von Referenzanlagen orientieren (Art. 15 Abs. 1bis).\n*   **Einspeisevergütungssystem (Art. 19 ff.):** Hier basiert die Vergütung auf einem **Vergütungssatz**, der sich an den **Gestehungskosten** von Referenzanlagen orientiert (Art. 22 Abs. 1). Die Produzenten erhalten eine **Einspeiseprämie**, welche die Differenz zwischen dem Vergütungssatz und dem Referenz-Marktpreis deckt (Art. 21 Abs. 4).\n\n### 2. Vermarktung des Stroms\n*   **Allgemeine Abnahme- und Vergütungspflicht (Art. 15):** Der Netzbetreiber nimmt den Strom physisch ab und vergütet ihn direkt. Er kann diese Kosten seinen festen Endverbrauchern verrechnen (Art. 15 Abs. 3).\n*   **Einspeisevergütungssystem (Art. 19 ff.):** Es gilt der Grundsatz der **Direktvermarktung**. Die Betreiber verkaufen ihren Strom selbst am Markt (Art. 21 Abs. 1). Die Einspeisevergütung setzt sich dann aus dem am Markt erzielten Erlös und der staatlichen Einspeiseprämie zusammen (Art. 21 Abs. 3). Nur für kleine Anlagen kann der Bundesrat Ausnahmen von der Direktvermarktung vorsehen (Art. 21 Abs. 2).\n\n### 3. Anwendungsbereich und Einschränkungen\n*   **Allgemeine Abnahme- und Vergütungspflicht (Art. 15):** Diese gilt nur für Anlagen mit einer Leistung von höchstens **3 MW** oder einer jährlichen Produktion (abzüglich Eigenverbrauch) von höchstens **5000 MWh** (Art. 15 Abs. 2).\n*   **Einspeisevergütungssystem (Art. 19 ff.):** Dieses ist auf **Neuanlagen** (Inbetriebnahme nach dem 1. Januar 2013) beschränkt, die bestimmte erneuerbare Energien nutzen (Art. 19 Abs. 1 und 3). Es bestehen spezifische Leistungsgrenzen (z. B. Ausschluss von Photovoltaikanlagen unter 30 kW, Art. 19 Abs. 4 Bst. b). Zudem ist die Teilnahme nur möglich, «soweit die Mittel reichen» (Art. 19 Abs. 2).\n\n### 4. Finanzierung\n*   **Allgemeine Abnahme- und Vergütungspflicht (Art. 15):** Die Kosten werden durch die Netzbetreiber getragen, die diese ihren festen Endverbrauchern im Rahmen der Stromtarife verrechnen können (Art. 15 Abs. 3).\n*   **Einspeisevergütungssystem (Art. 19 ff.):** Die Einspeiseprämien werden aus dem nationalen **Netzzuschlagsfonds** finanziert (Art. 35 Abs. 2 Bst. a), der durch einen Zuschlag auf dem Netznutzungsentgelt aller Endverbraucher gespeist wird (Art. 35 Abs. 1).\n\n### 5. Verhältnis zueinander (Exklusivität)\nDie beiden Systeme schliessen sich gegenseitig aus: Die allgemeine Abnahme- und Vergütungspflicht nach Art. 15 Abs. 1–3 ist **nicht anwendbar**, solange ein Produzent am Einspeisevergütungssystem nach Artikel 19 teilnimmt (Art. 15 Abs. 4).",
+  "tool_log": [],
+  "usage_by_agent": {}
+}

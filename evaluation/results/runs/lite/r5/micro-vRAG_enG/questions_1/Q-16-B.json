@@ -1,0 +1,89 @@
+{
+  "run_id": "micro-vRAG_enG_lite_r5",
+  "experiment": "EXP1",
+  "system": "micro-vRAG",
+  "model": "lite",
+  "model_name": "gemini-3.1-flash-lite-preview",
+  "questions_file": "questions_1.json",
+  "question_id": "Q-16-B",
+  "level": "B",
+  "question": "Welche vier Bedingungen (Art. 40) müssen für die Rückerstattung des Netzzuschlags erfüllt sein?",
+  "timestamp": "2026-04-08T13:40:52.349177+00:00",
+  "hit": 1,
+  "candidate_match": 1,
+  "norm_distance": 0,
+  "recall": 1.0,
+  "precision_law": 1.0,
+  "precision_art": 0.1,
+  "matched_norms": "[{\"sr\": \"730.0\", \"eid\": \"art_40\"}]",
+  "expected_norms_count": 1,
+  "total_tokens": 14961,
+  "input_tokens": 14824,
+  "output_tokens": 137,
+  "total_duration_s": 2.421,
+  "total_tool_calls": 0,
+  "loops": 0,
+  "error": 0,
+  "error_message": "",
+  "ground_truth": [
+    {
+      "sr": "730.0",
+      "eid": "art_40"
+    }
+  ],
+  "sources": [
+    {
+      "sr": "730.0",
+      "eid": "art_40",
+      "distance": 0.1816
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_2",
+      "distance": 0.2369
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_39",
+      "distance": 0.2766
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7",
+      "distance": 0.2775
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_42",
+      "distance": 0.3198
+    },
+    {
+      "sr": "730.0",
+      "eid": "chap_7/sec_1",
+      "distance": 0.3273
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_75",
+      "distance": 0.3364
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_35",
+      "distance": 0.338
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_72",
+      "distance": 0.3472
+    },
+    {
+      "sr": "730.0",
+      "eid": "art_41",
+      "distance": 0.3487
+    }
+  ],
+  "answer": "Gemäss Artikel 40 des Energiegesetzes (EnG) wird der Netzzuschlag nur zurückerstattet, wenn die folgenden vier Bedingungen erfüllt sind:\n\na. Die Endverbraucherin oder der Endverbraucher hat sich in einer Zielvereinbarung mit dem Bund dazu verpflichtet, die Energieeffizienz zu steigern;\nb. die Endverbraucherin oder der Endverbraucher erstattet dem Bund regelmässig darüber Bericht;\nc. die Endverbraucherin oder der Endverbraucher stellt für das betreffende Geschäftsjahr ein Gesuch;\nd. der Rückerstattungsbetrag beträgt im betreffenden Geschäftsjahr mindestens 20 000 Franken.",
+  "tool_log": [],
+  "usage_by_agent": {}
+}
